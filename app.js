@@ -1,0 +1,289 @@
+/* DD1 Expedition Notes — vanilla JS, no dependencies. Data in data.js (window.DD_DATA). */
+(function () {
+  'use strict';
+  const D = window.DD_DATA;
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const norm = (s) => String(s || '').toLowerCase().normalize('NFKC');
+
+  // ---------- state (persisted in URL hash) ----------
+  const state = {
+    tab: 'quirks',
+    q: { s: '', type: 'all', group: 'all', flag: 'all' },
+    c: { s: '', region: 'all', item: 'all' },
+    p: { region: 'ruins', length: 'short' },
+  };
+  function readHash() {
+    const h = new URLSearchParams(location.hash.slice(1));
+    if (h.get('tab')) state.tab = h.get('tab');
+    for (const [k, v] of h) {
+      const [g, f] = k.split('.');
+      if (f && typeof state[g] === 'object' && f in state[g]) state[g][f] = v;
+    }
+  }
+  function writeHash() {
+    const h = new URLSearchParams({ tab: state.tab });
+    const g = state.tab[0];
+    for (const [f, v] of Object.entries(state[g])) if (v && v !== 'all') h.set(g + '.' + f, v);
+    history.replaceState(null, '', '#' + h.toString());
+  }
+
+  function chips(el, options, current, onPick) {
+    el.innerHTML = options
+      .map(([id, en, ko]) => `<button class="chip${id === current ? ' on' : ''}" data-id="${esc(id)}">${esc(en)}${ko ? `<small>${esc(ko)}</small>` : ''}</button>`)
+      .join('');
+    el.onclick = (e) => {
+      const b = e.target.closest('.chip');
+      if (b) onPick(b.dataset.id);
+    };
+  }
+
+  // ---------- QUIRKS ----------
+  const TYPES = [['all', 'All', '전체'], ['positive', 'Positive', '긍정'], ['negative', 'Negative', '부정'], ['disease', 'Disease', '질병']];
+  const GROUPS = [
+    ['all', 'All groups', '모든 분류'],
+    ['pair', 'Paired', '짝 기벽'],
+    ['independent', 'Independent', '독립'],
+    ['forced', 'Curio compulsion', '강제 상호작용'],
+    ['treatment', 'Town activity', '마을 시설 제한'],
+    ['corvid', 'Corvid', '까마귀 (슈리커)'],
+    ['prismatic', 'Prismatic', '프리즘 (CoM)'],
+    ['disease', 'Disease', '일반 질병'],
+    ['curse', 'Crimson Curse', '진홍의 저주'],
+  ];
+  const FLAGS = [['all', 'Any', '전체'], ['lock', '★ Lock-worthy', '추천 잠금'], ['cure', '✚ Treat first', '우선 치료'], ['base', 'Base game only', '본편만'], ['dlc', 'DLC only', 'DLC만']];
+  const DLC = { CoM: 'The Color of Madness', CC: 'The Crimson Court' };
+  const GROUP_KO = Object.fromEntries(GROUPS.map(([id, en, ko]) => [id, ko]));
+  const TYPE_KO = { positive: '긍정', negative: '부정', disease: '질병' };
+
+  const quirkText = (q) => norm([q.name, q.ko, q.effects_en, q.effects_ko, q.pair, q.note_ko, GROUP_KO[q.group], TYPE_KO[q.type], q.dlc && DLC[q.dlc]].join(' '));
+  D.quirks.forEach((q) => (q._t = quirkText(q)));
+
+  function renderQuirks() {
+    const st = state.q;
+    chips($('#q-type'), TYPES, st.type, (v) => { st.type = v; update(); });
+    chips($('#q-group'), GROUPS, st.group, (v) => { st.group = v; update(); });
+    chips($('#q-flags'), FLAGS, st.flag, (v) => { st.flag = v; update(); });
+    const terms = norm(st.s).split(/\s+/).filter(Boolean);
+    const list = D.quirks.filter((q) => {
+      if (st.type !== 'all' && q.type !== st.type) return false;
+      if (st.group !== 'all' && q.group !== st.group) return false;
+      const n = q.note_ko || '';
+      if (st.flag === 'lock' && !n.includes('추천 잠금')) return false;
+      if (st.flag === 'cure' && !n.includes('우선 치료')) return false;
+      if (st.flag === 'base' && q.dlc) return false;
+      if (st.flag === 'dlc' && !q.dlc) return false;
+      return terms.every((t) => q._t.includes(t));
+    });
+    $('#q-count').textContent = `${list.length} / ${D.quirks.length}개 표시`;
+    $('#q-list').innerHTML = list.length
+      ? list.map(quirkCard).join('')
+      : '<p class="empty">결과가 없습니다. No matches.</p>';
+  }
+  function quirkCard(q) {
+    const n = q.note_ko || '';
+    const tags = [
+      `<span class="tag">${TYPE_KO[q.type]} · ${esc(GROUP_KO[q.group])}</span>`,
+      q.dlc ? `<span class="tag dlc">${esc(DLC[q.dlc])}</span>` : '',
+      n.includes('추천 잠금') ? '<span class="tag lock">★ 추천 잠금</span>' : '',
+      n.includes('우선 치료') ? '<span class="tag cure">✚ 우선 치료</span>' : '',
+    ].join('');
+    const extra = n.replace(/추천 잠금( \([^)]*\))?|우선 치료( \([^)]*\))?/g, (m) => (m.includes('(') ? m.replace(/^[^(]*/, '') : '')).trim();
+    return `<article class="card ${q.type}">
+      <h3>${esc(q.name)}<span class="ko">${esc(q.ko)}</span></h3>
+      <div class="meta">${tags}</div>
+      <p class="eff en">${esc(q.effects_en)}</p>
+      <p class="eff kor">${esc(q.effects_ko)}</p>
+      ${extra ? `<p class="note-line">${esc(extra)}</p>` : ''}
+      ${q.pair ? `<p class="pair">반대 기벽 Opposite: <button data-pair="${esc(q.pair)}">${esc(q.pair)}</button></p>` : ''}
+    </article>`;
+  }
+  $('#q-list').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-pair]');
+    if (!b) return;
+    Object.assign(state.q, { s: b.dataset.pair, type: 'all', group: 'all', flag: 'all' });
+    $('#q-search').value = b.dataset.pair;
+    update();
+  });
+
+  // ---------- CURIOS ----------
+  const REGIONS = ['all', 'ruins', 'warrens', 'weald', 'cove', 'courtyard', 'farmstead', 'shared', 'special'];
+  const REGION_EN = { all: 'All', ruins: 'Ruins', warrens: 'Warrens', weald: 'Weald', cove: 'Cove', courtyard: 'Courtyard', farmstead: 'Farmstead', shared: 'Any base region', special: 'Special / Quest' };
+  const regionKo = (r) => (r === 'all' ? '전체' : D.regionKo[r]);
+  const ACT = D.activators;
+  const BASE = ['ruins', 'warrens', 'weald', 'cove'];
+
+  const score = (o) => o.outcomes.reduce((s, x) => s + x.chance * x.tone, 0);
+  D.curios.forEach((c) => {
+    const bare = c.options.find((o) => o.activator === 'nothing');
+    const bareScore = bare ? score(bare) : -Infinity;
+    let best = null;
+    for (const o of c.options) {
+      if (o.activator === 'nothing') continue;
+      const s = score(o);
+      if (s > 0 && s > bareScore + 20 && (!best || s > score(best))) best = o;
+    }
+    c._best = best && best.activator;
+    c._t = norm([c.name, c.ko, REGION_EN[c.region], D.regionKo[c.region], c.where, c.where_ko].join(' '));
+  });
+  const inRegion = (c, r) => r === 'all' || c.region === r || (c.region === 'shared' && BASE.includes(r));
+
+  function renderCurios() {
+    const st = state.c;
+    chips($('#c-region'), REGIONS.map((r) => [r, REGION_EN[r], regionKo(r)]), st.region, (v) => { st.region = v; update(); });
+    const items = ['all', ...Object.keys(ACT).filter((a) => a !== 'nothing')];
+    chips($('#c-item'), items.map((a) => (a === 'all' ? ['all', 'Any item', '아이템 무관'] : [a, ACT[a].en, ACT[a].ko])), st.item, (v) => { st.item = v; update(); });
+    const terms = norm(st.s).split(/\s+/).filter(Boolean);
+    const list = D.curios.filter((c) => inRegion(c, st.region)
+      && (st.item === 'all' || c.options.some((o) => o.activator === st.item))
+      && terms.every((t) => c._t.includes(t)));
+    $('#c-count').textContent = `${list.length}개 큐리오`;
+    $('#c-list').innerHTML = list.length ? list.map(curioCard).join('') : '<p class="empty">결과가 없습니다. No matches.</p>';
+  }
+  function curioCard(c) {
+    const reg = c.region === 'shared' ? '모든 기본 지역 Any base region' : `${REGION_EN[c.region]} ${D.regionKo[c.region]}`;
+    const opts = c.options.map((o) => {
+      const a = ACT[o.activator] || { en: o.activator, ko: '' };
+      const isBest = c._best === o.activator;
+      const hi = state.c.item !== 'all' && state.c.item === o.activator;
+      return `<div class="opt${isBest || hi ? ' best' : ''}">
+        <div class="opt-h">${isBest ? '<span class="star">★</span>' : ''}${esc(a.en)}<span class="ko">${esc(a.ko)}</span></div>
+        <ul class="outs">${o.outcomes.map((x) => `<li><span class="pct">${fmtPct(x.chance)}</span><span class="lbl t${x.tone}">${x.tone > 0 ? '▲' : x.tone < 0 ? '▼' : '●'} ${esc(x.label)}${x.amount ? ` ×${x.amount}` : ''}<small>${esc(x.ko)}</small></span></li>`).join('')}</ul>
+      </div>`;
+    }).join('');
+    return `<article class="card" id="curio-${esc(c.id)}">
+      <h3>${esc(c.name)}<span class="ko">${esc(c.ko)}</span></h3>
+      <div class="meta"><span class="tag">${esc(reg)}</span>${c.dlc ? `<span class="tag dlc">${esc(DLC[c.dlc === 'crimson-court' ? 'CC' : 'CoM'])}</span>` : ''}</div>
+      ${c.where ? `<p class="where">${esc(c.where)}<br>${esc(c.where_ko || '')}</p>` : ''}
+      ${opts}
+      ${c.unsure ? `<p class="warn">⚠ ${esc(c.unsure_ko || c.unsure)}</p>` : ''}
+    </article>`;
+  }
+  const fmtPct = (n) => (Math.round(n * 10) / 10) + '%';
+
+  // ---------- PROVISIONS ----------
+  const P_REGIONS = ['ruins', 'warrens', 'weald', 'cove', 'courtyard', 'farmstead'];
+  const LENGTHS = [['short', 'Short', '짧은 원정'], ['medium', 'Medium', '중간 원정'], ['long', 'Long', '긴 원정']];
+  const ORDER = ['food', 'torches', 'shovels', 'bandages', 'antivenoms', 'herbs', 'holyWaters', 'keys', 'laudanum', 'firewood'];
+  const ITEM_ACT = { food: null, torches: 'torch', shovels: 'shovel', bandages: 'bandage', antivenoms: 'antivenom', herbs: 'medicinalHerb', holyWaters: 'holyWater', keys: 'skeletonKey', laudanum: 'laudanum', firewood: null, theBlood: 'theBlood' };
+
+  // Tips: base regions from Darkest Companion v1 (community), DLC from wiki.gg / gamepressure, translated.
+  const T = (en, ko) => ({ en, ko });
+  const TIPS = {
+    ruins: {
+      good: [T('Blight: low resist', '중독(Blight) 잘 먹힘'), T('Crusader: extra DMG vs Unholy', '성전사: 불경 상대 추가 피해'), T('Direct damage: few high-PROT enemies', '직접 피해: 방어 높은 적이 적음')],
+      bad: [T('Bleeds: high resist', '출혈: 저항 높음')],
+      danger: [T('Bone Spearman at low ranks', '뒷열의 해골 창병'), T('Stress dealers: Bone Courtier, Cultist Acolyte, Madman', '스트레스 딜러: 해골 궁정인, 광신도 수습생, 광인'), T('Books and bookshelves: high risk of bad outcome', '책·책장: 나쁜 결과 확률 높음')],
+    },
+    warrens: {
+      good: [T('Bleed: low resist', '출혈 잘 먹힘'), T('Houndmaster: extra DMG vs Beast', '사냥개 조련사: 짐승 상대 추가 피해'), T('Scouting: specific map layouts', '정찰: 독특한 맵 구조')],
+      bad: [T('Blight: high resist', '중독: 저항 높음')],
+      danger: [T('Swinetaur, especially in the back rows', '돼지 거인(Swinetaur), 특히 뒷열'), T('Swine Chopper: high bleed, hard to kill', '돼지 도살꾼: 강한 출혈, 잘 안 죽음')],
+    },
+    weald: {
+      good: [T('Bandages: many curios + bleed enemies', '붕대: 큐리오·출혈 적이 많음'), T('Antivenom: many curios + blight enemies', '해독제: 큐리오·중독 적이 많음'), T('Shovels: more obstacles', '삽: 장애물이 많음'), T('Holy water: quirk & stress curios', '성수: 기벽·스트레스 관련 큐리오')],
+      bad: [],
+      danger: [T('Crone in the front rows', '앞열의 노파(Crone)'), T('Ectoplasm can summon others', '엑토플라즘: 동료 소환'), T('Rabid Gnasher: fast, bleeds and diseases', '광포한 물어뜯개: 빠르고 출혈·질병')],
+    },
+    cove: {
+      good: [T('Medicinal herbs: curios, traps, debuffs', '약초: 큐리오, 함정, 디버프 해제'), T('Shovels: curio interactions', '삽: 큐리오 상호작용'), T('Bandages: many bleed enemies', '붕대: 출혈 적이 많음'), T('Blight: low resist + high PROT', '중독: 저항 낮고 방어 높은 적'), T('PROT debuff vs high-PROT enemies', '방어 감소 디버프'), T('Occultist: mostly Eldritch enemies', '오컬티스트: 적 대부분이 이계')],
+      bad: [T('Bleed: high resist', '출혈: 저항 높음')],
+      danger: [T('Pelagic Grouper: big damage', '바다 농어(Pelagic Grouper): 큰 피해'), T('Thrall: explodes if left alive', '노예(Thrall): 오래 두면 폭발')],
+    },
+    courtyard: {
+      good: [T('The Blood: feeds Crimson Curse heroes; bring stacks', '피(The Blood): 진홍의 저주 영웅 유지용, 넉넉히'), T('Bleed: Bloodsuckers are weak to Bleed, resist Blight', '출혈: 흡혈귀는 출혈에 약하고 중독에 강함'), T("Torches don't change light here: +3 ACC for one battle, burn hives/cocoons. One stack is enough", '횃불은 빛을 바꾸지 않음: 한 전투 명중 +3, 벌집·고치 태우기. 1묶음이면 충분')],
+      bad: [T('Skeleton keys on Courtyard chests swap trinkets for random loot', '안뜰 상자에 열쇠를 쓰면 장신구가 무작위 전리품으로 바뀜')],
+      danger: [T('Crimson Curse: beating Baron/Viscount/Countess cures it for all', '진홍의 저주: 남작/자작/백작부인 처치 시 전원 치료'), T('Bloodlight: fixed light, +stress, -bleed resist', '핏빛 조명: 고정 조명, 스트레스 증가, 출혈 저항 감소'), T('The Fanatic hunts parties with many cursed heroes (in regular dungeons)', '광신자: 저주 영웅이 많은 파티를 일반 던전에서 추격')],
+      prov: [T('One stack of torches should be enough.', '횃불은 1묶음이면 충분.'), T('Bring a reserve of The Blood.', '피를 여유 있게.'), T('Holy water, bandages, shovels and herbs are useful; antivenom less so.', '성수·붕대·삽·약초 유용, 해독제는 덜 필요.'), T('No firewood on boss quests. A shovel on a Wine Crate is the only Courtyard firewood.', '보스 퀘스트엔 장작 없음. 와인 상자에 삽 = 유일한 장작.')],
+    },
+    farmstead: {
+      good: [T('Bleed/Blight and crits: leave no corpses (they become Crystalline Aberrations)', '출혈·중독·치명타로 시체를 남기지 말 것 (결정 이형체가 됨)'), T('Stun, debuff, dodge; e.g. Arbalest/Jester/Houndmaster/Occultist', '기절·디버프·회피 위주. 예: 석궁병/광대/사냥개 조련사/오컬티스트'), T("Miller's Hearth is the only camp; keys open the Stockpile", '방앗간 화로가 유일한 캠프, 열쇠로 비축품 개방')],
+      bad: [T('Torches & shovels: not needed', '횃불·삽: 필요 없음'), T('Limited-use skills on long runs', '긴 진행에서 사용 횟수 제한 스킬')],
+      danger: [],
+      prov: [T("No firewood is given: you camp at the Miller's Hearth.", '장작 없음: 방앗간 화로에서 캠핑.'), T('Food (for camping) and skeleton keys (Stockpile) are the most useful.', '식량(캠핑용)과 만능 열쇠(비축품)가 가장 유용.'), T('No need for torches or shovels.', '횃불·삽 불필요.')],
+    },
+  };
+
+  function renderProvisions() {
+    const st = state.p;
+    if (!P_REGIONS.includes(st.region)) st.region = 'ruins';
+    chips($('#p-region'), P_REGIONS.map((r) => [r, REGION_EN[r], D.regionKo[r]]), st.region, (v) => { st.region = v; update(); });
+    const load = D.loadouts[st.region];
+    $('#p-length').style.display = load ? '' : 'none';
+    if (load) chips($('#p-length'), LENGTHS, st.length, (v) => { st.length = v; update(); });
+    const tips = TIPS[st.region];
+
+    if (load) {
+      const l = load[st.length];
+      let total = 0, slots = 0;
+      const rows = ORDER.filter((k) => k in l).map((k) => {
+        const p = D.provisions[k], n = l[k];
+        total += n * p.cost; slots += Math.ceil(n / p.stack);
+        return `<tr class="${n ? '' : 'zero'}"><td>${esc(p.en)}<span class="ko">${esc(p.ko)}</span></td><td class="num qty">${n}</td>
+          <td class="num">${n ? Math.ceil(n / p.stack) : 0}</td><td class="num">${p.cost ? (n * p.cost).toLocaleString() : '—'}</td></tr>`;
+      }).join('');
+      $('#p-table').innerHTML = `<table><thead><tr><th>Item 아이템</th><th class="num">Qty 수량</th><th class="num">Slots 칸</th><th class="num">Gold 금화</th></tr></thead>
+        <tbody>${rows}</tbody><tfoot><tr><td>Total 합계</td><td></td><td class="num">${slots} / 16</td><td class="num">${total.toLocaleString()}</td></tr></tfoot></table>`;
+      $('#p-note').innerHTML = '수량은 커뮤니티 권장치(@damp 스프레드시트, Darkest Companion 경유)입니다. 가격은 기본 상점가이며 마을 이벤트에 따라 달라질 수 있습니다. 장작은 원정 길이에 따라 자동 지급. Class extras: 사냥개 조련사 개 간식, 역병 의사 해독제 +1 등.';
+    } else {
+      $('#p-table').innerHTML = `<div class="tips"><h4>Provisions 준비물</h4><ul>${tips.prov.map(li).join('')}</ul></div>`;
+      $('#p-note').textContent = st.region === 'courtyard'
+        ? '안뜰은 짧/중/긴 원정이 아닌 고정 퀘스트(벌집 태우기, 피를 모아라, 보스)라 정해진 수량 대신 위키 가이드를 보여줍니다.'
+        : '농장은 웨이브 방식(견습/베테랑/무한 수확)이라 정해진 수량 대신 가이드를 보여줍니다.';
+    }
+    $('#p-tips').innerHTML = `<div class="tips">
+      ${tips.good.length ? `<h4 class="t1">▲ Effective 잘 통함</h4><ul>${tips.good.map(li).join('')}</ul>` : ''}
+      ${tips.bad.length ? `<h4 class="t-1">▼ Ineffective / avoid 비효율·주의</h4><ul>${tips.bad.map(li).join('')}</ul>` : ''}
+      ${tips.danger.length ? `<h4>⚠ Dangers 위험 요소</h4><ul>${tips.danger.map(li).join('')}</ul>` : ''}
+    </div>`;
+
+    // Item -> curios in this region where using it is the recommended choice or has a non-bad result
+    const curios = D.curios.filter((c) => c.region === st.region || (c.region === 'shared' && BASE.includes(st.region)));
+    const byItem = {};
+    for (const c of curios) for (const o of c.options) {
+      if (o.activator === 'nothing') continue;
+      const s = score(o);
+      (byItem[o.activator] ||= []).push({ c, o, s, best: c._best === o.activator });
+    }
+    const acts = Object.keys(ACT).filter((a) => byItem[a]);
+    $('#p-uses').innerHTML = acts.map((a) => {
+      const list = byItem[a].sort((x, y) => y.s - x.s);
+      return `<div class="card"><h4>${esc(ACT[a].en)}<span class="ko">${esc(ACT[a].ko)}</span></h4><ul>${list.map(({ c, o, s, best }) => {
+        const main = o.outcomes.slice().sort((x, y) => y.chance - x.chance)[0];
+        return `<li><span class="${s > 0 ? 't1' : s < 0 ? 't-1' : 't0'}">${s > 0 ? '▲' : s < 0 ? '▼' : '●'}</span> ${best ? '<span class="star">★</span>' : ''}<button class="curio-link" data-curio="${esc(c.name)}">${esc(c.name)}</button> <span class="ko">${esc(c.ko)}</span> → ${esc(main.ko)}</li>`;
+      }).join('')}</ul></div>`;
+    }).join('') || '<p class="empty">이 지역엔 아이템을 쓰는 큐리오 데이터가 없습니다.</p>';
+  }
+  const li = (t) => `<li>${esc(t.en)}<small>${esc(t.ko)}</small></li>`;
+  $('#p-uses').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-curio]');
+    if (!b) return;
+    Object.assign(state.c, { s: b.dataset.curio, region: 'all', item: 'all' });
+    $('#c-search').value = b.dataset.curio;
+    state.tab = 'curios';
+    update();
+    window.scrollTo(0, 0);
+  });
+
+  // ---------- wiring ----------
+  function update() {
+    document.querySelectorAll('.tabs button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === state.tab)));
+    document.querySelectorAll('.panel').forEach((p) => (p.hidden = p.id !== 'tab-' + state.tab));
+    if (state.tab === 'quirks') renderQuirks();
+    else if (state.tab === 'curios') renderCurios();
+    else renderProvisions();
+    writeHash();
+  }
+  document.querySelector('.tabs').addEventListener('click', (e) => {
+    const b = e.target.closest('button');
+    if (b) { state.tab = b.dataset.tab; update(); }
+  });
+  $('#q-search').addEventListener('input', (e) => { state.q.s = e.target.value; update(); });
+  $('#c-search').addEventListener('input', (e) => { state.c.s = e.target.value; update(); });
+
+  readHash();
+  if (!['quirks', 'curios', 'provisions'].includes(state.tab)) state.tab = 'quirks';
+  $('#q-search').value = state.q.s;
+  $('#c-search').value = state.c.s;
+  update();
+})();

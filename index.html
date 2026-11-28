@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DD1 Expedition Notes · 다키스트 던전 도우미</title>
+<meta name="description" content="Darkest Dungeon 1 quirks, curio interactions and provisions, in English and Korean. 다키스트 던전 1 기벽, 큐리오, 보급품 조회.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>DD1 Expedition Notes</h1>
+    <p class="sub">다키스트 던전 1 도우미 · 영문 / 한국어 병행</p>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="quirks">Quirks <span>기벽</span></button>
+    <button role="tab" data-tab="curios">Curios <span>큐리오</span></button>
+    <button role="tab" data-tab="provisions">Provisions <span>보급품</span></button>
+  </nav>
+</header>
+
+<main>
+  <!-- QUIRKS -->
+  <section id="tab-quirks" class="panel" hidden>
+    <div class="controls">
+      <input id="q-search" type="search" placeholder="검색: 이름·효과 (예: Kleptomaniac, 도벽, SPD, 횃불)" autocomplete="off">
+      <div class="chips" id="q-type"></div>
+      <div class="chips" id="q-group"></div>
+      <div class="chips small" id="q-flags"></div>
+    </div>
+    <p class="count" id="q-count"></p>
+    <div id="q-list" class="grid"></div>
+  </section>
+
+  <!-- CURIOS -->
+  <section id="tab-curios" class="panel" hidden>
+    <div class="controls">
+      <input id="c-search" type="search" placeholder="검색: 큐리오 이름 (예: Sconce, 가보 상자)" autocomplete="off">
+      <div class="chips" id="c-region"></div>
+      <div class="chips small" id="c-item"></div>
+    </div>
+    <p class="legend"><span class="t1">▲ 좋음</span> <span class="t-1">▼ 나쁨</span> <span class="t0">● 중립</span> · <b>★ 추천</b> = 맨손보다 확실히 나은 아이템 (확률 기반 자동 판단)</p>
+    <p class="count" id="c-count"></p>
+    <div id="c-list" class="grid"></div>
+  </section>
+
+  <!-- PROVISIONS -->
+  <section id="tab-provisions" class="panel" hidden>
+    <div class="controls">
+      <div class="chips" id="p-region"></div>
+      <div class="chips" id="p-length"></div>
+    </div>
+    <div class="prov-layout">
+      <div>
+        <div id="p-table"></div>
+        <p class="note" id="p-note"></p>
+      </div>
+      <div id="p-tips"></div>
+    </div>
+    <h3 class="section-h">이 지역에서 아이템을 쓰는 큐리오 <small>Where each item pays off here</small></h3>
+    <div id="p-uses" class="uses"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Data: <a href="https://darkestdungeon.wiki.gg/" rel="noopener">Darkest Dungeon Wiki (wiki.gg)</a>,
+  <a href="https://github.com/ArnaudRinquin/darkest-companion" rel="noopener">Darkest Companion</a> (MIT),
+  @damp's community provisions spreadsheet. 한국어 표기는 비공식 번역이며 게임 내 공식 한국어 명칭과 다를 수 있습니다.
+  Darkest Dungeon © Red Hook Studios. 팬 메이드, 비공식.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
