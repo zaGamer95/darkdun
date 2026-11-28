@@ -1,0 +1,28 @@
+# DD1 Expedition Notes · 다키스트 던전 1 도우미
+
+Darkest Dungeon **1** helper page, English names first with Korean alongside (영문 / 한국어 병행).
+
+- **Quirks 기벽**: 213 entries — positive, negative, curio compulsions, town-activity quirks, Corvid, Prismatic, diseases and Crimson Curse stages. Search by name or effect in either language, filter by type/group/DLC, “추천 잠금” and “우선 치료” markers, click an opposite quirk to jump to it.
+- **Curios 큐리오**: 77 curios (base regions, Courtyard, Farmstead, special/quest). Filter by region or by the item you're holding; each item shows its outcomes and odds, ★ marks the item that clearly beats bare hands.
+- **Provisions 보급품**: pick region + expedition length → recommended loadout with stack slots and gold cost, region tips, and a list of curios in that region each item pays off on.
+
+## Use it
+
+Plain static files, no build step, no dependencies. Open `index.html` directly, or serve the repo root with GitHub Pages (Settings → Pages → Deploy from branch → `main` / root).
+
+Filters are stored in the URL hash, so a link like `index.html#tab=provisions&p.region=cove&p.length=long` opens that view.
+
+## Data
+
+See [SOURCES.md](SOURCES.md). `data.js` is generated:
+
+```
+python3 tools/port_curios.py   # curio JSON (+ wiki corrections) -> tools/source/curios.json
+python3 tools/build.py         # quirks.tsv + curios + provisions -> data.js
+```
+
+Edit `tools/quirks.tsv` (quirks) or `tools/ko_curios.py` (Korean curio text) and rerun `build.py`.
+
+Korean names are **unofficial translations** and may differ from the in-game Korean text.
+
+Darkest Dungeon © Red Hook Studios. Unofficial fan project.

@@ -1,0 +1,214 @@
+type	group	name	ko	effects_en	effects_ko	pair	dlc	note_ko
+positive	pair	Beast Hater	짐승 혐오	+15% DMG and -15% Stress vs Beast	짐승 상대 피해 +15%, 스트레스 -15%	Fear of Beasts		
+positive	pair	Beast Slayer	짐승 학살자	+10 ACC and +5% CRIT vs Beast	짐승 상대 명중 +10, 치명 +5%	Zoophobia		
+positive	pair	Clotter	응고 체질	+15% Bleed Resist	출혈 저항 +15%	Anemic		
+positive	pair	Clutch Hitter	위기의 강타자	+5% CRIT if HP below 50%	HP 50% 미만 시 치명 +5%	Dud Hitter		
+positive	pair	Cove Adventurer	해안 동굴 모험가	-20% Stress in Cove	해안 동굴에서 스트레스 -20%	Cove Phobe		
+positive	pair	Deadly	치명적	+2% CRIT	치명 +2%	Misses the Spot		
+positive	pair	Eagle Eye	매의 눈	+5% CRIT Ranged Skills	원거리 스킬 치명 +5%	Flawed Release		추천 잠금 (원거리 영웅)
+positive	pair	Early Riser	아침형 인간	+2 SPD if Torch above 75	횃불 75 초과 시 속도 +2	Nocturnal		
+positive	pair	Eldritch Hater	이계 혐오	+15% DMG and -15% Stress vs Eldritch	이계 상대 피해 +15%, 스트레스 -15%	Fear of Eldritch		
+positive	pair	Eldritch Slayer	이계 학살자	+10 ACC and +5% CRIT vs Eldritch	이계 상대 명중 +10, 치명 +5%			
+positive	pair	Evasive	회피 능숙	+5 DODGE	회피 +5	Clumsy		
+positive	pair	Gifted	재능 있음	+20% Healing Received	받는 치유 +20%	Infirm	CoM	
+positive	pair	Gothic	고딕	Wyrd Reconstruction: +25% Healing Received	기괴한 재구성(오컬티스트)으로 받는 치유 +25%	Ascetic	CoM	
+positive	pair	Hard Noggin	단단한 머리	+15% Stun Resist	기절 저항 +15%	Shocker		
+positive	pair	Hippocratic	히포크라테스	+20% Healing Skills	치유 스킬 효과 +20%	Bad Healer	CoM	
+positive	pair	Irrepressible	불굴	+5% Virtue Chance	미덕 확률 +5%	Mercurial		
+positive	pair	Last Gasp	마지막 숨결	+1 SPD if HP below 50%	HP 50% 미만 시 속도 +1	Winded		
+positive	pair	Lurker	잠복자	+10% DMG if Torch below 26	횃불 26 미만 시 피해 +10%	Night Blindness		
+positive	pair	Luminous	빛나는	+2 SPD, +5 DODGE	속도 +2, 회피 +5	Fading	CoM	추천 잠금
+positive	pair	Mankind Hater	인간 혐오	+15% DMG and -15% Stress vs Human	인간 상대 피해 +15%, 스트레스 -15%	Fear of Mankind		
+positive	pair	Man Slayer	인간 학살자	+10 ACC and +5% CRIT vs Human	인간 상대 명중 +10, 치명 +5%	Automatonophobia		
+positive	pair	Musical	음악적	Inspiring Tune: +25% Stress Heal Received	고무적인 선율(광대)로 받는 스트레스 회복 +25%	Tone Deaf	CoM	
+positive	pair	Natural Eye	타고난 눈	+5 ACC Ranged Skills	원거리 스킬 명중 +5	Lazy Eye		
+positive	pair	Natural Swing	타고난 스윙	+5 ACC	명중 +5	The Yips		
+positive	pair	Night Owl	올빼미	+2 SPD if Torch below 26	횃불 26 미만 시 속도 +2	Diurnal		
+positive	pair	On Guard	경계 태세	+4 SPD and +5 DODGE on First Round	첫 라운드 속도 +4, 회피 +5	Off Guard		추천 잠금
+positive	pair	Photomania	빛 애호	-20% Stress if Torch above 75	횃불 75 초과 시 스트레스 -20%	Phengophobia		
+positive	pair	Precise Striker	정밀 타격	+5% CRIT Melee Skills	근접 스킬 치명 +5%	Weak Grip		추천 잠금 (근접 영웅)
+positive	pair	Quickdraw	속사	+4 SPD on First Round	첫 라운드 속도 +4	Slowdraw		추천 잠금
+positive	pair	Quick Reflexes	빠른 반사 신경	+2 SPD	속도 +2	Slow Reflexes		추천 잠금
+positive	pair	Resilient	회복력	+10% Stress Heal Received	받는 스트레스 회복 +10%	Ruminator		
+positive	pair	Robust	건장함	+15% Disease Resist	질병 저항 +15%	Sickly		
+positive	pair	Ruins Adventurer	폐허 모험가	-20% Stress in Ruins	폐허에서 스트레스 -20%	Ruins Phobe		
+positive	pair	Second Wind	재기	+10% DMG if HP below 50%	HP 50% 미만 시 피해 +10%	Tuckered Out		
+positive	pair	Skilled Gambler	노련한 도박꾼	+12.9% chance of winning money and +13.3% chance of winning trinkets while Gambling	도박 시 금화 획득 +12.9%, 장신구 획득 +13.3%	Bad Gambler		
+positive	pair	Slugger	강타자	+10% DMG Melee Skills	근접 스킬 피해 +10%	Torn Rotator		추천 잠금 (근접 영웅)
+positive	pair	Spiritual	영적	Divine Grace, Divine Comfort: +25% Healing Received	신성한 은총·위안(성녀)으로 받는 치유 +25%	Scientific	CoM	
+positive	pair	Steady	침착함	-10% Stress	스트레스 -10%	Nervous		추천 잠금
+positive	pair	Stress Faster	스트레스 단식	-100% Food Consumed if Stress above 50	스트레스 50 초과 시 식량 소모 -100%	Stress Eater		
+positive	pair	Thick Blooded	짙은 피	+10% Blight Resist	중독 저항 +10%	Thin Blooded		
+positive	pair	Tough	강인함	+10% MAX HP	최대 HP +10%	Fragile		추천 잠금
+positive	pair	Hard Skinned	단단한 피부	+10% PROT	방어 +10%	Soft		추천 잠금 (탱커)
+positive	pair	Unholy Hater	부정한 것 혐오	+15% DMG and -15% Stress vs Unholy	불경 상대 피해 +15%, 스트레스 -15%	Fear of Unholy		
+positive	pair	Unholy Slayer	부정한 것 학살자	+10 ACC and +5% CRIT vs Unholy	불경 상대 명중 +10, 치명 +5%	Satanophobia		
+positive	pair	Unerring	백발백중	+10% DMG Ranged Skills	원거리 스킬 피해 +10%	Scattering		추천 잠금 (원거리 영웅)
+positive	pair	Unyielding	굴하지 않음	+10% Death Blow Resist	죽음의 일격 저항 +10%	Weak Grip on Life		
+positive	pair	Warrens Adventurer	사육장 모험가	-20% Stress in Warrens	사육장에서 스트레스 -20%	Warrens Phobe		
+positive	pair	Warrior of Light	빛의 전사	+10% DMG if Torch above 75	횃불 75 초과 시 피해 +10%	Light Sensitive		
+positive	pair	Weald Adventurer	잡목숲 모험가	-20% Stress in Weald	잡목숲에서 스트레스 -20%	Weald Phobe		
+positive	independent	Armor Tinker	갑옷 손재주	-20% Armor Upgrade Cost at the Blacksmith	대장간 방어구 강화 비용 -20%			
+positive	independent	Back Tracker	뒷걸음 추적자	No Stress penalty when walking backwards	뒤로 걸어도 스트레스 없음			
+positive	independent	Balanced	균형 감각	+15% Move Resist	이동 저항 +15%			
+positive	independent	Cove Explorer	해안 동굴 탐험가	+10% Scouting Chance in Cove	해안 동굴 정찰 확률 +10%			
+positive	independent	Cove Scrounger	해안 동굴 수집가	+5% Scouting Chance in Cove	해안 동굴 정찰 확률 +5%			
+positive	independent	Cove Tactician	해안 동굴 전술가	+15% DMG in Cove	해안 동굴에서 피해 +15%			
+positive	independent	Daredevil	무모한 자	+15 DODGE if HP below 25%	HP 25% 미만 시 회피 +15		CoM	
+positive	independent	Fairweather Fighter	순풍의 전사	+20% DMG if HP above 99%	HP 99% 초과 시 피해 +20%		CoM	
+positive	independent	Fast Healer	빠른 치유자	+10% Healing Skills while Camping	캠핑 중 치유 스킬 +10%			
+positive	independent	Fated	운명적	10% chance to turn any MISS into a HIT	빗나감을 10% 확률로 명중으로 전환			
+positive	independent	Healer's Gift	치유자의 재능	+20% Healing Skills while Camping	캠핑 중 치유 스킬 +20%			
+positive	independent	Hot to Trot	의욕 충만	+25% DMG, +20 ACC, +5% CRIT on First Round	첫 라운드 피해 +25%, 명중 +20, 치명 +5%		CoM	추천 잠금
+positive	independent	Meditator	명상가	+20% Stress Heal Received from Meditation	수도원 명상 스트레스 회복 +20%			
+positive	independent	Natural	자연인	+20% MAX HP, +20% Healing Received, +3 SPD while wearing no trinkets	장신구 미착용 시 최대 HP +20%, 받는 치유 +20%, 속도 +3		CoM	
+positive	independent	Nymphomania	색정광	+20% Stress Heal Received from Brothel	사창가 스트레스 회복 +20%			
+positive	independent	Ruins Explorer	폐허 탐험가	+10% Scouting Chance in Ruins	폐허 정찰 확률 +10%			
+positive	independent	Ruins Scrounger	폐허 수집가	+5% Scouting Chance in Ruins	폐허 정찰 확률 +5%			
+positive	independent	Ruins Tactician	폐허 전술가	+15% DMG in Ruins	폐허에서 피해 +15%			
+positive	independent	Stout	튼튼함	+15% Healing Skills while Camping	캠핑 중 치유 스킬 +15%			
+positive	independent	Twilight Dreamer	황혼의 몽상가	Ignores Stealth (One per roster)	은신 무시 (로스터당 1명)		CoM	자동 강화, 요양원에서만 제거
+positive	independent	Warrens Explorer	사육장 탐험가	+10% Scouting Chance in Warrens	사육장 정찰 확률 +10%			
+positive	independent	Warrens Scrounger	사육장 수집가	+5% Scouting Chance in Warrens	사육장 정찰 확률 +5%			
+positive	independent	Warrens Tactician	사육장 전술가	+15% DMG in Warrens	사육장에서 피해 +15%			
+positive	independent	Weald Explorer	잡목숲 탐험가	+10% Scouting Chance in Weald	잡목숲 정찰 확률 +10%			
+positive	independent	Weald Scrounger	잡목숲 수집가	+5% Scouting Chance in Weald	잡목숲 정찰 확률 +5%			
+positive	independent	Weald Tactician	잡목숲 전술가	+15% DMG in Weald	잡목숲에서 피해 +15%			
+positive	independent	Weapon Tinker	무기 손재주	-20% Weapon Upgrade Cost at the Blacksmith	대장간 무기 강화 비용 -20%			
+negative	pair	Fear of Beasts	짐승 공포	+15% Stress and -10 ACC vs Beast	짐승 상대 스트레스 +15%, 명중 -10	Beast Hater		
+negative	pair	Zoophobia	동물 공포증	+20% Stress vs Beast	짐승 상대 스트레스 +20%	Beast Slayer		
+negative	pair	Anemic	빈혈	-10% Bleed Resist	출혈 저항 -10%	Clotter		
+negative	pair	Dud Hitter	헛방 타자	-5% CRIT if HP below 50%	HP 50% 미만 시 치명 -5%	Clutch Hitter		
+negative	pair	Cove Phobe	해안 동굴 공포증	+20% Stress in Cove	해안 동굴에서 스트레스 +20%	Cove Adventurer		
+negative	pair	Misses the Spot	급소 빗나감	-2% CRIT	치명 -2%	Deadly		
+negative	pair	Flawed Release	서툰 사격	-5% CRIT Ranged Skills	원거리 스킬 치명 -5%	Eagle Eye		
+negative	pair	Nocturnal	야행성	-2 SPD if Torch above 75	횃불 75 초과 시 속도 -2	Early Riser		
+negative	pair	Fear of Eldritch	이계 공포	+15% Stress and -10 ACC vs Eldritch	이계 상대 스트레스 +15%, 명중 -10	Eldritch Hater		
+negative	pair	Clumsy	서투름	-5 DODGE	회피 -5	Evasive		
+negative	pair	Infirm	허약	-20% Healing Received	받는 치유 -20%	Gifted	CoM	
+negative	pair	Ascetic	금욕주의	Wyrd Reconstruction: -20% Healing Received	기괴한 재구성(오컬티스트)으로 받는 치유 -20%	Gothic	CoM	
+negative	pair	Shocker	충격에 약함	-10% Stun Resist	기절 저항 -10%	Hard Noggin		
+negative	pair	Bad Healer	서툰 치유사	-20% Healing Skills	치유 스킬 효과 -20%	Hippocratic	CoM	치유 영웅이면 우선 치료
+negative	pair	Mercurial	변덕	-5% Virtue Chance	미덕 확률 -5%	Irrepressible		
+negative	pair	Winded	숨참	-1 SPD if HP below 50%	HP 50% 미만 시 속도 -1	Last Gasp		
+negative	pair	Night Blindness	야맹증	-10% DMG if Torch below 26	횃불 26 미만 시 피해 -10%	Lurker		
+negative	pair	Fading	희미해짐	-2 SPD, -5 DODGE	속도 -2, 회피 -5	Luminous	CoM	우선 치료
+negative	pair	Fear of Mankind	인간 공포	+15% Stress and -10 ACC vs Human	인간 상대 스트레스 +15%, 명중 -10	Mankind Hater		
+negative	pair	Automatonophobia	인형 공포증	+20% Stress vs Human	인간 상대 스트레스 +20%	Man Slayer		
+negative	pair	Tone Deaf	음치	Inspiring Tune: -20% Stress Heal Received	고무적인 선율(광대)로 받는 스트레스 회복 -20%	Musical	CoM	
+negative	pair	Lazy Eye	게으른 눈	-5 ACC Ranged Skills	원거리 스킬 명중 -5	Natural Eye		
+negative	pair	The Yips	입스	-5 ACC	명중 -5	Natural Swing		
+negative	pair	Diurnal	주행성	-2 SPD if Torch below 26	횃불 26 미만 시 속도 -2	Night Owl		
+negative	pair	Off Guard	방심	-4 SPD and -5 DODGE on First Round	첫 라운드 속도 -4, 회피 -5	On Guard		
+negative	pair	Phengophobia	햇빛 공포증	+20% Stress if Torch above 75	횃불 75 초과 시 스트레스 +20%	Photomania		
+negative	pair	Weak Grip	약한 악력	-5% CRIT Melee Skills	근접 스킬 치명 -5%	Precise Striker		
+negative	pair	Slowdraw	느린 손	-4 SPD on First Round	첫 라운드 속도 -4	Quickdraw		
+negative	pair	Slow Reflexes	느린 반사 신경	-1 SPD	속도 -1	Quick Reflexes		
+negative	pair	Ruminator	곱씹는 자	-10% Stress Heal Received	받는 스트레스 회복 -10%	Resilient		
+negative	pair	Sickly	병약	-10% Disease Resist	질병 저항 -10%	Robust		
+negative	pair	Ruins Phobe	폐허 공포증	+20% Stress in Ruins	폐허에서 스트레스 +20%	Ruins Adventurer		
+negative	pair	Tuckered Out	녹초	-10% DMG if HP below 50%	HP 50% 미만 시 피해 -10%	Second Wind		
+negative	pair	Bad Gambler	형편없는 도박꾼	+11.4% chance of losing money and +13.3% chance of losing trinkets while Gambling	도박 시 금화 손실 +11.4%, 장신구 손실 +13.3%	Skilled Gambler		
+negative	pair	Torn Rotator	회전근 파열	-5% DMG Melee Skills	근접 스킬 피해 -5%	Slugger		
+negative	pair	Scientific	과학적	Divine Grace, Divine Comfort: -20% Healing Received	신성한 은총·위안(성녀)으로 받는 치유 -20%	Spiritual	CoM	
+negative	pair	Nervous	신경과민	+10% Stress	스트레스 +10%	Steady		우선 치료
+negative	pair	Stress Eater	스트레스성 폭식	+100% Food Consumed if Stress above 50	스트레스 50 초과 시 식량 소모 +100%	Stress Faster		
+negative	pair	Thin Blooded	묽은 피	-10% Blight Resist	중독 저항 -10%	Thick Blooded		
+negative	pair	Fragile	연약함	-10% MAX HP	최대 HP -10%	Tough		우선 치료
+negative	pair	Soft	물렁함	-5% MAX HP	최대 HP -5%	Hard Skinned		
+negative	pair	Fear of Unholy	부정한 것 공포	+15% Stress and -10 ACC vs Unholy	불경 상대 스트레스 +15%, 명중 -10	Unholy Hater		
+negative	pair	Satanophobia	악마 공포증	+20% Stress vs Unholy	불경 상대 스트레스 +20%	Unholy Slayer		
+negative	pair	Scattering	산탄	-5% DMG Ranged Skills	원거리 스킬 피해 -5%	Unerring		
+negative	pair	Weak Grip on Life	삶에 대한 약한 집착	-10% Death Blow Resist	죽음의 일격 저항 -10%	Unyielding		우선 치료
+negative	pair	Warrens Phobe	사육장 공포증	+20% Stress in Warrens	사육장에서 스트레스 +20%	Warrens Adventurer		
+negative	pair	Light Sensitive	빛 민감증	-10% DMG if Torch above 75	횃불 75 초과 시 피해 -10%	Warrior of Light		
+negative	pair	Weald Phobe	잡목숲 공포증	+20% Stress in Weald	잡목숲에서 스트레스 +20%	Weald Adventurer		
+negative	independent	Antsy	안절부절	+20 Stress when left Idle for the week	한 주 동안 아무 일도 안 하면 스트레스 +20		CoM	
+negative	independent	Ashen	잿빛	-10% Bleed Resist; -10% Blight Resist	출혈 저항 -10%, 중독 저항 -10%		CoM	
+negative	independent	Calm	느긋함	-15% DMG on First Round	첫 라운드 피해 -15%			
+negative	independent	Claustrophobia	폐소 공포증	+20% Stress in Hallways	복도에서 스트레스 +20%			우선 치료 (복도 이동이 대부분)
+negative	independent	Germophobe	결벽증	-10 ACC vs Blighted	중독된 적 상대 명중 -10		CoM	
+negative	independent	Imposter Syndrome	가면 증후군	4% chance to pass turn	4% 확률로 턴 넘김		CoM	
+negative	independent	Lygophobia	어둠 공포증	+20% Stress if Torch below 26	횃불 26 미만 시 스트레스 +20%			
+negative	independent	Nervous Bleeder	긴장성 출혈	-10 ACC while Bleeding	출혈 중 명중 -10		CoM	
+negative	independent	Perfectionist	완벽주의자	+5 Stress when attack misses	공격 빗나갈 때 스트레스 +5		CoM	
+negative	independent	Risktaker	모험가 기질	+10% DMG; -10 DODGE	피해 +10%, 회피 -10		CoM	
+negative	independent	Thanatophobia	죽음 공포증	+20% Stress if HP below 50%	HP 50% 미만 시 스트레스 +20%			
+negative	independent	Shard Mercenary	파편 용병	10% Shard loot taken; only undertakes Endless Harvest in Farmstead	파편 전리품 10% 가져감, 농장 무한 수확만 참여		CoM	제거·교체 불가. 역마차 특수 용병 전용
+negative	forced	Ablutomania	청결 강박	Forced interaction: Fountains (40%)	샘/분수 큐리오와 강제 상호작용 (40%)			
+negative	forced	Bloodthirsty	피에 굶주림	Forced interaction: Torture curios (35%)	고문 큐리오와 강제 상호작용 (35%)			
+negative	forced	Compulsive	강박	Forced interaction: All curios (20%)	모든 큐리오와 강제 상호작용 (20%)			우선 치료
+negative	forced	Curious	호기심	Forced interaction: All curios (20%)	모든 큐리오와 강제 상호작용 (20%)			우선 치료
+negative	forced	Dacnomania	살인 강박	Forced interaction: Torture curios (40%)	고문 큐리오와 강제 상호작용 (40%)			
+negative	forced	Dark Temptation	어둠의 유혹	Forced interaction: Unholy curios (40%)	불경 큐리오와 강제 상호작용 (40%)			우선 치료
+negative	forced	Demonomania	악마 빙의망상	Forced interaction: Unholy curios (40%)	불경 큐리오와 강제 상호작용 (40%)			우선 치료
+negative	forced	Dipsomania	음주 갈망	Forced interaction: Drink curios (40%)	술 큐리오와 강제 상호작용 (40%)			
+negative	forced	Egomania	자기 숭배	Forced interaction: Reflective curios (40%), steals loot	반사(거울) 큐리오와 강제 상호작용 (40%), 전리품 훔침			
+negative	forced	Guilty Conscience	죄책감	Forced interaction: Worship curios (35%)	숭배 큐리오와 강제 상호작용 (35%)			
+negative	forced	Hagiomania	성인 강박	Forced interaction: Worship curios (40%)	숭배 큐리오와 강제 상호작용 (40%)			
+negative	forced	Hieromania	종교 망상	Forced interaction: Worship curios (35%)	숭배 큐리오와 강제 상호작용 (35%)			
+negative	forced	Hylomania	물욕	Forced interaction: Treasure curios (40%)	보물 큐리오와 강제 상호작용 (40%)			
+negative	forced	Kleptomaniac	도벽	Forced interaction: Treasure curios (35%), steals loot	보물 큐리오와 강제 상호작용 (35%), 전리품 훔침			우선 치료
+negative	forced	Necromania	시체 애호	Forced interaction: Body curios (40%)	시체 큐리오와 강제 상호작용 (40%)			
+negative	forced	Paranormania	초자연 강박	Forced interaction: Haunted curios (40%)	유령 들린 큐리오와 강제 상호작용 (40%)			
+negative	forced	Plutomania	배금주의	Forced interaction: Treasure curios (40%)	보물 큐리오와 강제 상호작용 (40%)			
+negative	forced	Sitiomania	식탐	Forced interaction: Food curios (40%)	음식 큐리오와 강제 상호작용 (40%)			
+positive	treatment	Enlightened	깨달음	In town, will only Meditate for stress relief	마을에서 명상(수도원 회랑)만 이용	Unquiet Mind		
+positive	treatment	God Fearing	신을 두려워함	In town, will only Pray for stress relief	마을에서 기도(수도원 익랑)만 이용	Witness		
+positive	treatment	Flagellant	고행자	In town, will only Flagellate for stress relief	마을에서 채찍질 고행(속죄의 전당)만 이용	Faithless		
+positive	treatment	Tippler	술꾼	In town, will only visit the Bar for stress relief	마을에서 술집만 이용	Resolution		위키는 '긍정'으로 분류. 큐리오(밀주 통)에서는 부정 기벽으로 얻음
+positive	treatment	Gambler	도박꾼	In town, will only Gamble for stress relief	마을에서 도박장만 이용	Known Cheat		
+positive	treatment	Love Interest	연인	In town, will only visit the Brothel for stress relief	마을에서 사창가만 이용	Deviant Tastes		
+negative	treatment	Unquiet Mind	불안한 마음	Will not Meditate in the Cloister	회랑 명상 불가	Enlightened		
+negative	treatment	Witness	목격자	Will not Pray	기도 불가	God Fearing		
+negative	treatment	Faithless	신앙 없음	Will not Pray or Flagellate	기도·채찍질 고행 불가	Flagellant		
+negative	treatment	Resolution	금주 결심	In town, will never Drink	술집 이용 불가	Tippler		
+negative	treatment	Known Cheat	악명 높은 사기꾼	Is not allowed to visit the Gambling Hall	도박장 이용 불가	Gambler		
+negative	treatment	Deviant Tastes	이상 성욕	Is not allowed to visit the Brothel	사창가 이용 불가	Love Interest		
+positive	corvid	Corvid's Eye	까마귀의 눈	+8 ACC; +8% Scouting Chance	명중 +8, 정찰 확률 +8%			슈리커 원정 전용
+positive	corvid	Corvid's Grace	까마귀의 우아함	+6 DODGE; +25% Move Resist	회피 +6, 이동 저항 +25%			슈리커 원정 전용
+positive	corvid	Corvid's Resilience	까마귀의 회복력	+33% Disease Resist	질병 저항 +33%			슈리커 원정 전용
+negative	corvid	Corvid's Blindness	까마귀의 맹목	-10 ACC if Torch above 50	횃불 50 초과 시 명중 -10			슈리커 원정 전용
+negative	corvid	Corvid's Appetite	까마귀의 식욕	+100% Food Consumed; 33% chance to interact with Body curios	식량 소모 +100%, 시체 큐리오 강제 상호작용 33%			슈리커 원정 전용
+negative	corvid	Corvid's Curiosity	까마귀의 호기심	27.5% chance to interact with all curios	모든 큐리오 강제 상호작용 27.5%			슈리커 원정 전용
+positive	prismatic	Prismatic Isolation	프리즘 격리	+25% Debuff Resist	약화 저항 +25%		CoM	별에서 온 것 처치 보상 1번째. 자동 잠금 (잠금 3개 한도에 미포함)
+positive	prismatic	Prismatic Stability	프리즘 안정	+25% Move Resist	이동 저항 +25%		CoM	별에서 온 것 보상 2번째
+positive	prismatic	Prismatic Solidity	프리즘 견고	+25% Stun Resist	기절 저항 +25%		CoM	별에서 온 것 보상 3번째
+positive	prismatic	Prismatic Coagulation	프리즘 응고	+25% Bleed Resist	출혈 저항 +25%		CoM	별에서 온 것 보상 4번째
+positive	prismatic	Prismatic Purity	프리즘 정화	+25% Blight Resist	중독 저항 +25%		CoM	별에서 온 것 보상 5번째
+positive	prismatic	Prismatic Calm	프리즘 평온	-30% Stress	스트레스 -30%		CoM	별에서 온 것 보상 6번째
+positive	prismatic	Prismatic Force	프리즘 위력	+15% DMG	피해 +15%		CoM	별에서 온 것 보상 7번째
+positive	prismatic	Prismatic Speed	프리즘 속도	+3 SPD	속도 +3		CoM	별에서 온 것 보상 8번째
+positive	prismatic	Prismatic Precision	프리즘 정밀	+4% CRIT	치명 +4%		CoM	별에서 온 것 보상 9번째
+positive	prismatic	Prismatic Eye	프리즘 눈	+8 ACC	명중 +8		CoM	별에서 온 것 보상 10번째
+positive	prismatic	Husk Slayer	허물 학살자	+10 ACC and +5% CRIT vs Husk	허물 상대 명중 +10, 치명 +5%		CoM	별에서 온 것 보상 11번째
+positive	prismatic	Scythemaster	낫의 달인	+15% DMG vs Husk	허물 상대 피해 +15%		CoM	별에서 온 것 보상 12번째
+disease	disease	Bad Humors	체액 불균형	-20% MAX HP	최대 HP -20%			
+disease	disease	The Black Plague	흑사병	-75% Blight Resist; -75% Disease Resist; -10% MAX HP; -5 SPD	중독 저항 -75%, 질병 저항 -75%, 최대 HP -10%, 속도 -5			우선 치료
+disease	disease	Bulimic	폭식증	-20% Healing Skills while Camping	캠핑 중 치유 스킬 -20%			
+disease	disease	Creeping Cough	지독한 기침	-20% DMG	피해 -20%			
+disease	disease	Ennui	권태	-25% Virtue Chance	미덕 확률 -25%			
+disease	disease	Grey Rot	회색 부패	+20% MAX HP; -10 ACC; -10% DMG	최대 HP +20%, 명중 -10, 피해 -10%		CoM	
+disease	disease	Hemophilia	혈우병	-50% Bleed Resist	출혈 저항 -50%			
+disease	disease	Hysterical Blindness	히스테리성 실명	-20 ACC if Stress above 70	스트레스 70 초과 시 명중 -20			
+disease	disease	Lethargy	무기력증	-4 SPD	속도 -4			
+disease	disease	Rabies	광견병	+15% DMG; -10 ACC	피해 +15%, 명중 -10			이로운 면도 있음
+disease	disease	Scurvy	괴혈병	-40% Bleed Resist; -40% Move Resist	출혈 저항 -40%, 이동 저항 -40%			
+disease	disease	Sky Taint	하늘의 오염	+20% Stress; -20% Bleed Resist; -20% Blight Resist	스트레스 +20%, 출혈 저항 -20%, 중독 저항 -20%		CoM	
+disease	disease	Spasm of the Entrails	내장 경련	-20% Healing Skills while Camping	캠핑 중 치유 스킬 -20%			구 명칭 Griping in the Guts
+disease	disease	Spotted Fever	발진열	-50% Blight Resist	중독 저항 -50%			
+disease	disease	Syphilis	매독	-5 ACC; -10% DMG; -10% MAX HP	명중 -5, 피해 -10%, 최대 HP -10%			
+disease	disease	Tapeworm	촌충	+100% Food Consumed; 60% chance to interact with Food curios (steals loot)	식량 소모 +100%, 음식 큐리오 강제 상호작용 60% (전리품 훔침)			
+disease	disease	Tetanus	파상풍	-5 ACC; -5% CRIT	명중 -5, 치명 -5%			
+disease	disease	The Ague	학질	-10% DMG; -3 SPD; -10% MAX HP	피해 -10%, 속도 -3, 최대 HP -10%			
+disease	disease	The Fits	발작	+3 SPD; -5 ACC; -5% CRIT	속도 +3, 명중 -5, 치명 -5%			이로운 면도 있음
+disease	disease	The Red Plague	적사병	-75% Bleed Resist; -10% MAX HP; -5% CRIT	출혈 저항 -75%, 최대 HP -10%, 치명 -5%			우선 치료
+disease	disease	The Runs	설사병	-20 DODGE; -10% MAX HP	회피 -20, 최대 HP -10%			
+disease	disease	The Worries	걱정병	+30% Stress	스트레스 +30%			우선 치료
+disease	disease	Vertigo	현기증	-50% Move Resist	이동 저항 -50%			
+disease	disease	Vampiric Spirits	흡혈 기운	-50% Debuff Resist	약화 저항 -50%			
+disease	disease	Wasting Sickness	소모병	-50% Disease Resist	질병 저항 -50%			
+disease	curse	Crimson Curse: Passive	진홍의 저주: 잠복	-5% Stun/Blight/Bleed Resist; -10% MAX HP; +1 SPD (31–75 rounds). The Blood: +7 DODGE, +4 SPD for 3 rounds	기절·중독·출혈 저항 -5%, 최대 HP -10%, 속도 +1 (31–75라운드). 피 사용 시 3라운드간 회피 +7, 속도 +4		CC	다른 질병에 면역, 기존 질병 제거. 기간이 지나면 갈망 단계로
+disease	curse	Crimson Curse: Craving	진홍의 저주: 갈망	-10% Stun/Blight/Bleed Resist; -10% MAX HP; -10% Virtue Chance; +2 SPD (31–46 rounds); 10% forced interaction with some Courtyard curios	기절·중독·출혈 저항 -10%, 최대 HP -10%, 미덕 -10%, 속도 +2 (31–46라운드). 일부 안뜰 큐리오 강제 상호작용 10%		CC	피 사용 시 혈욕, 안 쓰면 쇠약 단계로. 아군 공격·스트레스·치유 거부 등 돌발 행동
+disease	curse	Crimson Curse: Wasting	진홍의 저주: 쇠약	-10% Stun/Blight/Bleed Resist; -20% MAX HP; -4 SPD; -10% Death Blow Resist (61 rounds); 25% forced interaction with some Courtyard curios	기절·중독·출혈 저항 -10%, 최대 HP -20%, 속도 -4, 죽음의 일격 저항 -10% (61라운드). 일부 안뜰 큐리오 강제 상호작용 25%		CC	피 사용 시 잠복으로 복귀. 오래 방치하면 즉사, 원정 종료 시 피 1병 자동 소모 (없으면 사망)
+disease	curse	Crimson Curse: Bloodlust	진홍의 저주: 혈욕	+25% DMG; +4 SPD; +25% Stun Resist; +15% Blight Resist; -10% Bleed Resist (22–30 rounds)	피해 +25%, 속도 +4, 기절 저항 +25%, 중독 저항 +15%, 출혈 저항 -10% (22–30라운드)		CC	이후 잠복으로 복귀. 혈욕 중 피를 더 마시면 스트레스 35–40, 3라운드간 피해 +50%, 속도 +4
