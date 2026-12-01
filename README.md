@@ -6,6 +6,7 @@ Darkest Dungeon **1** helper page, English names first with Korean alongside (�
 - **Class picks 직업별 기벽**: for each of the 18 classes, quirks worth locking and quirks to avoid/remove, with reasons and sources. Negative quirks are graded ✚ treat ASAP / ◆ treat soon / ○ can ignore.
 - **Curios 큐리오**: 77 curios (base regions, Courtyard, Farmstead, special/quest). Filter by region or by the item you're holding; each item shows its outcomes and odds, ★ marks the item that clearly beats bare hands.
 - **Provisions 보급품**: pick region + expedition length → recommended loadout with stack slots and gold cost, region tips, and a list of curios in that region each item pays off on.
+- **Hamlet 마을 업그레이드**: community-consensus building upgrade order (Stagecoach → Blacksmith/Guild → Abbey → Sanitarium → rest), Radiant-mode differences, and a patch check (as of 2026-12-01, incl. The Fire's Edge DLC).
 - **Playthrough 플레이 기록** (`playthrough.html`): a real run logged week by week with screenshots, stats and takeaways, as reference material for future guides. Current run: 2026 Dec (Radiant, all DLC).
 
 ## Use it

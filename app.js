@@ -13,6 +13,7 @@
     c: { s: '', region: 'all', item: 'all' },
     p: { region: 'ruins', length: 'short' },
     j: { cls: 'crusader' },
+    h: {},
   };
   function readHash() {
     const h = new URLSearchParams(location.hash.slice(1));
@@ -322,7 +323,7 @@
     if (state.tab === 'quirks') renderQuirks();
     else if (state.tab === 'curios') renderCurios();
     else if (state.tab === 'jobs') renderJobs();
-    else renderProvisions();
+    else if (state.tab === 'provisions') renderProvisions();
     writeHash();
   }
   document.querySelector('.tabs').addEventListener('click', (e) => {
@@ -333,7 +334,7 @@
   $('#c-search').addEventListener('input', (e) => { state.c.s = e.target.value; update(); });
 
   readHash();
-  if (!['quirks', 'jobs', 'curios', 'provisions'].includes(state.tab)) state.tab = 'quirks';
+  if (!['quirks', 'jobs', 'curios', 'provisions', 'hamlet'].includes(state.tab)) state.tab = 'quirks';
   $('#q-search').value = state.q.s;
   $('#c-search').value = state.c.s;
   update();
