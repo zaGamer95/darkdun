@@ -244,8 +244,9 @@
       kind: 'expedition',
       title: { en: 'Expedition 1: Ruins Scout (in progress)', ko: '원정 1: 폐허 정찰 (진행 중)' },
       stats: [
-        { en: 'Gold carried', ko: '소지 금화', value: '200 → 450 → 1,350 → 1,450 → 1,550 → 1,600' },
-        { en: 'Torches', ko: '횃불', value: '6' },
+        { en: 'Gold carried', ko: '소지 금화', value: '200 → 450 → 1,350 → 1,450 → 1,550 → 1,600 → 1,650' },
+        { en: 'Torches', ko: '횃불', value: '5' },
+        { en: 'Food', ko: '음식', value: '10' },
       ],
       notes: [
         {
@@ -284,6 +285,10 @@
           en: 'Scouting triggered after that and revealed part of the map (screenshot). Open question: go back now for the curios, or push to the end and pick them up on the way back.',
           ko: '그 뒤 정찰(Scouting)이 발동해 지도 일부가 드러남 (스크린샷). 고민: 지금 돌아가서 큐리오를 먹을지, 끝까지 갔다가 돌아오면서 먹을지.',
         },
+        {
+          en: 'Route changed so the trap corridor (purple web) is crossed only once. Lower corridor curio gave Holy Water and a torch.',
+          ko: '함정 복도 (보라색 거미줄)를 한 번만 지나가도록 경로 변경. 아래쪽 복도 큐리오에서 성수와 횃불 획득.',
+        },
       ],
       lessons: [
         {
@@ -302,9 +307,30 @@
         { src: 'img/e01-treasure.webp', en: 'Treasure: key, Move Charm, 100 gold', ko: '보물: 열쇠, Move Charm, 금화 100' },
         { src: 'img/e01-library-loot.webp', en: 'Library room fight loot', ko: '서재 방 전투 전리품' },
         { src: 'img/e01-heirloom-chest.webp', en: 'Heirloom Chest opened with a key: food, 50 gold, Onyx', ko: '열쇠로 연 가보 상자: 음식, 금화 50, 오닉스' },
-        { src: 'img/e01-scouting-map.webp', en: 'Map revealed by scouting', ko: '정찰로 드러난 지도' },
+        { src: 'img/e01-scouting-map.webp', en: 'Map revealed by scouting (see the map legend entry)', ko: '정찰로 드러난 지도 (지도 범례 항목 참고)' },
+        { src: 'img/e01-lower-curio.webp', en: 'Lower corridor curio: Holy Water, torch', ko: '아래쪽 복도 큐리오: 성수, 횃불' },
       ],
       tags: ['expedition', 'ruins', 'curio', 'torch', 'loot'],
+    },
+    {
+      id: 'ref-map-legend',
+      date: '2026-12-01',
+      week: 1,
+      kind: 'reference',
+      title: { en: 'Dungeon map legend', ko: '던전 지도 범례' },
+      notes: [
+        { en: 'Purple spiderweb on a corridor tile: trap.', ko: '복도의 보라색 거미줄: 함정.' },
+        { en: 'Open chest on a corridor tile: curio. Crossed swords: corridor battle. Wall: obstacle (needs a shovel or clearing by hand). Golden star: secret room (only when scouted).', ko: '복도의 열린 상자: 큐리오. 교차한 칼: 복도 전투. 벽: 장애물 (삽 또는 맨손). 금색 별: 비밀의 방 (정찰됐을 때만).' },
+        { en: 'Room with a cyan (blue) icon: curio room, which usually also has a battle. Treasure-chest icon: treasure room (Heirloom Chest or Unlocked Strongbox, always with a battle). Red icon: battle only. Red skull: boss. Wooden door: entrance, always empty.', ko: '청록(파란) 아이콘 방: 큐리오 방, 보통 전투도 있음. 보물상자 아이콘: 보물방 (가보 상자 또는 잠기지 않은 금고, 항상 전투 포함). 빨간 아이콘: 전투만. 빨간 해골: 보스. 나무 문: 입구, 항상 비어 있음.' },
+        { en: 'Dark tiles: not explored yet. Light grey corridor tiles: already walked. Room with a golden outline and a check mark: visited. Blazing torch: where the party is.', ko: '어두운 칸: 아직 안 간 곳. 밝은 회색 복도: 이미 지나감. 금색 테두리 + 체크 표시 방: 방문함. 타오르는 횃불: 파티 위치.' },
+        { en: 'Hunger checks are never shown on the map. Walking back through visited corridors can spawn a new battle, trap or hunger check, more often at low light.', ko: '허기 체크는 지도에 안 보임. 지나간 복도를 다시 걸으면 전투, 함정, 허기가 새로 생길 수 있고, 빛이 낮을수록 확률이 올라감.' },
+      ],
+      lessons: [
+        { en: 'Plan routes so trap corridors are crossed once, and backtrack with good light.', ko: '함정 복도는 한 번만 지나가게 경로를 짜고, 되돌아갈 땐 빛을 높게 유지.' },
+      ],
+      sources: [{ name: 'Dungeon Map, Darkest Dungeon Wiki (wiki.gg)', url: 'https://darkestdungeon.wiki.gg/wiki/Dungeon_Map' }],
+      images: [{ src: 'img/e01-scouting-map.webp', en: 'Example: Ruins map after scouting', ko: '예시: 정찰 후 폐허 지도' }],
+      tags: ['reference', 'map'],
     },
   ],
 });
