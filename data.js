@@ -6843,6 +6843,394 @@ window.DD_DATA = {
 }
 }
 },
+"dlcLoadouts": [
+{
+"region": "courtyard",
+"id": "burn-the-hives",
+"en": "Burn the Hives (Short)",
+"ko": "벌집을 태워라 (짧음)",
+"basis": "estimate",
+"items": {
+"food": 12,
+"torches": 8,
+"shovels": 3,
+"bandages": 3,
+"antivenoms": 1,
+"herbs": 1,
+"holyWaters": 2,
+"theBlood": 6
+},
+"sources": [
+"https://www.ludo.guide/guide/darkest-dungeon/courtyard",
+"https://darkestdungeon.wiki.gg/wiki/Courtyard",
+"https://darkestdungeon.wiki.gg/wiki/Provisions"
+],
+"why": [
+{
+"en": "Short quest (ludo.guide): base short food, no firewood.",
+"ko": "짧은 퀘스트 (ludo.guide): 짧은 원정 기준 식량, 장작 없음."
+},
+{
+"en": "Torches don't light the Courtyard; one stack for +3 ACC, hives, cocoons and mist.",
+"ko": "안뜰에선 횃불이 빛을 올리지 않음. 명중 +3, 벌집·고치·안개용으로 1묶음."
+},
+{
+"en": "3 shovels: Pillars, Bloodflowers, Disturbing Diversion, Wine Crate.",
+"ko": "삽 3개: 기둥, 피꽃, 불온한 오락거리, 와인 상자."
+},
+{
+"en": "Extra bandages: Bloodsuckers bleed. Holy water for Damned Fountains.",
+"ko": "흡혈귀가 출혈을 걸어 붕대 추가. 저주받은 분수용 성수."
+},
+{
+"en": "No skeleton keys. One stack of The Blood in case of Crimson Curse.",
+"ko": "만능 열쇠 없음. 진홍의 저주 대비 피 1묶음."
+}
+]
+},
+{
+"region": "courtyard",
+"id": "gather-the-blood",
+"en": "Gather the Blood (Short)",
+"ko": "피를 모아라 (짧음)",
+"basis": "estimate",
+"items": {
+"food": 12,
+"torches": 8,
+"shovels": 3,
+"bandages": 3,
+"antivenoms": 1,
+"herbs": 2,
+"holyWaters": 2,
+"theBlood": 6
+},
+"sources": [
+"https://www.ludo.guide/guide/darkest-dungeon/courtyard",
+"https://darkestdungeon.wiki.gg/wiki/Courtyard",
+"https://darkestdungeon.wiki.gg/wiki/Provisions"
+],
+"why": [
+{
+"en": "Short quest (ludo.guide): base short food, no firewood.",
+"ko": "짧은 퀘스트 (ludo.guide): 짧은 원정 기준 식량, 장작 없음."
+},
+{
+"en": "One stack of torches; shovels and bandages as for Burn the Hives.",
+"ko": "횃불 1묶음. 삽·붕대는 벌집 퀘스트와 같음."
+},
+{
+"en": "Extra herb for Forgotten Delicacies (more food).",
+"ko": "잊혀진 진미(식량 추가)용 약초 +1."
+},
+{
+"en": "One stack of The Blood; the quest refills it and leftovers go home.",
+"ko": "피 1묶음. 퀘스트 중 다시 채워지고 남은 건 가져감."
+}
+]
+},
+{
+"region": "courtyard",
+"id": "slay-the-garden-guardian",
+"en": "Slay the Garden Guardian (Short)",
+"ko": "정원 수호자 처치 (짧음)",
+"basis": "estimate",
+"items": {
+"food": 12,
+"torches": 8,
+"shovels": 3,
+"bandages": 3,
+"antivenoms": 2,
+"herbs": 2,
+"holyWaters": 2,
+"theBlood": 6
+},
+"sources": [
+"https://darkestdungeon.wiki.gg/wiki/Garden_Guardian",
+"https://darkestdungeon.wiki.gg/wiki/Courtyard",
+"https://darkestdungeon.wiki.gg/wiki/Provisions"
+],
+"why": [
+{
+"en": "One of the shortest Courtyard quests (wiki): base short food, no firewood.",
+"ko": "가장 짧은 안뜰 퀘스트 중 하나 (위키): 짧은 원정 기준 식량, 장작 없음."
+},
+{
+"en": "+1 antivenom and +1 herb for the boss fight (our guess).",
+"ko": "보스전 대비 해독제 +1, 약초 +1 (추정)."
+},
+{
+"en": "Rest as for the other short Courtyard quests.",
+"ko": "나머지는 다른 짧은 안뜰 퀘스트와 같음."
+}
+]
+},
+{
+"region": "courtyard",
+"id": "epic-baron",
+"en": "Morbid Entertainment (Epic: Baron)",
+"ko": "병적인 여흥 (에픽: 남작)",
+"basis": "community",
+"items": {
+"food": 36,
+"torches": 8,
+"shovels": 6,
+"bandages": 6,
+"antivenoms": 4,
+"herbs": 4,
+"holyWaters": 2,
+"theBlood": 18
+},
+"sources": [
+"https://www.gamepressure.com/darkestdungeon/recommended-provisions/z09dc0",
+"https://www.ludo.guide/guide/darkest-dungeon/courtyard",
+"https://darkestdungeon.wiki.gg/wiki/Courtyard",
+"https://itemlevel.net/?p=14896"
+],
+"why": [
+{
+"en": "Food, shovels, bandages, herbs, antivenom, holy water: gamepressure's Courtyard list (top of its ranges).",
+"ko": "식량·삽·붕대·약초·해독제·성수: gamepressure 안뜰 목록 (범위 상단값)."
+},
+{
+"en": "The Blood: three stacks (ludo.guide).",
+"ko": "피: 3묶음 (ludo.guide)."
+},
+{
+"en": "One stack of torches (wiki); gamepressure says \"as many as you can carry\".",
+"ko": "횃불 1묶음 (위키). gamepressure는 \"들 수 있는 만큼\"."
+},
+{
+"en": "No firewood on epic quests. No skeleton keys: Baron doors use keys found inside.",
+"ko": "에픽 퀘스트엔 장작 없음. 남작 문은 던전 안에서 얻는 열쇠로 열려 만능 열쇠 불필요."
+},
+{
+"en": "Baron is weak to bleed, resists blight.",
+"ko": "남작은 출혈에 약하고 중독에 강함."
+}
+]
+},
+{
+"region": "courtyard",
+"id": "epic-viscount",
+"en": "Served Cold (Epic: Viscount)",
+"ko": "차갑게 차려진 (에픽: 자작)",
+"basis": "community",
+"items": {
+"food": 36,
+"torches": 8,
+"shovels": 6,
+"bandages": 6,
+"antivenoms": 4,
+"herbs": 4,
+"holyWaters": 6,
+"theBlood": 18
+},
+"sources": [
+"https://www.gamepressure.com/darkestdungeon/recommended-provisions/z09dc0",
+"https://www.ludo.guide/guide/darkest-dungeon/courtyard",
+"https://darkestdungeon.wiki.gg/wiki/Courtyard",
+"https://darkestdungeon.wiki.gg/wiki/Provisions"
+],
+"why": [
+{
+"en": "Same base list as the Baron (gamepressure).",
+"ko": "남작과 같은 기본 목록 (gamepressure)."
+},
+{
+"en": "Holy water: a full stack for the fight (ludo.guide); gamepressure says 1-2.",
+"ko": "성수: 보스전용 1묶음 (ludo.guide). gamepressure는 1~2개."
+},
+{
+"en": "Enough shovels for the flower curios (ludo.guide).",
+"ko": "꽃 큐리오용 삽 넉넉히 (ludo.guide)."
+},
+{
+"en": "One stack of torches, no firewood, no skeleton keys (wiki).",
+"ko": "횃불 1묶음, 장작·만능 열쇠 없음 (위키)."
+}
+]
+},
+{
+"region": "courtyard",
+"id": "epic-countess",
+"en": "A Bewitching Predator (Epic: Countess)",
+"ko": "매혹적인 포식자 (에픽: 백작부인)",
+"basis": "community",
+"items": {
+"food": 36,
+"torches": 8,
+"shovels": 6,
+"bandages": 6,
+"antivenoms": 4,
+"herbs": 4,
+"holyWaters": 2,
+"theBlood": 18
+},
+"sources": [
+"https://www.gamepressure.com/darkestdungeon/recommended-provisions/z09dc0",
+"https://www.ludo.guide/guide/darkest-dungeon/courtyard",
+"https://darkestdungeon.wiki.gg/wiki/Courtyard",
+"https://darkestdungeon.wiki.gg/wiki/Provisions"
+],
+"why": [
+{
+"en": "No Countess-specific list exists: gamepressure's Courtyard list + three stacks of The Blood.",
+"ko": "백작부인 전용 목록은 없음: gamepressure 안뜰 목록 + 피 3묶음."
+},
+{
+"en": "One stack of torches, no firewood, no skeleton keys (wiki).",
+"ko": "횃불 1묶음, 장작·만능 열쇠 없음 (위키)."
+},
+{
+"en": "Only inventory carries over if you leave and resume (costs an Invitation).",
+"ko": "나갔다가 재개하면 인벤토리만 유지됨 (초대장 소모)."
+}
+]
+},
+{
+"region": "farmstead",
+"id": "apprentice",
+"en": "Apprentice",
+"ko": "견습",
+"basis": "estimate",
+"items": {
+"food": 4,
+"bandages": 2,
+"antivenoms": 2,
+"herbs": 2,
+"keys": 1
+},
+"sources": [
+"https://darkestdungeon.wiki.gg/wiki/Farmstead",
+"https://steamcommunity.com/app/262060/discussions/0/1727575977542238038",
+"https://www.gamepressure.com/darkestdungeon/recommended-consumables/zcb0fd"
+],
+"why": [
+{
+"en": "One wave, no boss, 20 kills (wiki). No corridors: no torches or shovels.",
+"ko": "웨이브 1회, 보스 없음, 20처치 (위키). 복도가 없어 횃불·삽 불필요."
+},
+{
+"en": "No firewood given; a little food for camping at Miller's Hearth.",
+"ko": "장작 미지급. 방앗간 화로 캠핑용 식량 약간."
+},
+{
+"en": "One key for the Stockpile curio. A few healing and cure items.",
+"ko": "비축품 큐리오용 열쇠 1개. 치료·해제 아이템 약간."
+},
+{
+"en": "All counts are our guess.",
+"ko": "수량은 모두 추정."
+}
+]
+},
+{
+"region": "farmstead",
+"id": "veteran",
+"en": "Veteran",
+"ko": "베테랑",
+"basis": "estimate",
+"items": {
+"food": 8,
+"bandages": 4,
+"antivenoms": 4,
+"herbs": 4,
+"holyWaters": 3,
+"keys": 2
+},
+"sources": [
+"https://darkestdungeon.wiki.gg/wiki/Farmstead",
+"https://steamcommunity.com/app/262060/discussions/0/1727575977542238038",
+"https://www.gamepressure.com/darkestdungeon/recommended-consumables/zcb0fd"
+],
+"why": [
+{
+"en": "A few waves, then The Miller (wiki). Deaths are permanent.",
+"ko": "웨이브 몇 번 뒤 방앗간 주인 보스 (위키). 사망은 영구."
+},
+{
+"en": "Food for one camp at Miller's Hearth. No torches, shovels or firewood.",
+"ko": "방앗간 화로 캠핑 1회분 식량. 횃불·삽·장작 없음."
+},
+{
+"en": "Holy water helps in the boss fight (gamepressure). Keys for the Stockpile.",
+"ko": "보스전에 성수가 도움 (gamepressure). 비축품용 열쇠."
+},
+{
+"en": "All counts are our guess, about a third of the Endless advice.",
+"ko": "수량은 추정 (무한 수확 권장치의 약 1/3)."
+}
+]
+},
+{
+"region": "farmstead",
+"id": "endless-harvest",
+"en": "Endless Harvest",
+"ko": "무한 수확",
+"basis": "community",
+"items": {
+"food": 24,
+"bandages": 12,
+"antivenoms": 12,
+"herbs": 12,
+"holyWaters": 12,
+"keys": 2
+},
+"sources": [
+"https://www.gamepressure.com/darkestdungeon/recommended-consumables/zcb0fd",
+"https://darkestdungeon.wiki.gg/wiki/Farmstead"
+],
+"why": [
+{
+"en": "Two full stacks each of herbs, holy water, bandages, antivenom, plus up to 24 food (gamepressure).",
+"ko": "약초·성수·붕대·해독제 각 2묶음, 식량 최대 24 (gamepressure)."
+},
+{
+"en": "Two keys for Stockpile curios. No torches, shovels or firewood (wiki).",
+"ko": "비축품용 열쇠 2개. 횃불·삽·장작 없음 (위키)."
+},
+{
+"en": "A wipe loses the whole inventory: don't overpack.",
+"ko": "전멸하면 인벤토리를 전부 잃으니 과하게 챙기지 말 것."
+}
+]
+}
+],
+"sheetNow": {
+"ruins": {
+"long": {
+"food": 24,
+"herbs": 2,
+"keys": 2
+}
+},
+"warrens": {
+"short": {
+"holyWaters": 1
+},
+"medium": {
+"holyWaters": 2
+},
+"long": {
+"food": 24,
+"holyWaters": 3
+}
+},
+"weald": {
+"medium": {
+"bandages": 2
+},
+"long": {
+"food": 24,
+"holyWaters": 2
+}
+},
+"cove": {
+"long": {
+"food": 24
+}
+}
+},
 "regionKo": {
 "shared": "공통",
 "ruins": "폐허",
