@@ -277,8 +277,12 @@
           ko: '서재 방 전투 승리. 전리품: 금화 50 + 다른 아이템 두 묶음 (2개, 4개). 아이템 이름은 확인 예정.',
         },
         {
-          en: 'Same room: a locked Heirloom Chest, opened with a key. It gave a stack of 2 items, 50 gold and one more item; item names to be confirmed. Gold now 1,600.',
-          ko: '같은 방: 잠긴 가보 상자 (Heirloom Chest)를 열쇠로 염. 보상: 아이템 2개 묶음, 금화 50, 아이템 1개. 아이템 이름은 확인 예정. 현재 금화 1,600.',
+          en: 'Same room: a locked Heirloom Chest, opened with a key. It gave food (provisions), 50 gold and Onyx. Gold now 1,600.',
+          ko: '같은 방: 잠긴 가보 상자 (Heirloom Chest)를 열쇠로 염. 보상: 보급품 (음식), 금화 50, 오닉스 (Onyx). 현재 금화 1,600.',
+        },
+        {
+          en: 'Scouting triggered after that and revealed part of the map (screenshot). Open question: go back now for the curios, or push to the end and pick them up on the way back.',
+          ko: '그 뒤 정찰(Scouting)이 발동해 지도 일부가 드러남 (스크린샷). 고민: 지금 돌아가서 큐리오를 먹을지, 끝까지 갔다가 돌아오면서 먹을지.',
         },
       ],
       lessons: [
@@ -297,7 +301,8 @@
         { src: 'img/e01-corridor-loot.webp', en: 'Corridor fight loot: gold, The Blood, Jade', ko: '복도 전투 전리품: 금화, 피, 옥' },
         { src: 'img/e01-treasure.webp', en: 'Treasure: key, Move Charm, 100 gold', ko: '보물: 열쇠, Move Charm, 금화 100' },
         { src: 'img/e01-library-loot.webp', en: 'Library room fight loot', ko: '서재 방 전투 전리품' },
-        { src: 'img/e01-heirloom-chest.webp', en: 'Heirloom Chest opened with a key', ko: '열쇠로 연 가보 상자' },
+        { src: 'img/e01-heirloom-chest.webp', en: 'Heirloom Chest opened with a key: food, 50 gold, Onyx', ko: '열쇠로 연 가보 상자: 음식, 금화 50, 오닉스' },
+        { src: 'img/e01-scouting-map.webp', en: 'Map revealed by scouting', ko: '정찰로 드러난 지도' },
       ],
       tags: ['expedition', 'ruins', 'curio', 'torch', 'loot'],
     },
