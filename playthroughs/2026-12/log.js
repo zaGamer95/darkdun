@@ -690,6 +690,40 @@
       tags: ['hamlet', 'embark', 'resolve'],
     },
     {
+      id: 'e03-ruins-skirmish',
+      date: '2026-12-01',
+      week: 3,
+      kind: 'expedition',
+      title: { en: 'Expedition 3: Ruins Skirmish (in progress)', ko: '원정 3: 폐허 소탕전 (진행 중)' },
+      party: [
+        { name: 'Reynauld', cls: 'Crusader (rank 1)', cls_ko: '성전사 · 1열', lvl: 1 },
+        { name: 'Dismas', cls: 'Highwayman (rank 2)', cls_ko: '노상강도 · 2열', lvl: 1 },
+        { name: 'Fecamp', cls: 'Plague Doctor (rank 3)', cls_ko: '역병 의사 · 3열', lvl: 1 },
+        { name: 'Tourlaville', cls: 'Occultist (rank 4)', cls_ko: '오컬티스트 · 4열', lvl: 0 },
+      ],
+      stats: [
+        { en: 'Quest', ko: '퀘스트', value: 'Ruins · Skirmish · Short · Apprentice (Lvl 1)' },
+        { en: 'Goal', ko: '목표', value: 'Complete 100% of room battles · 방 전투 100% 완료' },
+        { en: 'Rewards', ko: '보상', value: '3,000 gold, 2 portraits, 1 trinket' },
+        { en: 'Party name', ko: '파티 이름', value: 'Mixed Bag' },
+        { en: 'Gold', ko: '금화', value: '10,770 → 6,020 → 3,020 (after provisions)' },
+        { en: 'Provisions bought', ko: '구매 보급품', value: 'Food 10, Torch 10, Shovel 2, Key 1, Holy Water 3, Herbs 1, Bandage 2' },
+        { en: 'Scouting chance', ko: '정찰 확률', value: '25.0%' },
+        { en: 'Resting', ko: '휴식', value: 'Claville (Tavern), Pont (Abbey)' },
+      ],
+      notes: [
+        {
+          en: 'Fecamp now has a rank-2 weapon too. Torches back to 10 after running out on expedition 2.',
+          ko: '페캄도 2등급 무기. 원정 2에서 횃불이 떨어졌던 걸 반영해 횃불 10개.',
+        },
+      ],
+      images: [
+        { src: 'img/e03-quest.webp', en: 'Ruins Skirmish, party "Mixed Bag"', ko: '폐허 소탕전, 파티 "Mixed Bag"' },
+        { src: 'img/e03-provisions.webp', en: 'Provisions bought', ko: '구매한 보급품' },
+      ],
+      tags: ['expedition', 'ruins', 'embark', 'provisions'],
+    },
+    {
       id: 'ref-map-legend',
       date: '2026-12-01',
       week: 1,
