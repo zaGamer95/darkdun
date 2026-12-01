@@ -290,8 +290,12 @@
           ko: '함정 복도 (보라색 거미줄)를 한 번만 지나가도록 경로 변경. 아래쪽 복도 큐리오에서 성수와 횃불 획득.',
         },
         {
-          en: 'Curio room: won the room battle, then a Holy Fountain. Fecamp at 17/22 HP, 46 stress. Site data: by hand 50% heal 10 stress + cure + 5 HP, 50% gold or gems; with Holy Water 100% heal 20 stress + cure + 12 HP. Result: (to fill in).',
-          ko: '큐리오 방: 방 전투 승리 후 성스러운 분수 (Holy Fountain). 페캄 체력 17/22, 스트레스 46. 사이트 데이터: 맨손 50% 스트레스 10 회복 + 상태이상 치료 + 체력 5, 50% 금화 또는 보석. 성수 사용 시 100% 스트레스 20 회복 + 상태이상 치료 + 체력 12. 결과: (기록 예정).',
+          en: 'Curio room: won the room battle, then a Holy Fountain. Fecamp at 17/22 HP, 46 stress. Site data: by hand 50% heal 10 stress + cure + 5 HP, 50% gold or gems; with Holy Water 100% heal 20 stress + cure + 12 HP. Result: used Holy Water with Fecamp selected; Fecamp stress 46 → 26, HP 17/22 → 22/22.',
+          ko: '큐리오 방: 방 전투 승리 후 성스러운 분수 (Holy Fountain). 페캄 체력 17/22, 스트레스 46. 사이트 데이터: 맨손 50% 스트레스 10 회복 + 상태이상 치료 + 체력 5, 50% 금화 또는 보석. 성수 사용 시 100% 스트레스 20 회복 + 상태이상 치료 + 체력 12. 결과: 페캄을 선택한 채로 성수 사용. 페캄 스트레스 46 → 26, 체력 17/22 → 22/22.',
+        },
+        {
+          en: 'A scouted trap appeared in the corridor ahead. Selected Dismas and clicked the trap to disarm: success, Dismas stress -8.',
+          ko: '앞 복도에 정찰된 함정이 보임. 디스마스를 선택하고 함정을 클릭해 해제: 성공, 디스마스 스트레스 -8.',
         },
       ],
       lessons: [
@@ -303,6 +307,18 @@
           en: 'Check rank order after each fight: shuffles can leave the Vestal in rank 2 and the Plague Doctor in rank 4, where most of their skills don\'t work as planned.',
           ko: '전투마다 순서 확인: 섞이면 성녀가 2열, 역병 의사가 4열로 가서 스킬 대부분이 계획대로 안 됨.',
         },
+        {
+          en: 'Curios and traps act on the selected hero: pick who needs the stress heal before using a fountain, and the best trap-disarmer before clicking a trap.',
+          ko: '큐리오와 함정은 선택된 영웅에게 적용됨: 분수는 스트레스 회복이 필요한 영웅을, 함정은 해제율이 높은 영웅을 선택한 뒤 클릭.',
+        },
+        {
+          en: 'Disarm chance for a scouted trap = Trap Resist + 40%; each Resolve level adds 10%. Dismas (Highwayman, Resolve 1, Trap 50%) ≈ 90%. A successful disarm heals 8 stress for that hero.',
+          ko: '정찰된 함정 해제 확률 = 함정 저항 + 40%, 결의 레벨당 +10%. 디스마스 (노상강도, 결의 1, 함정 50%) 약 90%. 해제 성공 시 그 영웅 스트레스 8 회복.',
+        },
+      ],
+      sources: [
+        { name: 'Trap, Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Trap' },
+        { name: 'Curios data (Darkest Companion / wiki)', url: 'https://darkestdungeon.wiki.gg/wiki/Curios' },
       ],
       images: [
         { src: 'img/e01-strongbox.webp', en: 'Unlocked Strongbox after the first fight', ko: '첫 전투 후 잠기지 않은 금고' },
@@ -314,6 +330,7 @@
         { src: 'img/e01-scouting-map.webp', en: 'Map revealed by scouting (see the map legend entry)', ko: '정찰로 드러난 지도 (지도 범례 항목 참고)' },
         { src: 'img/e01-lower-curio.webp', en: 'Lower corridor curio: Holy Water, torch', ko: '아래쪽 복도 큐리오: 성수, 횃불' },
         { src: 'img/e01-holy-fountain.webp', en: 'Holy Fountain after the room battle', ko: '방 전투 후 성스러운 분수' },
+        { src: 'img/e01-trap.webp', en: 'Scouted trap ahead in the corridor', ko: '복도 앞의 정찰된 함정' },
       ],
       tags: ['expedition', 'ruins', 'curio', 'torch', 'loot'],
     },
