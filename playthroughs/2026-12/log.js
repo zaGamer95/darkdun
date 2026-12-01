@@ -569,6 +569,257 @@
       tags: ['expedition', 'ruins', 'curio', 'affliction', 'torch', 'victory'],
     },
     {
+      id: 'w03-blacksmith',
+      date: '2026-12-01',
+      week: 3,
+      kind: 'town',
+      title: { en: 'Week 3: Blacksmith and Guild', ko: '3주차: 대장간과 길드' },
+      stats: [
+        { en: 'Gold', ko: '금화', value: '17,520 → 16,770 → 16,020' },
+        { en: 'Busts / Portraits / Deeds / Crests / Shards', ko: '흉상 / 초상화 / 증서 / 문장 / 파편', value: '22 / 10 / 11 / 40 / 0 → 22 / 10 / 3 / 32 / 0' },
+        { en: 'Roster', ko: '영웅 명단', value: '5 / 15' },
+        { en: 'Blacksmith', ko: '대장간', value: '0%' },
+        { en: 'Weaponsmithing / Armorsmithing Lv1', ko: '무기 / 방어구 제작 1단계', value: '8 deeds + 8 crests each' },
+        { en: 'Furnace Lv1', ko: '용광로 1단계', value: '4 deeds + 4 crests' },
+      ],
+      notes: [
+        {
+          en: 'The Blacksmith opened in week 3 (matches the usual timing). All five heroes are Resolve 1. Pont still shows his affliction on the roster.',
+          ko: '3주차에 대장간 개방 (일반적인 시기와 일치). 영웅 5명 모두 결의 1. 퐁은 명단에 여전히 고통 표시.',
+        },
+        {
+          en: 'Wiki rules: Weaponsmithing/Armorsmithing level 1 unlocks rank-2 gear and needs the hero at Resolve 1 (rank 3 needs Resolve 2). Rank-2 weapon or armor costs 750 gold; each Furnace level cuts upgrade costs by 10% (Furnace 1 → 675). Level 2 of Weapon/Armorsmithing costs 20 deeds + 21 crests.',
+          ko: '위키 규칙: 무기/방어구 제작 1단계가 2등급 장비를 열고, 영웅 결의 1 필요 (3등급은 결의 2). 2등급 무기·방어구는 금화 750, 용광로 단계마다 비용 10% 감소 (용광로 1 → 675). 무기/방어구 제작 2단계는 증서 20 + 문장 21.',
+        },
+        {
+          en: 'Plan (chat advice): Weaponsmithing 1 first, then weapon upgrades for Reynauld and Dismas; equip Inspiring Cry at the Guild. Bought: Weaponsmithing 1, then rank-2 weapons for Reynauld and Dismas (750 gold each). Blacksmith now 7%.',
+          ko: '계획 (채팅 조언): 무기 제작 1단계 먼저, 레이놀드와 디스마스 무기 강화. 길드에서 Inspiring Cry 장착. 실제 구매: 무기 제작 1단계, 이어서 레이놀드와 디스마스 2등급 무기 (각 금화 750). 대장간 7%.',
+        },
+        {
+          en: 'Guild (0%): Instructor Mastery 1 costs 6 portraits + 14 crests, Training Regimen 1 costs 2 portraits + 6 crests. Reynauld has 3 unlearned skills at 1,000 gold each (Bulwark of Faith, Battle Heal, Inspiring Cry by the Crusader kit). Plan: learn and equip Inspiring Cry. Instructor Mastery 1 was bought (see the next entry); Inspiring Cry not recorded.',
+          ko: '길드 (0%): 교관 숙련 1단계 초상화 6 + 문장 14, 훈련 과정 1단계 초상화 2 + 문장 6. 레이놀드 미습득 스킬 3개, 각 금화 1,000 (성전사 스킬 구성상 Bulwark of Faith, Battle Heal, Inspiring Cry). 계획: Inspiring Cry 배우고 장착. 교관 숙련 1단계 구매함 (다음 항목 참고). Inspiring Cry는 기록 안 됨.',
+        },
+      ],
+      sources: [{ name: 'Blacksmith, Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Blacksmith' }],
+      images: [
+        { src: 'img/w03-blacksmith.webp', en: 'Blacksmith at 0%, week 3', ko: '3주차 대장간 0%' },
+        { src: 'img/w03-weapon-upgrade.webp', en: 'Weaponsmithing 1 bought, Reynauld weapon rank 2', ko: '무기 제작 1단계, 레이놀드 무기 2등급' },
+        { src: 'img/w03-guild.webp', en: 'Guild at 0%, Reynauld skills', ko: '길드 0%, 레이놀드 스킬' },
+      ],
+      tags: ['hamlet', 'blacksmith', 'guild'],
+    },
+    {
+      id: 'w03-recruits',
+      date: '2026-12-01',
+      week: 3,
+      kind: 'town',
+      title: { en: 'Week 3 Stage Coach recruits', ko: '3주차 역마차 신규 영웅' },
+      heroes: [
+        {
+          name: 'Mont-Canisi', cls: 'Highwayman', cls_ko: '노상강도', title: 'Seeker Highwayman', resolve: 0,
+          quirks: { pos: ['Weald Scrounger'], neg: ['Nocturnal', 'Light Sensitive'] },
+          stats: { hp: 23, dodge: 10, prot: '0%', spd: 5, acc: '+0', crit: '5.0%', dmg: '5-10' },
+          res: { stun: 30, blight: 30, disease: 30, deathblow: 67, move: 30, bleed: 30, debuff: 30, trap: 40 },
+          img: 'img/w03-mont-canisi.webp',
+        },
+        {
+          name: 'Tourlaville', cls: 'Occultist', cls_ko: '오컬티스트', title: 'Seeker Occultist', resolve: 0,
+          quirks: { pos: ['Balanced'], neg: ['God Fearing'] },
+          stats: { hp: 19, dodge: 10, prot: '0%', spd: 6, acc: '+0', crit: '6.0%', dmg: '4-7' },
+          res: { stun: 20, blight: 30, disease: 40, deathblow: 67, move: 35, bleed: 40, debuff: 60, trap: 10 },
+          img: 'img/w03-tourlaville.webp',
+        },
+        {
+          name: 'Mathan', cls: 'Occultist', cls_ko: '오컬티스트', title: 'Seeker Occultist', resolve: 0,
+          quirks: { pos: ['Skilled Gambler'], neg: ['Fear of Unholy'] },
+          stats: { hp: 19, dodge: 10, prot: '0%', spd: 6, acc: '+0', crit: '6.0%', dmg: '4-7' },
+          res: { stun: 20, blight: 30, disease: 40, deathblow: 67, move: 20, bleed: 40, debuff: 60, trap: 10 },
+          img: 'img/w03-mathan.webp',
+        },
+      ],
+      notes: [
+        {
+          en: 'Recruit scores (site\'s scoring tab): Tourlaville 59, Mathan 50, Mont-Canisi 39. Advice: hire Tourlaville only. Hired Tourlaville (roster 6/15).',
+          ko: '영입 점수 (사이트 점수 탭): 투를라빌 59, 마탕 50, 몽카니지 39. 조언: 투를라빌만 고용. 투를라빌 고용 (명단 6/15).',
+        },
+      ],
+      sources: [{ name: 'Recruit score tab on this site', url: 'index.html#tab=recruit' }],
+      tags: ['stagecoach', 'recruit', 'quirks'],
+    },
+    {
+      id: 'w03-before-e03',
+      date: '2026-12-01',
+      week: 3,
+      kind: 'town',
+      title: { en: 'Week 3: hamlet before expedition 3', ko: '3주차: 원정 3 출발 전 햄릿' },
+      party: [
+        { name: 'Reynauld', cls: 'Crusader', cls_ko: '성전사', lvl: 1 },
+        { name: 'Dismas', cls: 'Highwayman', cls_ko: '노상강도', lvl: 1 },
+        { name: 'Fecamp', cls: 'Plague Doctor', cls_ko: '역병 의사', lvl: 1 },
+        { name: 'Tourlaville', cls: 'Occultist', cls_ko: '오컬티스트', lvl: 0 },
+      ],
+      stats: [
+        { en: 'Gold', ko: '금화', value: '10,770' },
+        { en: 'Busts / Portraits / Deeds / Crests / Shards', ko: '흉상 / 초상화 / 증서 / 문장 / 파편', value: '22 / 4 / 3 / 18 / 0' },
+        { en: 'Roster', ko: '영웅 명단', value: '6 / 15' },
+        { en: 'Weapons', ko: '무기', value: 'Reynauld 2, Dismas 2, others 1' },
+        { en: 'Plan', ko: '계획', value: 'Short Ruins; rest Pont (afflicted) and Claville' },
+        { en: 'Planned provisions', ko: '준비 보급품', value: 'Food 10, Torch 10, Shovel 2, Key 1, Holy Water 3, Herbs 1, Bandage 2' },
+      ],
+      notes: [
+        {
+          en: 'Portraits 10 → 4 and crests 32 → 18 since the Guild screen, which fits Instructor Mastery 1 (6 portraits + 14 crests).',
+          ko: '길드 화면 이후 초상화 10 → 4, 문장 32 → 18. 교관 숙련 1단계 (초상화 6 + 문장 14) 구매와 일치.',
+        },
+        {
+          en: 'Correction: the chat advice said to upgrade Tourlaville\'s gear and skills, but he is Resolve 0, so the Blacksmith and Guild won\'t let him yet.',
+          ko: '정정: 채팅 조언이 투를라빌 장비·스킬 강화를 권했지만, 결의 0이라 아직 대장간·길드 강화 불가.',
+        },
+      ],
+      lessons: [
+        {
+          en: 'Gear and skill ranks are gated by Resolve level (rank 2 needs Resolve 1). Fresh Seeker recruits (Resolve 0) need one expedition before they can be upgraded. Check the Resolve badge before planning upgrades.',
+          ko: '장비·스킬 등급은 결의 레벨로 제한됨 (2등급은 결의 1 필요). 갓 고용한 Seeker (결의 0)는 원정 한 번 다녀와야 강화 가능. 강화 계획 전에 결의 표시부터 확인.',
+        },
+        {
+          en: 'Provisions corrected after expedition 2: torches back up to 10 for a short Ruins run.',
+          ko: '원정 2 이후 보급품 수정: 짧은 폐허 원정에 횃불 10개로 다시 늘림.',
+        },
+      ],
+      images: [{ src: 'img/w03-hamlet-before-e03.webp', en: 'Hamlet before expedition 3 (6/15, Tourlaville hired)', ko: '원정 3 전 햄릿 (6/15, 투를라빌 고용)' }],
+      tags: ['hamlet', 'embark', 'resolve'],
+    },
+    {
+      id: 'e03-ruins-skirmish',
+      date: '2026-12-01',
+      week: 3,
+      kind: 'expedition',
+      title: { en: 'Expedition 3: Ruins Skirmish (Victory)', ko: '원정 3: 폐허 소탕전 (승리)' },
+      party: [
+        { name: 'Reynauld', cls: 'Crusader (rank 1)', cls_ko: '성전사 · 1열', lvl: 1 },
+        { name: 'Dismas', cls: 'Highwayman (rank 2)', cls_ko: '노상강도 · 2열', lvl: 1 },
+        { name: 'Fecamp', cls: 'Plague Doctor (rank 3)', cls_ko: '역병 의사 · 3열', lvl: 1 },
+        { name: 'Tourlaville', cls: 'Occultist (rank 4)', cls_ko: '오컬티스트 · 4열', lvl: 0 },
+      ],
+      stats: [
+        { en: 'Quest', ko: '퀘스트', value: 'Ruins · Skirmish · Short · Apprentice (Lvl 1)' },
+        { en: 'Goal', ko: '목표', value: 'Complete 100% of room battles · 방 전투 100% 완료' },
+        { en: 'Rewards', ko: '보상', value: '3,000 gold, 2 portraits, 1 trinket' },
+        { en: 'Party name', ko: '파티 이름', value: 'Mixed Bag' },
+        { en: 'Gold', ko: '금화', value: '10,770 → 6,020 → 3,020 (after provisions)' },
+        { en: 'Provisions bought', ko: '구매 보급품', value: 'Food 10, Torch 10, Shovel 2, Key 1, Holy Water 3, Herbs 1, Bandage 2' },
+        { en: 'Scouting chance', ko: '정찰 확률', value: '25.0%' },
+        { en: 'Resting', ko: '휴식', value: 'Claville (Tavern), Pont (Abbey)' },
+        { en: 'Result', ko: '결과', value: 'Victory · 승리' },
+        { en: 'Collected treasure', ko: '획득 재화', value: '5,470' },
+        { en: 'Collected heirlooms', ko: '획득 가보', value: 'Busts 6, Portraits 0, Deeds 0, Crests 4' },
+      ],
+      newQuirks: [
+        { hero: 'Reynauld', note: '+2 Resolve XP → Resolve 2', neg: ['Known Cheat'] },
+        { hero: 'Dismas', note: '+2 Resolve XP → Resolve 2', neg: ['Misses the Spot'] },
+        { hero: 'Fecamp', note: '+2 Resolve XP' },
+        { hero: 'Tourlaville', note: '+2 Resolve XP → Resolve 1', neg: ['Weak Grip'] },
+      ],
+      notes: [
+        {
+          en: 'Fecamp now has a rank-2 weapon too. Torches back to 10 after running out on expedition 2.',
+          ko: '페캄도 2등급 무기. 원정 2에서 횃불이 떨어졌던 걸 반영해 횃불 10개.',
+        },
+        {
+          en: 'Bookshelf, used with Fecamp: he gained Beast Slayer (+10 ACC, +5% CRIT vs Beast).',
+          ko: '책장을 페캄으로 사용: Beast Slayer 획득 (짐승 상대 명중 +10, 치명 +5%).',
+        },
+        {
+          en: 'Fecamp\'s sheet: Blinding Gas is learned at rank 2 but was not equipped (equipped: Noxious Blast 2, Plague Grenade 2, Emboldening Vapours 1, Disorienting Blast 2). Learned skills can be swapped in and out of the 4 slots anywhere outside combat; learning new skills and ranking up happen only at the Guild.',
+          ko: '페캄 캐릭터창: 눈멀게 하는 가스 (Blinding Gas)를 2등급으로 배웠지만 장착 안 되어 있었음 (장착: Noxious Blast 2, Plague Grenade 2, Emboldening Vapours 1, Disorienting Blast 2). 배운 스킬은 전투 밖이면 어디서든 4칸에 바꿔 낄 수 있고, 새로 배우기·등급 올리기만 길드 전용.',
+        },
+        {
+          en: 'Heirloom Chest with a full bag. Site data: key 100% heirlooms x3; bare hand 75% gold/gems x2, 12.5% Bleed, 12.5% Blight. Plan: free a slot, use the key. Result: not recorded.',
+          ko: '가방이 가득 찬 상태에서 가보 상자. 사이트 데이터: 열쇠 100% 가보 x3. 맨손 75% 금화/보석 x2, 12.5% 출혈, 12.5% 중독. 계획: 한 칸 비우고 열쇠 사용. 결과: 기록 안 됨.',
+        },
+        {
+          en: 'Alchemy Table. Site data: bare hand 50% Blight, 25% gold/gems, 25% nothing; Medicinal Herbs 100% gold/gems x2; torch sets light to 100. Result: not recorded.',
+          ko: '연금술 탁자. 사이트 데이터: 맨손 50% 중독, 25% 금화/보석, 25% 아무 일 없음. 약초 100% 금화/보석 x2. 횃불은 빛을 100으로. 결과: 기록 안 됨.',
+        },
+        {
+          en: 'Stack of Books at light 0 (4 torches left). Site data: bare hand 22.2% positive quirk, 22.2% Stress +25, 11.1% negative quirk, 11.1% light -25, 16.7% journal, 16.7% nothing; torch = Stress +100. Advice: skip it and relight. Result: not recorded.',
+          ko: '빛 0 상태에서 책 더미 (횃불 4개 남음). 사이트 데이터: 맨손 22.2% 긍정 기벽, 22.2% 스트레스 +25, 11.1% 부정 기벽, 11.1% 빛 -25, 16.7% 일지, 16.7% 아무 일 없음. 횃불 사용 시 스트레스 +100. 조언: 건너뛰고 횃불 켜기. 결과: 기록 안 됨.',
+        },
+        {
+          en: 'Quest complete: Victory. Rewards 3,000 gold, 2 portraits, 1 trinket. Reynauld and Dismas reached Resolve 2 (rank-3 gear and skills now possible once the buildings are upgraded); Tourlaville reached Resolve 1. Three new negative quirks this time.',
+          ko: '퀘스트 완료: 승리. 보상 금화 3,000, 초상화 2, 장신구 1. 레이놀드와 디스마스 결의 2 도달 (건물만 올리면 3등급 장비·스킬 가능), 투를라빌 결의 1. 이번엔 부정 기벽 3개 획득.',
+        },
+      ],
+      lessons: [
+        {
+          en: 'After Guild upgrades, re-check each hero\'s equipped 4 skills; a newly ranked skill can sit unequipped.',
+          ko: '길드 강화 후엔 영웅마다 장착된 4개 스킬을 다시 확인. 새로 올린 스킬이 장착 안 된 채로 있을 수 있음.',
+        },
+        {
+          en: 'Light vs loot (wiki, Radiant): the extra-loot chance is +25% at 51-75 light, +50% at 26-50, +75% at 1-25, and at 0 light 75% for battles (two extra item types) / 95% for curios. It applies to both battles and curios. Low light also brings +10% to +40% stress, a higher chance of the party being surprised, and stronger enemies.',
+          ko: '빛과 전리품 (위키, 래디언트): 추가 전리품 확률은 빛 51-75 +25%, 26-50 +50%, 1-25 +75%, 0이면 전투 75% (추가 아이템 종류 2개) / 큐리오 95%. 전투와 큐리오 모두 적용. 대신 빛이 낮으면 스트레스 +10~40%, 기습당할 확률 증가, 적 강화.',
+        },
+      ],
+      images: [
+        { src: 'img/e03-quest.webp', en: 'Ruins Skirmish, party "Mixed Bag"', ko: '폐허 소탕전, 파티 "Mixed Bag"' },
+        { src: 'img/e03-provisions.webp', en: 'Provisions bought', ko: '구매한 보급품' },
+        { src: 'img/e03-bookshelf.webp', en: 'Bookshelf', ko: '책장' },
+        { src: 'img/e03-heirloom-chest.webp', en: 'Heirloom Chest, bag full', ko: '가보 상자, 가방 가득' },
+        { src: 'img/e03-alchemy-table.webp', en: 'Alchemy Table', ko: '연금술 탁자' },
+        { src: 'img/e03-stack-of-books.webp', en: 'Stack of Books at light 0', ko: '빛 0에서 책 더미' },
+        { src: 'img/e03-fecamp-sheet.webp', en: 'Fecamp after the Bookshelf: Beast Slayer; Blinding Gas unequipped', ko: '책장 후 페캄: Beast Slayer, Blinding Gas 미장착' },
+        { src: 'img/e03-victory.webp', en: 'Victory: quest rewards, treasure, heirlooms', ko: '승리: 퀘스트 보상, 재화, 가보' },
+        { src: 'img/e03-quirks-gained.webp', en: 'Resolve XP and new quirks', ko: '결의 경험치와 새 기벽' },
+      ],
+      sources: [{ name: 'Light Meter, Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Light_Meter' }],
+      tags: ['expedition', 'ruins', 'embark', 'provisions', 'light', 'victory'],
+    },
+    {
+      id: 'w04-desert-wind',
+      date: '2026-12-01',
+      week: 4,
+      kind: 'event',
+      title: { en: 'Week 4 report: rest results and A Desert Wind', ko: '4주차 보고: 휴식 결과와 A Desert Wind' },
+      stats: [
+        { en: 'Roster', ko: '영웅 명단', value: '7 / 15' },
+        { en: 'Cost', ko: '비용', value: '0 (joins automatically)' },
+      ],
+      heroes: [
+        {
+          name: 'Corbet', cls: 'Shieldbreaker', cls_ko: '실드브레이커', title: 'Seeker Shieldbreaker', resolve: 0,
+          quirks: { pos: ['Balanced', 'Unyielding'], neg: ['Deviant Tastes'] },
+          stats: { hp: 20, dodge: 8, prot: '0%', spd: 5, acc: '+0', crit: '6.0%', dmg: '5-10' },
+          res: { stun: 50, blight: 20, disease: 30, deathblow: 77, move: 65, bleed: 30, debuff: 30, trap: 20 },
+          img: 'img/w04-corbet.webp',
+        },
+      ],
+      notes: [
+        {
+          en: 'Tavern: Claville recovered 45 stress. Abbey: Pont recovered 45 stress and is no longer Abusive, but gained Enlightened (negative: from now on he will only Meditate for stress relief).',
+          ko: '주점: 클라빌 스트레스 45 회복. 수도원: 퐁 스트레스 45 회복, 학대적 해제. 대신 깨달음 획득 (부정: 이후 명상으로만 스트레스 해소).',
+        },
+        {
+          en: 'After expedition 3, the town event "A Desert Wind" fired and Corbet (Seeker Shieldbreaker, The Shieldbreaker DLC) joined the roster for free, without the Stage Coach.',
+          ko: '원정 3 후 마을 이벤트 "A Desert Wind"가 발생해 코르베 (Seeker 실드브레이커, Shieldbreaker DLC)가 역마차 없이 무료로 합류.',
+        },
+        {
+          en: 'Roster badges now: Reynauld and Dismas Resolve 2, Fecamp, Claville, Pont and Tourlaville Resolve 1, Corbet 0.',
+          ko: '현재 결의: 레이놀드·디스마스 2, 페캄·클라빌·퐁·투를라빌 1, 코르베 0.',
+        },
+      ],
+      lessons: [
+        {
+          en: 'Stress-relief buildings can hand out a "will only use this activity" quirk (Pont got Enlightened at the Abbey). That limits his options later.',
+          ko: '스트레스 해소 시설에서 "이 활동만 이용" 기벽이 붙을 수 있음 (퐁이 수도원에서 깨달음 획득). 이후 선택지가 줄어듦.',
+        },
+      ],
+      images: [
+        { src: 'img/w04-report.webp', en: 'Week 4 report', ko: '4주차 보고' },
+        { src: 'img/w04-desert-wind.webp', en: 'Town event: A Desert Wind', ko: '마을 이벤트: A Desert Wind' },
+      ],
+      tags: ['event', 'recruit', 'dlc', 'stress', 'quirks'],
+    },
+    {
       id: 'ref-map-legend',
       date: '2026-12-01',
       week: 1,
