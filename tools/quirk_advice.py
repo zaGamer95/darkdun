@@ -189,6 +189,16 @@ CLASSES = [
  dict(id='shieldbreaker', en='Shieldbreaker', ko='방패파괴자', role_en='Armor-piercing melee (Shieldbreaker DLC)', role_ko='방어 관통 근접 (Shieldbreaker DLC)',
       lock=[('Tough', 'H', '', ''), ('Hard Skinned', 'H', '', ''), ('Clotter', 'H', '', ''), ('Thick Blooded', 'H', '', ''), ('Photomania', 'G', '', '')],
       avoid=MELEE_AVOID, tip_en='', tip_ko=''),
+ dict(id='duelist', en='Duelist', ko='결투가', role_en="Fast riposte fighter with two stances (The Fire's Edge DLC, 2026). All 7 skills are available; stance decides which are usable.",
+      role_ko="반격(Riposte) 특화 고속 딜러, 방어·공격 두 자세 전환 (The Fire's Edge DLC, 2026). 스킬 7개를 모두 쓰고, 자세에 따라 쓸 수 있는 스킬이 바뀜.",
+      lock=[('Quick Reflexes', 'J', 'Speed: she is built to act first and reposition.', '선공·자리 이동이 핵심이라 속도.'),
+            ('Evasive', 'J', 'Low HP and dodge-based defense (wiki: low HP and DODGE).', 'HP·회피가 낮아 (위키) 회피 보강.'),
+            ('Deadly', 'J', 'Mixed melee/ranged skills, so an all-skills crit quirk.', '근접·원거리 혼합이라 전체 치명 기벽.'),
+            ('Natural Swing', 'J', '+5 ACC on all skills.', '모든 스킬 명중 +5.'),
+            ('Tough', 'J', 'Low max HP.', '최대 HP가 낮음.')],
+      avoid=[('Slow Reflexes', 'J', 'Speed down.', '속도 감소.'), ('Clumsy', 'J', 'Dodge down.', '회피 감소.'), ('Fragile', 'J', 'Already low HP.', '이미 HP가 낮음.'),
+             ('Off Guard', 'J', 'Round-1 speed and dodge down.', '1라운드 속도·회피 감소.')],
+      tip_en='New class: no community build guides yet; picks here are reasoning from the wiki description.', tip_ko='신규 직업이라 커뮤니티 공략이 아직 적음. 여기 추천은 위키 설명을 바탕으로 한 판단.'),
 ]
 
 # ---------- recruit scoring inputs ----------
@@ -196,6 +206,7 @@ CLASSES = [
 # skills: the 7 combat skills in the order the game shows them. core: the ones a usable
 # standard build needs (J: our judgement). A missing core skill can be bought at the Guild.
 RECRUIT = {
+ 'duelist': dict(kind='hybrid', all_skills=True, skills=['Anticipation', 'Touché', 'Feint', 'Disengage', 'Flèche', 'Coup de Grâce', 'The Boot']),
  'crusader': dict(rec=['Smite', 'Zealous Accusation', 'Stunning Blow', 'Inspiring Cry'], rec_en="Rank 1-2 tank. Inspiring Cry is his stress heal and Death's Door revive (GP). Holy Lance only works from rank 3-4 (GP).", rec_ko='1~2열 탱커. Inspiring Cry는 스트레스 회복 겸 죽음의 문턱 구출용 (GP). Holy Lance는 3~4열에서만 쓸 수 있음 (GP).', kind='melee', skills=['Smite', 'Zealous Accusation', 'Stunning Blow', 'Holy Lance', 'Bulwark of Faith', 'Battle Heal', 'Inspiring Cry'],
                   core=['Smite', 'Zealous Accusation', 'Stunning Blow']),
  'highwayman': dict(rec=['Wicked Slice', 'Pistol Shot', 'Point Blank Shot', 'Open Vein'], rec_en="Point Blank Shot is his strongest hit but needs rank 1 and pushes him back; swap in Duelist's Advance to walk forward again (GP).", rec_ko="Point Blank Shot이 최강 공격이지만 1열에서만 쓸 수 있고 쓰면 뒤로 밀려남. 다시 앞으로 나오려면 Duelist's Advance로 교체 (GP).", kind='hybrid', skills=['Wicked Slice', 'Pistol Shot', 'Point Blank Shot', 'Grapeshot Blast', 'Tracking Shot', "Duelist's Advance", 'Open Vein'],
@@ -228,6 +239,6 @@ RECRUIT = {
                    core=['Wyrd Reconstruction', 'Weakening Curse', 'Vulnerability Hex']),
  'flagellant': dict(kind='melee', skills=['Punish', 'Rain of Sorrows', 'Exsanguinate', 'Redeem', 'Suffer', 'Reproach', 'Endure'],
                     core=['Punish', 'Rain of Sorrows', 'Exsanguinate']),
- 'shieldbreaker': dict(kind='melee', skills=['Pierce', 'Puncture', "Adder's Kiss", 'Impale', 'Expose', 'Captivate', 'Serpent Sway'],
+ 'shieldbreaker': dict(rec=['Pierce', 'Puncture', "Adder's Kiss", 'Impale'], rec_en="Front line, rank 1-2. Pierce and Puncture step her forward, Adder's Kiss and Impale step her back, so she shuttles between rank 1 and 2. Serpent Sway (2 blocks) is the usual swap; Captivate is rarely used (Steam threads, 2017-18).", rec_ko="전열 1~2열. Pierce·Puncture는 앞으로 1칸, Adder's Kiss·Impale은 뒤로 1칸 이동해서 1열과 2열을 오가며 싸움. 흔한 교체 스킬은 Serpent Sway(공격 2회 막기). Captivate는 잘 안 씀 (Steam 토론, 2017~18).", kind='melee', skills=['Pierce', 'Puncture', "Adder's Kiss", 'Impale', 'Expose', 'Captivate', 'Serpent Sway'],
                        core=['Pierce', 'Puncture', 'Impale']),
 }

@@ -194,12 +194,16 @@
   const MELEE_NEG = ['Torn Rotator', 'Weak Grip'], RANGED_NEG = ['Scattering', 'Lazy Eye', 'Flawed Release'];
   const MINOR_POS = /Gambler|Tinker|Scrounger|Explorer|Nymphomania|Meditator|Musical|Gothic|Spiritual|Back Tracker|Twilight Dreamer/;
   const REXAMPLES = [
-    ['Arundel', 'vestal', ['Thick Blooded', 'Fear of Beasts', 'Hylomania'], [0, 1, 3, 6]],
-    ['Tournebulle', 'vestal', ["Healer's Gift", 'Eldritch Slayer', 'Nervous', 'Shocker'], [2, 3, 4, 6]],
-    ['Pont', 'houndmaster', ['Second Wind', 'Robust', 'Bloodthirsty'], [0, 4, 5, 6]],
-    ['Mont-Canisi', 'highwayman', ['Weald Scrounger', 'Nocturnal', 'Light Sensitive'], [1, 3, 5, 6]],
-    ['Tourlaville', 'occultist', ['Balanced', 'God Fearing'], [2, 3, 4, 5]],
-    ['Mathan', 'occultist', ['Skilled Gambler', 'Fear of Unholy'], [0, 3, 4, 5]],
+    ['Arundel', 'vestal', ['Thick Blooded', 'Fear of Beasts', 'Hylomania'], [0, 1, 3, 6], 's'],
+    ['Tournebulle', 'vestal', ["Healer's Gift", 'Eldritch Slayer', 'Nervous', 'Shocker'], [2, 3, 4, 6], 's'],
+    ['Pont', 'houndmaster', ['Second Wind', 'Robust', 'Bloodthirsty'], [0, 4, 5, 6], 'ns'],
+    ['Mont-Canisi', 'highwayman', ['Weald Scrounger', 'Nocturnal', 'Light Sensitive'], [1, 3, 5, 6], 's'],
+    ['Tourlaville', 'occultist', ['Balanced', 'God Fearing'], [2, 3, 4, 5], 'ns'],
+    ['Mathan', 'occultist', ['Skilled Gambler', 'Fear of Unholy'], [0, 3, 4, 5], 'ns'],
+    ['Corbet', 'shieldbreaker', ['Balanced', 'Unyielding', 'Deviant Tastes'], [0, 1, 2, 6], 'ns'],
+    ['Sigman', 'arbalest', ['Ruins Adventurer', 'Ascetic', 'Germophobe'], [0, 3, 4, 6], 'ns'],
+    ['Chartres', 'duelist', ['Musical', 'Natural Eye', 'Paranormania', 'Thin Blooded'], [0, 1, 2, 3, 4, 5, 6], 'ns'],
+    ['Mallory', 'occultist', ['Tough', 'Claustrophobia', 'Winded'], [0, 3, 5, 6], 's'],
   ];
   function quirkPts(c, n) {
     const q = QBY[n], kind = (c.recruit && c.recruit.kind) || 'hybrid';
@@ -275,7 +279,7 @@
     const lvl = Math.max(0, Math.min(6, parseInt(st.lvl, 10) || 0));
     $('#r-quirks').innerHTML = names.map((n) => `<button class="chip qtok ${QBY[n].type}" data-rm="${esc(n)}">${esc(n)} <small>${esc(QBY[n].ko)}</small> ✕</button>`).join('') || '<span class="count">아직 추가한 기벽 없음</span>';
     $('#r-skills').innerHTML = R.skills
-      ? R.skills.map((k, i) => `<button class="chip${sk.includes(i) ? ' on' : ''}${R.core.includes(k) ? ' core' : ''}" data-sk="${i}">${esc(k)}${R.core.includes(k) ? ' <small>핵심</small>' : ''}</button>`).join('')
+      ? R.skills.map((k, i) => `<button class="chip${sk.includes(i) ? ' on' : ''}${(R.core || []).includes(k) ? ' core' : ''}" data-sk="${i}">${esc(k)}${(R.core || []).includes(k) ? ' <small>핵심</small>' : ''}</button>`).join('')
       : '<span class="count">이 직업은 스킬 데이터가 없어 스킬 점수를 빼고 계산해요.</span>';
     $('#r-lvl').value = String(lvl);
     $('#r-new').checked = st.ctx.includes('n');
@@ -318,9 +322,9 @@
     $('#r-examples').innerHTML = REXAMPLES.map(([n, cls], i) => `<button class="chip" data-ex="${i}">${esc(n)} <small>${esc(CLS[cls] ? CLS[cls].ko : cls)}</small></button>`).join('');
     $('#r-examples').addEventListener('click', (e) => {
       const b = e.target.closest('[data-ex]'); if (!b) return;
-      const [, cls, qs, sk] = REXAMPLES[b.dataset.ex];
-      // Roster when they appeared (weeks 2-3): Crusader, Highwayman, Plague Doctor, Vestal (+ Houndmaster from week 3).
-      Object.assign(state.r, { cls, q: qs.join('|'), sk: sk.join(''), lvl: '0', ctx: (['houndmaster', 'occultist'].includes(cls) ? 'n' : '') + 's' });
+      const [, cls, qs, sk, ctx] = REXAMPLES[b.dataset.ex];
+      // ctx = roster context when each recruit appeared (n: new class, s: roster under 8).
+      Object.assign(state.r, { cls, q: qs.join('|'), sk: sk.join(''), lvl: '0', ctx });
       update();
     });
     $('#r-weights').textContent = `원점수 가중치 Raw weights: 직업 추천 잠금 +${RW.classLock} · 공통 추천 잠금 +${RW.univLock} · 일반 긍정 +${RW.pos} · 한정 효과 긍정 +${RW.minorPos} · ✚ ${RW.tier1} · ◆ ${RW.tier2} · ○ ${RW.tier3} · 직업이 피할 기벽 추가 ${RW.classAvoid} · 공격 방식 안 맞는 부정 ${RW.offRole} · 질병 ${RW.disease} · 진홍의 저주 ${RW.curse} · 핵심 스킬 없음 ${RW.coreMissing}/개. 점수 = 같은 직업 0레벨 신병(긍정 1~2개, 부정 1~2개 무작위, 스킬 7개 중 4개) 4,000명 중 백분위, 그 위에 레벨 +${RX.level}/레벨 · 새 직업 +${RX.newClass} · 로스터 8명 미만 +${RX.smallRoster} (최대 100). 기준: ${RECRUIT_AT}점 이상 영입, ${SKIP_BELOW}~${RECRUIT_AT - 1} 보류, ${SKIP_BELOW}점 미만 거르기.`;

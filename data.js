@@ -71,7 +71,8 @@ window.DD_DATA = {
 "highwayman",
 "arbalest",
 "grave_robber",
-"hellion"
+"hellion",
+"duelist"
 ]
 },
 {
@@ -140,7 +141,8 @@ window.DD_DATA = {
 "antiquarian",
 "grave_robber",
 "jester",
-"man_at_arms"
+"man_at_arms",
+"duelist"
 ]
 },
 {
@@ -298,7 +300,8 @@ window.DD_DATA = {
 "classes": [
 "highwayman",
 "hellion",
-"leper"
+"leper",
+"duelist"
 ]
 },
 {
@@ -386,7 +389,8 @@ window.DD_DATA = {
 "bounty_hunter",
 "houndmaster",
 "jester",
-"occultist"
+"occultist",
+"duelist"
 ]
 },
 {
@@ -519,7 +523,8 @@ window.DD_DATA = {
 "highwayman",
 "leper",
 "man_at_arms",
-"shieldbreaker"
+"shieldbreaker",
+"duelist"
 ]
 },
 {
@@ -3676,6 +3681,14 @@ window.DD_DATA = {
 "tip_en": "",
 "tip_ko": "",
 "recruit": {
+"rec": [
+"Pierce",
+"Puncture",
+"Adder's Kiss",
+"Impale"
+],
+"rec_en": "Front line, rank 1-2. Pierce and Puncture step her forward, Adder's Kiss and Impale step her back, so she shuttles between rank 1 and 2. Serpent Sway (2 blocks) is the usual swap; Captivate is rarely used (Steam threads, 2017-18).",
+"rec_ko": "전열 1~2열. Pierce·Puncture는 앞으로 1칸, Adder's Kiss·Impale은 뒤로 1칸 이동해서 1열과 2열을 오가며 싸움. 흔한 교체 스킬은 Serpent Sway(공격 2회 막기). Captivate는 잘 안 씀 (Steam 토론, 2017~18).",
 "kind": "melee",
 "skills": [
 "Pierce",
@@ -3690,6 +3703,86 @@ window.DD_DATA = {
 "Pierce",
 "Puncture",
 "Impale"
+]
+}
+},
+{
+"id": "duelist",
+"en": "Duelist",
+"ko": "결투가",
+"role_en": "Fast riposte fighter with two stances (The Fire's Edge DLC, 2026). All 7 skills are available; stance decides which are usable.",
+"role_ko": "반격(Riposte) 특화 고속 딜러, 방어·공격 두 자세 전환 (The Fire's Edge DLC, 2026). 스킬 7개를 모두 쓰고, 자세에 따라 쓸 수 있는 스킬이 바뀜.",
+"lock": [
+{
+"q": "Quick Reflexes",
+"src": "J",
+"en": "Speed: she is built to act first and reposition.",
+"ko": "선공·자리 이동이 핵심이라 속도."
+},
+{
+"q": "Evasive",
+"src": "J",
+"en": "Low HP and dodge-based defense (wiki: low HP and DODGE).",
+"ko": "HP·회피가 낮아 (위키) 회피 보강."
+},
+{
+"q": "Deadly",
+"src": "J",
+"en": "Mixed melee/ranged skills, so an all-skills crit quirk.",
+"ko": "근접·원거리 혼합이라 전체 치명 기벽."
+},
+{
+"q": "Natural Swing",
+"src": "J",
+"en": "+5 ACC on all skills.",
+"ko": "모든 스킬 명중 +5."
+},
+{
+"q": "Tough",
+"src": "J",
+"en": "Low max HP.",
+"ko": "최대 HP가 낮음."
+}
+],
+"avoid": [
+{
+"q": "Slow Reflexes",
+"src": "J",
+"en": "Speed down.",
+"ko": "속도 감소."
+},
+{
+"q": "Clumsy",
+"src": "J",
+"en": "Dodge down.",
+"ko": "회피 감소."
+},
+{
+"q": "Fragile",
+"src": "J",
+"en": "Already low HP.",
+"ko": "이미 HP가 낮음."
+},
+{
+"q": "Off Guard",
+"src": "J",
+"en": "Round-1 speed and dodge down.",
+"ko": "1라운드 속도·회피 감소."
+}
+],
+"tip_en": "New class: no community build guides yet; picks here are reasoning from the wiki description.",
+"tip_ko": "신규 직업이라 커뮤니티 공략이 아직 적음. 여기 추천은 위키 설명을 바탕으로 한 판단.",
+"recruit": {
+"kind": "hybrid",
+"all_skills": true,
+"skills": [
+"Anticipation",
+"Touché",
+"Feint",
+"Disengage",
+"Flèche",
+"Coup de Grâce",
+"The Boot"
 ]
 }
 }

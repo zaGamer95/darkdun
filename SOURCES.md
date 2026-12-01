@@ -23,6 +23,9 @@
 
 - **Recruit score** (`app.js`, `tools/quirk_advice.py` RECRUIT): our own weighting on top of the quirk tiers and class picks above. "Core" skills per class are our judgement; Abomination and Musketeer have no skill list yet.
 
+- **Shieldbreaker skill set** (Class picks): Steam discussions [Best way to build a Shieldbreaker](https://steamcommunity.com/app/262060/discussions/0/1500126447408301500), [Is Shieldbreaker OP?](https://steamcommunity.com/app/262060/discussions/0/1709564118768435060) (2017-18), skill list from [wiki.gg Shieldbreaker](https://darkestdungeon.wiki.gg/wiki/Shieldbreaker).
+- **Duelist** (The Fire's Edge DLC, 2026): skills from [wiki.gg Duelist](https://darkestdungeon.wiki.gg/wiki/Duelist_(Darkest_Dungeon)), DLC info from [Shacknews](https://www.shacknews.com/article/150100/darkest-dungeon-the-fires-edge-dlc-announcement). Lock/avoid picks are our reasoning (J); no community guides yet. The Runaway is not added yet.
+
 ## Known gaps
 
 - Quest-only base curios (Reliquary, Corrupted Altar, etc.) are not listed.
