@@ -237,5 +237,25 @@
       images: [{ src: 'img/d01-estate-map.webp', en: 'Estate Map, Ruins Scout quest selected', ko: '영지 지도, 폐허 정찰 퀘스트 선택' }],
       tags: ['embark', 'ruins', 'provisions'],
     },
+    {
+      id: 'w02-locked-buildings',
+      date: '2026-12-01',
+      week: 2,
+      kind: 'town',
+      title: { en: 'Back in town: Blacksmith and Sanitarium still locked', ko: '귀환 후 햄릿: 대장간·요양원 아직 잠김' },
+      notes: [
+        {
+          en: 'After the first Ruins Scout expedition (week 1 → 2), the Blacksmith and the Sanitarium are still locked.',
+          ko: '첫 폐허 정찰 원정 후 (1주차 → 2주차) 대장간과 요양원은 아직 잠겨 있음.',
+        },
+      ],
+      lessons: [
+        {
+          en: 'Buildings open by week, not by spending: Abbey/Tavern after week 2, Blacksmith/Guild week 3, Sanitarium week 4, Nomad Wagon/Survivalist week 10, first district blueprint week 10 (Ludo.guide; see the Hamlet tab). Save deeds/portraits now for the Blacksmith and Guild.',
+          ko: '건물은 주차가 지나면 열림 (비용 없음): 수도원·주점 2주차 이후, 대장간·길드 3주차, 요양원 4주차, 유랑 상인·생존 전문가 10주차, 첫 구역 설계도 10주차 (Ludo.guide, Hamlet 탭 참고). 지금은 대장간·길드용 가보를 아껴두기.',
+        },
+      ],
+      tags: ['hamlet', 'unlock'],
+    },
   ],
 });
