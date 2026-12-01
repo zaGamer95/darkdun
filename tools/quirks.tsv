@@ -60,7 +60,7 @@ positive	independent	Fast Healer	빠른 치유자	+10% Healing Skills while Camp
 positive	independent	Fated	운명적	10% chance to turn any MISS into a HIT	빗나감을 10% 확률로 명중으로 전환			
 positive	independent	Healer's Gift	치유자의 재능	+20% Healing Skills while Camping	캠핑 중 치유 스킬 +20%			
 positive	independent	Hot to Trot	의욕 충만	+25% DMG, +20 ACC, +5% CRIT on First Round	첫 라운드 피해 +25%, 명중 +20, 치명 +5%		CoM	추천 잠금
-positive	independent	Meditator	명상가	+20% Stress Heal Received from Meditation	수도원 명상 스트레스 회복 +20%			
+positive	independent	Meditator	명상가	+20% Stress Heal Received from Meditation	수도원 명상 스트레스 회복 +20%			캠핑 중 스트레스 회복에는 적용 안 됨 (수도원 명상 전용)
 positive	independent	Natural	자연인	+20% MAX HP, +20% Healing Received, +3 SPD while wearing no trinkets	장신구 미착용 시 최대 HP +20%, 받는 치유 +20%, 속도 +3		CoM	
 positive	independent	Nymphomania	색정광	+20% Stress Heal Received from Brothel	사창가 스트레스 회복 +20%			
 positive	independent	Ruins Explorer	폐허 탐험가	+10% Scouting Chance in Ruins	폐허 정찰 확률 +10%			
