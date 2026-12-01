@@ -519,6 +519,10 @@
           en: 'Pont hit 100 stress and became Abusive (affliction): he can act on his own and adds stress to the rest of the party. At 200 stress a hero has a heart attack (Death\'s Door, or death if already there).',
           ko: '퐁 스트레스 100 도달, 고통 상태 "학대적 (Abusive)": 멋대로 행동하고 파티원 스트레스를 올림. 스트레스 200이면 심장마비 (죽음의 문턱, 이미 문턱이면 사망).',
         },
+        {
+          en: 'Decorative Urn with light at 0, Dismas 9/23 HP, Pont still Abusive, bag full. Site data: by hand 44% gold/trinket x2, 22% Blight, 7% Creeping Cough, 3% random disease, 22% nothing; Holy Water 100% loot; shovel gives Guilty Conscience. No Holy Water left. Result: (to fill in).',
+          ko: '빛 0 상태에서 장식 항아리 발견. 디스마스 체력 9/23, 퐁은 여전히 학대적, 가방 가득. 사이트 데이터: 맨손 44% 금화/장신구 x2, 22% 중독, 7% 기침병, 3% 무작위 질병, 22% 아무 일 없음. 성수 100% 전리품. 삽은 죄책감 (부정 기벽). 성수 없음. 결과: (기록 예정).',
+        },
       ],
       lessons: [
         {
@@ -529,13 +533,18 @@
           en: 'Bring an in-combat stress heal on runs: Reynauld\'s Inspiring Cry and Pont\'s Cry Havoc were not among their equipped skills, and Short expeditions have no camp.',
           ko: '원정엔 전투 중 스트레스 회복 스킬을 챙길 것: 레이놀드의 Inspiring Cry, 퐁의 Cry Havoc이 장착 스킬에 없었고, 짧은 원정은 야영도 없음.',
         },
+        {
+          en: 'Abandoning an expedition (outside battle) keeps the loot carried but forfeits the quest reward, adds stress, and makes negative quirks more likely.',
+          ko: '원정 포기 (전투 밖에서만 가능): 들고 있는 전리품은 유지, 퀘스트 보상은 잃음, 스트레스 증가, 부정 기벽 확률 증가.',
+        },
       ],
-      sources: [{ name: 'Quirks, Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Quirks' }],
+      sources: [{ name: 'Quirks, Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Quirks' }, { name: 'Expeditions (aborting a mission), Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Expeditions' }],
       images: [
         { src: 'img/e02-bookshelf.webp', en: 'Bookshelf, Reynauld selected', ko: '책장, 레이놀드 선택' },
         { src: 'img/e02-confession-booth.webp', en: 'Confession Booth', ko: '고해실' },
         { src: 'img/e02-pont-bloodthirsty.webp', en: 'Pont forced onto a torture curio (Bloodthirsty)', ko: '퐁이 고문 큐리오에 강제 상호작용 (피에 굶주림)' },
         { src: 'img/e02-pont-abusive.webp', en: 'Pont: Abusive', ko: '퐁: 학대적 (Abusive)' },
+        { src: 'img/e02-urn.webp', en: 'Decorative Urn at light 0', ko: '빛 0에서 장식 항아리' },
         { src: 'img/e02-reynauld-after-bookshelf.webp', en: 'Reynauld after the Bookshelf: Eldritch Slayer, red icon on God Fearing', ko: '책장 후 레이놀드: Eldritch Slayer, 신을 두려워함에 빨간 아이콘' },
       ],
       tags: ['expedition', 'ruins', 'curio'],
