@@ -500,11 +500,25 @@
       title: { en: 'Expedition 2: Ruins Scout (in progress)', ko: '원정 2: 폐허 정찰 (진행 중)' },
       notes: [
         {
-          en: 'Bookshelf (hand only). Site data: Scouting 20%, Stress +15 20%, positive quirk 13.3%, negative quirk 6.7%, Journal entry 20%, Nothing 20%. Plan: use it with Reynauld (stress 18), not Claville (62). Result: (to fill in).',
-          ko: '책장 (맨손만 가능). 사이트 데이터: 정찰 20%, 스트레스 +15 20%, 긍정 기벽 13.3%, 부정 기벽 6.7%, 일지 20%, 아무 일 없음 20%. 계획: 레이놀드 (스트레스 18)로 사용, 클라빌 (62)은 피함. 결과: (기록 예정).',
+          en: 'Bookshelf (hand only). Site data: Scouting 20%, Stress +15 20%, positive quirk 13.3%, negative quirk 6.7%, Journal entry 20%, Nothing 20%. Used it with Reynauld (stress 18), not Claville (62). Result: Reynauld gained Eldritch Slayer (+10 ACC, +5% CRIT vs Eldritch); he now has 4 positive quirks.',
+          ko: '책장 (맨손만 가능). 사이트 데이터: 정찰 20%, 스트레스 +15 20%, 긍정 기벽 13.3%, 부정 기벽 6.7%, 일지 20%, 아무 일 없음 20%. 레이놀드 (스트레스 18)로 사용, 클라빌 (62)은 피함. 결과: 레이놀드가 Eldritch Slayer 획득 (이형 상대 명중 +10, 치명 +5%). 긍정 기벽 4개.',
+        },
+        {
+          en: 'Reynauld\'s God Fearing now has a red icon on his sheet. This matches the wiki\'s locked-in negative quirk: each negative quirk has a 25% chance to lock after every mission. Locked negatives are not replaced by new quirks and cost more to remove at the Sanitarium, but they can still be removed.',
+          ko: '레이놀드의 신을 두려워함 옆에 빨간 아이콘이 생김. 위키의 "고정된 부정 기벽"과 일치: 부정 기벽은 원정마다 25% 확률로 고정됨. 고정된 부정 기벽은 새 기벽으로 교체되지 않고 요양원 제거 비용이 더 비싸지만, 제거는 가능.',
         },
       ],
-      images: [{ src: 'img/e02-bookshelf.webp', en: 'Bookshelf, Reynauld selected', ko: '책장, 레이놀드 선택' }],
+      lessons: [
+        {
+          en: 'Treat dangerous negative quirks early: every mission they may lock in, and locked ones cost more at the Sanitarium. Cap is 5 positive + 5 negative; over the cap a random unlocked quirk is replaced.',
+          ko: '위험한 부정 기벽은 일찍 치료: 원정마다 고정될 수 있고, 고정되면 요양원 비용 증가. 최대 긍정 5 + 부정 5, 초과 시 고정 안 된 기벽 중 무작위 교체.',
+        },
+      ],
+      sources: [{ name: 'Quirks, Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Quirks' }],
+      images: [
+        { src: 'img/e02-bookshelf.webp', en: 'Bookshelf, Reynauld selected', ko: '책장, 레이놀드 선택' },
+        { src: 'img/e02-reynauld-after-bookshelf.webp', en: 'Reynauld after the Bookshelf: Eldritch Slayer, red icon on God Fearing', ko: '책장 후 레이놀드: Eldritch Slayer, 신을 두려워함에 빨간 아이콘' },
+      ],
       tags: ['expedition', 'ruins', 'curio'],
     },
     {
