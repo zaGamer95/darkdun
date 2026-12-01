@@ -162,7 +162,8 @@
     $('#j-body').innerHTML = `
       <div class="card class-head"><h3>${esc(c.en)}<span class="ko">${esc(c.ko)}</span></h3>
         <p class="eff en">${esc(c.role_en)}</p><p class="eff kor">${esc(c.role_ko)}</p>
-        ${c.tip_ko ? `<p class="why">${esc(c.tip_ko)}<small>${esc(c.tip_en)}</small></p>` : ''}</div>
+        ${c.tip_ko ? `<p class="why">${esc(c.tip_ko)}<small>${esc(c.tip_en)}</small></p>` : ''}
+        ${c.recruit && c.recruit.rec ? `<p class="skills-rec"><b>추천 전투 스킬 4개 Recommended skills:</b> ${c.recruit.rec.map(esc).join(' · ')}<small>${esc(c.recruit.rec_ko)} ${esc(c.recruit.rec_en)}</small></p>` : ''}</div>
       <div class="picks">
         <div class="card positive"><h4>★ Lock these 잠글 기벽</h4><ul class="plist">${c.lock.map((x) => pickRow(x, 'good')).join('')}</ul></div>
         <div class="card negative"><h4>✚ Avoid / remove 피하거나 지울 기벽</h4>
