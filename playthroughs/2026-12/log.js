@@ -245,6 +245,7 @@
       title: { en: 'Expedition 1: Ruins Scout (in progress)', ko: '원정 1: 폐허 정찰 (진행 중)' },
       stats: [
         { en: 'Inventory after room 1', ko: '첫 방 이후 소지품', value: 'Holy Water 2, green vial (antivenom?) 1, Food 8, Torch 8, Shovel 1, Key 1, Bandage 1, Gold 200' },
+        { en: 'After strongbox + rubble', ko: '금고 + 잔해 이후', value: 'Shovel 1, Gold 450, Crests 4' },
       ],
       notes: [
         {
@@ -255,6 +256,14 @@
           en: 'Room 1: won the first fight, then found an Unlocked Strongbox (opens by hand, no item needed).',
           ko: '첫 방: 첫 전투 승리 후 잠기지 않은 금고 발견 (맨손으로 열면 됨, 아이템 불필요).',
         },
+        {
+          en: 'Strongbox gave gold (200 → 450), 4 crests and a shovel (1 → 2).',
+          ko: '금고 보상: 금화 (200 → 450), 문장 4, 삽 1개 (1 → 2).',
+        },
+        {
+          en: 'Next corridor: Rubble blocking the path. Cleared it with a shovel right away (2 → 1).',
+          ko: '다음 복도: 길을 막은 잔해. 바로 삽으로 치움 (2 → 1).',
+        },
       ],
       lessons: [
         {
@@ -262,7 +271,9 @@
           ko: '초반엔 빛 75 이상 유지 (레이놀드와 페캄이 빛의 전사: 횃불 75 초과 시 피해 +10%).',
         },
       ],
-      images: [{ src: 'img/e01-strongbox.webp', en: 'Unlocked Strongbox after the first fight', ko: '첫 전투 후 잠기지 않은 금고' }],
+      images: [{ src: 'img/e01-strongbox.webp', en: 'Unlocked Strongbox after the first fight', ko: '첫 전투 후 잠기지 않은 금고' },
+        { src: 'img/e01-rubble.webp', en: 'Rubble in the corridor (before using the shovel)', ko: '복도의 잔해 (삽 쓰기 전)' },
+      ],
       tags: ['expedition', 'ruins', 'curio', 'torch'],
     },
   ],
