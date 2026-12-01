@@ -493,6 +493,21 @@
       tags: ['abbey', 'quest', 'embark'],
     },
     {
+      id: 'e02-ruins-scout',
+      date: '2026-12-01',
+      week: 2,
+      kind: 'expedition',
+      title: { en: 'Expedition 2: Ruins Scout (in progress)', ko: '원정 2: 폐허 정찰 (진행 중)' },
+      notes: [
+        {
+          en: 'Bookshelf (hand only). Site data: Scouting 20%, Stress +15 20%, positive quirk 13.3%, negative quirk 6.7%, Journal entry 20%, Nothing 20%. Plan: use it with Reynauld (stress 18), not Claville (62). Result: (to fill in).',
+          ko: '책장 (맨손만 가능). 사이트 데이터: 정찰 20%, 스트레스 +15 20%, 긍정 기벽 13.3%, 부정 기벽 6.7%, 일지 20%, 아무 일 없음 20%. 계획: 레이놀드 (스트레스 18)로 사용, 클라빌 (62)은 피함. 결과: (기록 예정).',
+        },
+      ],
+      images: [{ src: 'img/e02-bookshelf.webp', en: 'Bookshelf, Reynauld selected', ko: '책장, 레이놀드 선택' }],
+      tags: ['expedition', 'ruins', 'curio'],
+    },
+    {
       id: 'ref-map-legend',
       date: '2026-12-01',
       week: 1,
