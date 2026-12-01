@@ -237,5 +237,33 @@
       images: [{ src: 'img/d01-estate-map.webp', en: 'Estate Map, Ruins Scout quest selected', ko: '영지 지도, 폐허 정찰 퀘스트 선택' }],
       tags: ['embark', 'ruins', 'provisions'],
     },
+    {
+      id: 'e01-ruins-scout',
+      date: '2026-12-01',
+      week: 1,
+      kind: 'expedition',
+      title: { en: 'Expedition 1: Ruins Scout (in progress)', ko: '원정 1: 폐허 정찰 (진행 중)' },
+      stats: [
+        { en: 'Inventory after room 1', ko: '첫 방 이후 소지품', value: 'Holy Water 2, green vial (antivenom?) 1, Food 8, Torch 8, Shovel 1, Key 1, Bandage 1, Gold 200' },
+      ],
+      notes: [
+        {
+          en: 'Picked up a torch on the way. Used one torch when light dropped below 75.',
+          ko: '가는 길에 횃불 1개 주움. 빛이 75 아래로 떨어졌을 때 횃불 1개 사용.',
+        },
+        {
+          en: 'Room 1: won the first fight, then found an Unlocked Strongbox (opens by hand, no item needed).',
+          ko: '첫 방: 첫 전투 승리 후 잠기지 않은 금고 발견 (맨손으로 열면 됨, 아이템 불필요).',
+        },
+      ],
+      lessons: [
+        {
+          en: 'Keep light at 75+ early (Reynauld and Fecamp have Warrior of Light: +10% DMG above 75 torch).',
+          ko: '초반엔 빛 75 이상 유지 (레이놀드와 페캄이 빛의 전사: 횃불 75 초과 시 피해 +10%).',
+        },
+      ],
+      images: [{ src: 'img/e01-strongbox.webp', en: 'Unlocked Strongbox after the first fight', ko: '첫 전투 후 잠기지 않은 금고' }],
+      tags: ['expedition', 'ruins', 'curio', 'torch'],
+    },
   ],
 });
