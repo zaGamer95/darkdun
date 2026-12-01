@@ -511,6 +511,10 @@
           en: 'Confession Booth. Site data: by hand 50% Stress +15, 25% gold or trinket, 25% purge a negative quirk; with Holy Water 100% heal 30 stress. Result: (to fill in).',
           ko: '고해실. 사이트 데이터: 맨손 50% 스트레스 +15, 25% 금화 또는 장신구, 25% 부정 기벽 제거. 성수 사용 시 100% 스트레스 30 회복. 결과: (기록 예정).',
         },
+        {
+          en: 'Pont\'s Bloodthirsty fired: he used a torture curio on his own, bare-handed (most likely the Iron Maiden, the Ruins torture curio; name not confirmed in game). Iron Maiden data: by hand 40% loot x2, 20% Claustrophobia, 13% Tetanus, 6% random disease, 20% nothing; Medicinal Herbs = 100% loot. Result: (to fill in).',
+          ko: '퐁의 피에 굶주림 발동: 고문 큐리오를 맨손으로 멋대로 사용 (폐허의 고문 큐리오인 철의 처녀일 가능성 높음, 게임 내 이름 미확인). 철의 처녀 데이터: 맨손 40% 전리품 x2, 20% 폐소공포증, 13% 파상풍, 6% 무작위 질병, 20% 아무 일 없음. 약초 사용 시 100% 전리품. 결과: (기록 예정).',
+        },
       ],
       lessons: [
         {
@@ -522,6 +526,7 @@
       images: [
         { src: 'img/e02-bookshelf.webp', en: 'Bookshelf, Reynauld selected', ko: '책장, 레이놀드 선택' },
         { src: 'img/e02-confession-booth.webp', en: 'Confession Booth', ko: '고해실' },
+        { src: 'img/e02-pont-bloodthirsty.webp', en: 'Pont forced onto a torture curio (Bloodthirsty)', ko: '퐁이 고문 큐리오에 강제 상호작용 (피에 굶주림)' },
         { src: 'img/e02-reynauld-after-bookshelf.webp', en: 'Reynauld after the Bookshelf: Eldritch Slayer, red icon on God Fearing', ko: '책장 후 레이놀드: Eldritch Slayer, 신을 두려워함에 빨간 아이콘' },
       ],
       tags: ['expedition', 'ruins', 'curio'],
