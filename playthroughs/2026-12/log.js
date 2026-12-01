@@ -639,12 +639,55 @@
       ],
       notes: [
         {
-          en: 'Recruit scores (site\'s scoring tab): Tourlaville 59, Mathan 50, Mont-Canisi 39. Advice: hire Tourlaville only. Hire decision: (to fill in).',
-          ko: '영입 점수 (사이트 점수 탭): 투를라빌 59, 마탕 50, 몽카니지 39. 조언: 투를라빌만 고용. 고용 결정: (기록 예정).',
+          en: 'Recruit scores (site\'s scoring tab): Tourlaville 59, Mathan 50, Mont-Canisi 39. Advice: hire Tourlaville only. Hired Tourlaville (roster 6/15).',
+          ko: '영입 점수 (사이트 점수 탭): 투를라빌 59, 마탕 50, 몽카니지 39. 조언: 투를라빌만 고용. 투를라빌 고용 (명단 6/15).',
         },
       ],
       sources: [{ name: 'Recruit score tab on this site', url: 'index.html#tab=recruit' }],
       tags: ['stagecoach', 'recruit', 'quirks'],
+    },
+    {
+      id: 'w03-before-e03',
+      date: '2026-12-01',
+      week: 3,
+      kind: 'town',
+      title: { en: 'Week 3: hamlet before expedition 3', ko: '3주차: 원정 3 출발 전 햄릿' },
+      party: [
+        { name: 'Reynauld', cls: 'Crusader', cls_ko: '성전사', lvl: 1 },
+        { name: 'Dismas', cls: 'Highwayman', cls_ko: '노상강도', lvl: 1 },
+        { name: 'Fecamp', cls: 'Plague Doctor', cls_ko: '역병 의사', lvl: 1 },
+        { name: 'Tourlaville', cls: 'Occultist', cls_ko: '오컬티스트', lvl: 0 },
+      ],
+      stats: [
+        { en: 'Gold', ko: '금화', value: '10,770' },
+        { en: 'Busts / Portraits / Deeds / Crests / Shards', ko: '흉상 / 초상화 / 증서 / 문장 / 파편', value: '22 / 4 / 3 / 18 / 0' },
+        { en: 'Roster', ko: '영웅 명단', value: '6 / 15' },
+        { en: 'Weapons', ko: '무기', value: 'Reynauld 2, Dismas 2, others 1' },
+        { en: 'Plan', ko: '계획', value: 'Short Ruins; rest Pont (afflicted) and Claville' },
+        { en: 'Planned provisions', ko: '준비 보급품', value: 'Food 10, Torch 10, Shovel 2, Key 1, Holy Water 3, Herbs 1, Bandage 2' },
+      ],
+      notes: [
+        {
+          en: 'Portraits 10 → 4 and crests 32 → 18 since the Guild screen, which fits Instructor Mastery 1 (6 portraits + 14 crests).',
+          ko: '길드 화면 이후 초상화 10 → 4, 문장 32 → 18. 교관 숙련 1단계 (초상화 6 + 문장 14) 구매와 일치.',
+        },
+        {
+          en: 'Correction: the chat advice said to upgrade Tourlaville\'s gear and skills, but he is Resolve 0, so the Blacksmith and Guild won\'t let him yet.',
+          ko: '정정: 채팅 조언이 투를라빌 장비·스킬 강화를 권했지만, 결의 0이라 아직 대장간·길드 강화 불가.',
+        },
+      ],
+      lessons: [
+        {
+          en: 'Gear and skill ranks are gated by Resolve level (rank 2 needs Resolve 1). Fresh Seeker recruits (Resolve 0) need one expedition before they can be upgraded. Check the Resolve badge before planning upgrades.',
+          ko: '장비·스킬 등급은 결의 레벨로 제한됨 (2등급은 결의 1 필요). 갓 고용한 Seeker (결의 0)는 원정 한 번 다녀와야 강화 가능. 강화 계획 전에 결의 표시부터 확인.',
+        },
+        {
+          en: 'Provisions corrected after expedition 2: torches back up to 10 for a short Ruins run.',
+          ko: '원정 2 이후 보급품 수정: 짧은 폐허 원정에 횃불 10개로 다시 늘림.',
+        },
+      ],
+      images: [{ src: 'img/w03-hamlet-before-e03.webp', en: 'Hamlet before expedition 3 (6/15, Tourlaville hired)', ko: '원정 3 전 햄릿 (6/15, 투를라빌 고용)' }],
+      tags: ['hamlet', 'embark', 'resolve'],
     },
     {
       id: 'ref-map-legend',
