@@ -497,7 +497,20 @@
       date: '2026-12-01',
       week: 2,
       kind: 'expedition',
-      title: { en: 'Expedition 2: Ruins Scout (in progress)', ko: '원정 2: 폐허 정찰 (진행 중)' },
+      title: { en: 'Expedition 2: Ruins Scout (Victory)', ko: '원정 2: 폐허 정찰 (승리)' },
+      stats: [
+        { en: 'Result', ko: '결과', value: 'Victory · 승리' },
+        { en: 'Quest rewards', ko: '퀘스트 보상', value: '3,000 gold, 3 deeds, 1 trinket' },
+        { en: 'Collected treasure', ko: '획득 재화', value: '6,455' },
+        { en: 'Collected heirlooms', ko: '획득 가보', value: 'Busts 12, Portraits 0, Deeds 0, Crests 12' },
+        { en: 'Torches packed', ko: '가져간 횃불', value: '6 (site recommends 8) · 6개 (사이트 추천 8)' },
+      ],
+      newQuirks: [
+        { hero: 'Reynauld', note: '+2 Resolve XP', pos: ['Ruins Adventurer'] },
+        { hero: 'Dismas', note: '+2 Resolve XP', pos: ["Healer's Gift"] },
+        { hero: 'Pont', note: '+2 Resolve XP · still Abusive' },
+        { hero: 'Claville', note: '+2 Resolve XP', pos: ['Ruins Scrounger'] },
+      ],
       notes: [
         {
           en: 'Bookshelf (hand only). Site data: Scouting 20%, Stress +15 20%, positive quirk 13.3%, negative quirk 6.7%, Journal entry 20%, Nothing 20%. Used it with Reynauld (stress 18), not Claville (62). Result: Reynauld gained Eldritch Slayer (+10 ACC, +5% CRIT vs Eldritch); he now has 4 positive quirks.',
@@ -508,20 +521,20 @@
           ko: '레이놀드의 신을 두려워함 옆에 빨간 아이콘이 생김. 위키의 "고정된 부정 기벽"과 일치: 부정 기벽은 원정마다 25% 확률로 고정됨. 고정된 부정 기벽은 새 기벽으로 교체되지 않고 요양원 제거 비용이 더 비싸지만, 제거는 가능.',
         },
         {
-          en: 'Confession Booth. Site data: by hand 50% Stress +15, 25% gold or trinket, 25% purge a negative quirk; with Holy Water 100% heal 30 stress. Result: (to fill in).',
-          ko: '고해실. 사이트 데이터: 맨손 50% 스트레스 +15, 25% 금화 또는 장신구, 25% 부정 기벽 제거. 성수 사용 시 100% 스트레스 30 회복. 결과: (기록 예정).',
+          en: 'Confession Booth. Site data: by hand 50% Stress +15, 25% gold or trinket, 25% purge a negative quirk; with Holy Water 100% heal 30 stress. Result: not recorded.',
+          ko: '고해실. 사이트 데이터: 맨손 50% 스트레스 +15, 25% 금화 또는 장신구, 25% 부정 기벽 제거. 성수 사용 시 100% 스트레스 30 회복. 결과: 기록 안 됨.',
         },
         {
-          en: 'Pont\'s Bloodthirsty fired: he used a torture curio on his own, bare-handed (most likely the Iron Maiden, the Ruins torture curio; name not confirmed in game). Iron Maiden data: by hand 40% loot x2, 20% Claustrophobia, 13% Tetanus, 6% random disease, 20% nothing; Medicinal Herbs = 100% loot. Result: (to fill in).',
-          ko: '퐁의 피에 굶주림 발동: 고문 큐리오를 맨손으로 멋대로 사용 (폐허의 고문 큐리오인 철의 처녀일 가능성 높음, 게임 내 이름 미확인). 철의 처녀 데이터: 맨손 40% 전리품 x2, 20% 폐소공포증, 13% 파상풍, 6% 무작위 질병, 20% 아무 일 없음. 약초 사용 시 100% 전리품. 결과: (기록 예정).',
+          en: 'Pont\'s Bloodthirsty fired: he used a torture curio on his own, bare-handed (most likely the Iron Maiden, the Ruins torture curio; name not confirmed in game). Iron Maiden data: by hand 40% loot x2, 20% Claustrophobia, 13% Tetanus, 6% random disease, 20% nothing; Medicinal Herbs = 100% loot. Result: not recorded.',
+          ko: '퐁의 피에 굶주림 발동: 고문 큐리오를 맨손으로 멋대로 사용 (폐허의 고문 큐리오인 철의 처녀일 가능성 높음, 게임 내 이름 미확인). 철의 처녀 데이터: 맨손 40% 전리품 x2, 20% 폐소공포증, 13% 파상풍, 6% 무작위 질병, 20% 아무 일 없음. 약초 사용 시 100% 전리품. 결과: 기록 안 됨.',
         },
         {
           en: 'Pont hit 100 stress and became Abusive (affliction): he can act on his own and adds stress to the rest of the party. At 200 stress a hero has a heart attack (Death\'s Door, or death if already there).',
           ko: '퐁 스트레스 100 도달, 고통 상태 "학대적 (Abusive)": 멋대로 행동하고 파티원 스트레스를 올림. 스트레스 200이면 심장마비 (죽음의 문턱, 이미 문턱이면 사망).',
         },
         {
-          en: 'Decorative Urn with light at 0, Dismas 9/23 HP, Pont still Abusive, bag full. Site data: by hand 44% gold/trinket x2, 22% Blight, 7% Creeping Cough, 3% random disease, 22% nothing; Holy Water 100% loot; shovel gives Guilty Conscience. No Holy Water left. Result: (to fill in).',
-          ko: '빛 0 상태에서 장식 항아리 발견. 디스마스 체력 9/23, 퐁은 여전히 학대적, 가방 가득. 사이트 데이터: 맨손 44% 금화/장신구 x2, 22% 중독, 7% 기침병, 3% 무작위 질병, 22% 아무 일 없음. 성수 100% 전리품. 삽은 죄책감 (부정 기벽). 성수 없음. 결과: (기록 예정).',
+          en: 'Decorative Urn with light at 0, Dismas 9/23 HP, Pont still Abusive, bag full. Site data: by hand 44% gold/trinket x2, 22% Blight, 7% Creeping Cough, 3% random disease, 22% nothing; Holy Water 100% loot; shovel gives Guilty Conscience. No Holy Water left. Result: not recorded.',
+          ko: '빛 0 상태에서 장식 항아리 발견. 디스마스 체력 9/23, 퐁은 여전히 학대적, 가방 가득. 사이트 데이터: 맨손 44% 금화/장신구 x2, 22% 중독, 7% 기침병, 3% 무작위 질병, 22% 아무 일 없음. 성수 100% 전리품. 삽은 죄책감 (부정 기벽). 성수 없음. 결과: 기록 안 됨.',
         },
       ],
       lessons: [
@@ -537,6 +550,10 @@
           en: 'Abandoning an expedition (outside battle) keeps the loot carried but forfeits the quest reward, adds stress, and makes negative quirks more likely.',
           ko: '원정 포기 (전투 밖에서만 가능): 들고 있는 전리품은 유지, 퀘스트 보상은 잃음, 스트레스 증가, 부정 기벽 확률 증가.',
         },
+        {
+          en: 'What went wrong: torches were cut to 6 against the site\'s Ruins / Short recommendation of 8 (the chat advice said 6). Light hit 0 before the end, stress climbed fast in the dark, and Pont broke (Abusive). Pack at least the recommended torches; on a short run spare torches cost little and the dark costs a lot.',
+          ko: '잘못된 점: 사이트의 폐허 / 짧은 원정 추천(횃불 8)보다 적은 6개만 챙김 (채팅 조언이 6개였음). 끝나기 전에 빛이 0이 되었고 어둠 속에서 스트레스가 빠르게 올라 퐁이 붕괴 (학대적). 횃불은 최소 추천량만큼 챙길 것. 짧은 원정에서 남는 횃불은 손해가 작지만 어둠의 손해는 큼.',
+        },
       ],
       sources: [{ name: 'Quirks, Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Quirks' }, { name: 'Expeditions (aborting a mission), Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Expeditions' }],
       images: [
@@ -546,8 +563,10 @@
         { src: 'img/e02-pont-abusive.webp', en: 'Pont: Abusive', ko: '퐁: 학대적 (Abusive)' },
         { src: 'img/e02-urn.webp', en: 'Decorative Urn at light 0', ko: '빛 0에서 장식 항아리' },
         { src: 'img/e02-reynauld-after-bookshelf.webp', en: 'Reynauld after the Bookshelf: Eldritch Slayer, red icon on God Fearing', ko: '책장 후 레이놀드: Eldritch Slayer, 신을 두려워함에 빨간 아이콘' },
+        { src: 'img/e02-victory.webp', en: 'Victory: quest rewards, treasure, heirlooms', ko: '승리: 퀘스트 보상, 재화, 가보' },
+        { src: 'img/e02-quirks-gained.webp', en: 'Resolve XP and new quirks; Pont still Abusive', ko: '결의 경험치와 새 기벽, 퐁은 여전히 학대적' },
       ],
-      tags: ['expedition', 'ruins', 'curio'],
+      tags: ['expedition', 'ruins', 'curio', 'affliction', 'torch', 'victory'],
     },
     {
       id: 'ref-map-legend',
