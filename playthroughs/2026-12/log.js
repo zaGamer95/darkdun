@@ -724,6 +724,10 @@
           en: 'Fecamp\'s sheet: Blinding Gas is learned at rank 2 but was not equipped (equipped: Noxious Blast 2, Plague Grenade 2, Emboldening Vapours 1, Disorienting Blast 2). Learned skills can be swapped in and out of the 4 slots anywhere outside combat; learning new skills and ranking up happen only at the Guild.',
           ko: '페캄 캐릭터창: 눈멀게 하는 가스 (Blinding Gas)를 2등급으로 배웠지만 장착 안 되어 있었음 (장착: Noxious Blast 2, Plague Grenade 2, Emboldening Vapours 1, Disorienting Blast 2). 배운 스킬은 전투 밖이면 어디서든 4칸에 바꿔 낄 수 있고, 새로 배우기·등급 올리기만 길드 전용.',
         },
+        {
+          en: 'Heirloom Chest with a full bag. Site data: key 100% heirlooms x3; bare hand 75% gold/gems x2, 12.5% Bleed, 12.5% Blight. Plan: free a slot, use the key. Result: (to fill in).',
+          ko: '가방이 가득 찬 상태에서 가보 상자. 사이트 데이터: 열쇠 100% 가보 x3. 맨손 75% 금화/보석 x2, 12.5% 출혈, 12.5% 중독. 계획: 한 칸 비우고 열쇠 사용. 결과: (기록 예정).',
+        },
       ],
       lessons: [
         {
@@ -735,6 +739,7 @@
         { src: 'img/e03-quest.webp', en: 'Ruins Skirmish, party "Mixed Bag"', ko: '폐허 소탕전, 파티 "Mixed Bag"' },
         { src: 'img/e03-provisions.webp', en: 'Provisions bought', ko: '구매한 보급품' },
         { src: 'img/e03-bookshelf.webp', en: 'Bookshelf', ko: '책장' },
+        { src: 'img/e03-heirloom-chest.webp', en: 'Heirloom Chest, bag full', ko: '가보 상자, 가방 가득' },
         { src: 'img/e03-fecamp-sheet.webp', en: 'Fecamp after the Bookshelf: Beast Slayer; Blinding Gas unequipped', ko: '책장 후 페캄: Beast Slayer, Blinding Gas 미장착' },
       ],
       tags: ['expedition', 'ruins', 'embark', 'provisions'],
