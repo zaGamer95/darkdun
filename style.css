@@ -222,6 +222,7 @@ td.over { color: var(--bad); font-weight: 700; }
 .why li small { display: block; color: var(--muted); }
 .why .src { font-size: .8rem; color: var(--muted); margin: 4px 0 0; }
 @media (max-width: 640px) { .copy-link { top: 10px; right: 10px; padding: 4px 10px; } .slot { font-size: .58rem; } }
+.srcs { font-size: .8rem; color: var(--muted); }
 
 /* map legend */
 .maplegend { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 8px; }

@@ -238,6 +238,133 @@
       tags: ['embark', 'ruins', 'provisions'],
     },
     {
+      id: 'e01-ruins-scout',
+      date: '2026-12-01',
+      week: 1,
+      kind: 'expedition',
+      title: { en: 'Expedition 1: Ruins Scout (Victory)', ko: '원정 1: 폐허 정찰 (승리)' },
+      stats: [
+        { en: 'Gold carried', ko: '소지 금화', value: '200 → 450 → 1,350 → 1,450 → 1,550 → 1,600 → 1,650 → 1,750 (+250 second stack)' },
+        { en: 'Torches', ko: '횃불', value: '5' },
+        { en: 'Food', ko: '음식', value: '10' },
+        { en: 'Result', ko: '결과', value: 'Victory · 승리' },
+        { en: 'Quest rewards', ko: '퀘스트 보상', value: '3,000 gold, 4 crests, 1 trinket' },
+        { en: 'Collected treasure', ko: '획득 재화', value: '3,205' },
+        { en: 'Collected heirlooms', ko: '획득 가보', value: 'Busts 0, Portraits 0, Deeds 2, Crests 12' },
+      ],
+      notes: [
+        {
+          en: 'Picked up a torch on the way. Used one torch when light dropped below 75.',
+          ko: '가는 길에 횃불 1개 주움. 빛이 75 아래로 떨어졌을 때 횃불 1개 사용.',
+        },
+        {
+          en: 'Room 1: won the first fight, then found an Unlocked Strongbox (opens by hand, no item needed). It gave gold (200 → 450), 4 crests and a shovel.',
+          ko: '첫 방: 첫 전투 승리 후 잠기지 않은 금고 발견 (맨손으로 열면 됨, 아이템 불필요). 보상: 금화 (200 → 450), 문장 4, 삽 1개.',
+        },
+        {
+          en: 'Next corridor: Rubble blocking the path. Cleared it with a shovel right away.',
+          ko: '다음 복도: 길을 막은 잔해. 바로 삽 1개 써서 치움.',
+        },
+        {
+          en: 'Corridor fight won. Loot: 1,000 gold, The Blood, Jade.',
+          ko: '복도 전투 승리. 전리품: 금화 1,000, 피 (The Blood), 옥 (Jade).',
+        },
+        {
+          en: 'After that fight the light was almost 0, and the party order had been shuffled to Reynauld, Claville, Dismas, Fecamp (front to back).',
+          ko: '이 전투 후 빛은 거의 0, 파티 순서가 레이놀드, 클라빌, 디스마스, 페캄 (앞에서 뒤로)으로 섞여 있었음.',
+        },
+        {
+          en: 'Treasure: a key, a Move Charm and 100 gold (gold now 1,450).',
+          ko: '보물: 열쇠, Move Charm, 금화 100 (현재 금화 1,450).',
+        },
+        {
+          en: 'Library room fight won. Loot: 50 gold plus two other stacks (2 and 4); item names to be confirmed.',
+          ko: '서재 방 전투 승리. 전리품: 금화 50 + 다른 아이템 두 묶음 (2개, 4개). 아이템 이름은 확인 예정.',
+        },
+        {
+          en: 'Same room: a locked Heirloom Chest, opened with a key. It gave food (provisions), 50 gold and Onyx. Gold now 1,600.',
+          ko: '같은 방: 잠긴 가보 상자 (Heirloom Chest)를 열쇠로 염. 보상: 보급품 (음식), 금화 50, 오닉스 (Onyx). 현재 금화 1,600.',
+        },
+        {
+          en: 'Scouting triggered after that and revealed part of the map (screenshot). Open question: go back now for the curios, or push to the end and pick them up on the way back.',
+          ko: '그 뒤 정찰(Scouting)이 발동해 지도 일부가 드러남 (스크린샷). 고민: 지금 돌아가서 큐리오를 먹을지, 끝까지 갔다가 돌아오면서 먹을지.',
+        },
+        {
+          en: 'Route changed so the trap corridor (purple web) is crossed only once. Lower corridor curio gave Holy Water and a torch.',
+          ko: '함정 복도 (보라색 거미줄)를 한 번만 지나가도록 경로 변경. 아래쪽 복도 큐리오에서 성수와 횃불 획득.',
+        },
+        {
+          en: 'Curio room: won the room battle, then a Holy Fountain. Fecamp at 17/22 HP, 46 stress. Site data: by hand 50% heal 10 stress + cure + 5 HP, 50% gold or gems; with Holy Water 100% heal 20 stress + cure + 12 HP. Result: used Holy Water with Fecamp selected; Fecamp stress 46 → 26, HP 17/22 → 22/22.',
+          ko: '큐리오 방: 방 전투 승리 후 성스러운 분수 (Holy Fountain). 페캄 체력 17/22, 스트레스 46. 사이트 데이터: 맨손 50% 스트레스 10 회복 + 상태이상 치료 + 체력 5, 50% 금화 또는 보석. 성수 사용 시 100% 스트레스 20 회복 + 상태이상 치료 + 체력 12. 결과: 페캄을 선택한 채로 성수 사용. 페캄 스트레스 46 → 26, 체력 17/22 → 22/22.',
+        },
+        {
+          en: 'A scouted trap appeared in the corridor ahead. Selected Dismas and clicked the trap to disarm: success, Dismas stress -8.',
+          ko: '앞 복도에 정찰된 함정이 보임. 디스마스를 선택하고 함정을 클릭해 해제: 성공, 디스마스 스트레스 -8.',
+        },
+        {
+          en: 'Quest complete: Victory. Rewards 3,000 gold, 4 crests and a trinket; collected treasure 3,205; heirlooms brought home: 2 deeds and 12 crests. Leftover provisions don\'t carry over to the hamlet.',
+          ko: '퀘스트 완료: 승리. 보상 금화 3,000, 문장 4, 장신구 1개. 획득 재화 3,205. 가져온 가보: 증서 2, 문장 12. 남은 보급품은 햄릿으로 이월되지 않음.',
+        },
+      ],
+      lessons: [
+        {
+          en: 'Keep light at 75+ early (Reynauld and Fecamp have Warrior of Light: +10% DMG above 75 torch).',
+          ko: '초반엔 빛 75 이상 유지 (레이놀드와 페캄이 빛의 전사: 횃불 75 초과 시 피해 +10%).',
+        },
+        {
+          en: 'Check rank order after each fight: shuffles can leave the Vestal in rank 2 and the Plague Doctor in rank 4, where most of their skills don\'t work as planned.',
+          ko: '전투마다 순서 확인: 섞이면 성녀가 2열, 역병 의사가 4열로 가서 스킬 대부분이 계획대로 안 됨.',
+        },
+        {
+          en: 'Curios and traps act on the selected hero: pick who needs the stress heal before using a fountain, and the best trap-disarmer before clicking a trap.',
+          ko: '큐리오와 함정은 선택된 영웅에게 적용됨: 분수는 스트레스 회복이 필요한 영웅을, 함정은 해제율이 높은 영웅을 선택한 뒤 클릭.',
+        },
+        {
+          en: 'Disarm chance for a scouted trap = Trap Resist + 40%; each Resolve level adds 10%. Dismas (Highwayman, Resolve 1, Trap 50%) ≈ 90%. A successful disarm heals 8 stress for that hero.',
+          ko: '정찰된 함정 해제 확률 = 함정 저항 + 40%, 결의 레벨당 +10%. 디스마스 (노상강도, 결의 1, 함정 50%) 약 90%. 해제 성공 시 그 영웅 스트레스 8 회복.',
+        },
+      ],
+      sources: [
+        { name: 'Trap, Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Trap' },
+        { name: 'Curios data (Darkest Companion / wiki)', url: 'https://darkestdungeon.wiki.gg/wiki/Curios' },
+      ],
+      images: [
+        { src: 'img/e01-strongbox.webp', en: 'Unlocked Strongbox after the first fight', ko: '첫 전투 후 잠기지 않은 금고' },
+        { src: 'img/e01-rubble.webp', en: 'Rubble in the corridor', ko: '복도의 잔해' },
+        { src: 'img/e01-corridor-loot.webp', en: 'Corridor fight loot: gold, The Blood, Jade', ko: '복도 전투 전리품: 금화, 피, 옥' },
+        { src: 'img/e01-treasure.webp', en: 'Treasure: key, Move Charm, 100 gold', ko: '보물: 열쇠, Move Charm, 금화 100' },
+        { src: 'img/e01-library-loot.webp', en: 'Library room fight loot', ko: '서재 방 전투 전리품' },
+        { src: 'img/e01-heirloom-chest.webp', en: 'Heirloom Chest opened with a key: food, 50 gold, Onyx', ko: '열쇠로 연 가보 상자: 음식, 금화 50, 오닉스' },
+        { src: 'img/e01-scouting-map.webp', en: 'Map revealed by scouting (see the map legend entry)', ko: '정찰로 드러난 지도 (지도 범례 항목 참고)' },
+        { src: 'img/e01-lower-curio.webp', en: 'Lower corridor curio: Holy Water, torch', ko: '아래쪽 복도 큐리오: 성수, 횃불' },
+        { src: 'img/e01-holy-fountain.webp', en: 'Holy Fountain after the room battle', ko: '방 전투 후 성스러운 분수' },
+        { src: 'img/e01-trap.webp', en: 'Scouted trap ahead in the corridor', ko: '복도 앞의 정찰된 함정' },
+        { src: 'img/e01-victory.webp', en: 'Victory screen: quest rewards, treasure, heirlooms', ko: '승리 화면: 퀘스트 보상, 재화, 가보' },
+      ],
+      tags: ['expedition', 'ruins', 'curio', 'torch', 'loot', 'trap', 'victory'],
+    },
+    {
+      id: 'e01-quirks-gained',
+      date: '2026-12-01',
+      week: 1,
+      kind: 'expedition',
+      title: { en: 'Expedition 1 wrap-up: Resolve XP and new quirks', ko: '원정 1 정리: 결의 경험치와 새 기벽' },
+      newQuirks: [
+        { hero: 'Reynauld', note: '+2 Resolve XP', pos: ['Beast Hater'] },
+        { hero: 'Dismas', note: '+2 Resolve XP', pos: ['Unyielding'] },
+        { hero: 'Fecamp', note: '+2 Resolve XP', pos: ['Musical'], neg: ['Soft'] },
+        { hero: 'Claville', note: '+2 Resolve XP', neg: ['Shocker'] },
+      ],
+      notes: [
+        {
+          en: 'Every hero got +2 Resolve XP. Fecamp and Claville now show Resolve 1 (they started at 0).',
+          ko: '영웅 전원 결의 경험치 +2. 페캄과 클라빌도 결의 1로 표시됨 (시작은 0).',
+        },
+      ],
+      images: [{ src: 'img/e01-quirks-gained.webp', en: 'Victory screen: Resolve XP and quirks gained', ko: '승리 화면: 결의 경험치와 획득 기벽' }],
+      tags: ['quirks', 'resolve'],
+    },
+    {
       id: 'w02-locked-buildings',
       date: '2026-12-01',
       week: 2,
@@ -261,6 +388,205 @@
       ],
       images: [{ src: 'img/d02-nomad-wagon.webp', en: 'Nomad Wagon, week 2', ko: '2주차 유랑 상인' }],
       tags: ['hamlet', 'unlock'],
+    },
+    {
+      id: 'w02-stagecoach',
+      date: '2026-12-01',
+      week: 2,
+      kind: 'town',
+      title: { en: 'Week 2 Stage Coach: upgrades and three new recruits', ko: '2주차 역마차: 업그레이드와 신규 영웅 3명' },
+      stats: [
+        { en: 'Gold', ko: '금화', value: '10,765' },
+        { en: 'Busts / Portraits / Deeds / Crests / Shards', ko: '흉상 / 초상화 / 증서 / 문장 / 파편', value: '10 / 10 / 8 / 28 / 0' },
+        { en: 'Roster', ko: '영웅 명단', value: '4 / 15 → 5 / 15' },
+        { en: 'Stage Coach upgraded', ko: '역마차 업그레이드', value: '14%' },
+        { en: 'Next Network / Barracks step', ko: '다음 네트워크 / 막사 단계', value: '8 deeds + 10 crests each · 각각 증서 8 + 문장 10' },
+        { en: 'Recruit cost', ko: '고용 비용', value: '0' },
+      ],
+      heroes: [
+        {
+          name: 'Arundel', cls: 'Vestal', cls_ko: '성녀', title: 'Seeker Vestal', resolve: 0,
+          quirks: { pos: ['Thick Blooded'], neg: ['Fear of Beasts', 'Hylomania'] },
+          stats: { hp: 24, dodge: 0, prot: '0%', spd: 4, acc: '+0', crit: '1.0%', dmg: '4-8' },
+          res: { stun: 30, blight: 40, disease: 30, deathblow: 67, move: 30, bleed: 40, debuff: 30, trap: 10 },
+          img: 'img/w02-arundel.webp',
+        },
+        {
+          name: 'Tournebulle', cls: 'Vestal', cls_ko: '성녀', title: 'Seeker Vestal', resolve: 0,
+          quirks: { pos: ["Healer's Gift", 'Eldritch Slayer'], neg: ['Nervous', 'Shocker'] },
+          stats: { hp: 24, dodge: 0, prot: '0%', spd: 4, acc: '+0', crit: '1.0%', dmg: '4-8' },
+          res: { stun: 20, blight: 30, disease: 30, deathblow: 67, move: 30, bleed: 40, debuff: 30, trap: 10 },
+          img: 'img/w02-tournebulle.webp',
+        },
+        {
+          name: 'Pont', cls: 'Houndmaster', cls_ko: '사냥개 조련사', title: 'Seeker Houndmaster', resolve: 0,
+          quirks: { pos: ['Second Wind', 'Robust'], neg: ['Bloodthirsty'] },
+          stats: { hp: 21, dodge: 10, prot: '0%', spd: 5, acc: '+0', crit: '4.0%', dmg: '4-7' },
+          res: { stun: 40, blight: 40, disease: 45, deathblow: 67, move: 40, bleed: 40, debuff: 30, trap: 40 },
+          img: 'img/w02-pont.webp',
+        },
+      ],
+      notes: [
+        {
+          en: 'Stagecoach Network and Hero Barracks each have 1 level (14% overall). The next level of each costs 8 deeds + 10 crests.',
+          ko: '역마차 네트워크와 영웅 막사 각각 1단계 (전체 14%). 다음 단계는 각각 증서 8 + 문장 10.',
+        },
+        {
+          en: 'Three free recruits offered: Arundel and Tournebulle (both Seeker Vestal) and Pont (Seeker Houndmaster). Hired Pont only; passed on both Vestals.',
+          ko: '무료 영웅 3명: 아룬델, 투르느뷜 (둘 다 Seeker 성녀), 퐁 (Seeker 사냥개 조련사). 고용 결정: 퐁만 고용, 성녀 2명은 패스.',
+        },
+        {
+          en: 'Recruit scores from the site\'s scoring tab: Pont 53 (hold), Arundel 39 (skip), Tournebulle 38 (skip). The party already has a Vestal (Claville), and both new Vestals carry negative quirks (Hylomania; Nervous + Shocker).',
+          ko: '사이트 영입 점수 탭 기준: 퐁 53 (보류), 아룬델 39 (거름), 투르느뷜 38 (거름). 파티에 이미 성녀(클라빌)가 있고, 새 성녀 둘 다 부정 기벽 보유 (Hylomania / Nervous + Shocker).',
+        },
+      ],
+      sources: [{ name: 'Recruit score tab on this site', url: 'index.html#tab=recruit' }],
+      images: [{ src: 'img/w02-stagecoach.webp', en: 'Stage Coach, week 2 (14%)', ko: '2주차 역마차 (14%)' }],
+      tags: ['stagecoach', 'recruit', 'quirks'],
+    },
+    {
+      id: 'w02-second-embark',
+      date: '2026-12-01',
+      week: 2,
+      kind: 'town',
+      title: { en: 'Week 2 prep: Abbey, quest pick, second embark', ko: '2주차 준비: 수도원, 퀘스트 선택, 두 번째 출정' },
+      party: [
+        { name: 'Reynauld', cls: 'Crusader (rank 1)', cls_ko: '성전사 · 1열', lvl: 1 },
+        { name: 'Dismas', cls: 'Highwayman (rank 2)', cls_ko: '노상강도 · 2열', lvl: 1 },
+        { name: 'Pont', cls: 'Houndmaster (rank 3)', cls_ko: '사냥개 조련사 · 3열', lvl: 0 },
+        { name: 'Claville', cls: 'Vestal (rank 4)', cls_ko: '성녀 · 4열', lvl: 1 },
+      ],
+      stats: [
+        { en: 'Gold', ko: '금화', value: '10,765 → 9,765' },
+        { en: 'Busts / Portraits / Deeds / Crests / Shards', ko: '흉상 / 초상화 / 증서 / 문장 / 파편', value: '10 / 10 / 8 / 28 / 0' },
+        { en: 'Roster', ko: '영웅 명단', value: '5 / 15' },
+        { en: 'Quest', ko: '퀘스트', value: 'Ruins · Scout · Short · Apprentice (Lvl 1)' },
+        { en: 'Goal', ko: '목표', value: 'Explore 90% of rooms · 방 90% 탐험' },
+        { en: 'Rewards', ko: '보상', value: '3,000 gold, 3 deeds, +1 more (see screenshot)' },
+        { en: 'Planned provisions', ko: '준비 보급품', value: 'Food 6, Torch 6, Shovel 1, Key 1, Holy Water 1, Bandage 1, Herbs 1' },
+      ],
+      notes: [
+        {
+          en: 'Fecamp went to the Abbey (Meditation, he is Enlightened) for 1,000 gold. His stress was only around 30, so in hindsight he didn\'t need it yet.',
+          ko: '페캄을 수도원 (명상, 깨달음 기벽)에 보냄, 금화 1,000. 스트레스가 30 정도라 돌아보면 아직 쉴 필요 없었음.',
+        },
+        {
+          en: 'Claville stays in the party at 62/200 stress (Resolve XP 2/7). On her sheet Shocker is now listed next to Tuckered Out.',
+          ko: '클라빌은 스트레스 62/200 상태로 파티 유지 (결의 경험치 2/7). 캐릭터창에 충격에 약함이 녹초 옆에 추가됨.',
+        },
+        {
+          en: 'Four quests were offered (2 short, 2 medium) in the Ruins, plus one in the Farmstead. Also seen: Ruins Cleanse (Medium, complete 100% of room battles) for 4,500 gold and other rewards. Picked the short Scout for the deeds.',
+          ko: '폐허에 퀘스트 4개 (짧은 2, 중간 2), 농장에 1개. 폐허 정화 (중간, 방 전투 100% 완료)는 금화 4,500 등. 증서 보상 때문에 짧은 정찰 선택.',
+        },
+      ],
+      lessons: [
+        {
+          en: 'Under ~50 stress a hero can usually go on another short run; spend on stress relief when it actually gets high.',
+          ko: '스트레스 50 미만이면 짧은 원정 한 번은 더 보낼 만함. 스트레스 해소는 실제로 높아졌을 때 돈 쓰기.',
+        },
+      ],
+      images: [
+        { src: 'img/w02-claville.webp', en: 'Claville before expedition 2 (stress 62)', ko: '원정 2 전 클라빌 (스트레스 62)' },
+        { src: 'img/w02-quest-cleanse.webp', en: 'Option seen: Ruins Cleanse (Medium)', ko: '본 선택지: 폐허 정화 (중간)' },
+        { src: 'img/w02-quest-scout.webp', en: 'Picked: Ruins Scout (Short), party set', ko: '선택: 폐허 정찰 (짧은), 파티 구성' },
+      ],
+      tags: ['abbey', 'quest', 'embark'],
+    },
+    {
+      id: 'e02-ruins-scout',
+      date: '2026-12-01',
+      week: 2,
+      kind: 'expedition',
+      title: { en: 'Expedition 2: Ruins Scout (Victory)', ko: '원정 2: 폐허 정찰 (승리)' },
+      stats: [
+        { en: 'Result', ko: '결과', value: 'Victory · 승리' },
+        { en: 'Quest rewards', ko: '퀘스트 보상', value: '3,000 gold, 3 deeds, 1 trinket' },
+        { en: 'Collected treasure', ko: '획득 재화', value: '6,455' },
+        { en: 'Collected heirlooms', ko: '획득 가보', value: 'Busts 12, Portraits 0, Deeds 0, Crests 12' },
+        { en: 'Torches packed', ko: '가져간 횃불', value: '6 (site recommends 8) · 6개 (사이트 추천 8)' },
+      ],
+      newQuirks: [
+        { hero: 'Reynauld', note: '+2 Resolve XP', pos: ['Ruins Adventurer'] },
+        { hero: 'Dismas', note: '+2 Resolve XP', pos: ["Healer's Gift"] },
+        { hero: 'Pont', note: '+2 Resolve XP · still Abusive' },
+        { hero: 'Claville', note: '+2 Resolve XP', pos: ['Ruins Scrounger'] },
+      ],
+      notes: [
+        {
+          en: 'Bookshelf (hand only). Site data: Scouting 20%, Stress +15 20%, positive quirk 13.3%, negative quirk 6.7%, Journal entry 20%, Nothing 20%. Used it with Reynauld (stress 18), not Claville (62). Result: Reynauld gained Eldritch Slayer (+10 ACC, +5% CRIT vs Eldritch); he now has 4 positive quirks.',
+          ko: '책장 (맨손만 가능). 사이트 데이터: 정찰 20%, 스트레스 +15 20%, 긍정 기벽 13.3%, 부정 기벽 6.7%, 일지 20%, 아무 일 없음 20%. 레이놀드 (스트레스 18)로 사용, 클라빌 (62)은 피함. 결과: 레이놀드가 Eldritch Slayer 획득 (이형 상대 명중 +10, 치명 +5%). 긍정 기벽 4개.',
+        },
+        {
+          en: 'Reynauld\'s God Fearing now has a red icon on his sheet. This matches the wiki\'s locked-in negative quirk: each negative quirk has a 25% chance to lock after every mission. Locked negatives are not replaced by new quirks and cost more to remove at the Sanitarium, but they can still be removed.',
+          ko: '레이놀드의 신을 두려워함 옆에 빨간 아이콘이 생김. 위키의 "고정된 부정 기벽"과 일치: 부정 기벽은 원정마다 25% 확률로 고정됨. 고정된 부정 기벽은 새 기벽으로 교체되지 않고 요양원 제거 비용이 더 비싸지만, 제거는 가능.',
+        },
+        {
+          en: 'Confession Booth. Site data: by hand 50% Stress +15, 25% gold or trinket, 25% purge a negative quirk; with Holy Water 100% heal 30 stress. Result: not recorded.',
+          ko: '고해실. 사이트 데이터: 맨손 50% 스트레스 +15, 25% 금화 또는 장신구, 25% 부정 기벽 제거. 성수 사용 시 100% 스트레스 30 회복. 결과: 기록 안 됨.',
+        },
+        {
+          en: 'Pont\'s Bloodthirsty fired: he used a torture curio on his own, bare-handed (most likely the Iron Maiden, the Ruins torture curio; name not confirmed in game). Iron Maiden data: by hand 40% loot x2, 20% Claustrophobia, 13% Tetanus, 6% random disease, 20% nothing; Medicinal Herbs = 100% loot. Result: not recorded.',
+          ko: '퐁의 피에 굶주림 발동: 고문 큐리오를 맨손으로 멋대로 사용 (폐허의 고문 큐리오인 철의 처녀일 가능성 높음, 게임 내 이름 미확인). 철의 처녀 데이터: 맨손 40% 전리품 x2, 20% 폐소공포증, 13% 파상풍, 6% 무작위 질병, 20% 아무 일 없음. 약초 사용 시 100% 전리품. 결과: 기록 안 됨.',
+        },
+        {
+          en: 'Pont hit 100 stress and became Abusive (affliction): he can act on his own and adds stress to the rest of the party. At 200 stress a hero has a heart attack (Death\'s Door, or death if already there).',
+          ko: '퐁 스트레스 100 도달, 고통 상태 "학대적 (Abusive)": 멋대로 행동하고 파티원 스트레스를 올림. 스트레스 200이면 심장마비 (죽음의 문턱, 이미 문턱이면 사망).',
+        },
+        {
+          en: 'Decorative Urn with light at 0, Dismas 9/23 HP, Pont still Abusive, bag full. Site data: by hand 44% gold/trinket x2, 22% Blight, 7% Creeping Cough, 3% random disease, 22% nothing; Holy Water 100% loot; shovel gives Guilty Conscience. No Holy Water left. Result: not recorded.',
+          ko: '빛 0 상태에서 장식 항아리 발견. 디스마스 체력 9/23, 퐁은 여전히 학대적, 가방 가득. 사이트 데이터: 맨손 44% 금화/장신구 x2, 22% 중독, 7% 기침병, 3% 무작위 질병, 22% 아무 일 없음. 성수 100% 전리품. 삽은 죄책감 (부정 기벽). 성수 없음. 결과: 기록 안 됨.',
+        },
+      ],
+      lessons: [
+        {
+          en: 'Treat dangerous negative quirks early: every mission they may lock in, and locked ones cost more at the Sanitarium. Cap is 5 positive + 5 negative; over the cap a random unlocked quirk is replaced.',
+          ko: '위험한 부정 기벽은 일찍 치료: 원정마다 고정될 수 있고, 고정되면 요양원 비용 증가. 최대 긍정 5 + 부정 5, 초과 시 고정 안 된 기벽 중 무작위 교체.',
+        },
+        {
+          en: 'Bring an in-combat stress heal on runs: Reynauld\'s Inspiring Cry and Pont\'s Cry Havoc were not among their equipped skills, and Short expeditions have no camp.',
+          ko: '원정엔 전투 중 스트레스 회복 스킬을 챙길 것: 레이놀드의 Inspiring Cry, 퐁의 Cry Havoc이 장착 스킬에 없었고, 짧은 원정은 야영도 없음.',
+        },
+        {
+          en: 'Abandoning an expedition (outside battle) keeps the loot carried but forfeits the quest reward, adds stress, and makes negative quirks more likely.',
+          ko: '원정 포기 (전투 밖에서만 가능): 들고 있는 전리품은 유지, 퀘스트 보상은 잃음, 스트레스 증가, 부정 기벽 확률 증가.',
+        },
+        {
+          en: 'What went wrong: torches were cut to 6 against the site\'s Ruins / Short recommendation of 8 (the chat advice said 6). Light hit 0 before the end, stress climbed fast in the dark, and Pont broke (Abusive). Pack at least the recommended torches; on a short run spare torches cost little and the dark costs a lot.',
+          ko: '잘못된 점: 사이트의 폐허 / 짧은 원정 추천(횃불 8)보다 적은 6개만 챙김 (채팅 조언이 6개였음). 끝나기 전에 빛이 0이 되었고 어둠 속에서 스트레스가 빠르게 올라 퐁이 붕괴 (학대적). 횃불은 최소 추천량만큼 챙길 것. 짧은 원정에서 남는 횃불은 손해가 작지만 어둠의 손해는 큼.',
+        },
+      ],
+      sources: [{ name: 'Quirks, Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Quirks' }, { name: 'Expeditions (aborting a mission), Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Expeditions' }],
+      images: [
+        { src: 'img/e02-bookshelf.webp', en: 'Bookshelf, Reynauld selected', ko: '책장, 레이놀드 선택' },
+        { src: 'img/e02-confession-booth.webp', en: 'Confession Booth', ko: '고해실' },
+        { src: 'img/e02-pont-bloodthirsty.webp', en: 'Pont forced onto a torture curio (Bloodthirsty)', ko: '퐁이 고문 큐리오에 강제 상호작용 (피에 굶주림)' },
+        { src: 'img/e02-pont-abusive.webp', en: 'Pont: Abusive', ko: '퐁: 학대적 (Abusive)' },
+        { src: 'img/e02-urn.webp', en: 'Decorative Urn at light 0', ko: '빛 0에서 장식 항아리' },
+        { src: 'img/e02-reynauld-after-bookshelf.webp', en: 'Reynauld after the Bookshelf: Eldritch Slayer, red icon on God Fearing', ko: '책장 후 레이놀드: Eldritch Slayer, 신을 두려워함에 빨간 아이콘' },
+        { src: 'img/e02-victory.webp', en: 'Victory: quest rewards, treasure, heirlooms', ko: '승리: 퀘스트 보상, 재화, 가보' },
+        { src: 'img/e02-quirks-gained.webp', en: 'Resolve XP and new quirks; Pont still Abusive', ko: '결의 경험치와 새 기벽, 퐁은 여전히 학대적' },
+      ],
+      tags: ['expedition', 'ruins', 'curio', 'affliction', 'torch', 'victory'],
+    },
+    {
+      id: 'ref-map-legend',
+      date: '2026-12-01',
+      week: 1,
+      kind: 'reference',
+      title: { en: 'Dungeon map legend', ko: '던전 지도 범례' },
+      notes: [
+        { en: 'Purple spiderweb on a corridor tile: trap.', ko: '복도의 보라색 거미줄: 함정.' },
+        { en: 'Open chest on a corridor tile: curio. Crossed swords: corridor battle. Wall: obstacle (needs a shovel or clearing by hand). Golden star: secret room (only when scouted).', ko: '복도의 열린 상자: 큐리오. 교차한 칼: 복도 전투. 벽: 장애물 (삽 또는 맨손). 금색 별: 비밀의 방 (정찰됐을 때만).' },
+        { en: 'Room with a cyan (blue) icon: curio room, which usually also has a battle. Treasure-chest icon: treasure room (Heirloom Chest or Unlocked Strongbox, always with a battle). Red icon: battle only. Red skull: boss. Wooden door: entrance, always empty.', ko: '청록(파란) 아이콘 방: 큐리오 방, 보통 전투도 있음. 보물상자 아이콘: 보물방 (가보 상자 또는 잠기지 않은 금고, 항상 전투 포함). 빨간 아이콘: 전투만. 빨간 해골: 보스. 나무 문: 입구, 항상 비어 있음.' },
+        { en: 'Dark tiles: not explored yet. Light grey corridor tiles: already walked. Room with a golden outline and a check mark: visited. Blazing torch: where the party is.', ko: '어두운 칸: 아직 안 간 곳. 밝은 회색 복도: 이미 지나감. 금색 테두리 + 체크 표시 방: 방문함. 타오르는 횃불: 파티 위치.' },
+        { en: 'Hunger checks are never shown on the map. Walking back through visited corridors can spawn a new battle, trap or hunger check, more often at low light.', ko: '허기 체크는 지도에 안 보임. 지나간 복도를 다시 걸으면 전투, 함정, 허기가 새로 생길 수 있고, 빛이 낮을수록 확률이 올라감.' },
+      ],
+      lessons: [
+        { en: 'Plan routes so trap corridors are crossed once, and backtrack with good light.', ko: '함정 복도는 한 번만 지나가게 경로를 짜고, 되돌아갈 땐 빛을 높게 유지.' },
+      ],
+      sources: [{ name: 'Dungeon Map, Darkest Dungeon Wiki (wiki.gg)', url: 'https://darkestdungeon.wiki.gg/wiki/Dungeon_Map' }, { name: 'Map legend tab on this site', url: 'index.html#tab=map' }],
+      images: [{ src: 'img/e01-scouting-map.webp', en: 'Example: Ruins map after scouting', ko: '예시: 정찰 후 폐허 지도' }],
+      tags: ['reference', 'map'],
     },
   ],
 });

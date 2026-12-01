@@ -9,7 +9,7 @@
     ['move', 'Move', '이동'], ['bleed', 'Bleed', '출혈'], ['debuff', 'Debuff', '약화'], ['trap', 'Trap', '함정']];
   const STATS = [['hp', 'HP', '체력'], ['dodge', 'DODGE', '회피'], ['prot', 'PROT', '방어'], ['spd', 'SPD', '속도'],
     ['acc', 'ACC', '명중'], ['crit', 'CRIT', '치명'], ['dmg', 'DMG', '피해']];
-  const KIND = { town: ['Town', '마을'], expedition: ['Expedition', '원정'], event: ['Event', '이벤트'] };
+  const KIND = { town: ['Town', '마을'], expedition: ['Expedition', '원정'], event: ['Event', '이벤트'], reference: ['Reference', '참고'] };
 
   const bi = (o, cls = '') => `<p class="bi ${cls}"><span class="en">${esc(o.en)}</span><span class="kor">${esc(o.ko)}</span></p>`;
   const stat = (s) => `<div class="stat"><dt>${esc(s.en)} <small>${esc(s.ko)}</small></dt><dd>${esc(s.value)}</dd></div>`;
@@ -47,10 +47,13 @@
       </header>
       ${e.party && e.party.length ? `<ul class="party">${e.party.map((h) =>
         `<li><b>${esc(h.name)}</b> ${esc(h.cls)} <small>${esc(h.cls_ko || '')}${h.lvl != null ? ` · Lv ${esc(h.lvl)}` : ''}</small></li>`).join('')}</ul>` : ''}
+      ${e.newQuirks && e.newQuirks.length ? `<div class="heroes">${e.newQuirks.map((h) => `<div class="hero"><h4>${esc(h.hero)} <small>${esc(h.note || '')}</small></h4>
+        <ul class="hq">${(h.pos || []).map((n) => quirk(n, 'pos')).join('')}${(h.neg || []).map((n) => quirk(n, 'neg')).join('')}</ul></div>`).join('')}</div>` : ''}
       ${e.heroes && e.heroes.length ? `<div class="heroes">${e.heroes.map((h) => hero(run, h)).join('')}</div>` : ''}
       ${e.stats && e.stats.length ? `<dl class="stats">${e.stats.map(stat).join('')}</dl>` : ''}
       ${(e.notes || []).map((n) => bi(n)).join('')}
       ${e.lessons && e.lessons.length ? `<div class="lessons"><h4>Takeaways <small>가이드용 메모</small></h4>${e.lessons.map((n) => bi(n)).join('')}</div>` : ''}
+      ${e.sources && e.sources.length ? `<p class="srcs">Sources · 출처: ${e.sources.map((x) => `<a href="${esc(x.url)}" rel="noopener" target="_blank">${esc(x.name)}</a>`).join(', ')}</p>` : ''}
       ${e.images && e.images.length ? `<div class="shots">${e.images.map((im) => {
         const src = run.base + im.src;
         return `<figure><a href="${esc(src)}" target="_blank" rel="noopener"><img src="${esc(src)}" alt="${esc(im.en)}" loading="lazy"></a>
