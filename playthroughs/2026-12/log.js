@@ -359,7 +359,7 @@
       lessons: [
         { en: 'Plan routes so trap corridors are crossed once, and backtrack with good light.', ko: '함정 복도는 한 번만 지나가게 경로를 짜고, 되돌아갈 땐 빛을 높게 유지.' },
       ],
-      sources: [{ name: 'Dungeon Map, Darkest Dungeon Wiki (wiki.gg)', url: 'https://darkestdungeon.wiki.gg/wiki/Dungeon_Map' }],
+      sources: [{ name: 'Dungeon Map, Darkest Dungeon Wiki (wiki.gg)', url: 'https://darkestdungeon.wiki.gg/wiki/Dungeon_Map' }, { name: 'Map legend tab on this site', url: 'index.html#tab=map' }],
       images: [{ src: 'img/e01-scouting-map.webp', en: 'Example: Ruins map after scouting', ko: '예시: 정찰 후 폐허 지도' }],
       tags: ['reference', 'map'],
     },
