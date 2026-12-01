@@ -28,7 +28,7 @@ for r in rows:
     if r['name'] in QA.LOCK: q['lock_en'], q['lock_ko'] = QA.LOCK[r['name']]
     if r['name'] in liked: q['classes'] = liked[r['name']]
     quirks.append(q)
-classes = [dict(c, lock=[dict(q=a, src=b, en=e, ko=k) for a, b, e, k in c['lock']],
+classes = [dict(c, recruit=QA.RECRUIT[c['id']], lock=[dict(q=a, src=b, en=e, ko=k) for a, b, e, k in c['lock']],
                 avoid=[dict(q=a, src=b, en=e, ko=k) for a, b, e, k in c['avoid']]) for c in QA.CLASSES]
 untiered = sorted(r['name'] for r in rows if r['type'] == 'negative' and r['name'] not in QA.NEG_TIER)
 if untiered: print('negative quirks without a tier:', untiered)
