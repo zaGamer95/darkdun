@@ -609,6 +609,44 @@
       tags: ['hamlet', 'blacksmith', 'guild'],
     },
     {
+      id: 'w03-recruits',
+      date: '2026-12-01',
+      week: 3,
+      kind: 'town',
+      title: { en: 'Week 3 Stage Coach recruits', ko: '3주차 역마차 신규 영웅' },
+      heroes: [
+        {
+          name: 'Mont-Canisi', cls: 'Highwayman', cls_ko: '노상강도', title: 'Seeker Highwayman', resolve: 0,
+          quirks: { pos: ['Weald Scrounger'], neg: ['Nocturnal', 'Light Sensitive'] },
+          stats: { hp: 23, dodge: 10, prot: '0%', spd: 5, acc: '+0', crit: '5.0%', dmg: '5-10' },
+          res: { stun: 30, blight: 30, disease: 30, deathblow: 67, move: 30, bleed: 30, debuff: 30, trap: 40 },
+          img: 'img/w03-mont-canisi.webp',
+        },
+        {
+          name: 'Tourlaville', cls: 'Occultist', cls_ko: '오컬티스트', title: 'Seeker Occultist', resolve: 0,
+          quirks: { pos: ['Balanced'], neg: ['God Fearing'] },
+          stats: { hp: 19, dodge: 10, prot: '0%', spd: 6, acc: '+0', crit: '6.0%', dmg: '4-7' },
+          res: { stun: 20, blight: 30, disease: 40, deathblow: 67, move: 35, bleed: 40, debuff: 60, trap: 10 },
+          img: 'img/w03-tourlaville.webp',
+        },
+        {
+          name: 'Mathan', cls: 'Occultist', cls_ko: '오컬티스트', title: 'Seeker Occultist', resolve: 0,
+          quirks: { pos: ['Skilled Gambler'], neg: ['Fear of Unholy'] },
+          stats: { hp: 19, dodge: 10, prot: '0%', spd: 6, acc: '+0', crit: '6.0%', dmg: '4-7' },
+          res: { stun: 20, blight: 30, disease: 40, deathblow: 67, move: 20, bleed: 40, debuff: 60, trap: 10 },
+          img: 'img/w03-mathan.webp',
+        },
+      ],
+      notes: [
+        {
+          en: 'Recruit scores (site\'s scoring tab): Tourlaville 59, Mathan 50, Mont-Canisi 39. Advice: hire Tourlaville only. Hire decision: (to fill in).',
+          ko: '영입 점수 (사이트 점수 탭): 투를라빌 59, 마탕 50, 몽카니지 39. 조언: 투를라빌만 고용. 고용 결정: (기록 예정).',
+        },
+      ],
+      sources: [{ name: 'Recruit score tab on this site', url: 'index.html#tab=recruit' }],
+      tags: ['stagecoach', 'recruit', 'quirks'],
+    },
+    {
       id: 'ref-map-legend',
       date: '2026-12-01',
       week: 1,
