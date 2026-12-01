@@ -264,3 +264,6 @@ td.over { color: var(--bad); font-weight: 700; }
 .table-wrap { overflow-x: auto; max-width: 860px; }
 table.unlocks td small.en { color: var(--muted); }
 table.unlocks td:last-child { font-size: .88rem; color: var(--muted); }
+.skills-rec { margin: 8px 0 0; font-size: .92rem; } .skills-rec small { display: block; color: var(--muted); margin-top: 2px; }
+.score span small { display: block; color: var(--muted); font-size: .82rem; margin-top: 2px; }
+.breakdown tr.sub td { border-top: 2px solid var(--line); font-weight: 600; }

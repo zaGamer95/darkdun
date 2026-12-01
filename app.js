@@ -162,7 +162,8 @@
     $('#j-body').innerHTML = `
       <div class="card class-head"><h3>${esc(c.en)}<span class="ko">${esc(c.ko)}</span></h3>
         <p class="eff en">${esc(c.role_en)}</p><p class="eff kor">${esc(c.role_ko)}</p>
-        ${c.tip_ko ? `<p class="why">${esc(c.tip_ko)}<small>${esc(c.tip_en)}</small></p>` : ''}</div>
+        ${c.tip_ko ? `<p class="why">${esc(c.tip_ko)}<small>${esc(c.tip_en)}</small></p>` : ''}
+        ${c.recruit && c.recruit.rec ? `<p class="skills-rec"><b>추천 전투 스킬 4개 Recommended skills:</b> ${c.recruit.rec.map(esc).join(' · ')}<small>${esc(c.recruit.rec_ko)} ${esc(c.recruit.rec_en)}</small></p>` : ''}</div>
       <div class="picks">
         <div class="card positive"><h4>★ Lock these 잠글 기벽</h4><ul class="plist">${c.lock.map((x) => pickRow(x, 'good')).join('')}</ul></div>
         <div class="card negative"><h4>✚ Avoid / remove 피하거나 지울 기벽</h4>
@@ -183,10 +184,12 @@
   });
 
   // ---------- RECRUIT SCORE ----------
-  // Weights are judgement calls; shown on the page so the score can be checked by hand.
+  // Raw points per quirk/skill are judgement calls. The shown 0-100 score is a percentile against
+  // simulated fresh (level 0) Stage Coach recruits of the same class, so a good fresh recruit can reach the top.
   const RW = { classLock: 10, univLock: 8, pos: 3, minorPos: 1, tier1: -15, tier2: -7, tier3: -2, classAvoid: -5, offRole: -1,
-    disease: -8, curse: -15, coreMissing: -2, level: 4, newClass: 4, smallRoster: 4 };
-  const RECRUIT_AT = 60, SKIP_BELOW = 45;
+    disease: -8, curse: -15, coreMissing: -2 };
+  const RX = { level: 10, newClass: 5, smallRoster: 5 }; // added on the 0-100 scale, kept apart from the percentile
+  const RECRUIT_AT = 65, SKIP_BELOW = 35;
   const MELEE_Q = ['Slugger', 'Precise Striker', 'Natural Swing'], RANGED_Q = ['Unerring', 'Eagle Eye', 'Natural Eye'];
   const MELEE_NEG = ['Torn Rotator', 'Weak Grip'], RANGED_NEG = ['Scattering', 'Lazy Eye', 'Flawed Release'];
   const MINOR_POS = /Gambler|Tinker|Scrounger|Explorer|Nymphomania|Meditator|Musical|Gothic|Spiritual|Back Tracker|Twilight Dreamer/;
@@ -194,45 +197,73 @@
     ['Arundel', 'vestal', ['Thick Blooded', 'Fear of Beasts', 'Hylomania'], [0, 1, 3, 6]],
     ['Tournebulle', 'vestal', ["Healer's Gift", 'Eldritch Slayer', 'Nervous', 'Shocker'], [2, 3, 4, 6]],
     ['Pont', 'houndmaster', ['Second Wind', 'Robust', 'Bloodthirsty'], [0, 4, 5, 6]],
+    ['Mont-Canisi', 'highwayman', ['Weald Scrounger', 'Nocturnal', 'Light Sensitive'], [1, 3, 5, 6]],
+    ['Tourlaville', 'occultist', ['Balanced', 'God Fearing'], [2, 3, 4, 5]],
+    ['Mathan', 'occultist', ['Skilled Gambler', 'Fear of Unholy'], [0, 3, 4, 5]],
   ];
+  function quirkPts(c, n) {
+    const q = QBY[n], kind = (c.recruit && c.recruit.kind) || 'hybrid';
+    if (q.type === 'disease') return q.group === 'curse' ? [RW.curse, '진홍의 저주'] : [RW.disease, '질병: 요양원 치료비 필요'];
+    if (q.type === 'positive') {
+      if ((kind === 'ranged' && MELEE_Q.includes(n)) || (kind === 'melee' && RANGED_Q.includes(n))) return [0, '이 직업 공격 방식에 적용 안 됨'];
+      if (c.lock.some((x) => x.q === n)) return [RW.classLock, '이 직업 추천 잠금'];
+      if (q.lock_en && !(kind === 'hybrid' && (MELEE_Q.includes(n) || RANGED_Q.includes(n)))) return [RW.univLock, '공통 추천 잠금'];
+      if (MINOR_POS.test(n)) return [RW.minorPos, '마을·탐색·특정 파티원 한정 효과'];
+      return [RW.pos, '일반 긍정 기벽'];
+    }
+    if ((kind === 'ranged' && MELEE_NEG.includes(n)) || (kind === 'melee' && RANGED_NEG.includes(n))) return [RW.offRole, '이 직업엔 거의 영향 없음'];
+    let pts = q.tier === 1 ? RW.tier1 : q.tier === 2 ? RW.tier2 : RW.tier3;
+    let why = q.tier === 1 ? '✚ 최우선 치료 등급' : q.tier === 2 ? '◆ 여유 될 때 치료 등급' : '○ 무시 가능 등급';
+    if (c.avoid.some((x) => x.q === n)) { pts += RW.classAvoid; why += ' + 이 직업이 피할 기벽'; }
+    return [pts, why];
+  }
+  const missingCore = (R, skillIdx) => {
+    if (!R.core) return [];
+    const have = new Set(skillIdx.map((i) => R.skills[i]));
+    return R.core.filter((k) => !have.has(k));
+  };
+  // Fresh recruit model: level 0, 1-2 positive and 1-2 negative quirks drawn at random from the
+  // ordinary pools, 4 of 7 combat skills unlocked. Deterministic RNG so the numbers don't jump.
+  const POS_POOL = D.quirks.filter((q) => q.type === 'positive' && ['pair', 'independent'].includes(q.group) && q.name !== 'Twilight Dreamer').map((q) => q.name);
+  const NEG_POOL = D.quirks.filter((q) => q.type === 'negative' && ['pair', 'independent', 'forced', 'treatment'].includes(q.group) && q.name !== 'Shard Mercenary').map((q) => q.name);
+  const SIM = {};
+  function simFor(clsId) {
+    if (SIM[clsId]) return SIM[clsId];
+    const c = CLS[clsId], R = c.recruit || {};
+    let seed = 12345;
+    const rnd = () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648);
+    const pick = (arr, k) => { const a = arr.slice(), out = []; while (out.length < k) out.push(a.splice(Math.floor(rnd() * a.length), 1)[0]); return out; };
+    const raws = [];
+    for (let i = 0; i < 4000; i++) {
+      const qs = pick(POS_POOL, 1 + Math.floor(rnd() * 2)).concat(pick(NEG_POOL, 1 + Math.floor(rnd() * 2)));
+      const sk = R.skills ? pick([0, 1, 2, 3, 4, 5, 6], 4) : [];
+      raws.push(qs.reduce((a, n) => a + quirkPts(c, n)[0], 0) + missingCore(R, sk).length * RW.coreMissing);
+    }
+    raws.sort((a, b) => a - b);
+    const pv = POS_POOL.map((n) => quirkPts(c, n)[0]).sort((a, b) => b - a);
+    const nv = NEG_POOL.map((n) => quirkPts(c, n)[0]).sort((a, b) => a - b);
+    const max = pv[0] + pv[1] + nv[nv.length - 1];
+    const min = nv[0] + nv[1] + (R.core ? R.core.length * RW.coreMissing : 0) + Math.min(pv[pv.length - 1], 0);
+    return (SIM[clsId] = { raws, max, min, median: raws[raws.length >> 1] });
+  }
   function recruitScore(clsId, names, skillIdx, lvl, ctx) {
-    const c = CLS[clsId], R = c.recruit || {}, kind = R.kind || 'hybrid';
-    const lockSet = new Set(c.lock.map((x) => x.q)), avoidSet = new Set(c.avoid.map((x) => x.q));
-    const rows = [['기본 점수 Base', 50, '']];
-    for (const n of names) {
-      const q = QBY[n];
-      if (!q) continue;
-      let pts = 0, why = '';
-      if (q.type === 'disease') { pts = q.group === 'curse' ? RW.curse : RW.disease; why = '질병: 요양원 치료비 필요'; }
-      else if (q.type === 'positive') {
-        const off = (kind === 'ranged' && MELEE_Q.includes(n)) || (kind === 'melee' && RANGED_Q.includes(n));
-        if (off) { pts = 0; why = '이 직업 공격 방식에 적용 안 됨'; }
-        else if (lockSet.has(n)) { pts = RW.classLock; why = '이 직업 추천 잠금'; }
-        else if (q.lock_en && !(kind === 'hybrid' && (MELEE_Q.includes(n) || RANGED_Q.includes(n)))) { pts = RW.univLock; why = '공통 추천 잠금'; }
-        else if (MINOR_POS.test(n)) { pts = RW.minorPos; why = '마을·탐색·특정 파티원 한정 효과'; }
-        else { pts = RW.pos; why = '일반 긍정 기벽'; }
-      } else {
-        const off = (kind === 'ranged' && MELEE_NEG.includes(n)) || (kind === 'melee' && RANGED_NEG.includes(n));
-        if (off) { pts = RW.offRole; why = '이 직업엔 거의 영향 없음'; }
-        else {
-          pts = q.tier === 1 ? RW.tier1 : q.tier === 2 ? RW.tier2 : RW.tier3;
-          why = q.tier === 1 ? '✚ 최우선 치료 등급' : q.tier === 2 ? '◆ 여유 될 때 치료 등급' : '○ 무시 가능 등급';
-          if (avoidSet.has(n)) { pts += RW.classAvoid; why += ' + 이 직업이 피할 기벽'; }
-        }
-      }
-      rows.push([`${n} ${q.ko}`, pts, why]);
-    }
-    if (R.core) {
-      const have = new Set(skillIdx.map((i) => R.skills[i]));
-      const miss = R.core.filter((k) => !have.has(k));
-      if (miss.length) rows.push([`핵심 스킬 없음 Missing: ${miss.join(', ')}`, miss.length * RW.coreMissing, '길드에서 배울 수 있음 (골드)']);
-    }
-    if (lvl > 0) rows.push([`결의 레벨 ${lvl} Resolve level`, lvl * RW.level, '레벨업 비용·시간 절약']);
-    if (ctx.includes('n')) rows.push(['로스터에 없는 직업 New class', RW.newClass, '파티 조합 선택지 증가']);
-    if (ctx.includes('s')) rows.push(['로스터 8명 미만 Small roster', RW.smallRoster, '교대·요양원 보낼 인원 필요']);
-    const total = rows.reduce((a, r) => a + r[1], 0);
+    const c = CLS[clsId], R = c.recruit || {};
+    const rows = [];
+    for (const n of names) if (QBY[n]) { const [p, w] = quirkPts(c, n); rows.push([`${n} ${QBY[n].ko}`, p, w]); }
+    const miss = missingCore(R, skillIdx);
+    if (miss.length) rows.push([`핵심 스킬 없음 Missing: ${miss.join(', ')}`, miss.length * RW.coreMissing, '길드에서 배울 수 있음 (골드)']);
+    const raw = rows.reduce((a, r) => a + r[1], 0);
+    const sim = simFor(clsId);
+    let below = 0, eq = 0;
+    for (const x of sim.raws) { if (x < raw) below++; else if (x === raw) eq++; }
+    const pct = Math.round((100 * (below + eq / 2)) / sim.raws.length);
+    const extra = [];
+    if (lvl > 0) extra.push([`결의 레벨 ${lvl} Resolve level`, lvl * RX.level, '레벨업 비용·시간 절약']);
+    if (ctx.includes('n')) extra.push(['로스터에 없는 직업 New class', RX.newClass, '파티 조합 선택지 증가']);
+    if (ctx.includes('s')) extra.push(['로스터 8명 미만 Small roster', RX.smallRoster, '교대·요양원 보낼 인원 필요']);
+    const total = Math.max(0, Math.min(100, pct + extra.reduce((a, r) => a + r[1], 0)));
     const verdict = total >= RECRUIT_AT ? ['go', '영입 Recruit'] : total >= SKIP_BELOW ? ['hold', '보류: 자리·인원 상황 보고 결정 Hold'] : ['skip', '거르기 Skip'];
-    return { rows, total, verdict };
+    return { rows, raw, pct, extra, total, verdict, sim };
   }
   function renderRecruit() {
     const st = state.r;
@@ -250,8 +281,12 @@
     $('#r-new').checked = st.ctx.includes('n');
     $('#r-small').checked = st.ctx.includes('s');
     const res = recruitScore(st.cls, names, sk, lvl, st.ctx);
-    $('#r-result').innerHTML = `<div class="score ${res.verdict[0]}"><b>${res.total}</b><span>${esc(res.verdict[1])}</span></div>
-      <table class="breakdown"><tbody>${res.rows.map(([l, p, w]) => `<tr><td>${esc(l)}<small>${esc(w)}</small></td><td class="${p > 0 ? 't1' : p < 0 ? 't-1' : 't0'}">${p > 0 ? '+' : ''}${p}</td></tr>`).join('')}</tbody></table>`;
+    $('#r-result').innerHTML = `<div class="score ${res.verdict[0]}"><b>${res.total}</b><span>${esc(res.verdict[1])}<small>0레벨 ${esc(c.ko)} 신병 100명 중 약 ${res.pct}명보다 나음 (원점수 ${res.raw > 0 ? '+' : ''}${res.raw}, 이 직업 신병 중앙값 ${res.sim.median}, 이론상 ${res.sim.min}~+${res.sim.max})</small></span></div>
+      <table class="breakdown"><tbody>
+      ${res.rows.map(([l, p, w]) => `<tr><td>${esc(l)}<small>${esc(w)}</small></td><td class="${p > 0 ? 't1' : p < 0 ? 't-1' : 't0'}">${p > 0 ? '+' : ''}${p}</td></tr>`).join('') || '<tr><td>기벽·스킬 감점 없음</td><td class="t0">0</td></tr>'}
+      <tr class="sub"><td>신병 대비 백분위 Percentile vs fresh recruits<small>원점수 ${res.raw} → 0레벨 신병 4,000명 시뮬레이션 중 ${res.pct}번째 백분위</small></td><td>${res.pct}</td></tr>
+      ${res.extra.map(([l, p, w]) => `<tr><td>${esc(l)}<small>${esc(w)}</small></td><td class="t1">+${p}</td></tr>`).join('')}
+      </tbody></table>`;
   }
   (function wireRecruit() {
     const list = $('#r-qlist');
@@ -284,11 +319,11 @@
     $('#r-examples').addEventListener('click', (e) => {
       const b = e.target.closest('[data-ex]'); if (!b) return;
       const [, cls, qs, sk] = REXAMPLES[b.dataset.ex];
-      // Week-2 roster: 4 heroes (Crusader, Highwayman, Plague Doctor, Vestal), so a Houndmaster is a new class.
-      Object.assign(state.r, { cls, q: qs.join('|'), sk: sk.join(''), lvl: '0', ctx: (cls === 'houndmaster' ? 'n' : '') + 's' });
+      // Roster when they appeared (weeks 2-3): Crusader, Highwayman, Plague Doctor, Vestal (+ Houndmaster from week 3).
+      Object.assign(state.r, { cls, q: qs.join('|'), sk: sk.join(''), lvl: '0', ctx: (['houndmaster', 'occultist'].includes(cls) ? 'n' : '') + 's' });
       update();
     });
-    $('#r-weights').textContent = `가중치 Weights: 직업 추천 잠금 +${RW.classLock} · 공통 추천 잠금 +${RW.univLock} · 일반 긍정 +${RW.pos} · 한정 효과 긍정 +${RW.minorPos} · ✚ ${RW.tier1} · ◆ ${RW.tier2} · ○ ${RW.tier3} · 직업이 피할 기벽 추가 ${RW.classAvoid} · 공격 방식 안 맞는 부정 ${RW.offRole} · 질병 ${RW.disease} · 진홍의 저주 ${RW.curse} · 핵심 스킬 없음 ${RW.coreMissing}/개 · 레벨 +${RW.level}/레벨 · 새 직업 +${RW.newClass} · 로스터 8명 미만 +${RW.smallRoster}. 기준: ${RECRUIT_AT}점 이상 영입, ${SKIP_BELOW}~${RECRUIT_AT - 1} 보류, ${SKIP_BELOW}점 미만 거르기.`;
+    $('#r-weights').textContent = `원점수 가중치 Raw weights: 직업 추천 잠금 +${RW.classLock} · 공통 추천 잠금 +${RW.univLock} · 일반 긍정 +${RW.pos} · 한정 효과 긍정 +${RW.minorPos} · ✚ ${RW.tier1} · ◆ ${RW.tier2} · ○ ${RW.tier3} · 직업이 피할 기벽 추가 ${RW.classAvoid} · 공격 방식 안 맞는 부정 ${RW.offRole} · 질병 ${RW.disease} · 진홍의 저주 ${RW.curse} · 핵심 스킬 없음 ${RW.coreMissing}/개. 점수 = 같은 직업 0레벨 신병(긍정 1~2개, 부정 1~2개 무작위, 스킬 7개 중 4개) 4,000명 중 백분위, 그 위에 레벨 +${RX.level}/레벨 · 새 직업 +${RX.newClass} · 로스터 8명 미만 +${RX.smallRoster} (최대 100). 기준: ${RECRUIT_AT}점 이상 영입, ${SKIP_BELOW}~${RECRUIT_AT - 1} 보류, ${SKIP_BELOW}점 미만 거르기.`;
   })();
 
   // ---------- CURIOS ----------
