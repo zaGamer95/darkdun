@@ -12,6 +12,7 @@
     q: { s: '', type: 'all', group: 'all', flag: 'all' },
     c: { s: '', region: 'all', item: 'all' },
     p: { region: 'ruins', length: 'short' },
+    j: { cls: 'crusader' },
   };
   function readHash() {
     const h = new URLSearchParams(location.hash.slice(1));
@@ -51,7 +52,11 @@
     ['disease', 'Disease', '일반 질병'],
     ['curse', 'Crimson Curse', '진홍의 저주'],
   ];
-  const FLAGS = [['all', 'Any', '전체'], ['lock', '★ Lock-worthy', '추천 잠금'], ['cure', '✚ Treat first', '우선 치료'], ['base', 'Base game only', '본편만'], ['dlc', 'DLC only', 'DLC만']];
+  const FLAGS = [['all', 'Any', '전체'], ['lock', '★ Lock-worthy', '추천 잠금'], ['cure', '✚ Treat ASAP', '최우선 치료'],
+    ['soon', '◆ Treat soon', '여유 될 때 치료'], ['minor', '○ Can ignore', '무시 가능'], ['base', 'Base game only', '본편만'], ['dlc', 'DLC only', 'DLC만']];
+  const TIER = { 1: ['cure', '✚ 최우선 치료 Treat ASAP'], 2: ['soon', '◆ 여유 될 때 치료 Treat soon'], 3: ['minor', '○ 무시 가능 Can ignore'] };
+  const CLS = Object.fromEntries((D.classes || []).map((c) => [c.id, c]));
+  const QBY = Object.fromEntries(D.quirks.map((q) => [q.name, q]));
   const DLC = { CoM: 'The Color of Madness', CC: 'The Crimson Court' };
   const GROUP_KO = Object.fromEntries(GROUPS.map(([id, en, ko]) => [id, ko]));
   const TYPE_KO = { positive: '긍정', negative: '부정', disease: '질병' };
@@ -68,9 +73,10 @@
     const list = D.quirks.filter((q) => {
       if (st.type !== 'all' && q.type !== st.type) return false;
       if (st.group !== 'all' && q.group !== st.group) return false;
-      const n = q.note_ko || '';
-      if (st.flag === 'lock' && !n.includes('추천 잠금')) return false;
-      if (st.flag === 'cure' && !n.includes('우선 치료')) return false;
+      if (st.flag === 'lock' && !q.lock_en) return false;
+      if (st.flag === 'cure' && q.tier !== 1) return false;
+      if (st.flag === 'soon' && q.tier !== 2) return false;
+      if (st.flag === 'minor' && q.tier !== 3) return false;
       if (st.flag === 'base' && q.dlc) return false;
       if (st.flag === 'dlc' && !q.dlc) return false;
       return terms.every((t) => q._t.includes(t));
@@ -81,29 +87,73 @@
       : '<p class="empty">결과가 없습니다. No matches.</p>';
   }
   function quirkCard(q) {
-    const n = q.note_ko || '';
     const tags = [
       `<span class="tag">${TYPE_KO[q.type]} · ${esc(GROUP_KO[q.group])}</span>`,
       q.dlc ? `<span class="tag dlc">${esc(DLC[q.dlc])}</span>` : '',
-      n.includes('추천 잠금') ? '<span class="tag lock">★ 추천 잠금</span>' : '',
-      n.includes('우선 치료') ? '<span class="tag cure">✚ 우선 치료</span>' : '',
+      q.lock_en ? '<span class="tag lock">★ 추천 잠금</span>' : '',
+      q.tier ? `<span class="tag ${TIER[q.tier][0]}">${TIER[q.tier][1]}</span>` : '',
     ].join('');
-    const extra = n.replace(/추천 잠금( \([^)]*\))?|우선 치료( \([^)]*\))?/g, (m) => (m.includes('(') ? m.replace(/^[^(]*/, '') : '')).trim();
+    const extra = q.note_ko || '';
+    const why = q.tier ? [q.why_ko, q.why_en] : q.lock_en ? [q.lock_ko, q.lock_en] : null;
+    const cls = (q.classes || []).filter((id) => CLS[id]);
     return `<article class="card ${q.type}">
       <h3>${esc(q.name)}<span class="ko">${esc(q.ko)}</span></h3>
       <div class="meta">${tags}</div>
       <p class="eff en">${esc(q.effects_en)}</p>
       <p class="eff kor">${esc(q.effects_ko)}</p>
+      ${why ? `<p class="why">${esc(why[0])}<small>${esc(why[1])}</small></p>` : ''}
       ${extra ? `<p class="note-line">${esc(extra)}</p>` : ''}
+      ${cls.length ? `<p class="pair">잠그면 좋은 직업 Good on: ${cls.map((id) => `<button data-cls="${id}">${esc(CLS[id].en)} <small>${esc(CLS[id].ko)}</small></button>`).join(', ')}</p>` : ''}
       ${q.pair ? `<p class="pair">반대 기벽 Opposite: <button data-pair="${esc(q.pair)}">${esc(q.pair)}</button></p>` : ''}
     </article>`;
   }
   $('#q-list').addEventListener('click', (e) => {
+    const c = e.target.closest('[data-cls]');
+    if (c) { state.j.cls = c.dataset.cls; state.tab = 'jobs'; update(); window.scrollTo(0, 0); return; }
     const b = e.target.closest('[data-pair]');
     if (!b) return;
     Object.assign(state.q, { s: b.dataset.pair, type: 'all', group: 'all', flag: 'all' });
     $('#q-search').value = b.dataset.pair;
     update();
+  });
+
+  // ---------- CLASS PICKS ----------
+  function pickRow(x, kind) {
+    const q = QBY[x.q];
+    const t = q && q.tier ? ` <span class="tag ${TIER[q.tier][0]}">${TIER[q.tier][1].replace(/ [A-Z].*$/, '')}</span>` : '';
+    return `<li class="${kind}"><button class="qlink" data-q="${esc(x.q)}">${esc(x.q)}</button> <span class="ko">${esc(q ? q.ko : '')}</span>${t}
+      <span class="eff-inline">${esc(q ? q.effects_en : '')}${q ? ` · ${esc(q.effects_ko)}` : ''}</span>
+      ${x.ko || x.en ? `<span class="why-inline">${esc(x.ko)}${x.en ? ` <small>${esc(x.en)}</small>` : ''}</span>` : ''}
+      <span class="src">[${esc(x.src)}]</span></li>`;
+  }
+  function renderJobs() {
+    const st = state.j;
+    if (!CLS[st.cls]) st.cls = D.classes[0].id;
+    chips($('#j-cls'), D.classes.map((c) => [c.id, c.en, c.ko]), st.cls, (v) => { st.cls = v; update(); });
+    const c = CLS[st.cls];
+    const univ = D.quirks.filter((q) => q.lock_en);
+    const worst = D.quirks.filter((q) => q.tier === 1);
+    $('#j-body').innerHTML = `
+      <div class="card class-head"><h3>${esc(c.en)}<span class="ko">${esc(c.ko)}</span></h3>
+        <p class="eff en">${esc(c.role_en)}</p><p class="eff kor">${esc(c.role_ko)}</p>
+        ${c.tip_ko ? `<p class="why">${esc(c.tip_ko)}<small>${esc(c.tip_en)}</small></p>` : ''}</div>
+      <div class="picks">
+        <div class="card positive"><h4>★ Lock these 잠글 기벽</h4><ul class="plist">${c.lock.map((x) => pickRow(x, 'good')).join('')}</ul></div>
+        <div class="card negative"><h4>✚ Avoid / remove 피하거나 지울 기벽</h4>
+          <ul class="plist">${c.avoid.map((x) => pickRow(x, 'bad')).join('')}</ul>
+          <p class="note-line">+ 모든 직업 공통 최우선 치료 (All classes, treat ASAP): ${worst.map((q) => `<button class="qlink" data-q="${esc(q.name)}">${esc(q.name)}</button>`).join(', ')}</p></div>
+      </div>
+      <h3 class="section-h">모든 직업 공통 추천 잠금 <small>Good on almost anyone</small></h3>
+      <ul class="plist card">${univ.map((q) => `<li class="good"><button class="qlink" data-q="${esc(q.name)}">${esc(q.name)}</button> <span class="ko">${esc(q.ko)}</span> <span class="eff-inline">${esc(q.effects_en)}</span><span class="why-inline">${esc(q.lock_ko)}</span></li>`).join('')}</ul>`;
+  }
+  $('#j-body').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-q]');
+    if (!b) return;
+    Object.assign(state.q, { s: b.dataset.q, type: 'all', group: 'all', flag: 'all' });
+    $('#q-search').value = b.dataset.q;
+    state.tab = 'quirks';
+    update();
+    window.scrollTo(0, 0);
   });
 
   // ---------- CURIOS ----------
@@ -271,6 +321,7 @@
     document.querySelectorAll('.panel').forEach((p) => (p.hidden = p.id !== 'tab-' + state.tab));
     if (state.tab === 'quirks') renderQuirks();
     else if (state.tab === 'curios') renderCurios();
+    else if (state.tab === 'jobs') renderJobs();
     else renderProvisions();
     writeHash();
   }
@@ -282,7 +333,7 @@
   $('#c-search').addEventListener('input', (e) => { state.c.s = e.target.value; update(); });
 
   readHash();
-  if (!['quirks', 'curios', 'provisions'].includes(state.tab)) state.tab = 'quirks';
+  if (!['quirks', 'jobs', 'curios', 'provisions'].includes(state.tab)) state.tab = 'quirks';
   $('#q-search').value = state.q.s;
   $('#c-search').value = state.c.s;
   update();

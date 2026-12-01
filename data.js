@@ -8,7 +8,10 @@ window.DD_DATA = {
 "ko": "짐승 혐오",
 "effects_en": "+15% DMG and -15% Stress vs Beast",
 "effects_ko": "짐승 상대 피해 +15%, 스트레스 -15%",
-"pair": "Fear of Beasts"
+"pair": "Fear of Beasts",
+"classes": [
+"houndmaster"
+]
 },
 {
 "type": "positive",
@@ -17,7 +20,10 @@ window.DD_DATA = {
 "ko": "짐승 학살자",
 "effects_en": "+10 ACC and +5% CRIT vs Beast",
 "effects_ko": "짐승 상대 명중 +10, 치명 +5%",
-"pair": "Zoophobia"
+"pair": "Zoophobia",
+"classes": [
+"houndmaster"
+]
 },
 {
 "type": "positive",
@@ -26,7 +32,11 @@ window.DD_DATA = {
 "ko": "응고 체질",
 "effects_en": "+15% Bleed Resist",
 "effects_ko": "출혈 저항 +15%",
-"pair": "Anemic"
+"pair": "Anemic",
+"classes": [
+"flagellant",
+"shieldbreaker"
+]
 },
 {
 "type": "positive",
@@ -35,7 +45,10 @@ window.DD_DATA = {
 "ko": "위기의 강타자",
 "effects_en": "+5% CRIT if HP below 50%",
 "effects_ko": "HP 50% 미만 시 치명 +5%",
-"pair": "Dud Hitter"
+"pair": "Dud Hitter",
+"classes": [
+"flagellant"
+]
 },
 {
 "type": "positive",
@@ -53,7 +66,13 @@ window.DD_DATA = {
 "ko": "치명적",
 "effects_en": "+2% CRIT",
 "effects_ko": "치명 +2%",
-"pair": "Misses the Spot"
+"pair": "Misses the Spot",
+"classes": [
+"highwayman",
+"arbalest",
+"grave_robber",
+"hellion"
+]
 },
 {
 "type": "positive",
@@ -63,7 +82,13 @@ window.DD_DATA = {
 "effects_en": "+5% CRIT Ranged Skills",
 "effects_ko": "원거리 스킬 치명 +5%",
 "pair": "Flawed Release",
-"note_ko": "추천 잠금 (원거리 영웅)"
+"note_ko": "원거리 영웅",
+"lock_en": "+5% ranged crit (GP, H). Ranged heroes only.",
+"lock_ko": "원거리 치명 +5% (GP, H). 원거리 영웅 전용.",
+"classes": [
+"arbalest",
+"musketeer"
+]
 },
 {
 "type": "positive",
@@ -72,7 +97,12 @@ window.DD_DATA = {
 "ko": "아침형 인간",
 "effects_en": "+2 SPD if Torch above 75",
 "effects_ko": "횃불 75 초과 시 속도 +2",
-"pair": "Nocturnal"
+"pair": "Nocturnal",
+"classes": [
+"plague_doctor",
+"vestal",
+"antiquarian"
+]
 },
 {
 "type": "positive",
@@ -89,7 +119,12 @@ window.DD_DATA = {
 "name": "Eldritch Slayer",
 "ko": "이계 학살자",
 "effects_en": "+10 ACC and +5% CRIT vs Eldritch",
-"effects_ko": "이계 상대 명중 +10, 치명 +5%"
+"effects_ko": "이계 상대 명중 +10, 치명 +5%",
+"classes": [
+"arbalest",
+"grave_robber",
+"occultist"
+]
 },
 {
 "type": "positive",
@@ -98,7 +133,15 @@ window.DD_DATA = {
 "ko": "회피 능숙",
 "effects_en": "+5 DODGE",
 "effects_ko": "회피 +5",
-"pair": "Clumsy"
+"pair": "Clumsy",
+"lock_en": "+5 DODGE at all times (GP).",
+"lock_ko": "항상 회피 +5 (GP).",
+"classes": [
+"antiquarian",
+"grave_robber",
+"jester",
+"man_at_arms"
+]
 },
 {
 "type": "positive",
@@ -127,7 +170,12 @@ window.DD_DATA = {
 "ko": "단단한 머리",
 "effects_en": "+15% Stun Resist",
 "effects_ko": "기절 저항 +15%",
-"pair": "Shocker"
+"pair": "Shocker",
+"classes": [
+"vestal",
+"houndmaster",
+"man_at_arms"
+]
 },
 {
 "type": "positive",
@@ -137,7 +185,12 @@ window.DD_DATA = {
 "effects_en": "+20% Healing Skills",
 "effects_ko": "치유 스킬 효과 +20%",
 "pair": "Bad Healer",
-"dlc": "CoM"
+"dlc": "CoM",
+"classes": [
+"vestal",
+"musketeer",
+"occultist"
+]
 },
 {
 "type": "positive",
@@ -155,7 +208,10 @@ window.DD_DATA = {
 "ko": "마지막 숨결",
 "effects_en": "+1 SPD if HP below 50%",
 "effects_ko": "HP 50% 미만 시 속도 +1",
-"pair": "Winded"
+"pair": "Winded",
+"classes": [
+"flagellant"
+]
 },
 {
 "type": "positive",
@@ -164,7 +220,10 @@ window.DD_DATA = {
 "ko": "잠복자",
 "effects_en": "+10% DMG if Torch below 26",
 "effects_ko": "횃불 26 미만 시 피해 +10%",
-"pair": "Night Blindness"
+"pair": "Night Blindness",
+"classes": [
+"jester"
+]
 },
 {
 "type": "positive",
@@ -175,7 +234,12 @@ window.DD_DATA = {
 "effects_ko": "속도 +2, 회피 +5",
 "pair": "Fading",
 "dlc": "CoM",
-"note_ko": "추천 잠금"
+"lock_en": "+2 SPD and +5 DODGE at all times.",
+"lock_ko": "항상 속도 +2, 회피 +5.",
+"classes": [
+"highwayman",
+"houndmaster"
+]
 },
 {
 "type": "positive",
@@ -184,7 +248,10 @@ window.DD_DATA = {
 "ko": "인간 혐오",
 "effects_en": "+15% DMG and -15% Stress vs Human",
 "effects_ko": "인간 상대 피해 +15%, 스트레스 -15%",
-"pair": "Fear of Mankind"
+"pair": "Fear of Mankind",
+"classes": [
+"bounty_hunter"
+]
 },
 {
 "type": "positive",
@@ -193,7 +260,10 @@ window.DD_DATA = {
 "ko": "인간 학살자",
 "effects_en": "+10 ACC and +5% CRIT vs Human",
 "effects_ko": "인간 상대 명중 +10, 치명 +5%",
-"pair": "Automatonophobia"
+"pair": "Automatonophobia",
+"classes": [
+"bounty_hunter"
+]
 },
 {
 "type": "positive",
@@ -212,7 +282,10 @@ window.DD_DATA = {
 "ko": "타고난 눈",
 "effects_en": "+5 ACC Ranged Skills",
 "effects_ko": "원거리 스킬 명중 +5",
-"pair": "Lazy Eye"
+"pair": "Lazy Eye",
+"classes": [
+"plague_doctor"
+]
 },
 {
 "type": "positive",
@@ -221,7 +294,12 @@ window.DD_DATA = {
 "ko": "타고난 스윙",
 "effects_en": "+5 ACC",
 "effects_ko": "명중 +5",
-"pair": "The Yips"
+"pair": "The Yips",
+"classes": [
+"highwayman",
+"hellion",
+"leper"
+]
 },
 {
 "type": "positive",
@@ -230,7 +308,10 @@ window.DD_DATA = {
 "ko": "올빼미",
 "effects_en": "+2 SPD if Torch below 26",
 "effects_ko": "횃불 26 미만 시 속도 +2",
-"pair": "Diurnal"
+"pair": "Diurnal",
+"classes": [
+"jester"
+]
 },
 {
 "type": "positive",
@@ -240,7 +321,11 @@ window.DD_DATA = {
 "effects_en": "+4 SPD and +5 DODGE on First Round",
 "effects_ko": "첫 라운드 속도 +4, 회피 +5",
 "pair": "Off Guard",
-"note_ko": "추천 잠금"
+"lock_en": "+4 SPD, +5 DODGE on round 1 (GP, S). O dislikes first-round speed quirks.",
+"lock_ko": "1라운드 속도 +4, 회피 +5 (GP, S). O는 1라운드 한정 속도 기벽을 비추.",
+"classes": [
+"grave_robber"
+]
 },
 {
 "type": "positive",
@@ -249,7 +334,12 @@ window.DD_DATA = {
 "ko": "빛 애호",
 "effects_en": "-20% Stress if Torch above 75",
 "effects_ko": "횃불 75 초과 시 스트레스 -20%",
-"pair": "Phengophobia"
+"pair": "Phengophobia",
+"classes": [
+"plague_doctor",
+"abomination",
+"shieldbreaker"
+]
 },
 {
 "type": "positive",
@@ -259,7 +349,13 @@ window.DD_DATA = {
 "effects_en": "+5% CRIT Melee Skills",
 "effects_ko": "근접 스킬 치명 +5%",
 "pair": "Weak Grip",
-"note_ko": "추천 잠금 (근접 영웅)"
+"note_ko": "근접 영웅",
+"lock_en": "+5% melee crit (GP, S). Melee heroes only.",
+"lock_ko": "근접 치명 +5% (GP, S). 근접 영웅 전용.",
+"classes": [
+"bounty_hunter",
+"hellion"
+]
 },
 {
 "type": "positive",
@@ -269,7 +365,8 @@ window.DD_DATA = {
 "effects_en": "+4 SPD on First Round",
 "effects_ko": "첫 라운드 속도 +4",
 "pair": "Slowdraw",
-"note_ko": "추천 잠금"
+"lock_en": "+4 SPD on round 1 (GP, S).",
+"lock_ko": "1라운드 속도 +4 (GP, S)."
 },
 {
 "type": "positive",
@@ -279,7 +376,18 @@ window.DD_DATA = {
 "effects_en": "+2 SPD",
 "effects_ko": "속도 +2",
 "pair": "Slow Reflexes",
-"note_ko": "추천 잠금"
+"lock_en": "Permanent +2 SPD: acting first matters for every class (GP, S, O).",
+"lock_ko": "항상 속도 +2. 선공은 모든 직업에 중요 (GP, S, O).",
+"classes": [
+"highwayman",
+"plague_doctor",
+"vestal",
+"antiquarian",
+"bounty_hunter",
+"houndmaster",
+"jester",
+"occultist"
+]
 },
 {
 "type": "positive",
@@ -315,7 +423,10 @@ window.DD_DATA = {
 "ko": "재기",
 "effects_en": "+10% DMG if HP below 50%",
 "effects_ko": "HP 50% 미만 시 피해 +10%",
-"pair": "Tuckered Out"
+"pair": "Tuckered Out",
+"classes": [
+"flagellant"
+]
 },
 {
 "type": "positive",
@@ -334,7 +445,14 @@ window.DD_DATA = {
 "effects_en": "+10% DMG Melee Skills",
 "effects_ko": "근접 스킬 피해 +10%",
 "pair": "Torn Rotator",
-"note_ko": "추천 잠금 (근접 영웅)"
+"note_ko": "근접 영웅",
+"lock_en": "+10% melee damage (GP, S). Melee heroes only.",
+"lock_ko": "근접 피해 +10% (GP, S). 근접 영웅 전용.",
+"classes": [
+"crusader",
+"abomination",
+"hellion"
+]
 },
 {
 "type": "positive",
@@ -354,7 +472,13 @@ window.DD_DATA = {
 "effects_en": "-10% Stress",
 "effects_ko": "스트레스 -10%",
 "pair": "Nervous",
-"note_ko": "추천 잠금"
+"lock_en": "-10% stress from everything (GP, H).",
+"lock_ko": "모든 스트레스 -10% (GP, H).",
+"classes": [
+"plague_doctor",
+"vestal",
+"abomination"
+]
 },
 {
 "type": "positive",
@@ -363,7 +487,10 @@ window.DD_DATA = {
 "ko": "스트레스 단식",
 "effects_en": "-100% Food Consumed if Stress above 50",
 "effects_ko": "스트레스 50 초과 시 식량 소모 -100%",
-"pair": "Stress Eater"
+"pair": "Stress Eater",
+"classes": [
+"flagellant"
+]
 },
 {
 "type": "positive",
@@ -372,7 +499,10 @@ window.DD_DATA = {
 "ko": "짙은 피",
 "effects_en": "+10% Blight Resist",
 "effects_ko": "중독 저항 +10%",
-"pair": "Thin Blooded"
+"pair": "Thin Blooded",
+"classes": [
+"shieldbreaker"
+]
 },
 {
 "type": "positive",
@@ -382,7 +512,15 @@ window.DD_DATA = {
 "effects_en": "+10% MAX HP",
 "effects_ko": "최대 HP +10%",
 "pair": "Fragile",
-"note_ko": "추천 잠금"
+"lock_en": "+10% max HP (GP, H, G).",
+"lock_ko": "최대 HP +10% (GP, H, G).",
+"classes": [
+"crusader",
+"highwayman",
+"leper",
+"man_at_arms",
+"shieldbreaker"
+]
 },
 {
 "type": "positive",
@@ -392,7 +530,15 @@ window.DD_DATA = {
 "effects_en": "+10% PROT",
 "effects_ko": "방어 +10%",
 "pair": "Soft",
-"note_ko": "추천 잠금 (탱커)"
+"note_ko": "탱커",
+"lock_en": "+10% PROT; best on front-liners (GP, H, O).",
+"lock_ko": "방어 +10%. 전열에 특히 좋음 (GP, H, O).",
+"classes": [
+"crusader",
+"leper",
+"man_at_arms",
+"shieldbreaker"
+]
 },
 {
 "type": "positive",
@@ -410,7 +556,10 @@ window.DD_DATA = {
 "ko": "부정한 것 학살자",
 "effects_en": "+10 ACC and +5% CRIT vs Unholy",
 "effects_ko": "불경 상대 명중 +10, 치명 +5%",
-"pair": "Satanophobia"
+"pair": "Satanophobia",
+"classes": [
+"crusader"
+]
 },
 {
 "type": "positive",
@@ -420,7 +569,13 @@ window.DD_DATA = {
 "effects_en": "+10% DMG Ranged Skills",
 "effects_ko": "원거리 스킬 피해 +10%",
 "pair": "Scattering",
-"note_ko": "추천 잠금 (원거리 영웅)"
+"note_ko": "원거리 영웅",
+"lock_en": "+10% ranged damage (GP, H). Ranged heroes only.",
+"lock_ko": "원거리 피해 +10% (GP, H). 원거리 영웅 전용.",
+"classes": [
+"arbalest",
+"musketeer"
+]
 },
 {
 "type": "positive",
@@ -429,7 +584,12 @@ window.DD_DATA = {
 "ko": "굴하지 않음",
 "effects_en": "+10% Death Blow Resist",
 "effects_ko": "죽음의 일격 저항 +10%",
-"pair": "Weak Grip on Life"
+"pair": "Weak Grip on Life",
+"classes": [
+"vestal",
+"antiquarian",
+"occultist"
+]
 },
 {
 "type": "positive",
@@ -447,7 +607,11 @@ window.DD_DATA = {
 "ko": "빛의 전사",
 "effects_en": "+10% DMG if Torch above 75",
 "effects_ko": "횃불 75 초과 시 피해 +10%",
-"pair": "Light Sensitive"
+"pair": "Light Sensitive",
+"classes": [
+"crusader",
+"hellion"
+]
 },
 {
 "type": "positive",
@@ -538,7 +702,10 @@ window.DD_DATA = {
 "name": "Fated",
 "ko": "운명적",
 "effects_en": "10% chance to turn any MISS into a HIT",
-"effects_ko": "빗나감을 10% 확률로 명중으로 전환"
+"effects_ko": "빗나감을 10% 확률로 명중으로 전환",
+"classes": [
+"leper"
+]
 },
 {
 "type": "positive",
@@ -556,7 +723,12 @@ window.DD_DATA = {
 "effects_en": "+25% DMG, +20 ACC, +5% CRIT on First Round",
 "effects_ko": "첫 라운드 피해 +25%, 명중 +20, 치명 +5%",
 "dlc": "CoM",
-"note_ko": "추천 잠금"
+"lock_en": "Big round-1 damage/ACC/crit spike (G, H).",
+"lock_ko": "1라운드 피해·명중·치명 대폭 상승 (G, H).",
+"classes": [
+"abomination",
+"leper"
+]
 },
 {
 "type": "positive",
@@ -573,7 +745,10 @@ window.DD_DATA = {
 "ko": "자연인",
 "effects_en": "+20% MAX HP, +20% Healing Received, +3 SPD while wearing no trinkets",
 "effects_ko": "장신구 미착용 시 최대 HP +20%, 받는 치유 +20%, 속도 +3",
-"dlc": "CoM"
+"dlc": "CoM",
+"classes": [
+"grave_robber"
+]
 },
 {
 "type": "positive",
@@ -671,7 +846,10 @@ window.DD_DATA = {
 "name": "Weald Tactician",
 "ko": "잡목숲 전술가",
 "effects_en": "+15% DMG in Weald",
-"effects_ko": "잡목숲에서 피해 +15%"
+"effects_ko": "잡목숲에서 피해 +15%",
+"classes": [
+"houndmaster"
+]
 },
 {
 "type": "positive",
@@ -688,7 +866,10 @@ window.DD_DATA = {
 "ko": "짐승 공포",
 "effects_en": "+15% Stress and -10 ACC vs Beast",
 "effects_ko": "짐승 상대 스트레스 +15%, 명중 -10",
-"pair": "Beast Hater"
+"pair": "Beast Hater",
+"tier": 2,
+"why_en": "Extra stress (and -ACC for \"Fear of\") vs one enemy type. Treat if your region is full of that type.",
+"why_ko": "특정 적 종류 상대로 스트레스 증가 (\"Fear of\"는 명중도 -10). 그 적이 많은 지역에 간다면 치료."
 },
 {
 "type": "negative",
@@ -697,7 +878,10 @@ window.DD_DATA = {
 "ko": "동물 공포증",
 "effects_en": "+20% Stress vs Beast",
 "effects_ko": "짐승 상대 스트레스 +20%",
-"pair": "Beast Slayer"
+"pair": "Beast Slayer",
+"tier": 2,
+"why_en": "Extra stress (and -ACC for \"Fear of\") vs one enemy type. Treat if your region is full of that type.",
+"why_ko": "특정 적 종류 상대로 스트레스 증가 (\"Fear of\"는 명중도 -10). 그 적이 많은 지역에 간다면 치료."
 },
 {
 "type": "negative",
@@ -706,7 +890,10 @@ window.DD_DATA = {
 "ko": "빈혈",
 "effects_en": "-10% Bleed Resist",
 "effects_ko": "출혈 저항 -10%",
-"pair": "Clotter"
+"pair": "Clotter",
+"tier": 3,
+"why_en": "Small or situational effect. Fix only when nothing worse is waiting.",
+"why_ko": "효과가 작거나 상황 한정. 더 나쁜 기벽이 없을 때만 치료."
 },
 {
 "type": "negative",
@@ -715,7 +902,10 @@ window.DD_DATA = {
 "ko": "헛방 타자",
 "effects_en": "-5% CRIT if HP below 50%",
 "effects_ko": "HP 50% 미만 시 치명 -5%",
-"pair": "Clutch Hitter"
+"pair": "Clutch Hitter",
+"tier": 3,
+"why_en": "Small or situational effect. Fix only when nothing worse is waiting.",
+"why_ko": "효과가 작거나 상황 한정. 더 나쁜 기벽이 없을 때만 치료."
 },
 {
 "type": "negative",
@@ -724,7 +914,10 @@ window.DD_DATA = {
 "ko": "해안 동굴 공포증",
 "effects_en": "+20% Stress in Cove",
 "effects_ko": "해안 동굴에서 스트레스 +20%",
-"pair": "Cove Adventurer"
+"pair": "Cove Adventurer",
+"tier": 2,
+"why_en": "+20% stress in that region. Only matters if the hero goes there.",
+"why_ko": "해당 지역 스트레스 +20%. 그 지역에 갈 영웅이면 치료."
 },
 {
 "type": "negative",
@@ -733,7 +926,10 @@ window.DD_DATA = {
 "ko": "급소 빗나감",
 "effects_en": "-2% CRIT",
 "effects_ko": "치명 -2%",
-"pair": "Deadly"
+"pair": "Deadly",
+"tier": 2,
+"why_en": "Accuracy / crit / dodge loss, or lost turns.",
+"why_ko": "명중·치명·회피 감소, 또는 턴 날림."
 },
 {
 "type": "negative",
@@ -742,7 +938,10 @@ window.DD_DATA = {
 "ko": "서툰 사격",
 "effects_en": "-5% CRIT Ranged Skills",
 "effects_ko": "원거리 스킬 치명 -5%",
-"pair": "Eagle Eye"
+"pair": "Eagle Eye",
+"tier": 2,
+"why_en": "Accuracy / crit / dodge loss, or lost turns.",
+"why_ko": "명중·치명·회피 감소, 또는 턴 날림."
 },
 {
 "type": "negative",
@@ -751,7 +950,10 @@ window.DD_DATA = {
 "ko": "야행성",
 "effects_en": "-2 SPD if Torch above 75",
 "effects_ko": "횃불 75 초과 시 속도 -2",
-"pair": "Early Riser"
+"pair": "Early Riser",
+"tier": 2,
+"why_en": "Speed loss: the enemy acts first more often (GP).",
+"why_ko": "속도 감소: 적이 먼저 행동하는 일이 잦아짐 (GP)."
 },
 {
 "type": "negative",
@@ -760,7 +962,10 @@ window.DD_DATA = {
 "ko": "이계 공포",
 "effects_en": "+15% Stress and -10 ACC vs Eldritch",
 "effects_ko": "이계 상대 스트레스 +15%, 명중 -10",
-"pair": "Eldritch Hater"
+"pair": "Eldritch Hater",
+"tier": 2,
+"why_en": "Extra stress (and -ACC for \"Fear of\") vs one enemy type. Treat if your region is full of that type.",
+"why_ko": "특정 적 종류 상대로 스트레스 증가 (\"Fear of\"는 명중도 -10). 그 적이 많은 지역에 간다면 치료."
 },
 {
 "type": "negative",
@@ -769,7 +974,10 @@ window.DD_DATA = {
 "ko": "서투름",
 "effects_en": "-5 DODGE",
 "effects_ko": "회피 -5",
-"pair": "Evasive"
+"pair": "Evasive",
+"tier": 2,
+"why_en": "Accuracy / crit / dodge loss, or lost turns.",
+"why_ko": "명중·치명·회피 감소, 또는 턴 날림."
 },
 {
 "type": "negative",
@@ -779,7 +987,10 @@ window.DD_DATA = {
 "effects_en": "-20% Healing Received",
 "effects_ko": "받는 치유 -20%",
 "pair": "Gifted",
-"dlc": "CoM"
+"dlc": "CoM",
+"tier": 2,
+"why_en": "Less healing received, or extra stress in common situations.",
+"why_ko": "받는 치유 감소, 또는 흔한 상황에서 스트레스 추가."
 },
 {
 "type": "negative",
@@ -789,7 +1000,10 @@ window.DD_DATA = {
 "effects_en": "Wyrd Reconstruction: -20% Healing Received",
 "effects_ko": "기괴한 재구성(오컬티스트)으로 받는 치유 -20%",
 "pair": "Gothic",
-"dlc": "CoM"
+"dlc": "CoM",
+"tier": 3,
+"why_en": "Only matters with a Jester / Vestal / Occultist in the party.",
+"why_ko": "파티에 광대 / 성녀 / 오컬티스트가 있을 때만 영향."
 },
 {
 "type": "negative",
@@ -798,7 +1012,10 @@ window.DD_DATA = {
 "ko": "충격에 약함",
 "effects_en": "-10% Stun Resist",
 "effects_ko": "기절 저항 -10%",
-"pair": "Hard Noggin"
+"pair": "Hard Noggin",
+"tier": 3,
+"why_en": "Small or situational effect. Fix only when nothing worse is waiting.",
+"why_ko": "효과가 작거나 상황 한정. 더 나쁜 기벽이 없을 때만 치료."
 },
 {
 "type": "negative",
@@ -809,7 +1026,10 @@ window.DD_DATA = {
 "effects_ko": "치유 스킬 효과 -20%",
 "pair": "Hippocratic",
 "dlc": "CoM",
-"note_ko": "치유 영웅이면 우선 치료"
+"note_ko": "치유 영웅이면 우선 치료",
+"tier": 3,
+"why_en": "Treat first on a healer (Vestal, Occultist, Arbalest/Musketeer bandage, Houndmaster); harmless on others.",
+"why_ko": "힐러(성녀, 오컬티스트, 석궁/머스킷 붕대, 사냥개 조련사)라면 우선 치료. 나머지 직업은 무해."
 },
 {
 "type": "negative",
@@ -818,7 +1038,10 @@ window.DD_DATA = {
 "ko": "변덕",
 "effects_en": "-5% Virtue Chance",
 "effects_ko": "미덕 확률 -5%",
-"pair": "Irrepressible"
+"pair": "Irrepressible",
+"tier": 3,
+"why_en": "Small or situational effect. Fix only when nothing worse is waiting.",
+"why_ko": "효과가 작거나 상황 한정. 더 나쁜 기벽이 없을 때만 치료."
 },
 {
 "type": "negative",
@@ -827,7 +1050,10 @@ window.DD_DATA = {
 "ko": "숨참",
 "effects_en": "-1 SPD if HP below 50%",
 "effects_ko": "HP 50% 미만 시 속도 -1",
-"pair": "Last Gasp"
+"pair": "Last Gasp",
+"tier": 2,
+"why_en": "Speed loss: the enemy acts first more often (GP).",
+"why_ko": "속도 감소: 적이 먼저 행동하는 일이 잦아짐 (GP)."
 },
 {
 "type": "negative",
@@ -836,7 +1062,10 @@ window.DD_DATA = {
 "ko": "야맹증",
 "effects_en": "-10% DMG if Torch below 26",
 "effects_ko": "횃불 26 미만 시 피해 -10%",
-"pair": "Lurker"
+"pair": "Lurker",
+"tier": 2,
+"why_en": "Damage loss (GP). Light Sensitive hurts most if you keep the torch high.",
+"why_ko": "피해 감소 (GP). 횃불을 높게 유지한다면 Light Sensitive가 가장 아픔."
 },
 {
 "type": "negative",
@@ -847,7 +1076,9 @@ window.DD_DATA = {
 "effects_ko": "속도 -2, 회피 -5",
 "pair": "Luminous",
 "dlc": "CoM",
-"note_ko": "우선 치료"
+"tier": 1,
+"why_en": "-2 SPD and -5 DODGE at all times.",
+"why_ko": "항상 속도 -2, 회피 -5."
 },
 {
 "type": "negative",
@@ -856,7 +1087,10 @@ window.DD_DATA = {
 "ko": "인간 공포",
 "effects_en": "+15% Stress and -10 ACC vs Human",
 "effects_ko": "인간 상대 스트레스 +15%, 명중 -10",
-"pair": "Mankind Hater"
+"pair": "Mankind Hater",
+"tier": 2,
+"why_en": "Extra stress (and -ACC for \"Fear of\") vs one enemy type. Treat if your region is full of that type.",
+"why_ko": "특정 적 종류 상대로 스트레스 증가 (\"Fear of\"는 명중도 -10). 그 적이 많은 지역에 간다면 치료."
 },
 {
 "type": "negative",
@@ -865,7 +1099,10 @@ window.DD_DATA = {
 "ko": "인형 공포증",
 "effects_en": "+20% Stress vs Human",
 "effects_ko": "인간 상대 스트레스 +20%",
-"pair": "Man Slayer"
+"pair": "Man Slayer",
+"tier": 2,
+"why_en": "Extra stress (and -ACC for \"Fear of\") vs one enemy type. Treat if your region is full of that type.",
+"why_ko": "특정 적 종류 상대로 스트레스 증가 (\"Fear of\"는 명중도 -10). 그 적이 많은 지역에 간다면 치료."
 },
 {
 "type": "negative",
@@ -875,7 +1112,10 @@ window.DD_DATA = {
 "effects_en": "Inspiring Tune: -20% Stress Heal Received",
 "effects_ko": "고무적인 선율(광대)로 받는 스트레스 회복 -20%",
 "pair": "Musical",
-"dlc": "CoM"
+"dlc": "CoM",
+"tier": 3,
+"why_en": "Only matters with a Jester / Vestal / Occultist in the party.",
+"why_ko": "파티에 광대 / 성녀 / 오컬티스트가 있을 때만 영향."
 },
 {
 "type": "negative",
@@ -884,7 +1124,10 @@ window.DD_DATA = {
 "ko": "게으른 눈",
 "effects_en": "-5 ACC Ranged Skills",
 "effects_ko": "원거리 스킬 명중 -5",
-"pair": "Natural Eye"
+"pair": "Natural Eye",
+"tier": 2,
+"why_en": "Accuracy / crit / dodge loss, or lost turns.",
+"why_ko": "명중·치명·회피 감소, 또는 턴 날림."
 },
 {
 "type": "negative",
@@ -893,7 +1136,10 @@ window.DD_DATA = {
 "ko": "입스",
 "effects_en": "-5 ACC",
 "effects_ko": "명중 -5",
-"pair": "Natural Swing"
+"pair": "Natural Swing",
+"tier": 2,
+"why_en": "Accuracy / crit / dodge loss, or lost turns.",
+"why_ko": "명중·치명·회피 감소, 또는 턴 날림."
 },
 {
 "type": "negative",
@@ -902,7 +1148,10 @@ window.DD_DATA = {
 "ko": "주행성",
 "effects_en": "-2 SPD if Torch below 26",
 "effects_ko": "횃불 26 미만 시 속도 -2",
-"pair": "Night Owl"
+"pair": "Night Owl",
+"tier": 2,
+"why_en": "Speed loss: the enemy acts first more often (GP).",
+"why_ko": "속도 감소: 적이 먼저 행동하는 일이 잦아짐 (GP)."
 },
 {
 "type": "negative",
@@ -911,7 +1160,10 @@ window.DD_DATA = {
 "ko": "방심",
 "effects_en": "-4 SPD and -5 DODGE on First Round",
 "effects_ko": "첫 라운드 속도 -4, 회피 -5",
-"pair": "On Guard"
+"pair": "On Guard",
+"tier": 2,
+"why_en": "Speed loss: the enemy acts first more often (GP).",
+"why_ko": "속도 감소: 적이 먼저 행동하는 일이 잦아짐 (GP)."
 },
 {
 "type": "negative",
@@ -920,7 +1172,10 @@ window.DD_DATA = {
 "ko": "햇빛 공포증",
 "effects_en": "+20% Stress if Torch above 75",
 "effects_ko": "횃불 75 초과 시 스트레스 +20%",
-"pair": "Photomania"
+"pair": "Photomania",
+"tier": 2,
+"why_en": "Less healing received, or extra stress in common situations.",
+"why_ko": "받는 치유 감소, 또는 흔한 상황에서 스트레스 추가."
 },
 {
 "type": "negative",
@@ -929,7 +1184,10 @@ window.DD_DATA = {
 "ko": "약한 악력",
 "effects_en": "-5% CRIT Melee Skills",
 "effects_ko": "근접 스킬 치명 -5%",
-"pair": "Precise Striker"
+"pair": "Precise Striker",
+"tier": 2,
+"why_en": "Accuracy / crit / dodge loss, or lost turns.",
+"why_ko": "명중·치명·회피 감소, 또는 턴 날림."
 },
 {
 "type": "negative",
@@ -938,7 +1196,10 @@ window.DD_DATA = {
 "ko": "느린 손",
 "effects_en": "-4 SPD on First Round",
 "effects_ko": "첫 라운드 속도 -4",
-"pair": "Quickdraw"
+"pair": "Quickdraw",
+"tier": 2,
+"why_en": "Speed loss: the enemy acts first more often (GP).",
+"why_ko": "속도 감소: 적이 먼저 행동하는 일이 잦아짐 (GP)."
 },
 {
 "type": "negative",
@@ -947,7 +1208,10 @@ window.DD_DATA = {
 "ko": "느린 반사 신경",
 "effects_en": "-1 SPD",
 "effects_ko": "속도 -1",
-"pair": "Quick Reflexes"
+"pair": "Quick Reflexes",
+"tier": 2,
+"why_en": "Speed loss: the enemy acts first more often (GP).",
+"why_ko": "속도 감소: 적이 먼저 행동하는 일이 잦아짐 (GP)."
 },
 {
 "type": "negative",
@@ -956,7 +1220,10 @@ window.DD_DATA = {
 "ko": "곱씹는 자",
 "effects_en": "-10% Stress Heal Received",
 "effects_ko": "받는 스트레스 회복 -10%",
-"pair": "Resilient"
+"pair": "Resilient",
+"tier": 2,
+"why_en": "Less healing received, or extra stress in common situations.",
+"why_ko": "받는 치유 감소, 또는 흔한 상황에서 스트레스 추가."
 },
 {
 "type": "negative",
@@ -965,7 +1232,10 @@ window.DD_DATA = {
 "ko": "병약",
 "effects_en": "-10% Disease Resist",
 "effects_ko": "질병 저항 -10%",
-"pair": "Robust"
+"pair": "Robust",
+"tier": 3,
+"why_en": "Small or situational effect. Fix only when nothing worse is waiting.",
+"why_ko": "효과가 작거나 상황 한정. 더 나쁜 기벽이 없을 때만 치료."
 },
 {
 "type": "negative",
@@ -974,7 +1244,10 @@ window.DD_DATA = {
 "ko": "폐허 공포증",
 "effects_en": "+20% Stress in Ruins",
 "effects_ko": "폐허에서 스트레스 +20%",
-"pair": "Ruins Adventurer"
+"pair": "Ruins Adventurer",
+"tier": 2,
+"why_en": "+20% stress in that region. Only matters if the hero goes there.",
+"why_ko": "해당 지역 스트레스 +20%. 그 지역에 갈 영웅이면 치료."
 },
 {
 "type": "negative",
@@ -983,7 +1256,10 @@ window.DD_DATA = {
 "ko": "녹초",
 "effects_en": "-10% DMG if HP below 50%",
 "effects_ko": "HP 50% 미만 시 피해 -10%",
-"pair": "Second Wind"
+"pair": "Second Wind",
+"tier": 2,
+"why_en": "Damage loss (GP). Light Sensitive hurts most if you keep the torch high.",
+"why_ko": "피해 감소 (GP). 횃불을 높게 유지한다면 Light Sensitive가 가장 아픔."
 },
 {
 "type": "negative",
@@ -992,7 +1268,10 @@ window.DD_DATA = {
 "ko": "형편없는 도박꾼",
 "effects_en": "+11.4% chance of losing money and +13.3% chance of losing trinkets while Gambling",
 "effects_ko": "도박 시 금화 손실 +11.4%, 장신구 손실 +13.3%",
-"pair": "Skilled Gambler"
+"pair": "Skilled Gambler",
+"tier": 3,
+"why_en": "Only matters if you gamble.",
+"why_ko": "도박을 할 때만 영향."
 },
 {
 "type": "negative",
@@ -1001,7 +1280,10 @@ window.DD_DATA = {
 "ko": "회전근 파열",
 "effects_en": "-5% DMG Melee Skills",
 "effects_ko": "근접 스킬 피해 -5%",
-"pair": "Slugger"
+"pair": "Slugger",
+"tier": 2,
+"why_en": "Damage loss (GP). Light Sensitive hurts most if you keep the torch high.",
+"why_ko": "피해 감소 (GP). 횃불을 높게 유지한다면 Light Sensitive가 가장 아픔."
 },
 {
 "type": "negative",
@@ -1011,7 +1293,10 @@ window.DD_DATA = {
 "effects_en": "Divine Grace, Divine Comfort: -20% Healing Received",
 "effects_ko": "신성한 은총·위안(성녀)으로 받는 치유 -20%",
 "pair": "Spiritual",
-"dlc": "CoM"
+"dlc": "CoM",
+"tier": 3,
+"why_en": "Only matters with a Jester / Vestal / Occultist in the party.",
+"why_ko": "파티에 광대 / 성녀 / 오컬티스트가 있을 때만 영향."
 },
 {
 "type": "negative",
@@ -1021,7 +1306,9 @@ window.DD_DATA = {
 "effects_en": "+10% Stress",
 "effects_ko": "스트레스 +10%",
 "pair": "Steady",
-"note_ko": "우선 치료"
+"tier": 1,
+"why_en": "+10% stress from every source: compounds over a whole run.",
+"why_ko": "모든 스트레스 +10%. 원정 내내 누적됨."
 },
 {
 "type": "negative",
@@ -1030,7 +1317,10 @@ window.DD_DATA = {
 "ko": "스트레스성 폭식",
 "effects_en": "+100% Food Consumed if Stress above 50",
 "effects_ko": "스트레스 50 초과 시 식량 소모 +100%",
-"pair": "Stress Faster"
+"pair": "Stress Faster",
+"tier": 1,
+"why_en": "Doubles food eaten when stress is above 50: food runs out and starvation adds stress.",
+"why_ko": "스트레스 50 이상이면 식량 2배 소모. 식량이 떨어지면 굶주림으로 스트레스 추가."
 },
 {
 "type": "negative",
@@ -1039,7 +1329,10 @@ window.DD_DATA = {
 "ko": "묽은 피",
 "effects_en": "-10% Blight Resist",
 "effects_ko": "중독 저항 -10%",
-"pair": "Thick Blooded"
+"pair": "Thick Blooded",
+"tier": 3,
+"why_en": "Small or situational effect. Fix only when nothing worse is waiting.",
+"why_ko": "효과가 작거나 상황 한정. 더 나쁜 기벽이 없을 때만 치료."
 },
 {
 "type": "negative",
@@ -1049,7 +1342,9 @@ window.DD_DATA = {
 "effects_en": "-10% MAX HP",
 "effects_ko": "최대 HP -10%",
 "pair": "Tough",
-"note_ko": "우선 치료"
+"tier": 1,
+"why_en": "Less max HP / less Death's Door survival: directly raises the risk of losing the hero.",
+"why_ko": "최대 HP 감소 / 죽음의 문턱 저항 감소. 영웅을 잃을 위험이 직접 올라감."
 },
 {
 "type": "negative",
@@ -1058,7 +1353,10 @@ window.DD_DATA = {
 "ko": "물렁함",
 "effects_en": "-5% MAX HP",
 "effects_ko": "최대 HP -5%",
-"pair": "Hard Skinned"
+"pair": "Hard Skinned",
+"tier": 3,
+"why_en": "Small or situational effect. Fix only when nothing worse is waiting.",
+"why_ko": "효과가 작거나 상황 한정. 더 나쁜 기벽이 없을 때만 치료."
 },
 {
 "type": "negative",
@@ -1067,7 +1365,10 @@ window.DD_DATA = {
 "ko": "부정한 것 공포",
 "effects_en": "+15% Stress and -10 ACC vs Unholy",
 "effects_ko": "불경 상대 스트레스 +15%, 명중 -10",
-"pair": "Unholy Hater"
+"pair": "Unholy Hater",
+"tier": 2,
+"why_en": "Extra stress (and -ACC for \"Fear of\") vs one enemy type. Treat if your region is full of that type.",
+"why_ko": "특정 적 종류 상대로 스트레스 증가 (\"Fear of\"는 명중도 -10). 그 적이 많은 지역에 간다면 치료."
 },
 {
 "type": "negative",
@@ -1076,7 +1377,10 @@ window.DD_DATA = {
 "ko": "악마 공포증",
 "effects_en": "+20% Stress vs Unholy",
 "effects_ko": "불경 상대 스트레스 +20%",
-"pair": "Unholy Slayer"
+"pair": "Unholy Slayer",
+"tier": 2,
+"why_en": "Extra stress (and -ACC for \"Fear of\") vs one enemy type. Treat if your region is full of that type.",
+"why_ko": "특정 적 종류 상대로 스트레스 증가 (\"Fear of\"는 명중도 -10). 그 적이 많은 지역에 간다면 치료."
 },
 {
 "type": "negative",
@@ -1085,7 +1389,10 @@ window.DD_DATA = {
 "ko": "산탄",
 "effects_en": "-5% DMG Ranged Skills",
 "effects_ko": "원거리 스킬 피해 -5%",
-"pair": "Unerring"
+"pair": "Unerring",
+"tier": 2,
+"why_en": "Damage loss (GP). Light Sensitive hurts most if you keep the torch high.",
+"why_ko": "피해 감소 (GP). 횃불을 높게 유지한다면 Light Sensitive가 가장 아픔."
 },
 {
 "type": "negative",
@@ -1095,7 +1402,9 @@ window.DD_DATA = {
 "effects_en": "-10% Death Blow Resist",
 "effects_ko": "죽음의 일격 저항 -10%",
 "pair": "Unyielding",
-"note_ko": "우선 치료"
+"tier": 1,
+"why_en": "Less max HP / less Death's Door survival: directly raises the risk of losing the hero.",
+"why_ko": "최대 HP 감소 / 죽음의 문턱 저항 감소. 영웅을 잃을 위험이 직접 올라감."
 },
 {
 "type": "negative",
@@ -1104,7 +1413,10 @@ window.DD_DATA = {
 "ko": "사육장 공포증",
 "effects_en": "+20% Stress in Warrens",
 "effects_ko": "사육장에서 스트레스 +20%",
-"pair": "Warrens Adventurer"
+"pair": "Warrens Adventurer",
+"tier": 2,
+"why_en": "+20% stress in that region. Only matters if the hero goes there.",
+"why_ko": "해당 지역 스트레스 +20%. 그 지역에 갈 영웅이면 치료."
 },
 {
 "type": "negative",
@@ -1113,7 +1425,10 @@ window.DD_DATA = {
 "ko": "빛 민감증",
 "effects_en": "-10% DMG if Torch above 75",
 "effects_ko": "횃불 75 초과 시 피해 -10%",
-"pair": "Warrior of Light"
+"pair": "Warrior of Light",
+"tier": 2,
+"why_en": "Damage loss (GP). Light Sensitive hurts most if you keep the torch high.",
+"why_ko": "피해 감소 (GP). 횃불을 높게 유지한다면 Light Sensitive가 가장 아픔."
 },
 {
 "type": "negative",
@@ -1122,7 +1437,10 @@ window.DD_DATA = {
 "ko": "잡목숲 공포증",
 "effects_en": "+20% Stress in Weald",
 "effects_ko": "잡목숲에서 스트레스 +20%",
-"pair": "Weald Adventurer"
+"pair": "Weald Adventurer",
+"tier": 2,
+"why_en": "+20% stress in that region. Only matters if the hero goes there.",
+"why_ko": "해당 지역 스트레스 +20%. 그 지역에 갈 영웅이면 치료."
 },
 {
 "type": "negative",
@@ -1131,7 +1449,10 @@ window.DD_DATA = {
 "ko": "안절부절",
 "effects_en": "+20 Stress when left Idle for the week",
 "effects_ko": "한 주 동안 아무 일도 안 하면 스트레스 +20",
-"dlc": "CoM"
+"dlc": "CoM",
+"tier": 3,
+"why_en": "Small or situational effect. Fix only when nothing worse is waiting.",
+"why_ko": "효과가 작거나 상황 한정. 더 나쁜 기벽이 없을 때만 치료."
 },
 {
 "type": "negative",
@@ -1140,7 +1461,10 @@ window.DD_DATA = {
 "ko": "잿빛",
 "effects_en": "-10% Bleed Resist; -10% Blight Resist",
 "effects_ko": "출혈 저항 -10%, 중독 저항 -10%",
-"dlc": "CoM"
+"dlc": "CoM",
+"tier": 3,
+"why_en": "Small or situational effect. Fix only when nothing worse is waiting.",
+"why_ko": "효과가 작거나 상황 한정. 더 나쁜 기벽이 없을 때만 치료."
 },
 {
 "type": "negative",
@@ -1148,7 +1472,10 @@ window.DD_DATA = {
 "name": "Calm",
 "ko": "느긋함",
 "effects_en": "-15% DMG on First Round",
-"effects_ko": "첫 라운드 피해 -15%"
+"effects_ko": "첫 라운드 피해 -15%",
+"tier": 2,
+"why_en": "Damage loss (GP). Light Sensitive hurts most if you keep the torch high.",
+"why_ko": "피해 감소 (GP). 횃불을 높게 유지한다면 Light Sensitive가 가장 아픔."
 },
 {
 "type": "negative",
@@ -1157,7 +1484,10 @@ window.DD_DATA = {
 "ko": "폐소 공포증",
 "effects_en": "+20% Stress in Hallways",
 "effects_ko": "복도에서 스트레스 +20%",
-"note_ko": "우선 치료 (복도 이동이 대부분)"
+"note_ko": "복도 이동이 대부분",
+"tier": 1,
+"why_en": "+20% stress in hallways, where you spend most of the run.",
+"why_ko": "복도 스트레스 +20%. 원정 대부분이 복도."
 },
 {
 "type": "negative",
@@ -1166,7 +1496,10 @@ window.DD_DATA = {
 "ko": "결벽증",
 "effects_en": "-10 ACC vs Blighted",
 "effects_ko": "중독된 적 상대 명중 -10",
-"dlc": "CoM"
+"dlc": "CoM",
+"tier": 3,
+"why_en": "Small or situational effect. Fix only when nothing worse is waiting.",
+"why_ko": "효과가 작거나 상황 한정. 더 나쁜 기벽이 없을 때만 치료."
 },
 {
 "type": "negative",
@@ -1175,7 +1508,10 @@ window.DD_DATA = {
 "ko": "가면 증후군",
 "effects_en": "4% chance to pass turn",
 "effects_ko": "4% 확률로 턴 넘김",
-"dlc": "CoM"
+"dlc": "CoM",
+"tier": 2,
+"why_en": "Accuracy / crit / dodge loss, or lost turns.",
+"why_ko": "명중·치명·회피 감소, 또는 턴 날림."
 },
 {
 "type": "negative",
@@ -1183,7 +1519,10 @@ window.DD_DATA = {
 "name": "Lygophobia",
 "ko": "어둠 공포증",
 "effects_en": "+20% Stress if Torch below 26",
-"effects_ko": "횃불 26 미만 시 스트레스 +20%"
+"effects_ko": "횃불 26 미만 시 스트레스 +20%",
+"tier": 2,
+"why_en": "Less healing received, or extra stress in common situations.",
+"why_ko": "받는 치유 감소, 또는 흔한 상황에서 스트레스 추가."
 },
 {
 "type": "negative",
@@ -1192,7 +1531,10 @@ window.DD_DATA = {
 "ko": "긴장성 출혈",
 "effects_en": "-10 ACC while Bleeding",
 "effects_ko": "출혈 중 명중 -10",
-"dlc": "CoM"
+"dlc": "CoM",
+"tier": 3,
+"why_en": "Small or situational effect. Fix only when nothing worse is waiting.",
+"why_ko": "효과가 작거나 상황 한정. 더 나쁜 기벽이 없을 때만 치료."
 },
 {
 "type": "negative",
@@ -1201,7 +1543,10 @@ window.DD_DATA = {
 "ko": "완벽주의자",
 "effects_en": "+5 Stress when attack misses",
 "effects_ko": "공격 빗나갈 때 스트레스 +5",
-"dlc": "CoM"
+"dlc": "CoM",
+"tier": 2,
+"why_en": "Less healing received, or extra stress in common situations.",
+"why_ko": "받는 치유 감소, 또는 흔한 상황에서 스트레스 추가."
 },
 {
 "type": "negative",
@@ -1210,7 +1555,10 @@ window.DD_DATA = {
 "ko": "모험가 기질",
 "effects_en": "+10% DMG; -10 DODGE",
 "effects_ko": "피해 +10%, 회피 -10",
-"dlc": "CoM"
+"dlc": "CoM",
+"tier": 3,
+"why_en": "Small or situational effect. Fix only when nothing worse is waiting.",
+"why_ko": "효과가 작거나 상황 한정. 더 나쁜 기벽이 없을 때만 치료."
 },
 {
 "type": "negative",
@@ -1218,7 +1566,10 @@ window.DD_DATA = {
 "name": "Thanatophobia",
 "ko": "죽음 공포증",
 "effects_en": "+20% Stress if HP below 50%",
-"effects_ko": "HP 50% 미만 시 스트레스 +20%"
+"effects_ko": "HP 50% 미만 시 스트레스 +20%",
+"tier": 2,
+"why_en": "Less healing received, or extra stress in common situations.",
+"why_ko": "받는 치유 감소, 또는 흔한 상황에서 스트레스 추가."
 },
 {
 "type": "negative",
@@ -1236,7 +1587,10 @@ window.DD_DATA = {
 "name": "Ablutomania",
 "ko": "청결 강박",
 "effects_en": "Forced interaction: Fountains (40%)",
-"effects_ko": "샘/분수 큐리오와 강제 상호작용 (40%)"
+"effects_ko": "샘/분수 큐리오와 강제 상호작용 (40%)",
+"tier": 2,
+"why_en": "Forced curio interaction (35-40%) on one curio type (GP lists all as avoid). Less bad than the all-curio ones, and no loot theft.",
+"why_ko": "특정 종류 큐리오에 35~40% 강제 상호작용 (GP는 모두 회피 권장). 전체 큐리오형보다 덜 나쁘고, 전리품은 안 훔침."
 },
 {
 "type": "negative",
@@ -1244,7 +1598,10 @@ window.DD_DATA = {
 "name": "Bloodthirsty",
 "ko": "피에 굶주림",
 "effects_en": "Forced interaction: Torture curios (35%)",
-"effects_ko": "고문 큐리오와 강제 상호작용 (35%)"
+"effects_ko": "고문 큐리오와 강제 상호작용 (35%)",
+"tier": 2,
+"why_en": "Forced curio interaction (35-40%) on one curio type (GP lists all as avoid). Less bad than the all-curio ones, and no loot theft.",
+"why_ko": "특정 종류 큐리오에 35~40% 강제 상호작용 (GP는 모두 회피 권장). 전체 큐리오형보다 덜 나쁘고, 전리품은 안 훔침."
 },
 {
 "type": "negative",
@@ -1253,7 +1610,9 @@ window.DD_DATA = {
 "ko": "강박",
 "effects_en": "Forced interaction: All curios (20%)",
 "effects_ko": "모든 큐리오와 강제 상호작용 (20%)",
-"note_ko": "우선 치료"
+"tier": 1,
+"why_en": "Can force-touch any curio (20%), including the dangerous ones.",
+"why_ko": "모든 큐리오를 20% 확률로 멋대로 건드림. 위험한 큐리오도 포함."
 },
 {
 "type": "negative",
@@ -1262,7 +1621,9 @@ window.DD_DATA = {
 "ko": "호기심",
 "effects_en": "Forced interaction: All curios (20%)",
 "effects_ko": "모든 큐리오와 강제 상호작용 (20%)",
-"note_ko": "우선 치료"
+"tier": 1,
+"why_en": "Can force-touch any curio (20%), including the dangerous ones.",
+"why_ko": "모든 큐리오를 20% 확률로 멋대로 건드림. 위험한 큐리오도 포함."
 },
 {
 "type": "negative",
@@ -1270,7 +1631,10 @@ window.DD_DATA = {
 "name": "Dacnomania",
 "ko": "살인 강박",
 "effects_en": "Forced interaction: Torture curios (40%)",
-"effects_ko": "고문 큐리오와 강제 상호작용 (40%)"
+"effects_ko": "고문 큐리오와 강제 상호작용 (40%)",
+"tier": 2,
+"why_en": "Forced curio interaction (35-40%) on one curio type (GP lists all as avoid). Less bad than the all-curio ones, and no loot theft.",
+"why_ko": "특정 종류 큐리오에 35~40% 강제 상호작용 (GP는 모두 회피 권장). 전체 큐리오형보다 덜 나쁘고, 전리품은 안 훔침."
 },
 {
 "type": "negative",
@@ -1279,7 +1643,9 @@ window.DD_DATA = {
 "ko": "어둠의 유혹",
 "effects_en": "Forced interaction: Unholy curios (40%)",
 "effects_ko": "불경 큐리오와 강제 상호작용 (40%)",
-"note_ko": "우선 치료"
+"tier": 1,
+"why_en": "Forced 40% on Unholy curios, whose bad outcomes are mostly stress, diseases and negative quirks.",
+"why_ko": "부정(Unholy) 큐리오에 40% 강제 상호작용. 나쁜 결과가 스트레스, 질병, 부정 기벽 위주."
 },
 {
 "type": "negative",
@@ -1288,7 +1654,9 @@ window.DD_DATA = {
 "ko": "악마 빙의망상",
 "effects_en": "Forced interaction: Unholy curios (40%)",
 "effects_ko": "불경 큐리오와 강제 상호작용 (40%)",
-"note_ko": "우선 치료"
+"tier": 1,
+"why_en": "Forced 40% on Unholy curios, whose bad outcomes are mostly stress, diseases and negative quirks.",
+"why_ko": "부정(Unholy) 큐리오에 40% 강제 상호작용. 나쁜 결과가 스트레스, 질병, 부정 기벽 위주."
 },
 {
 "type": "negative",
@@ -1296,7 +1664,10 @@ window.DD_DATA = {
 "name": "Dipsomania",
 "ko": "음주 갈망",
 "effects_en": "Forced interaction: Drink curios (40%)",
-"effects_ko": "술 큐리오와 강제 상호작용 (40%)"
+"effects_ko": "술 큐리오와 강제 상호작용 (40%)",
+"tier": 2,
+"why_en": "Forced curio interaction (35-40%) on one curio type (GP lists all as avoid). Less bad than the all-curio ones, and no loot theft.",
+"why_ko": "특정 종류 큐리오에 35~40% 강제 상호작용 (GP는 모두 회피 권장). 전체 큐리오형보다 덜 나쁘고, 전리품은 안 훔침."
 },
 {
 "type": "negative",
@@ -1304,7 +1675,10 @@ window.DD_DATA = {
 "name": "Egomania",
 "ko": "자기 숭배",
 "effects_en": "Forced interaction: Reflective curios (40%), steals loot",
-"effects_ko": "반사(거울) 큐리오와 강제 상호작용 (40%), 전리품 훔침"
+"effects_ko": "반사(거울) 큐리오와 강제 상호작용 (40%), 전리품 훔침",
+"tier": 1,
+"why_en": "Forced curio interaction AND steals the loot, so the party loses it.",
+"why_ko": "큐리오를 멋대로 건드리고 전리품까지 훔쳐서 파티가 못 가져감."
 },
 {
 "type": "negative",
@@ -1312,7 +1686,10 @@ window.DD_DATA = {
 "name": "Guilty Conscience",
 "ko": "죄책감",
 "effects_en": "Forced interaction: Worship curios (35%)",
-"effects_ko": "숭배 큐리오와 강제 상호작용 (35%)"
+"effects_ko": "숭배 큐리오와 강제 상호작용 (35%)",
+"tier": 2,
+"why_en": "Forced curio interaction (35-40%) on one curio type (GP lists all as avoid). Less bad than the all-curio ones, and no loot theft.",
+"why_ko": "특정 종류 큐리오에 35~40% 강제 상호작용 (GP는 모두 회피 권장). 전체 큐리오형보다 덜 나쁘고, 전리품은 안 훔침."
 },
 {
 "type": "negative",
@@ -1320,7 +1697,10 @@ window.DD_DATA = {
 "name": "Hagiomania",
 "ko": "성인 강박",
 "effects_en": "Forced interaction: Worship curios (40%)",
-"effects_ko": "숭배 큐리오와 강제 상호작용 (40%)"
+"effects_ko": "숭배 큐리오와 강제 상호작용 (40%)",
+"tier": 2,
+"why_en": "Forced curio interaction (35-40%) on one curio type (GP lists all as avoid). Less bad than the all-curio ones, and no loot theft.",
+"why_ko": "특정 종류 큐리오에 35~40% 강제 상호작용 (GP는 모두 회피 권장). 전체 큐리오형보다 덜 나쁘고, 전리품은 안 훔침."
 },
 {
 "type": "negative",
@@ -1328,7 +1708,10 @@ window.DD_DATA = {
 "name": "Hieromania",
 "ko": "종교 망상",
 "effects_en": "Forced interaction: Worship curios (35%)",
-"effects_ko": "숭배 큐리오와 강제 상호작용 (35%)"
+"effects_ko": "숭배 큐리오와 강제 상호작용 (35%)",
+"tier": 2,
+"why_en": "Forced curio interaction (35-40%) on one curio type (GP lists all as avoid). Less bad than the all-curio ones, and no loot theft.",
+"why_ko": "특정 종류 큐리오에 35~40% 강제 상호작용 (GP는 모두 회피 권장). 전체 큐리오형보다 덜 나쁘고, 전리품은 안 훔침."
 },
 {
 "type": "negative",
@@ -1336,7 +1719,10 @@ window.DD_DATA = {
 "name": "Hylomania",
 "ko": "물욕",
 "effects_en": "Forced interaction: Treasure curios (40%)",
-"effects_ko": "보물 큐리오와 강제 상호작용 (40%)"
+"effects_ko": "보물 큐리오와 강제 상호작용 (40%)",
+"tier": 2,
+"why_en": "Forced curio interaction (35-40%) on one curio type (GP lists all as avoid). Less bad than the all-curio ones, and no loot theft.",
+"why_ko": "특정 종류 큐리오에 35~40% 강제 상호작용 (GP는 모두 회피 권장). 전체 큐리오형보다 덜 나쁘고, 전리품은 안 훔침."
 },
 {
 "type": "negative",
@@ -1345,7 +1731,9 @@ window.DD_DATA = {
 "ko": "도벽",
 "effects_en": "Forced interaction: Treasure curios (35%), steals loot",
 "effects_ko": "보물 큐리오와 강제 상호작용 (35%), 전리품 훔침",
-"note_ko": "우선 치료"
+"tier": 1,
+"why_en": "Forced curio interaction AND steals the loot, so the party loses it.",
+"why_ko": "큐리오를 멋대로 건드리고 전리품까지 훔쳐서 파티가 못 가져감."
 },
 {
 "type": "negative",
@@ -1353,7 +1741,10 @@ window.DD_DATA = {
 "name": "Necromania",
 "ko": "시체 애호",
 "effects_en": "Forced interaction: Body curios (40%)",
-"effects_ko": "시체 큐리오와 강제 상호작용 (40%)"
+"effects_ko": "시체 큐리오와 강제 상호작용 (40%)",
+"tier": 2,
+"why_en": "Forced curio interaction (35-40%) on one curio type (GP lists all as avoid). Less bad than the all-curio ones, and no loot theft.",
+"why_ko": "특정 종류 큐리오에 35~40% 강제 상호작용 (GP는 모두 회피 권장). 전체 큐리오형보다 덜 나쁘고, 전리품은 안 훔침."
 },
 {
 "type": "negative",
@@ -1361,7 +1752,10 @@ window.DD_DATA = {
 "name": "Paranormania",
 "ko": "초자연 강박",
 "effects_en": "Forced interaction: Haunted curios (40%)",
-"effects_ko": "유령 들린 큐리오와 강제 상호작용 (40%)"
+"effects_ko": "유령 들린 큐리오와 강제 상호작용 (40%)",
+"tier": 2,
+"why_en": "Forced curio interaction (35-40%) on one curio type (GP lists all as avoid). Less bad than the all-curio ones, and no loot theft.",
+"why_ko": "특정 종류 큐리오에 35~40% 강제 상호작용 (GP는 모두 회피 권장). 전체 큐리오형보다 덜 나쁘고, 전리품은 안 훔침."
 },
 {
 "type": "negative",
@@ -1369,7 +1763,10 @@ window.DD_DATA = {
 "name": "Plutomania",
 "ko": "배금주의",
 "effects_en": "Forced interaction: Treasure curios (40%)",
-"effects_ko": "보물 큐리오와 강제 상호작용 (40%)"
+"effects_ko": "보물 큐리오와 강제 상호작용 (40%)",
+"tier": 2,
+"why_en": "Forced curio interaction (35-40%) on one curio type (GP lists all as avoid). Less bad than the all-curio ones, and no loot theft.",
+"why_ko": "특정 종류 큐리오에 35~40% 강제 상호작용 (GP는 모두 회피 권장). 전체 큐리오형보다 덜 나쁘고, 전리품은 안 훔침."
 },
 {
 "type": "negative",
@@ -1377,62 +1774,82 @@ window.DD_DATA = {
 "name": "Sitiomania",
 "ko": "식탐",
 "effects_en": "Forced interaction: Food curios (40%)",
-"effects_ko": "음식 큐리오와 강제 상호작용 (40%)"
+"effects_ko": "음식 큐리오와 강제 상호작용 (40%)",
+"tier": 2,
+"why_en": "Forced curio interaction (35-40%) on one curio type (GP lists all as avoid). Less bad than the all-curio ones, and no loot theft.",
+"why_ko": "특정 종류 큐리오에 35~40% 강제 상호작용 (GP는 모두 회피 권장). 전체 큐리오형보다 덜 나쁘고, 전리품은 안 훔침."
 },
 {
-"type": "positive",
+"type": "negative",
 "group": "treatment",
 "name": "Enlightened",
 "ko": "깨달음",
 "effects_en": "In town, will only Meditate for stress relief",
 "effects_ko": "마을에서 명상(수도원 회랑)만 이용",
-"pair": "Unquiet Mind"
+"pair": "Unquiet Mind",
+"tier": 3,
+"why_en": "Only one stress-relief activity in town. Fine as long as that building has a free slot.",
+"why_ko": "마을 스트레스 해소를 한 시설만 이용. 그 시설에 자리만 있으면 문제 없음."
 },
 {
-"type": "positive",
+"type": "negative",
 "group": "treatment",
 "name": "God Fearing",
 "ko": "신을 두려워함",
 "effects_en": "In town, will only Pray for stress relief",
 "effects_ko": "마을에서 기도(수도원 익랑)만 이용",
-"pair": "Witness"
+"pair": "Witness",
+"tier": 3,
+"why_en": "Only one stress-relief activity in town. Fine as long as that building has a free slot.",
+"why_ko": "마을 스트레스 해소를 한 시설만 이용. 그 시설에 자리만 있으면 문제 없음."
 },
 {
-"type": "positive",
+"type": "negative",
 "group": "treatment",
 "name": "Flagellant",
 "ko": "고행자",
 "effects_en": "In town, will only Flagellate for stress relief",
 "effects_ko": "마을에서 채찍질 고행(속죄의 전당)만 이용",
-"pair": "Faithless"
+"pair": "Faithless",
+"tier": 3,
+"why_en": "Only one stress-relief activity in town. Fine as long as that building has a free slot.",
+"why_ko": "마을 스트레스 해소를 한 시설만 이용. 그 시설에 자리만 있으면 문제 없음."
 },
 {
-"type": "positive",
+"type": "negative",
 "group": "treatment",
 "name": "Tippler",
 "ko": "술꾼",
 "effects_en": "In town, will only visit the Bar for stress relief",
 "effects_ko": "마을에서 술집만 이용",
 "pair": "Resolution",
-"note_ko": "위키는 '긍정'으로 분류. 큐리오(밀주 통)에서는 부정 기벽으로 얻음"
+"tier": 3,
+"why_en": "Only one stress-relief activity in town. Fine as long as that building has a free slot.",
+"why_ko": "마을 스트레스 해소를 한 시설만 이용. 그 시설에 자리만 있으면 문제 없음."
 },
 {
-"type": "positive",
+"type": "negative",
 "group": "treatment",
 "name": "Gambler",
 "ko": "도박꾼",
 "effects_en": "In town, will only Gamble for stress relief",
 "effects_ko": "마을에서 도박장만 이용",
-"pair": "Known Cheat"
+"pair": "Known Cheat",
+"tier": 3,
+"why_en": "Only one stress-relief activity in town. Fine as long as that building has a free slot.",
+"why_ko": "마을 스트레스 해소를 한 시설만 이용. 그 시설에 자리만 있으면 문제 없음."
 },
 {
-"type": "positive",
+"type": "negative",
 "group": "treatment",
 "name": "Love Interest",
 "ko": "연인",
 "effects_en": "In town, will only visit the Brothel for stress relief",
 "effects_ko": "마을에서 사창가만 이용",
-"pair": "Deviant Tastes"
+"pair": "Deviant Tastes",
+"tier": 2,
+"why_en": "Will only use the Brothel (a Tavern upgrade) for stress relief: often unavailable early.",
+"why_ko": "스트레스 해소를 사창가(주점 시설)만 이용. 초반에는 열리지 않았거나 자리가 없을 때가 많음."
 },
 {
 "type": "negative",
@@ -1441,7 +1858,10 @@ window.DD_DATA = {
 "ko": "불안한 마음",
 "effects_en": "Will not Meditate in the Cloister",
 "effects_ko": "회랑 명상 불가",
-"pair": "Enlightened"
+"pair": "Enlightened",
+"tier": 3,
+"why_en": "Bans one town activity; the others still work.",
+"why_ko": "마을 시설 하나만 금지. 나머지는 그대로 이용 가능."
 },
 {
 "type": "negative",
@@ -1450,7 +1870,10 @@ window.DD_DATA = {
 "ko": "목격자",
 "effects_en": "Will not Pray",
 "effects_ko": "기도 불가",
-"pair": "God Fearing"
+"pair": "God Fearing",
+"tier": 3,
+"why_en": "Bans one town activity; the others still work.",
+"why_ko": "마을 시설 하나만 금지. 나머지는 그대로 이용 가능."
 },
 {
 "type": "negative",
@@ -1459,7 +1882,10 @@ window.DD_DATA = {
 "ko": "신앙 없음",
 "effects_en": "Will not Pray or Flagellate",
 "effects_ko": "기도·채찍질 고행 불가",
-"pair": "Flagellant"
+"pair": "Flagellant",
+"tier": 3,
+"why_en": "Bans one town activity; the others still work.",
+"why_ko": "마을 시설 하나만 금지. 나머지는 그대로 이용 가능."
 },
 {
 "type": "negative",
@@ -1468,7 +1894,10 @@ window.DD_DATA = {
 "ko": "금주 결심",
 "effects_en": "In town, will never Drink",
 "effects_ko": "술집 이용 불가",
-"pair": "Tippler"
+"pair": "Tippler",
+"tier": 3,
+"why_en": "Bans one town activity; the others still work.",
+"why_ko": "마을 시설 하나만 금지. 나머지는 그대로 이용 가능."
 },
 {
 "type": "negative",
@@ -1477,7 +1906,10 @@ window.DD_DATA = {
 "ko": "악명 높은 사기꾼",
 "effects_en": "Is not allowed to visit the Gambling Hall",
 "effects_ko": "도박장 이용 불가",
-"pair": "Gambler"
+"pair": "Gambler",
+"tier": 3,
+"why_en": "Bans one town activity; the others still work.",
+"why_ko": "마을 시설 하나만 금지. 나머지는 그대로 이용 가능."
 },
 {
 "type": "negative",
@@ -1486,7 +1918,10 @@ window.DD_DATA = {
 "ko": "이상 성욕",
 "effects_en": "Is not allowed to visit the Brothel",
 "effects_ko": "사창가 이용 불가",
-"pair": "Love Interest"
+"pair": "Love Interest",
+"tier": 3,
+"why_en": "Bans one town activity; the others still work.",
+"why_ko": "마을 시설 하나만 금지. 나머지는 그대로 이용 가능."
 },
 {
 "type": "positive",
@@ -1676,8 +2111,7 @@ window.DD_DATA = {
 "name": "The Black Plague",
 "ko": "흑사병",
 "effects_en": "-75% Blight Resist; -75% Disease Resist; -10% MAX HP; -5 SPD",
-"effects_ko": "중독 저항 -75%, 질병 저항 -75%, 최대 HP -10%, 속도 -5",
-"note_ko": "우선 치료"
+"effects_ko": "중독 저항 -75%, 질병 저항 -75%, 최대 HP -10%, 속도 -5"
 },
 {
 "type": "disease",
@@ -1826,8 +2260,7 @@ window.DD_DATA = {
 "name": "The Red Plague",
 "ko": "적사병",
 "effects_en": "-75% Bleed Resist; -10% MAX HP; -5% CRIT",
-"effects_ko": "출혈 저항 -75%, 최대 HP -10%, 치명 -5%",
-"note_ko": "우선 치료"
+"effects_ko": "출혈 저항 -75%, 최대 HP -10%, 치명 -5%"
 },
 {
 "type": "disease",
@@ -1843,8 +2276,7 @@ window.DD_DATA = {
 "name": "The Worries",
 "ko": "걱정병",
 "effects_en": "+30% Stress",
-"effects_ko": "스트레스 +30%",
-"note_ko": "우선 치료"
+"effects_ko": "스트레스 +30%"
 },
 {
 "type": "disease",
@@ -1909,6 +2341,1034 @@ window.DD_DATA = {
 "effects_ko": "피해 +25%, 속도 +4, 기절 저항 +25%, 중독 저항 +15%, 출혈 저항 -10% (22–30라운드)",
 "dlc": "CC",
 "note_ko": "이후 잠복으로 복귀. 혈욕 중 피를 더 마시면 스트레스 35–40, 3라운드간 피해 +50%, 속도 +4"
+}
+],
+"classes": [
+{
+"id": "crusader",
+"en": "Crusader",
+"ko": "성전사",
+"role_en": "Front-line melee, anti-Unholy, stress heal (Inspiring Cry)",
+"role_ko": "전열 근접, 부정(Unholy) 특화, 스트레스 회복 (Inspiring Cry)",
+"lock": [
+{
+"q": "Unholy Slayer",
+"src": "H, O",
+"en": "His skills already favour Unholy targets; Ruins is full of them.",
+"ko": "스킬이 부정 상대에 강함. 폐허에 부정 적이 많음."
+},
+{
+"q": "Hard Skinned",
+"src": "H, G, O",
+"en": "He sits in rank 1-2 and takes hits.",
+"ko": "1~2열에서 맞는 역할."
+},
+{
+"q": "Tough",
+"src": "H",
+"en": "More HP for a tank.",
+"ko": "탱커 HP 증가."
+},
+{
+"q": "Slugger",
+"src": "S",
+"en": "All main attacks are melee.",
+"ko": "주력 공격이 모두 근접."
+},
+{
+"q": "Warrior of Light",
+"src": "S, J",
+"en": "Crusader parties usually keep the torch high.",
+"ko": "성전사 파티는 보통 횃불을 높게 유지."
+}
+],
+"avoid": [
+{
+"q": "Torn Rotator",
+"src": "J",
+"en": "Melee damage down.",
+"ko": "근접 피해 감소."
+},
+{
+"q": "Weak Grip",
+"src": "J",
+"en": "Melee crit down.",
+"ko": "근접 치명 감소."
+},
+{
+"q": "Fragile",
+"src": "J",
+"en": "Less HP on the hero taking the hits.",
+"ko": "맞는 역할인데 HP 감소."
+},
+{
+"q": "Clumsy",
+"src": "J",
+"en": "Dodge down on the hero taking the hits.",
+"ko": "맞는 역할인데 회피 감소."
+},
+{
+"q": "Slow Reflexes",
+"src": "J",
+"en": "Already slow (base SPD 1).",
+"ko": "기본 속도 1로 이미 느림."
+}
+],
+"tip_en": "Slow by default, so speed quirks help less than damage/defense ones.",
+"tip_ko": "원래 느려서 속도 기벽보다 피해·방어 기벽이 효율적."
+},
+{
+"id": "highwayman",
+"en": "Highwayman",
+"ko": "노상강도",
+"role_en": "Hybrid: Pistol Shot / Grapeshot (ranged) and Wicked Slice / Point Blank (melee)",
+"role_ko": "혼합형: 권총·산탄 (원거리) + 베기·근접 사격 (근접)",
+"lock": [
+{
+"q": "Quick Reflexes",
+"src": "H, O",
+"en": "Speed lets him kill before enemies act.",
+"ko": "선공으로 적이 행동하기 전에 처치."
+},
+{
+"q": "Deadly",
+"src": "H",
+"en": "Crit on both melee and ranged skills.",
+"ko": "근접·원거리 모두 치명 증가."
+},
+{
+"q": "Luminous",
+"src": "H",
+"en": "+2 SPD, +5 DODGE.",
+"ko": "속도 +2, 회피 +5."
+},
+{
+"q": "Natural Swing",
+"src": "G",
+"en": "+5 ACC on all skills.",
+"ko": "모든 스킬 명중 +5."
+},
+{
+"q": "Tough",
+"src": "G",
+"en": "Low base HP (23 at level 0).",
+"ko": "기본 HP가 낮음 (0레벨 23)."
+}
+],
+"avoid": [
+{
+"q": "Slow Reflexes",
+"src": "J",
+"en": "Speed is his main asset.",
+"ko": "속도가 핵심."
+},
+{
+"q": "Off Guard",
+"src": "J",
+"en": "Loses the first-round edge.",
+"ko": "1라운드 선공을 잃음."
+},
+{
+"q": "The Yips",
+"src": "J",
+"en": "Accuracy down on everything.",
+"ko": "모든 명중 감소."
+},
+{
+"q": "Fragile",
+"src": "J",
+"en": "Already low HP.",
+"ko": "이미 HP가 낮음."
+}
+],
+"tip_en": "Mixed melee/ranged, so prefer quirks that apply to all skills (Deadly, Natural Swing) over melee-only or ranged-only ones.",
+"tip_ko": "근접·원거리 혼합이라 한쪽 전용 기벽보다 전체 적용 기벽 (Deadly, Natural Swing)이 낫다."
+},
+{
+"id": "plague_doctor",
+"en": "Plague Doctor",
+"ko": "역병 의사",
+"role_en": "Back-line: blight, stuns (Blinding Gas), small heals, cures bleed/blight",
+"role_ko": "후열: 중독, 기절 (Blinding Gas), 소량 치유, 출혈·중독 해제",
+"lock": [
+{
+"q": "Quick Reflexes",
+"src": "O",
+"en": "Blinding Gas must land before the back row acts.",
+"ko": "Blinding Gas는 적 후열보다 먼저 써야 의미 있음."
+},
+{
+"q": "Early Riser",
+"src": "O",
+"en": "+2 SPD with the torch above 75.",
+"ko": "횃불 75 초과 시 속도 +2."
+},
+{
+"q": "Steady",
+"src": "H",
+"en": "Less stress; she is often the stress sink.",
+"ko": "스트레스 감소."
+},
+{
+"q": "Photomania",
+"src": "H",
+"en": "-20% stress in bright light.",
+"ko": "밝을 때 스트레스 -20%."
+},
+{
+"q": "Natural Eye",
+"src": "G",
+"en": "+5 ranged ACC for blights/stuns.",
+"ko": "원거리 명중 +5 (중독·기절 적중)."
+}
+],
+"avoid": [
+{
+"q": "Lazy Eye",
+"src": "J",
+"en": "Ranged accuracy down.",
+"ko": "원거리 명중 감소."
+},
+{
+"q": "Slow Reflexes",
+"src": "J",
+"en": "Late stuns are wasted.",
+"ko": "늦은 기절은 의미 없음."
+},
+{
+"q": "Off Guard",
+"src": "J",
+"en": "Loses round-1 stun.",
+"ko": "1라운드 기절 타이밍 놓침."
+},
+{
+"q": "Slowdraw",
+"src": "J",
+"en": "Same.",
+"ko": "동일."
+}
+],
+"tip_en": "Speed is king: a fast Blinding Gas on round 1 shuts down the enemy back row.",
+"tip_ko": "속도가 최우선: 1라운드에 Blinding Gas를 먼저 넣으면 적 후열이 묶임."
+},
+{
+"id": "vestal",
+"en": "Vestal",
+"ko": "성녀",
+"role_en": "Main healer, back line (Divine Grace, Divine Comfort)",
+"role_ko": "주 힐러, 후열",
+"lock": [
+{
+"q": "Quick Reflexes",
+"src": "O",
+"en": "Heal before enemies hit again.",
+"ko": "적이 다시 때리기 전에 치유."
+},
+{
+"q": "Early Riser",
+"src": "G",
+"en": "G's top Vestal pick (+2 SPD in bright light).",
+"ko": "G의 성녀 1순위 (밝을 때 속도 +2)."
+},
+{
+"q": "Hippocratic",
+"src": "H",
+"en": "+20% healing done.",
+"ko": "치유량 +20%."
+},
+{
+"q": "Hard Noggin",
+"src": "H, O",
+"en": "A stunned healer loses a whole turn.",
+"ko": "힐러가 기절하면 한 턴 통째로 손해."
+},
+{
+"q": "Steady",
+"src": "G",
+"en": "Less stress.",
+"ko": "스트레스 감소."
+},
+{
+"q": "Unyielding",
+"src": "O",
+"en": "Survive Death's Door more often.",
+"ko": "죽음의 문턱 생존률 증가."
+}
+],
+"avoid": [
+{
+"q": "Bad Healer",
+"src": "J",
+"en": "-20% to their heals.",
+"ko": "치유량 -20%."
+},
+{
+"q": "Slow Reflexes",
+"src": "J",
+"en": "Late heals.",
+"ko": "치유가 늦어짐."
+},
+{
+"q": "Shocker",
+"src": "J",
+"en": "Stuns lock out heals.",
+"ko": "기절 저항 감소."
+}
+],
+"tip_en": "Speed and stun resist keep heals flowing; damage quirks are wasted on her.",
+"tip_ko": "속도·기절 저항이 핵심. 피해 기벽은 낭비."
+},
+{
+"id": "abomination",
+"en": "Abomination",
+"ko": "어보미네이션",
+"role_en": "Melee bruiser, transforms (party stress)",
+"role_ko": "근접 딜러, 변신 (파티 스트레스 유발)",
+"lock": [
+{
+"q": "Steady",
+"src": "H, O, S",
+"en": "Transforming stresses him.",
+"ko": "변신하면 스트레스를 받음."
+},
+{
+"q": "Photomania",
+"src": "H, O",
+"en": "-20% stress in bright light.",
+"ko": "밝을 때 스트레스 -20%."
+},
+{
+"q": "Hot to Trot",
+"src": "G",
+"en": "G's top pick for burst.",
+"ko": "G의 1순위 (폭딜)."
+},
+{
+"q": "Slugger",
+"src": "S",
+"en": "Melee damage.",
+"ko": "근접 피해."
+}
+],
+"avoid": [
+{
+"q": "Torn Rotator",
+"src": "J",
+"en": "Melee damage down.",
+"ko": "근접 피해 감소."
+},
+{
+"q": "Weak Grip",
+"src": "J",
+"en": "Melee crit down.",
+"ko": "근접 치명 감소."
+},
+{
+"q": "Nervous",
+"src": "J",
+"en": "He already gains stress.",
+"ko": "이미 스트레스를 받는 직업."
+}
+],
+"tip_en": "Sources split between stress (H, O, S) and damage (G).",
+"tip_ko": "출처 의견 갈림: 스트레스 관리 (H, O, S) vs 피해 (G)."
+},
+{
+"id": "antiquarian",
+"en": "Antiquarian",
+"ko": "골동품 수집가",
+"role_en": "Support / treasure finder",
+"role_ko": "보조 / 보물 수집",
+"lock": [
+{
+"q": "Quick Reflexes",
+"src": "G, O",
+"en": "She acts for buffs and guards: speed matters.",
+"ko": "버프·보호에 속도 중요."
+},
+{
+"q": "Evasive",
+"src": "G",
+"en": "Survives in the back row.",
+"ko": "후열 생존."
+},
+{
+"q": "Early Riser",
+"src": "O",
+"en": "Speed.",
+"ko": "속도."
+},
+{
+"q": "Unyielding",
+"src": "O",
+"en": "Low HP class.",
+"ko": "HP가 낮은 직업."
+}
+],
+"avoid": [
+{
+"q": "Slow Reflexes",
+"src": "J",
+"en": "Speed down.",
+"ko": "속도 감소."
+},
+{
+"q": "Fragile",
+"src": "J",
+"en": "Very low HP.",
+"ko": "HP가 매우 낮음."
+}
+],
+"tip_en": "H suggests scouting/scrounger quirks if she is purely a treasure carrier.",
+"tip_ko": "보물 수집 전용이면 H는 탐색·수집 기벽 추천."
+},
+{
+"id": "arbalest",
+"en": "Arbalest",
+"ko": "석궁 저격수",
+"role_en": "Back-line ranged damage, bandage heal",
+"role_ko": "후열 원거리 딜러, 붕대 치유",
+"lock": [
+{
+"q": "Eagle Eye",
+"src": "H, G, O, S",
+"en": "All sources agree.",
+"ko": "모든 출처 일치."
+},
+{
+"q": "Unerring",
+"src": "H, G, S",
+"en": "Ranged damage.",
+"ko": "원거리 피해."
+},
+{
+"q": "Deadly",
+"src": "S",
+"en": "Crit.",
+"ko": "치명."
+},
+{
+"q": "Eldritch Slayer",
+"src": "O",
+"en": "Cove/Darkest Dungeon.",
+"ko": "해안·다키스트 던전."
+}
+],
+"avoid": [
+{
+"q": "Scattering",
+"src": "J",
+"en": "Ranged damage down.",
+"ko": "원거리 피해 감소."
+},
+{
+"q": "Lazy Eye",
+"src": "J",
+"en": "Ranged accuracy down.",
+"ko": "원거리 명중 감소."
+},
+{
+"q": "Flawed Release",
+"src": "J",
+"en": "Ranged crit down.",
+"ko": "원거리 치명 감소."
+},
+{
+"q": "Bad Healer",
+"src": "J",
+"en": "-20% to their heals.",
+"ko": "치유량 -20%."
+}
+],
+"tip_en": "",
+"tip_ko": ""
+},
+{
+"id": "bounty_hunter",
+"en": "Bounty Hunter",
+"ko": "현상금 사냥꾼",
+"role_en": "Melee damage, anti-Human, marks",
+"role_ko": "근접 딜러, 인간 특화, 표식",
+"lock": [
+{
+"q": "Man Slayer",
+"src": "H, O, S",
+"en": "Skills already favour Human targets.",
+"ko": "스킬이 인간 상대 특화."
+},
+{
+"q": "Mankind Hater",
+"src": "H, G, S",
+"en": "Same.",
+"ko": "동일."
+},
+{
+"q": "Precise Striker",
+"src": "G, S",
+"en": "Melee crit.",
+"ko": "근접 치명."
+},
+{
+"q": "Quick Reflexes",
+"src": "O",
+"en": "Speed.",
+"ko": "속도."
+}
+],
+"avoid": [
+{
+"q": "Torn Rotator",
+"src": "J",
+"en": "Melee damage down.",
+"ko": "근접 피해 감소."
+},
+{
+"q": "Weak Grip",
+"src": "J",
+"en": "Melee crit down.",
+"ko": "근접 치명 감소."
+}
+],
+"tip_en": "",
+"tip_ko": ""
+},
+{
+"id": "grave_robber",
+"en": "Grave Robber",
+"ko": "도굴꾼",
+"role_en": "Hybrid dodge / crit damage",
+"role_ko": "회피·치명 혼합 딜러",
+"lock": [
+{
+"q": "Deadly",
+"src": "H, S",
+"en": "Crit build.",
+"ko": "치명 빌드."
+},
+{
+"q": "Evasive",
+"src": "H",
+"en": "Dodge build.",
+"ko": "회피 빌드."
+},
+{
+"q": "On Guard",
+"src": "H, G",
+"en": "Round-1 speed + dodge.",
+"ko": "1라운드 속도·회피."
+},
+{
+"q": "Eldritch Slayer",
+"src": "H, O",
+"en": "",
+"ko": ""
+},
+{
+"q": "Natural",
+"src": "G",
+"en": "Only if you run her without trinkets.",
+"ko": "장신구 없이 쓸 때만."
+}
+],
+"avoid": [
+{
+"q": "Clumsy",
+"src": "J",
+"en": "Dodge build.",
+"ko": "회피 빌드."
+},
+{
+"q": "Slow Reflexes",
+"src": "J",
+"en": "Speed.",
+"ko": "속도."
+}
+],
+"tip_en": "",
+"tip_ko": ""
+},
+{
+"id": "hellion",
+"en": "Hellion",
+"ko": "헬리온",
+"role_en": "Melee damage",
+"role_ko": "근접 딜러",
+"lock": [
+{
+"q": "Precise Striker",
+"src": "H, S",
+"en": "Melee crit.",
+"ko": "근접 치명."
+},
+{
+"q": "Slugger",
+"src": "G, S",
+"en": "Melee damage.",
+"ko": "근접 피해."
+},
+{
+"q": "Deadly",
+"src": "H, G",
+"en": "Crit.",
+"ko": "치명."
+},
+{
+"q": "Natural Swing",
+"src": "H",
+"en": "ACC.",
+"ko": "명중."
+},
+{
+"q": "Warrior of Light",
+"src": "S",
+"en": "Bright-light parties.",
+"ko": "밝은 파티."
+}
+],
+"avoid": [
+{
+"q": "Torn Rotator",
+"src": "J",
+"en": "Melee damage down.",
+"ko": "근접 피해 감소."
+},
+{
+"q": "Weak Grip",
+"src": "J",
+"en": "Melee crit down.",
+"ko": "근접 치명 감소."
+}
+],
+"tip_en": "",
+"tip_ko": ""
+},
+{
+"id": "houndmaster",
+"en": "Houndmaster",
+"ko": "사냥개 조련사",
+"role_en": "Anti-Beast, guard, stress heal; ranged-type attacks",
+"role_ko": "짐승 특화, 보호, 스트레스 회복",
+"lock": [
+{
+"q": "Beast Slayer",
+"src": "H, O",
+"en": "Skills favour Beasts; Weald/Warrens.",
+"ko": "짐승 특화. 잡목숲·사육장."
+},
+{
+"q": "Beast Hater",
+"src": "H",
+"en": "",
+"ko": ""
+},
+{
+"q": "Hard Noggin",
+"src": "O",
+"en": "",
+"ko": ""
+},
+{
+"q": "Quick Reflexes",
+"src": "O",
+"en": "",
+"ko": ""
+},
+{
+"q": "Luminous",
+"src": "G",
+"en": "",
+"ko": ""
+},
+{
+"q": "Weald Tactician",
+"src": "G",
+"en": "",
+"ko": ""
+}
+],
+"avoid": [
+{
+"q": "Fear of Beasts",
+"src": "J",
+"en": "Fights his favourite targets.",
+"ko": "주력 상대가 짐승."
+},
+{
+"q": "Bad Healer",
+"src": "J",
+"en": "-20% to their heals.",
+"ko": "치유량 -20%."
+}
+],
+"tip_en": "",
+"tip_ko": ""
+},
+{
+"id": "jester",
+"en": "Jester",
+"ko": "광대",
+"role_en": "Melee/stress heal (Inspiring Tune), speed buffs",
+"role_ko": "근접, 스트레스 회복 (Inspiring Tune), 속도 버프",
+"lock": [
+{
+"q": "Evasive",
+"src": "H, O",
+"en": "",
+"ko": ""
+},
+{
+"q": "Quick Reflexes",
+"src": "O",
+"en": "",
+"ko": ""
+},
+{
+"q": "Night Owl",
+"src": "G",
+"en": "Dark-torch runs.",
+"ko": "어두운 횃불 운영 시."
+},
+{
+"q": "Lurker",
+"src": "G",
+"en": "Dark-torch runs.",
+"ko": "어두운 횃불 운영 시."
+}
+],
+"avoid": [
+{
+"q": "Torn Rotator",
+"src": "J",
+"en": "Melee damage down.",
+"ko": "근접 피해 감소."
+},
+{
+"q": "Weak Grip",
+"src": "J",
+"en": "Melee crit down.",
+"ko": "근접 치명 감소."
+}
+],
+"tip_en": "Party members with Tone Deaf get less from his stress heal.",
+"tip_ko": "파티원 중 Tone Deaf가 있으면 스트레스 회복 효과 감소."
+},
+{
+"id": "leper",
+"en": "Leper",
+"ko": "나병 환자",
+"role_en": "Rank 1 heavy melee, low accuracy",
+"role_ko": "1열 고피해 근접, 명중 낮음",
+"lock": [
+{
+"q": "Natural Swing",
+"src": "H, O",
+"en": "Fixes his accuracy.",
+"ko": "낮은 명중 보완."
+},
+{
+"q": "Hot to Trot",
+"src": "H",
+"en": "",
+"ko": ""
+},
+{
+"q": "Fated",
+"src": "G",
+"en": "Turns misses into hits.",
+"ko": "빗나감을 명중으로."
+},
+{
+"q": "Tough",
+"src": "S",
+"en": "",
+"ko": ""
+},
+{
+"q": "Hard Skinned",
+"src": "S",
+"en": "",
+"ko": ""
+}
+],
+"avoid": [
+{
+"q": "The Yips",
+"src": "J",
+"en": "Accuracy is his weak point.",
+"ko": "명중이 약점."
+},
+{
+"q": "Torn Rotator",
+"src": "J",
+"en": "Melee damage down.",
+"ko": "근접 피해 감소."
+},
+{
+"q": "Weak Grip",
+"src": "J",
+"en": "Melee crit down.",
+"ko": "근접 치명 감소."
+}
+],
+"tip_en": "",
+"tip_ko": ""
+},
+{
+"id": "man_at_arms",
+"en": "Man-at-Arms",
+"ko": "병사 (Man-at-Arms)",
+"role_en": "Tank / guard / riposte",
+"role_ko": "탱커 / 보호 / 반격",
+"lock": [
+{
+"q": "Tough",
+"src": "H, G, S",
+"en": "",
+"ko": ""
+},
+{
+"q": "Hard Skinned",
+"src": "H, O, S",
+"en": "",
+"ko": ""
+},
+{
+"q": "Hard Noggin",
+"src": "H, O",
+"en": "",
+"ko": ""
+},
+{
+"q": "Evasive",
+"src": "S",
+"en": "",
+"ko": ""
+}
+],
+"avoid": [
+{
+"q": "Fragile",
+"src": "J",
+"en": "Less HP on the hero taking the hits.",
+"ko": "맞는 역할인데 HP 감소."
+},
+{
+"q": "Clumsy",
+"src": "J",
+"en": "Dodge down on the hero taking the hits.",
+"ko": "맞는 역할인데 회피 감소."
+}
+],
+"tip_en": "",
+"tip_ko": ""
+},
+{
+"id": "musketeer",
+"en": "Musketeer",
+"ko": "머스킷병",
+"role_en": "Back-line ranged (Arbalest variant)",
+"role_ko": "후열 원거리 (석궁 저격수 변형)",
+"lock": [
+{
+"q": "Eagle Eye",
+"src": "H",
+"en": "",
+"ko": ""
+},
+{
+"q": "Unerring",
+"src": "H",
+"en": "",
+"ko": ""
+},
+{
+"q": "Hippocratic",
+"src": "H",
+"en": "If used as a healer.",
+"ko": "힐러로 쓸 때."
+}
+],
+"avoid": [
+{
+"q": "Scattering",
+"src": "J",
+"en": "Ranged damage down.",
+"ko": "원거리 피해 감소."
+},
+{
+"q": "Lazy Eye",
+"src": "J",
+"en": "Ranged accuracy down.",
+"ko": "원거리 명중 감소."
+},
+{
+"q": "Flawed Release",
+"src": "J",
+"en": "Ranged crit down.",
+"ko": "원거리 치명 감소."
+}
+],
+"tip_en": "Only H covers her.",
+"tip_ko": "H만 다룸."
+},
+{
+"id": "occultist",
+"en": "Occultist",
+"ko": "오컬티스트",
+"role_en": "Healer (Wyrd Reconstruction) / anti-Eldritch / marks",
+"role_ko": "힐러 / 이계 특화 / 표식",
+"lock": [
+{
+"q": "Hippocratic",
+"src": "H, G",
+"en": "",
+"ko": ""
+},
+{
+"q": "Eldritch Slayer",
+"src": "H, G, O, S",
+"en": "",
+"ko": ""
+},
+{
+"q": "Quick Reflexes",
+"src": "O",
+"en": "",
+"ko": ""
+},
+{
+"q": "Unyielding",
+"src": "O",
+"en": "",
+"ko": ""
+}
+],
+"avoid": [
+{
+"q": "Bad Healer",
+"src": "J",
+"en": "-20% to their heals.",
+"ko": "치유량 -20%."
+}
+],
+"tip_en": "Party members with Ascetic get less from his heal.",
+"tip_ko": "파티원 중 Ascetic이 있으면 치유 효과 감소."
+},
+{
+"id": "flagellant",
+"en": "Flagellant",
+"ko": "고행자",
+"role_en": "Low-HP melee damage (Crimson Court)",
+"role_ko": "저체력 근접 딜러 (Crimson Court)",
+"lock": [
+{
+"q": "Last Gasp",
+"src": "H, G, S",
+"en": "He spends time below 50% HP.",
+"ko": "50% HP 미만에서 활동."
+},
+{
+"q": "Second Wind",
+"src": "H, S",
+"en": "",
+"ko": ""
+},
+{
+"q": "Clutch Hitter",
+"src": "H",
+"en": "",
+"ko": ""
+},
+{
+"q": "Clotter",
+"src": "H",
+"en": "Bleed resist.",
+"ko": "출혈 저항."
+},
+{
+"q": "Stress Faster",
+"src": "G",
+"en": "",
+"ko": ""
+}
+],
+"avoid": [
+{
+"q": "Tuckered Out",
+"src": "J",
+"en": "Hits exactly his low-HP playstyle.",
+"ko": "저체력 운영을 정면으로 방해."
+},
+{
+"q": "Winded",
+"src": "J",
+"en": "",
+"ko": ""
+},
+{
+"q": "Dud Hitter",
+"src": "J",
+"en": "",
+"ko": ""
+}
+],
+"tip_en": "Prefer \"below 50% HP\" quirks; \"above X HP\" ones are wasted.",
+"tip_ko": "\"HP 50% 미만\" 기벽 우선, \"HP 높을 때\" 기벽은 낭비."
+},
+{
+"id": "shieldbreaker",
+"en": "Shieldbreaker",
+"ko": "방패파괴자",
+"role_en": "Armor-piercing melee (Shieldbreaker DLC)",
+"role_ko": "방어 관통 근접 (Shieldbreaker DLC)",
+"lock": [
+{
+"q": "Tough",
+"src": "H",
+"en": "",
+"ko": ""
+},
+{
+"q": "Hard Skinned",
+"src": "H",
+"en": "",
+"ko": ""
+},
+{
+"q": "Clotter",
+"src": "H",
+"en": "",
+"ko": ""
+},
+{
+"q": "Thick Blooded",
+"src": "H",
+"en": "",
+"ko": ""
+},
+{
+"q": "Photomania",
+"src": "G",
+"en": "",
+"ko": ""
+}
+],
+"avoid": [
+{
+"q": "Torn Rotator",
+"src": "J",
+"en": "Melee damage down.",
+"ko": "근접 피해 감소."
+},
+{
+"q": "Weak Grip",
+"src": "J",
+"en": "Melee crit down.",
+"ko": "근접 치명 감소."
+}
+],
+"tip_en": "",
+"tip_ko": ""
 }
 ],
 "curios": [

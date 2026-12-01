@@ -10,9 +10,15 @@
 
 ## Judgement calls (not game data)
 
-- **★ 추천 잠금 / ✚ 우선 치료** on quirks: common community advice, not from the wiki.
+- **Quirk advice** (`tools/quirk_advice.py`): ✚ treat ASAP / ◆ treat soon / ○ can ignore tiers, ★ lock-worthy, and the **Class picks** tab. Built from community guides, read Dec 2026, plus our own reasoning (marked `J` on the page):
+  - GP: [gamepressure, Recommended positive and negative quirks](https://www.gamepressure.com/darkestdungeon/recommended-positive-and-negative-quirks/z08431) and [Negative quirks](https://www.gamepressure.com/darkestdungeon/negative/zf8430)
+  - H: [High Ground Gaming, Best quirks for each class](https://www.highgroundgaming.com/darkest-dungeon-best-quirks-each-class/) (2023/24, covers DLC)
+  - G: [Gamers Decide, Best quirks for every hero](https://gamersdecide.com/articles/darkest-dungeon-best-quirks-every-hero) (2019)
+  - O: [GOG forum, "Quirks: my list of preferred ones"](https://gog.com/forum/darkest_dungeon/quirks_my_list_of_preferred_ones) (2018, before Color of Madness)
+  - S: [Steam discussion, quirks to lock per class](https://steamcommunity.com/app/262060/discussions/0/2592234299554865534) (2017)
+  - None of these lists class-specific negatives, so every "avoid" entry tagged `J` is reasoning from the class's skills.
 - **▲/▼ outcome colors and ★ recommended item** on curios: keyword classifier + odds in `tools/build.py`/`app.js`.
-- The wiki lists Tippler, Gambler, Love Interest etc. as *positive* treatment quirks; the Moonshine Barrel curio calls Tippler a negative quirk. Kept as the wiki has it, with a note.
+- Town-activity quirks (God Fearing, Enlightened, Flagellant, Tippler, Gambler, Love Interest and their opposites) are all **negative**: the in-game character sheet shows them in the negative column, and gamepressure's negative list agrees. (An earlier version of this page had the first six as positive.)
 
 ## Known gaps
 

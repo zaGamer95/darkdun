@@ -139,6 +139,27 @@ footer { max-width: 1280px; margin: 24px auto; padding: 0 16px; color: var(--mut
 .shots figcaption { font-size: .82rem; margin-top: 4px; }
 .shots figcaption small { color: var(--muted); margin-left: 4px; }
 
+/* quirk advice + class picks */
+.tag.soon { color: #1a1300; background: #d39a4a; border-color: #d39a4a; }
+.tag.minor { color: var(--muted); }
+.why { font-size: .88rem; margin: 6px 0 0; }
+.why small { display: block; color: var(--muted); }
+.pair button small { color: var(--muted); }
+.primer { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 12px; margin: 10px 0; }
+.primer summary { cursor: pointer; color: var(--accent); }
+.primer li { margin: 4px 0; } .primer li small { display: block; color: var(--muted); }
+.picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; margin: 12px 0; }
+.class-head { margin-top: 4px; }
+.plist { list-style: none; padding: 0; margin: 6px 0 0; }
+.plist li { padding: 6px 0; border-top: 1px dashed var(--line); }
+.plist li:first-child { border-top: 0; }
+.qlink { background: none; border: 0; padding: 0; color: var(--text); font-weight: 600; font-size: 1rem; cursor: pointer; text-decoration: underline; text-decoration-color: var(--line); }
+.plist .good .qlink { color: var(--good); } .plist .bad .qlink { color: var(--bad); }
+.eff-inline, .why-inline { display: block; font-size: .85rem; }
+.eff-inline { color: var(--muted); }
+.why-inline small { color: var(--muted); }
+.src { font-size: .72rem; color: var(--muted); }
+.card h4 { margin: 0 0 4px; }
 .heroes { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; margin: 8px 0; }
 .hero { background: var(--panel2); border: 1px solid var(--line); border-radius: 6px; padding: 10px; }
 .hero h4 { margin: 0 0 6px; }
