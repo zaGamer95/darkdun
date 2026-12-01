@@ -242,11 +242,15 @@
       date: '2026-12-01',
       week: 1,
       kind: 'expedition',
-      title: { en: 'Expedition 1: Ruins Scout (in progress)', ko: '원정 1: 폐허 정찰 (진행 중)' },
+      title: { en: 'Expedition 1: Ruins Scout (Victory)', ko: '원정 1: 폐허 정찰 (승리)' },
       stats: [
         { en: 'Gold carried', ko: '소지 금화', value: '200 → 450 → 1,350 → 1,450 → 1,550 → 1,600 → 1,650 → 1,750 (+250 second stack)' },
         { en: 'Torches', ko: '횃불', value: '5' },
         { en: 'Food', ko: '음식', value: '10' },
+        { en: 'Result', ko: '결과', value: 'Victory · 승리' },
+        { en: 'Quest rewards', ko: '퀘스트 보상', value: '3,000 gold, 4 crests, 1 trinket' },
+        { en: 'Collected treasure', ko: '획득 재화', value: '3,205' },
+        { en: 'Collected heirlooms', ko: '획득 가보', value: 'Busts 0, Portraits 0, Deeds 2, Crests 12' },
       ],
       notes: [
         {
@@ -297,6 +301,10 @@
           en: 'A scouted trap appeared in the corridor ahead. Selected Dismas and clicked the trap to disarm: success, Dismas stress -8.',
           ko: '앞 복도에 정찰된 함정이 보임. 디스마스를 선택하고 함정을 클릭해 해제: 성공, 디스마스 스트레스 -8.',
         },
+        {
+          en: 'Quest complete: Victory. Rewards 3,000 gold, 4 crests and a trinket; collected treasure 3,205; heirlooms brought home: 2 deeds and 12 crests. Leftover provisions don\'t carry over to the hamlet.',
+          ko: '퀘스트 완료: 승리. 보상 금화 3,000, 문장 4, 장신구 1개. 획득 재화 3,205. 가져온 가보: 증서 2, 문장 12. 남은 보급품은 햄릿으로 이월되지 않음.',
+        },
       ],
       lessons: [
         {
@@ -331,8 +339,9 @@
         { src: 'img/e01-lower-curio.webp', en: 'Lower corridor curio: Holy Water, torch', ko: '아래쪽 복도 큐리오: 성수, 횃불' },
         { src: 'img/e01-holy-fountain.webp', en: 'Holy Fountain after the room battle', ko: '방 전투 후 성스러운 분수' },
         { src: 'img/e01-trap.webp', en: 'Scouted trap ahead in the corridor', ko: '복도 앞의 정찰된 함정' },
+        { src: 'img/e01-victory.webp', en: 'Victory screen: quest rewards, treasure, heirlooms', ko: '승리 화면: 퀘스트 보상, 재화, 가보' },
       ],
-      tags: ['expedition', 'ruins', 'curio', 'torch', 'loot'],
+      tags: ['expedition', 'ruins', 'curio', 'torch', 'loot', 'trap', 'victory'],
     },
     {
       id: 'ref-map-legend',
