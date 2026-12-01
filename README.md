@@ -5,6 +5,7 @@ Darkest Dungeon **1** helper page, English names first with Korean alongside (�
 - **Quirks 기벽**: 213 entries — positive, negative, curio compulsions, town-activity quirks, Corvid, Prismatic, diseases and Crimson Curse stages. Search by name or effect in either language, filter by type/group/DLC, “추천 잠금” and “우선 치료” markers, click an opposite quirk to jump to it.
 - **Curios 큐리오**: 77 curios (base regions, Courtyard, Farmstead, special/quest). Filter by region or by the item you're holding; each item shows its outcomes and odds, ★ marks the item that clearly beats bare hands.
 - **Provisions 보급품**: pick region + expedition length → recommended loadout with stack slots and gold cost, region tips, and a list of curios in that region each item pays off on.
+- **Playthrough 플레이 기록** (`playthrough.html`): a real run logged week by week with screenshots, stats and takeaways, as reference material for future guides. Current run: 2026 Dec (Radiant, all DLC).
 
 ## Use it
 
@@ -22,6 +23,10 @@ python3 tools/build.py         # quirks.tsv + curios + provisions -> data.js
 ```
 
 Edit `tools/quirks.tsv` (quirks) or `tools/ko_curios.py` (Korean curio text) and rerun `build.py`.
+
+### Adding playthrough entries
+
+Each run lives in `playthroughs/<id>/` — `log.js` (data) and `img/` (screenshots, webp ~1280px). To log something new, append an object to `entries` in `log.js`; the field list is in the comment at the top of that file. A new run gets its own folder plus one `<script>` line in `playthrough.html`.
 
 Korean names are **unofficial translations** and may differ from the in-game Korean text.
 
