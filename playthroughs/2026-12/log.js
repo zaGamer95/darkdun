@@ -775,6 +775,38 @@
       tags: ['expedition', 'ruins', 'embark', 'provisions', 'light', 'victory'],
     },
     {
+      id: 'w04-desert-wind',
+      date: '2026-12-01',
+      week: 4,
+      kind: 'event',
+      title: { en: 'Week 4 town event: A Desert Wind (Shieldbreaker joins)', ko: '4주차 마을 이벤트: A Desert Wind (실드브레이커 합류)' },
+      stats: [
+        { en: 'Roster', ko: '영웅 명단', value: '7 / 15' },
+        { en: 'Cost', ko: '비용', value: '0 (joins automatically)' },
+      ],
+      heroes: [
+        {
+          name: 'Corbet', cls: 'Shieldbreaker', cls_ko: '실드브레이커', title: 'Seeker Shieldbreaker', resolve: 0,
+          quirks: { pos: ['Balanced', 'Unyielding'], neg: ['Deviant Tastes'] },
+          stats: { hp: 20, dodge: 8, prot: '0%', spd: 5, acc: '+0', crit: '6.0%', dmg: '5-10' },
+          res: { stun: 50, blight: 20, disease: 30, deathblow: 77, move: 65, bleed: 30, debuff: 30, trap: 20 },
+          img: 'img/w04-corbet.webp',
+        },
+      ],
+      notes: [
+        {
+          en: 'After expedition 3, the town event "A Desert Wind" fired and Corbet (Seeker Shieldbreaker, The Shieldbreaker DLC) joined the roster for free, without the Stage Coach.',
+          ko: '원정 3 후 마을 이벤트 "A Desert Wind"가 발생해 코르베 (Seeker 실드브레이커, Shieldbreaker DLC)가 역마차 없이 무료로 합류.',
+        },
+        {
+          en: 'Roster badges now: Reynauld and Dismas Resolve 2, Fecamp, Claville, Pont and Tourlaville Resolve 1, Corbet 0.',
+          ko: '현재 결의: 레이놀드·디스마스 2, 페캄·클라빌·퐁·투를라빌 1, 코르베 0.',
+        },
+      ],
+      images: [{ src: 'img/w04-desert-wind.webp', en: 'Town event: A Desert Wind', ko: '마을 이벤트: A Desert Wind' }],
+      tags: ['event', 'recruit', 'dlc'],
+    },
+    {
       id: 'ref-map-legend',
       date: '2026-12-01',
       week: 1,
