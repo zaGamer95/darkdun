@@ -14,6 +14,7 @@
     p: { region: 'ruins', length: 'short', quest: '', sheet: 'v1' },
     j: { cls: 'crusader' },
     h: {},
+    m: {},
   };
   const STORE = 'dd1-notes-state-v1';
   function readStored() {
@@ -405,7 +406,7 @@
   $('#c-search').addEventListener('input', (e) => { state.c.s = e.target.value; update(); });
 
   readHash();
-  if (!['quirks', 'jobs', 'curios', 'provisions', 'hamlet'].includes(state.tab)) state.tab = 'quirks';
+  if (!['quirks', 'jobs', 'curios', 'provisions', 'hamlet', 'map'].includes(state.tab)) state.tab = 'quirks';
   $('#q-search').value = state.q.s;
   $('#c-search').value = state.c.s;
   update();
