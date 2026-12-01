@@ -507,6 +507,10 @@
           en: 'Reynauld\'s God Fearing now has a red icon on his sheet. This matches the wiki\'s locked-in negative quirk: each negative quirk has a 25% chance to lock after every mission. Locked negatives are not replaced by new quirks and cost more to remove at the Sanitarium, but they can still be removed.',
           ko: '레이놀드의 신을 두려워함 옆에 빨간 아이콘이 생김. 위키의 "고정된 부정 기벽"과 일치: 부정 기벽은 원정마다 25% 확률로 고정됨. 고정된 부정 기벽은 새 기벽으로 교체되지 않고 요양원 제거 비용이 더 비싸지만, 제거는 가능.',
         },
+        {
+          en: 'Confession Booth. Site data: by hand 50% Stress +15, 25% gold or trinket, 25% purge a negative quirk; with Holy Water 100% heal 30 stress. Result: (to fill in).',
+          ko: '고해실. 사이트 데이터: 맨손 50% 스트레스 +15, 25% 금화 또는 장신구, 25% 부정 기벽 제거. 성수 사용 시 100% 스트레스 30 회복. 결과: (기록 예정).',
+        },
       ],
       lessons: [
         {
@@ -517,6 +521,7 @@
       sources: [{ name: 'Quirks, Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Quirks' }],
       images: [
         { src: 'img/e02-bookshelf.webp', en: 'Bookshelf, Reynauld selected', ko: '책장, 레이놀드 선택' },
+        { src: 'img/e02-confession-booth.webp', en: 'Confession Booth', ko: '고해실' },
         { src: 'img/e02-reynauld-after-bookshelf.webp', en: 'Reynauld after the Bookshelf: Eldritch Slayer, red icon on God Fearing', ko: '책장 후 레이놀드: Eldritch Slayer, 신을 두려워함에 빨간 아이콘' },
       ],
       tags: ['expedition', 'ruins', 'curio'],
