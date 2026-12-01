@@ -515,11 +515,19 @@
           en: 'Pont\'s Bloodthirsty fired: he used a torture curio on his own, bare-handed (most likely the Iron Maiden, the Ruins torture curio; name not confirmed in game). Iron Maiden data: by hand 40% loot x2, 20% Claustrophobia, 13% Tetanus, 6% random disease, 20% nothing; Medicinal Herbs = 100% loot. Result: (to fill in).',
           ko: '퐁의 피에 굶주림 발동: 고문 큐리오를 맨손으로 멋대로 사용 (폐허의 고문 큐리오인 철의 처녀일 가능성 높음, 게임 내 이름 미확인). 철의 처녀 데이터: 맨손 40% 전리품 x2, 20% 폐소공포증, 13% 파상풍, 6% 무작위 질병, 20% 아무 일 없음. 약초 사용 시 100% 전리품. 결과: (기록 예정).',
         },
+        {
+          en: 'Pont hit 100 stress and became Abusive (affliction): he can act on his own and adds stress to the rest of the party. At 200 stress a hero has a heart attack (Death\'s Door, or death if already there).',
+          ko: '퐁 스트레스 100 도달, 고통 상태 "학대적 (Abusive)": 멋대로 행동하고 파티원 스트레스를 올림. 스트레스 200이면 심장마비 (죽음의 문턱, 이미 문턱이면 사망).',
+        },
       ],
       lessons: [
         {
           en: 'Treat dangerous negative quirks early: every mission they may lock in, and locked ones cost more at the Sanitarium. Cap is 5 positive + 5 negative; over the cap a random unlocked quirk is replaced.',
           ko: '위험한 부정 기벽은 일찍 치료: 원정마다 고정될 수 있고, 고정되면 요양원 비용 증가. 최대 긍정 5 + 부정 5, 초과 시 고정 안 된 기벽 중 무작위 교체.',
+        },
+        {
+          en: 'Bring an in-combat stress heal on runs: Reynauld\'s Inspiring Cry and Pont\'s Cry Havoc were not among their equipped skills, and Short expeditions have no camp.',
+          ko: '원정엔 전투 중 스트레스 회복 스킬을 챙길 것: 레이놀드의 Inspiring Cry, 퐁의 Cry Havoc이 장착 스킬에 없었고, 짧은 원정은 야영도 없음.',
         },
       ],
       sources: [{ name: 'Quirks, Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Quirks' }],
@@ -527,6 +535,7 @@
         { src: 'img/e02-bookshelf.webp', en: 'Bookshelf, Reynauld selected', ko: '책장, 레이놀드 선택' },
         { src: 'img/e02-confession-booth.webp', en: 'Confession Booth', ko: '고해실' },
         { src: 'img/e02-pont-bloodthirsty.webp', en: 'Pont forced onto a torture curio (Bloodthirsty)', ko: '퐁이 고문 큐리오에 강제 상호작용 (피에 굶주림)' },
+        { src: 'img/e02-pont-abusive.webp', en: 'Pont: Abusive', ko: '퐁: 학대적 (Abusive)' },
         { src: 'img/e02-reynauld-after-bookshelf.webp', en: 'Reynauld after the Bookshelf: Eldritch Slayer, red icon on God Fearing', ko: '책장 후 레이놀드: Eldritch Slayer, 신을 두려워함에 빨간 아이콘' },
       ],
       tags: ['expedition', 'ruins', 'curio'],
