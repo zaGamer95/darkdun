@@ -260,3 +260,6 @@ td.over { color: var(--bad); font-weight: 700; }
 .breakdown td small { display: block; color: var(--muted); font-size: .8rem; }
 .breakdown td:last-child { text-align: right; width: 4em; font-variant-numeric: tabular-nums; font-weight: 600; }
 @media (min-width: 900px) { .tabs { flex-wrap: wrap; } }
+.table-wrap { overflow-x: auto; max-width: 860px; }
+table.unlocks td small.en { color: var(--muted); }
+table.unlocks td:last-child { font-size: .88rem; color: var(--muted); }
