@@ -445,6 +445,54 @@
       tags: ['stagecoach', 'recruit', 'quirks'],
     },
     {
+      id: 'w02-second-embark',
+      date: '2026-12-01',
+      week: 2,
+      kind: 'town',
+      title: { en: 'Week 2 prep: Abbey, quest pick, second embark', ko: '2주차 준비: 수도원, 퀘스트 선택, 두 번째 출정' },
+      party: [
+        { name: 'Reynauld', cls: 'Crusader (rank 1)', cls_ko: '성전사 · 1열', lvl: 1 },
+        { name: 'Dismas', cls: 'Highwayman (rank 2)', cls_ko: '노상강도 · 2열', lvl: 1 },
+        { name: 'Pont', cls: 'Houndmaster (rank 3)', cls_ko: '사냥개 조련사 · 3열', lvl: 0 },
+        { name: 'Claville', cls: 'Vestal (rank 4)', cls_ko: '성녀 · 4열', lvl: 1 },
+      ],
+      stats: [
+        { en: 'Gold', ko: '금화', value: '10,765 → 9,765' },
+        { en: 'Busts / Portraits / Deeds / Crests / Shards', ko: '흉상 / 초상화 / 증서 / 문장 / 파편', value: '10 / 10 / 8 / 28 / 0' },
+        { en: 'Roster', ko: '영웅 명단', value: '5 / 15' },
+        { en: 'Quest', ko: '퀘스트', value: 'Ruins · Scout · Short · Apprentice (Lvl 1)' },
+        { en: 'Goal', ko: '목표', value: 'Explore 90% of rooms · 방 90% 탐험' },
+        { en: 'Rewards', ko: '보상', value: '3,000 gold, 3 deeds, +1 more (see screenshot)' },
+        { en: 'Planned provisions', ko: '준비 보급품', value: 'Food 6, Torch 6, Shovel 1, Key 1, Holy Water 1, Bandage 1, Herbs 1' },
+      ],
+      notes: [
+        {
+          en: 'Fecamp went to the Abbey (Meditation, he is Enlightened) for 1,000 gold. His stress was only around 30, so in hindsight he didn\'t need it yet.',
+          ko: '페캄을 수도원 (명상, 깨달음 기벽)에 보냄, 금화 1,000. 스트레스가 30 정도라 돌아보면 아직 쉴 필요 없었음.',
+        },
+        {
+          en: 'Claville stays in the party at 62/200 stress (Resolve XP 2/7). On her sheet Shocker is now listed next to Tuckered Out.',
+          ko: '클라빌은 스트레스 62/200 상태로 파티 유지 (결의 경험치 2/7). 캐릭터창에 충격에 약함이 녹초 옆에 추가됨.',
+        },
+        {
+          en: 'Four quests were offered (2 short, 2 medium) in the Ruins, plus one in the Farmstead. Also seen: Ruins Cleanse (Medium, complete 100% of room battles) for 4,500 gold and other rewards. Picked the short Scout for the deeds.',
+          ko: '폐허에 퀘스트 4개 (짧은 2, 중간 2), 농장에 1개. 폐허 정화 (중간, 방 전투 100% 완료)는 금화 4,500 등. 증서 보상 때문에 짧은 정찰 선택.',
+        },
+      ],
+      lessons: [
+        {
+          en: 'Under ~50 stress a hero can usually go on another short run; spend on stress relief when it actually gets high.',
+          ko: '스트레스 50 미만이면 짧은 원정 한 번은 더 보낼 만함. 스트레스 해소는 실제로 높아졌을 때 돈 쓰기.',
+        },
+      ],
+      images: [
+        { src: 'img/w02-claville.webp', en: 'Claville before expedition 2 (stress 62)', ko: '원정 2 전 클라빌 (스트레스 62)' },
+        { src: 'img/w02-quest-cleanse.webp', en: 'Option seen: Ruins Cleanse (Medium)', ko: '본 선택지: 폐허 정화 (중간)' },
+        { src: 'img/w02-quest-scout.webp', en: 'Picked: Ruins Scout (Short), party set', ko: '선택: 폐허 정찰 (짧은), 파티 구성' },
+      ],
+      tags: ['abbey', 'quest', 'embark'],
+    },
+    {
       id: 'ref-map-legend',
       date: '2026-12-01',
       week: 1,
