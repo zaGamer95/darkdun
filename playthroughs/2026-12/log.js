@@ -569,6 +569,38 @@
       tags: ['expedition', 'ruins', 'curio', 'affliction', 'torch', 'victory'],
     },
     {
+      id: 'w03-blacksmith',
+      date: '2026-12-01',
+      week: 3,
+      kind: 'town',
+      title: { en: 'Week 3: Blacksmith unlocked', ko: '3주차: 대장간 개방' },
+      stats: [
+        { en: 'Gold', ko: '금화', value: '17,520' },
+        { en: 'Busts / Portraits / Deeds / Crests / Shards', ko: '흉상 / 초상화 / 증서 / 문장 / 파편', value: '22 / 10 / 11 / 40 / 0' },
+        { en: 'Roster', ko: '영웅 명단', value: '5 / 15' },
+        { en: 'Blacksmith', ko: '대장간', value: '0%' },
+        { en: 'Weaponsmithing / Armorsmithing Lv1', ko: '무기 / 방어구 제작 1단계', value: '8 deeds + 8 crests each' },
+        { en: 'Furnace Lv1', ko: '용광로 1단계', value: '4 deeds + 4 crests' },
+      ],
+      notes: [
+        {
+          en: 'The Blacksmith opened in week 3 (matches the usual timing). All five heroes are Resolve 1. Pont still shows his affliction on the roster.',
+          ko: '3주차에 대장간 개방 (일반적인 시기와 일치). 영웅 5명 모두 결의 1. 퐁은 명단에 여전히 고통 표시.',
+        },
+        {
+          en: 'Wiki rules: Weaponsmithing/Armorsmithing level 1 unlocks rank-2 gear and needs the hero at Resolve 1 (rank 3 needs Resolve 2). Rank-2 weapon or armor costs 750 gold; each Furnace level cuts upgrade costs by 10% (Furnace 1 → 675). Level 2 of Weapon/Armorsmithing costs 20 deeds + 21 crests.',
+          ko: '위키 규칙: 무기/방어구 제작 1단계가 2등급 장비를 열고, 영웅 결의 1 필요 (3등급은 결의 2). 2등급 무기·방어구는 금화 750, 용광로 단계마다 비용 10% 감소 (용광로 1 → 675). 무기/방어구 제작 2단계는 증서 20 + 문장 21.',
+        },
+        {
+          en: 'Plan (chat advice): Weaponsmithing 1 first, then weapon upgrades for Reynauld and Dismas; equip Inspiring Cry at the Guild. What was actually bought: (to fill in).',
+          ko: '계획 (채팅 조언): 무기 제작 1단계 먼저, 레이놀드와 디스마스 무기 강화. 길드에서 Inspiring Cry 장착. 실제 구매 내역: (기록 예정).',
+        },
+      ],
+      sources: [{ name: 'Blacksmith, Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Blacksmith' }],
+      images: [{ src: 'img/w03-blacksmith.webp', en: 'Blacksmith at 0%, week 3', ko: '3주차 대장간 0%' }],
+      tags: ['hamlet', 'blacksmith'],
+    },
+    {
       id: 'ref-map-legend',
       date: '2026-12-01',
       week: 1,
