@@ -728,11 +728,19 @@
           en: 'Heirloom Chest with a full bag. Site data: key 100% heirlooms x3; bare hand 75% gold/gems x2, 12.5% Bleed, 12.5% Blight. Plan: free a slot, use the key. Result: (to fill in).',
           ko: '가방이 가득 찬 상태에서 가보 상자. 사이트 데이터: 열쇠 100% 가보 x3. 맨손 75% 금화/보석 x2, 12.5% 출혈, 12.5% 중독. 계획: 한 칸 비우고 열쇠 사용. 결과: (기록 예정).',
         },
+        {
+          en: 'Alchemy Table. Site data: bare hand 50% Blight, 25% gold/gems, 25% nothing; Medicinal Herbs 100% gold/gems x2; torch sets light to 100. Result: (to fill in).',
+          ko: '연금술 탁자. 사이트 데이터: 맨손 50% 중독, 25% 금화/보석, 25% 아무 일 없음. 약초 100% 금화/보석 x2. 횃불은 빛을 100으로. 결과: (기록 예정).',
+        },
       ],
       lessons: [
         {
           en: 'After Guild upgrades, re-check each hero\'s equipped 4 skills; a newly ranked skill can sit unequipped.',
           ko: '길드 강화 후엔 영웅마다 장착된 4개 스킬을 다시 확인. 새로 올린 스킬이 장착 안 된 채로 있을 수 있음.',
+        },
+        {
+          en: 'Light vs loot (wiki, Radiant): the extra-loot chance is +25% at 51-75 light, +50% at 26-50, +75% at 1-25, and at 0 light 75% for battles (two extra item types) / 95% for curios. It applies to both battles and curios. Low light also brings +10% to +40% stress, a higher chance of the party being surprised, and stronger enemies.',
+          ko: '빛과 전리품 (위키, 래디언트): 추가 전리품 확률은 빛 51-75 +25%, 26-50 +50%, 1-25 +75%, 0이면 전투 75% (추가 아이템 종류 2개) / 큐리오 95%. 전투와 큐리오 모두 적용. 대신 빛이 낮으면 스트레스 +10~40%, 기습당할 확률 증가, 적 강화.',
         },
       ],
       images: [
@@ -740,8 +748,10 @@
         { src: 'img/e03-provisions.webp', en: 'Provisions bought', ko: '구매한 보급품' },
         { src: 'img/e03-bookshelf.webp', en: 'Bookshelf', ko: '책장' },
         { src: 'img/e03-heirloom-chest.webp', en: 'Heirloom Chest, bag full', ko: '가보 상자, 가방 가득' },
+        { src: 'img/e03-alchemy-table.webp', en: 'Alchemy Table', ko: '연금술 탁자' },
         { src: 'img/e03-fecamp-sheet.webp', en: 'Fecamp after the Bookshelf: Beast Slayer; Blinding Gas unequipped', ko: '책장 후 페캄: Beast Slayer, Blinding Gas 미장착' },
       ],
+      sources: [{ name: 'Light Meter, Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Light_Meter' }],
       tags: ['expedition', 'ruins', 'embark', 'provisions'],
     },
     {
