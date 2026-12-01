@@ -19,6 +19,7 @@
     <button role="tab" data-tab="curios">Curios <span>큐리오</span></button>
     <button role="tab" data-tab="provisions">Provisions <span>보급품</span></button>
     <button role="tab" data-tab="hamlet">Hamlet <span>마을 업그레이드</span></button>
+    <button role="tab" data-tab="map">Map <span>지도 범례</span></button>
     <a href="playthrough.html">Playthrough <span>플레이 기록</span></a>
   </nav>
   <button id="copy-link" class="copy-link" type="button" title="지금 보고 있는 화면의 링크를 복사">🔗 링크 복사</button>
@@ -128,6 +129,51 @@
         <li>결론: 2018년 Color of Madness 이후 기존 마을 건물 업그레이드·가보 비용 변경은 확인되지 않음. 위 순서는 그대로 유효.</li>
       </ul>
       <p class="note-line">출처: darkestdungeon.com 뉴스, SteamDB 패치 노트, Steam 공지</p>
+    </details>
+  </section>
+  <!-- MAP LEGEND -->
+  <section id="tab-map" class="panel" hidden>
+    <p class="legend">던전 화면 오른쪽 아래 미니맵의 아이콘 뜻. 위키(darkestdungeon.wiki.gg <i>Dungeon Map</i>) 설명을 기준으로, 실제 플레이에서 본 모습과 대조해 정리. <small>DD1 in-game dungeon map legend, checked against the wiki.</small></p>
+
+    <h3 class="section-h">복도 칸 아이콘 <small>Corridor markers</small></h3>
+    <div class="maplegend">
+      <div class="mk"><span class="ico trap">🕸</span><div><b>Trap 함정</b> <span class="ko">보라색 거미줄</span><p>밟으면 함정 발동. 정찰로 미리 보이면 클릭해서 해제 시도 가능 (함정 해제 확률은 영웅 스탯·빛에 따라 다름).</p><small>Wiki: "indicated by a purple spiderweb".</small></div></div>
+      <div class="mk"><span class="ico curio">🧰</span><div><b>Curio 큐리오</b> <span class="ko">열린 상자 (파란빛)</span><p>복도의 큐리오. 퀘스트 목표물(수집·작동)도 이 아이콘. 어떤 아이템을 쓸지는 큐리오 탭 참고.</p><small>Wiki: "indicated by an open chest" (colour not stated; looks blue in game).</small></div></div>
+      <div class="mk"><span class="ico battle">⚔</span><div><b>Battle 전투</b> <span class="ko">교차한 두 칼</span><p>복도 전투. 정찰로 보이면 횃불을 밝혀 기습당할 확률을 낮추고 들어가기.</p><small>Wiki: "indicated by two crossing swords".</small></div></div>
+      <div class="mk"><span class="ico obstacle">🧱</span><div><b>Obstacle 장애물</b> <span class="ko">벽</span><p>치울 때까지 지나갈 수 없음. 삽으로 치우거나, 삽이 없으면 맨손으로 치우되 스트레스·피해.</p><small>Wiki: "prevent passage until removed, indicated by a wall".</small></div></div>
+      <div class="mk"><span class="ico secret">★</span><div><b>Secret Room 비밀의 방</b> <span class="ko">금색 별</span><p>정찰로만 발견. 해당 칸에서 배경을 클릭하거나 앞으로 가기 키로 입장. 만능 열쇠로 여는 상자가 있음.</p><small>Wiki: "indicated by a golden star". gamepressure: only revealed by scouting.</small></div></div>
+      <div class="mk"><span class="ico hunger">🍖</span><div><b>Hunger 허기</b> <span class="ko">지도에 안 보임</span><p>이 칸에 오면 식량을 먹어야 함 (최근에 먹었으면 생략). 아이콘은 게임에서 숨겨져 있어 미리 알 수 없음. 식량이 없으면 피해와 스트레스.</p><small>Wiki: "this icon is hidden".</small></div></div>
+    </div>
+
+    <h3 class="section-h">방 아이콘 <small>Room icons</small></h3>
+    <div class="maplegend">
+      <div class="mk"><span class="ico room rcurio">🏆</span><div><b>Curio room 큐리오 방</b> <span class="ko">파란(청록) 아이콘, 잔 모양</span><p>방에 큐리오가 있음. 보통 <b>전투도 함께</b> 있음 (수집·작동 퀘스트의 목표 큐리오면 전투 없을 수 있음).</p><small>Wiki: "indicated by a cyan icon. Generally contains a battle".</small></div></div>
+      <div class="mk"><span class="ico room rtreasure">💰</span><div><b>Treasure room 보물 방</b> <span class="ko">보물 상자 아이콘</span><p>가보 상자나 열린 금고 + 전투. 보상이 커서 가능하면 들르기.</p><small>Wiki: Heirloom Chest or Unlocked Strongbox, plus a battle.</small></div></div>
+      <div class="mk"><span class="ico room rbattle">⚔</span><div><b>Battle room 전투 방</b> <span class="ko">빨간 아이콘</span><p>전투만 있음. 이기면 캠핑 가능한 방이 됨.</p><small>Wiki: "indicated by a red icon".</small></div></div>
+      <div class="mk"><span class="ico room rboss">💀</span><div><b>Boss room 보스 방</b> <span class="ko">빨간 해골</span><p>보스 퀘스트에서만. 입구에서 방 개수로 가장 먼 방.</p><small>Wiki: "indicated by a red skull icon".</small></div></div>
+      <div class="mk"><span class="ico room rentrance">🚪</span><div><b>Entrance 입구</b> <span class="ko">나무 문</span><p>시작 방. 항상 비어 있고 여기선 캠핑 불가.</p></div></div>
+      <div class="mk"><span class="ico room rempty"></span><div><b>Empty (scouted) 빈 방</b> <span class="ko">아이콘 없는 회색 방</span><p>정찰로 확인된 빈 방.</p></div></div>
+      <div class="mk"><span class="ico room runknown">?</span><div><b>Unknown 미확인 방</b> <span class="ko">어두운 방</span><p>아직 안 가봤고 정찰도 안 됨. 무엇이든 있을 수 있음.</p></div></div>
+    </div>
+
+    <h3 class="section-h">진행 표시 <small>Exploration state</small></h3>
+    <div class="maplegend">
+      <div class="mk"><span class="ico hall hdark"></span><div><b>Dark tile 어두운 칸</b><p>아직 안 간 곳 (정찰도 안 됨).</p><small>Wiki: "Unexplored and non-scouted tiles will be dark".</small></div></div>
+      <div class="mk"><span class="ico hall hdim"></span><div><b>Dark + bright outline 테두리만 밝은 칸</b><p>정찰로 비어 있다고 확인된 칸.</p><small>Wiki: "Scouted but empty".</small></div></div>
+      <div class="mk"><span class="ico hall hclear"></span><div><b>Light grey 밝은 회색 칸</b><p>이미 지나간 복도.</p><small>Wiki: "Visited tiles will be light grey".</small></div></div>
+      <div class="mk"><span class="ico room rvisited">✔</span><div><b>Visited room 방문한 방</b> <span class="ko">금색 테두리 + 체크</span><p>들렀던 방 (전투를 이겼거나 비어 있던 방).</p><small>Wiki: "a golden outline and a tick sign".</small></div></div>
+      <div class="mk"><span class="ico torchpos">🔥</span><div><b>Party 파티 위치</b> <span class="ko">타오르는 횃불</span><p>지금 파티가 있는 곳. 이중 화살표는 이동 중인 목적지 방.</p></div></div>
+    </div>
+
+    <details class="primer" open>
+      <summary>알아두면 좋은 것 · Good to know</summary>
+      <ul>
+        <li><b>정찰 Scouting</b>: 방에 들어갈 때 주변 칸 내용이 확률로 드러남 (기본 확률 + 영웅·장신구·기벽 보너스, 일부 큐리오도 정찰 발동). 비밀의 방은 정찰로만 보임.</li>
+        <li><b>되돌아가기</b>: 이미 지나간 복도에 다시 들어가면 전투·허기·함정이 새로 생길 수 있음. 빛이 어두울수록 확률↑. 새 칸이 생기면 그 자리 큐리오는 사라짐.</li>
+        <li><b>안뜰 (Courtyard)</b>은 지도가 미리 안 보이고 방을 하나씩 열어 가며 드러남. 농장·슈리커 원정은 지도 탐험이 없음.</li>
+        <li>복도는 1~8칸, 한 칸 = 한 라운드. 방 크기는 지도상 회색 큰 사각형.</li>
+      </ul>
+      <p class="note-line">출처: <a href="https://darkestdungeon.wiki.gg/wiki/Dungeon_Map" rel="noopener" target="_blank">darkestdungeon.wiki.gg Dungeon Map</a>, <a href="https://www.gamepressure.com/darkestdungeon/exploration/z275bd" rel="noopener" target="_blank">gamepressure Exploration</a>. 아이콘 그림은 이 페이지용 대체 기호이며 실제 게임 그림과 다름.</p>
     </details>
   </section>
 </main>

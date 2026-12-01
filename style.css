@@ -222,3 +222,27 @@ td.over { color: var(--bad); font-weight: 700; }
 .why li small { display: block; color: var(--muted); }
 .why .src { font-size: .8rem; color: var(--muted); margin: 4px 0 0; }
 @media (max-width: 640px) { .copy-link { top: 10px; right: 10px; padding: 4px 10px; } .slot { font-size: .58rem; } }
+
+/* map legend */
+.maplegend { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 8px; }
+.mk { display: flex; gap: 12px; align-items: flex-start; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 12px; }
+.mk p { margin: 4px 0; font-size: .9rem; }
+.mk small { color: var(--muted); font-size: .78rem; }
+.mk .ko { color: var(--muted); font-size: .85rem; margin-left: 4px; }
+.ico { flex: 0 0 40px; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; font-size: 1.3rem;
+  background: #3b3633; border: 1px solid #55504b; border-radius: 3px; color: var(--text); }
+.ico.trap { color: #b07ad8; background: #2d2633; border-color: #7a4fa3; }
+.ico.curio { background: #1f3340; border-color: #4aa3c7; }
+.ico.battle, .ico.room.rbattle { color: var(--bad); }
+.ico.secret { color: #e8c35a; font-size: 1.5rem; }
+.ico.hunger { opacity: .5; border-style: dashed; }
+.ico.room { width: 44px; height: 44px; flex-basis: 44px; border-width: 2px; background: #4a4541; }
+.ico.rcurio { background: #1c3a44; border-color: #3fc1d9; }
+.ico.rboss { border-color: var(--bad); }
+.ico.runknown { background: #1a1716; color: #555; }
+.ico.rvisited { border-color: var(--accent); color: var(--accent); }
+.ico.hall { width: 28px; height: 28px; flex-basis: 28px; margin: 6px; }
+.ico.hdark { background: #1a1716; border-color: #2a2522; }
+.ico.hdim { background: #1a1716; border-color: #8a8178; }
+.ico.hclear { background: #b9b3ab; border-color: #d6d0c8; }
+.ico.torchpos { background: transparent; border: 0; }
