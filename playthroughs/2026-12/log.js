@@ -373,7 +373,7 @@
       stats: [
         { en: 'Gold', ko: '금화', value: '10,765' },
         { en: 'Busts / Portraits / Deeds / Crests / Shards', ko: '흉상 / 초상화 / 증서 / 문장 / 파편', value: '10 / 10 / 8 / 28 / 0' },
-        { en: 'Roster', ko: '영웅 명단', value: '4 / 15' },
+        { en: 'Roster', ko: '영웅 명단', value: '4 / 15 → 5 / 15' },
         { en: 'Stage Coach upgraded', ko: '역마차 업그레이드', value: '14%' },
         { en: 'Next Network / Barracks step', ko: '다음 네트워크 / 막사 단계', value: '8 deeds + 10 crests each · 각각 증서 8 + 문장 10' },
         { en: 'Recruit cost', ko: '고용 비용', value: '0' },
@@ -407,8 +407,12 @@
           ko: '역마차 네트워크와 영웅 막사 각각 1단계 (전체 14%). 다음 단계는 각각 증서 8 + 문장 10.',
         },
         {
-          en: 'Three free recruits offered: Arundel and Tournebulle (both Seeker Vestal) and Pont (Seeker Houndmaster). Hire decision: (to fill in).',
-          ko: '무료 영웅 3명: 아룬델, 투르느뷜 (둘 다 Seeker 성녀), 퐁 (Seeker 사냥개 조련사). 고용 결정: (기록 예정).',
+          en: 'Three free recruits offered: Arundel and Tournebulle (both Seeker Vestal) and Pont (Seeker Houndmaster). Hired Pont only; passed on both Vestals.',
+          ko: '무료 영웅 3명: 아룬델, 투르느뷜 (둘 다 Seeker 성녀), 퐁 (Seeker 사냥개 조련사). 고용 결정: 퐁만 고용, 성녀 2명은 패스.',
+        },
+        {
+          en: 'Recruit scores from the site\'s scoring tab: Pont 53 (hold), Arundel 39 (skip), Tournebulle 38 (skip). The party already has a Vestal (Claville), and both new Vestals carry negative quirks (Hylomania; Nervous + Shocker).',
+          ko: '사이트 영입 점수 탭 기준: 퐁 53 (보류), 아룬델 39 (거름), 투르느뷜 38 (거름). 파티에 이미 성녀(클라빌)가 있고, 새 성녀 둘 다 부정 기벽 보유 (Hylomania / Nervous + Shocker).',
         },
       ],
       images: [{ src: 'img/w02-stagecoach.webp', en: 'Stage Coach, week 2 (14%)', ko: '2주차 역마차 (14%)' }],
