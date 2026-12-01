@@ -15,6 +15,7 @@
   </div>
   <nav class="tabs" role="tablist">
     <button role="tab" data-tab="quirks">Quirks <span>기벽</span></button>
+    <button role="tab" data-tab="jobs">Class picks <span>직업별 기벽</span></button>
     <button role="tab" data-tab="curios">Curios <span>큐리오</span></button>
     <button role="tab" data-tab="provisions">Provisions <span>보급품</span></button>
     <a href="playthrough.html">Playthrough <span>플레이 기록</span></a>
@@ -30,8 +31,26 @@
       <div class="chips" id="q-group"></div>
       <div class="chips small" id="q-flags"></div>
     </div>
+    <details class="primer">
+      <summary>기벽 관리 기본 규칙 · Quirk basics</summary>
+      <ul>
+        <li>최대 긍정 5개 + 부정 5개. 꽉 찬 상태에서 새 기벽이 생기면 잠기지 않은 기존 기벽 하나를 무작위로 대체. <small>Max 5 positive + 5 negative; a new one replaces a random unlocked one.</small></li>
+        <li>요양원(Sanitarium)에서 긍정 기벽 최대 3개 잠금 가능. 잠긴 기벽은 대체되지 않음. <small>Lock up to 3 positives at the Sanitarium.</small></li>
+        <li>부정 기벽은 원정 끝날 때마다 25% 확률로 저절로 잠기고, 잠긴 부정 기벽은 치료비가 더 비쌈. 나쁜 건 빨리 지울수록 쌈. <small>Each negative has a 25% chance to lock per mission; locked ones cost more to remove.</small></li>
+        <li>요양원 기벽 치료는 영웅 레벨에 따라 비싸짐. 한 주에 부정 기벽 제거 1회 + 긍정 기벽 잠금 1회까지 (같은 주에 둘 다 가능). <small>Cost scales with hero level; per week one removal + one lock.</small></li>
+        <li>강제 상호작용(Forced interaction) 기벽은 큐리오를 멋대로 건드림: 아이템을 쓸 기회가 사라지고, 도벽(Kleptomaniac)·Egomania는 전리품까지 훔침. <small>Curio-compulsion quirks touch curios on their own.</small></li>
+      </ul>
+      <p class="note-line">출처: darkestdungeon.wiki.gg Quirks 페이지. 아래 ✚/◐/○ 등급과 ★ 추천은 커뮤니티 가이드 + 이 페이지의 판단이며 게임 데이터가 아님 (SOURCES.md).</p>
+    </details>
     <p class="count" id="q-count"></p>
     <div id="q-list" class="grid"></div>
+  </section>
+
+  <!-- CLASS PICKS -->
+  <section id="tab-jobs" class="panel" hidden>
+    <div class="controls"><div class="chips" id="j-cls"></div></div>
+    <p class="legend">직업별로 잠글 기벽(★)과 피하거나 지울 기벽(✚). 대괄호는 출처: H, G, O, S = 커뮤니티 가이드, GP = gamepressure, J = 스킬 구성 기반 이 페이지의 판단. 이름을 누르면 기벽 탭으로 이동.</p>
+    <div id="j-body"></div>
   </section>
 
   <!-- CURIOS -->

@@ -153,12 +153,12 @@ negative	forced	Necromania	시체 애호	Forced interaction: Body curios (40%)	�
 negative	forced	Paranormania	초자연 강박	Forced interaction: Haunted curios (40%)	유령 들린 큐리오와 강제 상호작용 (40%)			
 negative	forced	Plutomania	배금주의	Forced interaction: Treasure curios (40%)	보물 큐리오와 강제 상호작용 (40%)			
 negative	forced	Sitiomania	식탐	Forced interaction: Food curios (40%)	음식 큐리오와 강제 상호작용 (40%)			
-positive	treatment	Enlightened	깨달음	In town, will only Meditate for stress relief	마을에서 명상(수도원 회랑)만 이용	Unquiet Mind		
-positive	treatment	God Fearing	신을 두려워함	In town, will only Pray for stress relief	마을에서 기도(수도원 익랑)만 이용	Witness		
-positive	treatment	Flagellant	고행자	In town, will only Flagellate for stress relief	마을에서 채찍질 고행(속죄의 전당)만 이용	Faithless		
-positive	treatment	Tippler	술꾼	In town, will only visit the Bar for stress relief	마을에서 술집만 이용	Resolution		위키는 '긍정'으로 분류. 큐리오(밀주 통)에서는 부정 기벽으로 얻음
-positive	treatment	Gambler	도박꾼	In town, will only Gamble for stress relief	마을에서 도박장만 이용	Known Cheat		
-positive	treatment	Love Interest	연인	In town, will only visit the Brothel for stress relief	마을에서 사창가만 이용	Deviant Tastes		
+negative	treatment	Enlightened	깨달음	In town, will only Meditate for stress relief	마을에서 명상(수도원 회랑)만 이용	Unquiet Mind		
+negative	treatment	God Fearing	신을 두려워함	In town, will only Pray for stress relief	마을에서 기도(수도원 익랑)만 이용	Witness		
+negative	treatment	Flagellant	고행자	In town, will only Flagellate for stress relief	마을에서 채찍질 고행(속죄의 전당)만 이용	Faithless		
+negative	treatment	Tippler	술꾼	In town, will only visit the Bar for stress relief	마을에서 술집만 이용	Resolution		
+negative	treatment	Gambler	도박꾼	In town, will only Gamble for stress relief	마을에서 도박장만 이용	Known Cheat		
+negative	treatment	Love Interest	연인	In town, will only visit the Brothel for stress relief	마을에서 사창가만 이용	Deviant Tastes		
 negative	treatment	Unquiet Mind	불안한 마음	Will not Meditate in the Cloister	회랑 명상 불가	Enlightened		
 negative	treatment	Witness	목격자	Will not Pray	기도 불가	God Fearing		
 negative	treatment	Faithless	신앙 없음	Will not Pray or Flagellate	기도·채찍질 고행 불가	Flagellant		
