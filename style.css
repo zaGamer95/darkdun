@@ -246,3 +246,6 @@ td.over { color: var(--bad); font-weight: 700; }
 .ico.hdim { background: #1a1716; border-color: #8a8178; }
 .ico.hclear { background: #b9b3ab; border-color: #d6d0c8; }
 .ico.torchpos { background: transparent; border: 0; }
+.table-wrap { overflow-x: auto; max-width: 860px; }
+table.unlocks td small.en { color: var(--muted); }
+table.unlocks td:last-child { font-size: .88rem; color: var(--muted); }
