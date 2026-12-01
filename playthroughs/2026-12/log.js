@@ -596,8 +596,8 @@
           ko: '계획 (채팅 조언): 무기 제작 1단계 먼저, 레이놀드와 디스마스 무기 강화. 길드에서 Inspiring Cry 장착. 실제 구매: 무기 제작 1단계, 이어서 레이놀드와 디스마스 2등급 무기 (각 금화 750). 대장간 7%.',
         },
         {
-          en: 'Guild (0%): Instructor Mastery 1 costs 6 portraits + 14 crests, Training Regimen 1 costs 2 portraits + 6 crests. Reynauld has 3 unlearned skills at 1,000 gold each (Bulwark of Faith, Battle Heal, Inspiring Cry by the Crusader kit). Plan: learn and equip Inspiring Cry. What was done: (to fill in).',
-          ko: '길드 (0%): 교관 숙련 1단계 초상화 6 + 문장 14, 훈련 과정 1단계 초상화 2 + 문장 6. 레이놀드 미습득 스킬 3개, 각 금화 1,000 (성전사 스킬 구성상 Bulwark of Faith, Battle Heal, Inspiring Cry). 계획: Inspiring Cry 배우고 장착. 실제: (기록 예정).',
+          en: 'Guild (0%): Instructor Mastery 1 costs 6 portraits + 14 crests, Training Regimen 1 costs 2 portraits + 6 crests. Reynauld has 3 unlearned skills at 1,000 gold each (Bulwark of Faith, Battle Heal, Inspiring Cry by the Crusader kit). Plan: learn and equip Inspiring Cry. Instructor Mastery 1 was bought (see the next entry); Inspiring Cry not recorded.',
+          ko: '길드 (0%): 교관 숙련 1단계 초상화 6 + 문장 14, 훈련 과정 1단계 초상화 2 + 문장 6. 레이놀드 미습득 스킬 3개, 각 금화 1,000 (성전사 스킬 구성상 Bulwark of Faith, Battle Heal, Inspiring Cry). 계획: Inspiring Cry 배우고 장착. 교관 숙련 1단계 구매함 (다음 항목 참고). Inspiring Cry는 기록 안 됨.',
         },
       ],
       sources: [{ name: 'Blacksmith, Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Blacksmith' }],
@@ -694,7 +694,7 @@
       date: '2026-12-01',
       week: 3,
       kind: 'expedition',
-      title: { en: 'Expedition 3: Ruins Skirmish (in progress)', ko: '원정 3: 폐허 소탕전 (진행 중)' },
+      title: { en: 'Expedition 3: Ruins Skirmish (Victory)', ko: '원정 3: 폐허 소탕전 (승리)' },
       party: [
         { name: 'Reynauld', cls: 'Crusader (rank 1)', cls_ko: '성전사 · 1열', lvl: 1 },
         { name: 'Dismas', cls: 'Highwayman (rank 2)', cls_ko: '노상강도 · 2열', lvl: 1 },
@@ -710,6 +710,15 @@
         { en: 'Provisions bought', ko: '구매 보급품', value: 'Food 10, Torch 10, Shovel 2, Key 1, Holy Water 3, Herbs 1, Bandage 2' },
         { en: 'Scouting chance', ko: '정찰 확률', value: '25.0%' },
         { en: 'Resting', ko: '휴식', value: 'Claville (Tavern), Pont (Abbey)' },
+        { en: 'Result', ko: '결과', value: 'Victory · 승리' },
+        { en: 'Collected treasure', ko: '획득 재화', value: '5,470' },
+        { en: 'Collected heirlooms', ko: '획득 가보', value: 'Busts 6, Portraits 0, Deeds 0, Crests 4' },
+      ],
+      newQuirks: [
+        { hero: 'Reynauld', note: '+2 Resolve XP → Resolve 2', neg: ['Known Cheat'] },
+        { hero: 'Dismas', note: '+2 Resolve XP → Resolve 2', neg: ['Misses the Spot'] },
+        { hero: 'Fecamp', note: '+2 Resolve XP' },
+        { hero: 'Tourlaville', note: '+2 Resolve XP → Resolve 1', neg: ['Weak Grip'] },
       ],
       notes: [
         {
@@ -725,16 +734,20 @@
           ko: '페캄 캐릭터창: 눈멀게 하는 가스 (Blinding Gas)를 2등급으로 배웠지만 장착 안 되어 있었음 (장착: Noxious Blast 2, Plague Grenade 2, Emboldening Vapours 1, Disorienting Blast 2). 배운 스킬은 전투 밖이면 어디서든 4칸에 바꿔 낄 수 있고, 새로 배우기·등급 올리기만 길드 전용.',
         },
         {
-          en: 'Heirloom Chest with a full bag. Site data: key 100% heirlooms x3; bare hand 75% gold/gems x2, 12.5% Bleed, 12.5% Blight. Plan: free a slot, use the key. Result: (to fill in).',
-          ko: '가방이 가득 찬 상태에서 가보 상자. 사이트 데이터: 열쇠 100% 가보 x3. 맨손 75% 금화/보석 x2, 12.5% 출혈, 12.5% 중독. 계획: 한 칸 비우고 열쇠 사용. 결과: (기록 예정).',
+          en: 'Heirloom Chest with a full bag. Site data: key 100% heirlooms x3; bare hand 75% gold/gems x2, 12.5% Bleed, 12.5% Blight. Plan: free a slot, use the key. Result: not recorded.',
+          ko: '가방이 가득 찬 상태에서 가보 상자. 사이트 데이터: 열쇠 100% 가보 x3. 맨손 75% 금화/보석 x2, 12.5% 출혈, 12.5% 중독. 계획: 한 칸 비우고 열쇠 사용. 결과: 기록 안 됨.',
         },
         {
-          en: 'Alchemy Table. Site data: bare hand 50% Blight, 25% gold/gems, 25% nothing; Medicinal Herbs 100% gold/gems x2; torch sets light to 100. Result: (to fill in).',
-          ko: '연금술 탁자. 사이트 데이터: 맨손 50% 중독, 25% 금화/보석, 25% 아무 일 없음. 약초 100% 금화/보석 x2. 횃불은 빛을 100으로. 결과: (기록 예정).',
+          en: 'Alchemy Table. Site data: bare hand 50% Blight, 25% gold/gems, 25% nothing; Medicinal Herbs 100% gold/gems x2; torch sets light to 100. Result: not recorded.',
+          ko: '연금술 탁자. 사이트 데이터: 맨손 50% 중독, 25% 금화/보석, 25% 아무 일 없음. 약초 100% 금화/보석 x2. 횃불은 빛을 100으로. 결과: 기록 안 됨.',
         },
         {
-          en: 'Stack of Books at light 0 (4 torches left). Site data: bare hand 22.2% positive quirk, 22.2% Stress +25, 11.1% negative quirk, 11.1% light -25, 16.7% journal, 16.7% nothing; torch = Stress +100. Advice: skip it and relight. Result: (to fill in).',
-          ko: '빛 0 상태에서 책 더미 (횃불 4개 남음). 사이트 데이터: 맨손 22.2% 긍정 기벽, 22.2% 스트레스 +25, 11.1% 부정 기벽, 11.1% 빛 -25, 16.7% 일지, 16.7% 아무 일 없음. 횃불 사용 시 스트레스 +100. 조언: 건너뛰고 횃불 켜기. 결과: (기록 예정).',
+          en: 'Stack of Books at light 0 (4 torches left). Site data: bare hand 22.2% positive quirk, 22.2% Stress +25, 11.1% negative quirk, 11.1% light -25, 16.7% journal, 16.7% nothing; torch = Stress +100. Advice: skip it and relight. Result: not recorded.',
+          ko: '빛 0 상태에서 책 더미 (횃불 4개 남음). 사이트 데이터: 맨손 22.2% 긍정 기벽, 22.2% 스트레스 +25, 11.1% 부정 기벽, 11.1% 빛 -25, 16.7% 일지, 16.7% 아무 일 없음. 횃불 사용 시 스트레스 +100. 조언: 건너뛰고 횃불 켜기. 결과: 기록 안 됨.',
+        },
+        {
+          en: 'Quest complete: Victory. Rewards 3,000 gold, 2 portraits, 1 trinket. Reynauld and Dismas reached Resolve 2 (rank-3 gear and skills now possible once the buildings are upgraded); Tourlaville reached Resolve 1. Three new negative quirks this time.',
+          ko: '퀘스트 완료: 승리. 보상 금화 3,000, 초상화 2, 장신구 1. 레이놀드와 디스마스 결의 2 도달 (건물만 올리면 3등급 장비·스킬 가능), 투를라빌 결의 1. 이번엔 부정 기벽 3개 획득.',
         },
       ],
       lessons: [
@@ -755,9 +768,11 @@
         { src: 'img/e03-alchemy-table.webp', en: 'Alchemy Table', ko: '연금술 탁자' },
         { src: 'img/e03-stack-of-books.webp', en: 'Stack of Books at light 0', ko: '빛 0에서 책 더미' },
         { src: 'img/e03-fecamp-sheet.webp', en: 'Fecamp after the Bookshelf: Beast Slayer; Blinding Gas unequipped', ko: '책장 후 페캄: Beast Slayer, Blinding Gas 미장착' },
+        { src: 'img/e03-victory.webp', en: 'Victory: quest rewards, treasure, heirlooms', ko: '승리: 퀘스트 보상, 재화, 가보' },
+        { src: 'img/e03-quirks-gained.webp', en: 'Resolve XP and new quirks', ko: '결의 경험치와 새 기벽' },
       ],
       sources: [{ name: 'Light Meter, Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Light_Meter' }],
-      tags: ['expedition', 'ruins', 'embark', 'provisions'],
+      tags: ['expedition', 'ruins', 'embark', 'provisions', 'light', 'victory'],
     },
     {
       id: 'ref-map-legend',
