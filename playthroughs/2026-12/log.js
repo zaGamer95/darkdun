@@ -244,9 +244,8 @@
       kind: 'expedition',
       title: { en: 'Expedition 1: Ruins Scout (in progress)', ko: '원정 1: 폐허 정찰 (진행 중)' },
       stats: [
-        { en: 'Inventory after room 1', ko: '첫 방 이후 소지품', value: 'Holy Water 2, green vial (antivenom?) 1, Food 8, Torch 8, Shovel 1, Key 1, Bandage 1, Gold 200' },
-        { en: 'After strongbox + rubble', ko: '금고 + 잔해 이후', value: 'Shovel 1, Gold 450, Crests 4' },
-        { en: 'Corridor fight loot', ko: '복도 전투 전리품', value: 'Gold +1,000, Trinket 1, Medicinal Herbs 1' },
+        { en: 'Gold carried', ko: '소지 금화', value: '200 → 450 → 1,350 → 1,450' },
+        { en: 'Torches', ko: '횃불', value: '7 (after one used)' },
       ],
       notes: [
         {
@@ -254,24 +253,24 @@
           ko: '가는 길에 횃불 1개 주움. 빛이 75 아래로 떨어졌을 때 횃불 1개 사용.',
         },
         {
-          en: 'Room 1: won the first fight, then found an Unlocked Strongbox (opens by hand, no item needed).',
-          ko: '첫 방: 첫 전투 승리 후 잠기지 않은 금고 발견 (맨손으로 열면 됨, 아이템 불필요).',
+          en: 'Room 1: won the first fight, then found an Unlocked Strongbox (opens by hand, no item needed). It gave gold (200 → 450), 4 crests and a shovel.',
+          ko: '첫 방: 첫 전투 승리 후 잠기지 않은 금고 발견 (맨손으로 열면 됨, 아이템 불필요). 보상: 금화 (200 → 450), 문장 4, 삽 1개.',
         },
         {
-          en: 'Strongbox gave gold (200 → 450), 4 crests and a shovel (1 → 2).',
-          ko: '금고 보상: 금화 (200 → 450), 문장 4, 삽 1개 (1 → 2).',
+          en: 'Next corridor: Rubble blocking the path. Cleared it with a shovel right away.',
+          ko: '다음 복도: 길을 막은 잔해. 바로 삽 1개 써서 치움.',
         },
         {
-          en: 'Next corridor: Rubble blocking the path. Cleared it with a shovel right away (2 → 1).',
-          ko: '다음 복도: 길을 막은 잔해. 바로 삽으로 치움 (2 → 1).',
+          en: 'Corridor fight won. Loot: 1,000 gold, The Blood, Jade.',
+          ko: '복도 전투 승리. 전리품: 금화 1,000, 피 (The Blood), 옥 (Jade).',
         },
         {
-          en: 'Corridor fight won. Loot: 1,000 gold, 1 trinket (red, not identified yet), 1 Medicinal Herbs. The loot screenshot still shows 2 shovels in the bag, so the shovel count needs checking.',
-          ko: '복도 전투 승리. 전리품: 금화 1,000, 장신구 1개 (빨간색, 아직 미확인), 약초 1. 전리품 화면엔 삽이 아직 2개로 보여서 삽 개수는 확인 필요.',
+          en: 'After that fight the light was almost 0, and the party order had been shuffled to Reynauld, Claville, Dismas, Fecamp (front to back).',
+          ko: '이 전투 후 빛은 거의 0, 파티 순서가 레이놀드, 클라빌, 디스마스, 페캄 (앞에서 뒤로)으로 섞여 있었음.',
         },
         {
-          en: 'After that fight the light was almost 0, and the party order had been shuffled to Reynauld, Claville, Dismas, Fecamp (front to back). Claville: 22/24 HP, 40 stress.',
-          ko: '이 전투 후 빛은 거의 0, 파티 순서가 레이놀드, 클라빌, 디스마스, 페캄 (앞에서 뒤로)으로 섞여 있음. 클라빌: 체력 22/24, 스트레스 40.',
+          en: 'Treasure: a key, a Move Charm and 100 gold (gold now 1,450).',
+          ko: '보물: 열쇠, Move Charm, 금화 100 (현재 금화 1,450).',
         },
       ],
       lessons: [
@@ -284,11 +283,13 @@
           ko: '전투마다 순서 확인: 섞이면 성녀가 2열, 역병 의사가 4열로 가서 스킬 대부분이 계획대로 안 됨.',
         },
       ],
-      images: [{ src: 'img/e01-strongbox.webp', en: 'Unlocked Strongbox after the first fight', ko: '첫 전투 후 잠기지 않은 금고' },
-        { src: 'img/e01-rubble.webp', en: 'Rubble in the corridor (before using the shovel)', ko: '복도의 잔해 (삽 쓰기 전)' },
-        { src: 'img/e01-corridor-loot.webp', en: 'Corridor fight loot, light near 0', ko: '복도 전투 전리품, 빛 거의 0' },
+      images: [
+        { src: 'img/e01-strongbox.webp', en: 'Unlocked Strongbox after the first fight', ko: '첫 전투 후 잠기지 않은 금고' },
+        { src: 'img/e01-rubble.webp', en: 'Rubble in the corridor', ko: '복도의 잔해' },
+        { src: 'img/e01-corridor-loot.webp', en: 'Corridor fight loot: gold, The Blood, Jade', ko: '복도 전투 전리품: 금화, 피, 옥' },
+        { src: 'img/e01-treasure.webp', en: 'Treasure: key, Move Charm, 100 gold', ko: '보물: 열쇠, Move Charm, 금화 100' },
       ],
-      tags: ['expedition', 'ruins', 'curio', 'torch'],
+      tags: ['expedition', 'ruins', 'curio', 'torch', 'loot'],
     },
   ],
 });
