@@ -18,6 +18,7 @@
     <button role="tab" data-tab="jobs">Class picks <span>직업별 기벽</span></button>
     <button role="tab" data-tab="curios">Curios <span>큐리오</span></button>
     <button role="tab" data-tab="provisions">Provisions <span>보급품</span></button>
+    <button role="tab" data-tab="hamlet">Hamlet <span>마을 업그레이드</span></button>
     <a href="playthrough.html">Playthrough <span>플레이 기록</span></a>
   </nav>
 </header>
@@ -80,6 +81,52 @@
     </div>
     <h3 class="section-h">이 지역에서 아이템을 쓰는 큐리오 <small>Where each item pays off here</small></h3>
     <div id="p-uses" class="uses"></div>
+  </section>
+  <!-- HAMLET -->
+  <section id="tab-hamlet" class="panel" hidden>
+    <p class="legend">커뮤니티(Reddit · Steam 토론 · 공략 사이트)에서 가장 흔한 마을 업그레이드 순서. 정답은 없고 "많이들 이렇게 한다"는 기준선. 정확한 가보 비용은 게임 안에서 확인. <small>Common community order, not an official guide.</small></p>
+
+    <h3 class="section-h">추천 순서 <small>Upgrade order</small></h3>
+    <ol class="steps">
+      <li><h4>Stage Coach <span class="ko">역마차</span> <span class="when">1주차부터</span></h4>
+        <p><b>Stagecoach Network</b> (고용 후보 수)와 <b>Hero Barracks</b> (로스터 칸)를 1~2단계까지. 영웅을 돌려 쓰며 스트레스 높은 영웅을 쉬게 할 수 있어 초반 효율이 가장 큼. 1단계는 증서·문장 몇 개로 저렴.</p>
+        <p><b>Experienced Recruits</b> (숙련 신병)는 대장간·길드 1단계 이후에. Radiant에선 비용이 낮고 최고 단계에서 4레벨 신병까지 나와 중반에 가치가 큼.</p>
+        <small>Network + Barracks first; Experienced Recruits once Blacksmith/Guild are Lv1.</small></li>
+      <li><h4>Blacksmith <span class="ko">대장간</span> · Guild <span class="ko">길드</span> <span class="when">영웅 레벨이 오르기 전</span></h4>
+        <p>무기 → 스킬 → 방어구 순이 흔함 (Weaponsmithing → Instructor Mastery → Armorsmithing). 장비·스킬 상한이 영웅 성장을 막으므로 <b>상한(레벨) 먼저, 할인은 나중</b>. 할인(Furnace / Training Regimen)은 골드가 빠듯해지는 중반부터.</p>
+        <small>Level caps before discounts. Radiant reduces Blacksmith cost scaling.</small></li>
+      <li><h4>Abbey <span class="ko">수도원</span> <span class="when">초반</span></h4>
+        <p>흉상(Bust)은 다른 건물과 덜 겹쳐서 스트레스 해소 칸 늘리기에 부담이 적음. Tavern (주점)은 가보 경쟁이 심해 후순위라는 의견이 많음.</p>
+        <small>Busts are the least contested heirloom; Tavern usually later.</small></li>
+      <li><h4>Sanitarium <span class="ko">요양원</span> <span class="when">초중반</span></h4>
+        <p>Patient Cells로 기벽 치료 칸 2개까지는 일찍. 좋은 기벽 잠금 + 나쁜 기벽 제거가 장기 전력에 직결 (기벽 탭 참고).</p>
+        <small>Two quirk-treatment slots early.</small></li>
+      <li><h4>Nomad Wagon <span class="ko">유랑 상인</span> · Survivalist <span class="ko">생존 전문가</span> · Tavern <span class="ko">주점</span> <span class="when">중반 이후</span></h4>
+        <p>여유 가보로. 유랑 상인은 "저평가됐다"는 의견도 있음. 생존 전문가는 캠핑 스킬 비용 할인.</p></li>
+      <li><h4>Districts <span class="ko">구역 (DLC)</span> <span class="when">골드 여유 생길 때</span></h4>
+        <p>Crimson Court 등 DLC 구역은 Radiant에서 골드 비용이 크게 줄어듦. The Fire's Edge(2026-08) 구역 3개 (Academie Duello, Craftworks, Archaeological Base Camp)는 매주 가보·장신구 지급 또는 영웅 피해 보너스.</p></li>
+    </ol>
+
+    <details class="primer" open>
+      <summary>Radiant 모드에서 달라지는 점 · Radiant changes</summary>
+      <ul>
+        <li>숙련 신병 비용 감소, 4레벨 신병 등장 단계 추가, 1단계는 대장간·길드 1단계만 요구.</li>
+        <li>대장간 업그레이드·치료비의 레벨당 증가폭 감소.</li>
+        <li>경험치 빠름, 4레벨까지 초급(Novice) 던전 입장 가능, 마을 대기 스트레스 회복 5 → 10.</li>
+      </ul>
+      <p class="note-line">출처: darkestdungeon.wiki.gg Game Modes</p>
+    </details>
+
+    <details class="primer">
+      <summary>최근 패치에서 바뀐 점 · Patch check (2026-12-01 기준)</summary>
+      <ul>
+        <li><b>2026-08-18 The Fire's Edge (유료 DLC)</b>: 새 영웅 Duelist · Runaway, 새 구역 3개, 새 장신구·마을 이벤트. 공식 설명상 "모두 추가 요소이며 기존 영웅·적은 바뀌지 않음". 기존 건물 업그레이드 비용 변경 언급 없음.</li>
+        <li>2026-09-22 빌드 (공식 노트 없음), 2026-10-08 핫픽스 (리눅스 R3 버튼 수정): 밸런스 변경 기록 없음.</li>
+        <li>2025: 64비트 클라이언트, 아이템 복사 버그 수정, 마을 장신구 보관 한도 999 → 9999.</li>
+        <li>결론: 2018년 Color of Madness 이후 기존 마을 건물 업그레이드·가보 비용 변경은 확인되지 않음. 위 순서는 그대로 유효.</li>
+      </ul>
+      <p class="note-line">출처: darkestdungeon.com 뉴스, SteamDB 패치 노트, Steam 공지</p>
+    </details>
   </section>
 </main>
 
