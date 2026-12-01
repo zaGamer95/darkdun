@@ -264,3 +264,4 @@ td.over { color: var(--bad); font-weight: 700; }
 .table-wrap { overflow-x: auto; max-width: 860px; }
 table.unlocks td small.en { color: var(--muted); }
 table.unlocks td:last-child { font-size: .88rem; color: var(--muted); }
+.skills-rec { margin: 8px 0 0; font-size: .92rem; } .skills-rec small { display: block; color: var(--muted); margin-top: 2px; }

@@ -196,13 +196,13 @@ CLASSES = [
 # skills: the 7 combat skills in the order the game shows them. core: the ones a usable
 # standard build needs (J: our judgement). A missing core skill can be bought at the Guild.
 RECRUIT = {
- 'crusader': dict(kind='melee', skills=['Smite', 'Zealous Accusation', 'Stunning Blow', 'Holy Lance', 'Bulwark of Faith', 'Battle Heal', 'Inspiring Cry'],
+ 'crusader': dict(rec=['Smite', 'Zealous Accusation', 'Stunning Blow', 'Inspiring Cry'], rec_en="Rank 1-2 tank. Inspiring Cry is his stress heal and Death's Door revive (GP). Holy Lance only works from rank 3-4 (GP).", rec_ko='1~2열 탱커. Inspiring Cry는 스트레스 회복 겸 죽음의 문턱 구출용 (GP). Holy Lance는 3~4열에서만 쓸 수 있음 (GP).', kind='melee', skills=['Smite', 'Zealous Accusation', 'Stunning Blow', 'Holy Lance', 'Bulwark of Faith', 'Battle Heal', 'Inspiring Cry'],
                   core=['Smite', 'Zealous Accusation', 'Stunning Blow']),
- 'highwayman': dict(kind='hybrid', skills=['Wicked Slice', 'Pistol Shot', 'Point Blank Shot', 'Grapeshot Blast', 'Tracking Shot', "Duelist's Advance", 'Open Vein'],
+ 'highwayman': dict(rec=['Wicked Slice', 'Pistol Shot', 'Point Blank Shot', 'Open Vein'], rec_en="Point Blank Shot is his strongest hit but needs rank 1 and pushes him back; swap in Duelist's Advance to walk forward again (GP).", rec_ko="Point Blank Shot이 최강 공격이지만 1열에서만 쓸 수 있고 쓰면 뒤로 밀려남. 다시 앞으로 나오려면 Duelist's Advance로 교체 (GP).", kind='hybrid', skills=['Wicked Slice', 'Pistol Shot', 'Point Blank Shot', 'Grapeshot Blast', 'Tracking Shot', "Duelist's Advance", 'Open Vein'],
                     core=['Wicked Slice', 'Pistol Shot', "Duelist's Advance"]),
- 'plague_doctor': dict(kind='ranged', skills=['Noxious Blast', 'Plague Grenade', 'Blinding Gas', 'Incision', 'Battlefield Medicine', 'Emboldening Vapours', 'Disorienting Blast'],
+ 'plague_doctor': dict(rec=['Noxious Blast', 'Plague Grenade', 'Blinding Gas', 'Battlefield Medicine'], rec_en='Blinding Gas (back-row stun) is the key skill. Battlefield Medicine heals little but cures blight/bleed; Disorienting Blast is a strong alternative (GP).', rec_ko='Blinding Gas (후열 기절)가 핵심. Battlefield Medicine은 치유량은 적지만 중독·출혈 해제용. Disorienting Blast도 강력한 대안 (GP).', kind='ranged', skills=['Noxious Blast', 'Plague Grenade', 'Blinding Gas', 'Incision', 'Battlefield Medicine', 'Emboldening Vapours', 'Disorienting Blast'],
                        core=['Noxious Blast', 'Blinding Gas', 'Battlefield Medicine']),
- 'vestal': dict(kind='ranged', healer=True, skills=['Mace Bash', 'Dazzling Light', 'Divine Grace', 'Divine Comfort', 'Judgement', 'Illumination', 'Hand of Light'],
+ 'vestal': dict(rec=['Dazzling Light', 'Divine Grace', 'Divine Comfort', 'Judgement'], rec_en='Judgement heals her when it hits; Dazzling Light stuns and adds torch light (GP). Divine Comfort is weak at low ranks but the only party heal.', rec_ko='Judgement는 적중 시 자기 회복, Dazzling Light는 기절 + 횃불 회복 (GP). Divine Comfort는 초반 랭크에선 약하지만 유일한 광역 치유.', kind='ranged', healer=True, skills=['Mace Bash', 'Dazzling Light', 'Divine Grace', 'Divine Comfort', 'Judgement', 'Illumination', 'Hand of Light'],
                 core=['Divine Grace', 'Divine Comfort', 'Judgement']),
  'abomination': dict(kind='melee'),
  'antiquarian': dict(kind='hybrid', skills=['Nervous Stab', 'Festering Vapours', 'Invigorating Vapours', 'Protect Me', 'Flashpowder', 'Get Down!', 'Fortifying Vapours'],
@@ -215,7 +215,7 @@ RECRUIT = {
                       core=['Lunge', 'Thrown Dagger', 'Shadow Fade']),
  'hellion': dict(kind='melee', skills=['Wicked Hack', 'Iron Swan', 'Barbaric YAWP!', 'If It Bleeds', 'Breakthrough', 'Adrenaline Rush', 'Bleed Out'],
                  core=['Wicked Hack', 'Iron Swan', 'Adrenaline Rush']),
- 'houndmaster': dict(kind='ranged', healer=True, skills=["Hound's Rush", "Hound's Harry", 'Target Whistle', 'Cry Havoc', 'Guard Dog', 'Lick Wounds', 'Blackjack'],
+ 'houndmaster': dict(rec=['Hound\'s Rush', 'Target Whistle', 'Cry Havoc', 'Blackjack'], rec_en='Cry Havoc (party stress heal, 65%) is one of his best (GP). Lick Wounds is a fine swap for Blackjack; Guard Dog can backfire (GP).', rec_ko='Cry Havoc (파티 스트레스 회복, 65%)가 핵심 (GP). Blackjack 대신 Lick Wounds도 가능. Guard Dog은 역효과 날 수 있음 (GP).', kind='ranged', healer=True, skills=["Hound's Rush", "Hound's Harry", 'Target Whistle', 'Cry Havoc', 'Guard Dog', 'Lick Wounds', 'Blackjack'],
                      core=["Hound's Rush", 'Target Whistle', 'Cry Havoc']),
  'jester': dict(kind='melee', skills=['Dirk Stab', 'Harvest', 'Slice Off', 'Battle Ballad', 'Inspiring Tune', 'Solo', 'Finale'],
                 core=['Dirk Stab', 'Battle Ballad', 'Inspiring Tune']),

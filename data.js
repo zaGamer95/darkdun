@@ -2417,6 +2417,14 @@ window.DD_DATA = {
 "tip_en": "Slow by default, so speed quirks help less than damage/defense ones.",
 "tip_ko": "원래 느려서 속도 기벽보다 피해·방어 기벽이 효율적.",
 "recruit": {
+"rec": [
+"Smite",
+"Zealous Accusation",
+"Stunning Blow",
+"Inspiring Cry"
+],
+"rec_en": "Rank 1-2 tank. Inspiring Cry is his stress heal and Death's Door revive (GP). Holy Lance only works from rank 3-4 (GP).",
+"rec_ko": "1~2열 탱커. Inspiring Cry는 스트레스 회복 겸 죽음의 문턱 구출용 (GP). Holy Lance는 3~4열에서만 쓸 수 있음 (GP).",
 "kind": "melee",
 "skills": [
 "Smite",
@@ -2501,6 +2509,14 @@ window.DD_DATA = {
 "tip_en": "Mixed melee/ranged, so prefer quirks that apply to all skills (Deadly, Natural Swing) over melee-only or ranged-only ones.",
 "tip_ko": "근접·원거리 혼합이라 한쪽 전용 기벽보다 전체 적용 기벽 (Deadly, Natural Swing)이 낫다.",
 "recruit": {
+"rec": [
+"Wicked Slice",
+"Pistol Shot",
+"Point Blank Shot",
+"Open Vein"
+],
+"rec_en": "Point Blank Shot is his strongest hit but needs rank 1 and pushes him back; swap in Duelist's Advance to walk forward again (GP).",
+"rec_ko": "Point Blank Shot이 최강 공격이지만 1열에서만 쓸 수 있고 쓰면 뒤로 밀려남. 다시 앞으로 나오려면 Duelist's Advance로 교체 (GP).",
 "kind": "hybrid",
 "skills": [
 "Wicked Slice",
@@ -2585,6 +2601,14 @@ window.DD_DATA = {
 "tip_en": "Speed is king: a fast Blinding Gas on round 1 shuts down the enemy back row.",
 "tip_ko": "속도가 최우선: 1라운드에 Blinding Gas를 먼저 넣으면 적 후열이 묶임.",
 "recruit": {
+"rec": [
+"Noxious Blast",
+"Plague Grenade",
+"Blinding Gas",
+"Battlefield Medicine"
+],
+"rec_en": "Blinding Gas (back-row stun) is the key skill. Battlefield Medicine heals little but cures blight/bleed; Disorienting Blast is a strong alternative (GP).",
+"rec_ko": "Blinding Gas (후열 기절)가 핵심. Battlefield Medicine은 치유량은 적지만 중독·출혈 해제용. Disorienting Blast도 강력한 대안 (GP).",
 "kind": "ranged",
 "skills": [
 "Noxious Blast",
@@ -2669,6 +2693,14 @@ window.DD_DATA = {
 "tip_en": "Speed and stun resist keep heals flowing; damage quirks are wasted on her.",
 "tip_ko": "속도·기절 저항이 핵심. 피해 기벽은 낭비.",
 "recruit": {
+"rec": [
+"Dazzling Light",
+"Divine Grace",
+"Divine Comfort",
+"Judgement"
+],
+"rec_en": "Judgement heals her when it hits; Dazzling Light stuns and adds torch light (GP). Divine Comfort is weak at low ranks but the only party heal.",
+"rec_ko": "Judgement는 적중 시 자기 회복, Dazzling Light는 기절 + 횃불 회복 (GP). Divine Comfort는 초반 랭크에선 약하지만 유일한 광역 치유.",
 "kind": "ranged",
 "healer": true,
 "skills": [
@@ -3161,6 +3193,14 @@ window.DD_DATA = {
 "tip_en": "",
 "tip_ko": "",
 "recruit": {
+"rec": [
+"Hound's Rush",
+"Target Whistle",
+"Cry Havoc",
+"Blackjack"
+],
+"rec_en": "Cry Havoc (party stress heal, 65%) is one of his best (GP). Lick Wounds is a fine swap for Blackjack; Guard Dog can backfire (GP).",
+"rec_ko": "Cry Havoc (파티 스트레스 회복, 65%)가 핵심 (GP). Blackjack 대신 Lick Wounds도 가능. Guard Dog은 역효과 날 수 있음 (GP).",
 "kind": "ranged",
 "healer": true,
 "skills": [
