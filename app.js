@@ -13,6 +13,7 @@
     c: { s: '', region: 'all', item: 'all' },
     p: { region: 'ruins', length: 'short', quest: '', sheet: 'v1' },
     j: { cls: 'crusader' },
+    r: { cls: 'vestal', q: '', sk: '', lvl: '0', ctx: '' },
     h: {},
     m: {},
   };
@@ -180,6 +181,115 @@
     update();
     window.scrollTo(0, 0);
   });
+
+  // ---------- RECRUIT SCORE ----------
+  // Weights are judgement calls; shown on the page so the score can be checked by hand.
+  const RW = { classLock: 10, univLock: 8, pos: 3, minorPos: 1, tier1: -15, tier2: -7, tier3: -2, classAvoid: -5, offRole: -1,
+    disease: -8, curse: -15, coreMissing: -2, level: 4, newClass: 4, smallRoster: 4 };
+  const RECRUIT_AT = 60, SKIP_BELOW = 45;
+  const MELEE_Q = ['Slugger', 'Precise Striker', 'Natural Swing'], RANGED_Q = ['Unerring', 'Eagle Eye', 'Natural Eye'];
+  const MELEE_NEG = ['Torn Rotator', 'Weak Grip'], RANGED_NEG = ['Scattering', 'Lazy Eye', 'Flawed Release'];
+  const MINOR_POS = /Gambler|Tinker|Scrounger|Explorer|Nymphomania|Meditator|Musical|Gothic|Spiritual|Back Tracker|Twilight Dreamer/;
+  const REXAMPLES = [
+    ['Arundel', 'vestal', ['Thick Blooded', 'Fear of Beasts', 'Hylomania'], [0, 1, 3, 6]],
+    ['Tournebulle', 'vestal', ["Healer's Gift", 'Eldritch Slayer', 'Nervous', 'Shocker'], [2, 3, 4, 6]],
+    ['Pont', 'houndmaster', ['Second Wind', 'Robust', 'Bloodthirsty'], [0, 4, 5, 6]],
+  ];
+  function recruitScore(clsId, names, skillIdx, lvl, ctx) {
+    const c = CLS[clsId], R = c.recruit || {}, kind = R.kind || 'hybrid';
+    const lockSet = new Set(c.lock.map((x) => x.q)), avoidSet = new Set(c.avoid.map((x) => x.q));
+    const rows = [['기본 점수 Base', 50, '']];
+    for (const n of names) {
+      const q = QBY[n];
+      if (!q) continue;
+      let pts = 0, why = '';
+      if (q.type === 'disease') { pts = q.group === 'curse' ? RW.curse : RW.disease; why = '질병: 요양원 치료비 필요'; }
+      else if (q.type === 'positive') {
+        const off = (kind === 'ranged' && MELEE_Q.includes(n)) || (kind === 'melee' && RANGED_Q.includes(n));
+        if (off) { pts = 0; why = '이 직업 공격 방식에 적용 안 됨'; }
+        else if (lockSet.has(n)) { pts = RW.classLock; why = '이 직업 추천 잠금'; }
+        else if (q.lock_en && !(kind === 'hybrid' && (MELEE_Q.includes(n) || RANGED_Q.includes(n)))) { pts = RW.univLock; why = '공통 추천 잠금'; }
+        else if (MINOR_POS.test(n)) { pts = RW.minorPos; why = '마을·탐색·특정 파티원 한정 효과'; }
+        else { pts = RW.pos; why = '일반 긍정 기벽'; }
+      } else {
+        const off = (kind === 'ranged' && MELEE_NEG.includes(n)) || (kind === 'melee' && RANGED_NEG.includes(n));
+        if (off) { pts = RW.offRole; why = '이 직업엔 거의 영향 없음'; }
+        else {
+          pts = q.tier === 1 ? RW.tier1 : q.tier === 2 ? RW.tier2 : RW.tier3;
+          why = q.tier === 1 ? '✚ 최우선 치료 등급' : q.tier === 2 ? '◆ 여유 될 때 치료 등급' : '○ 무시 가능 등급';
+          if (avoidSet.has(n)) { pts += RW.classAvoid; why += ' + 이 직업이 피할 기벽'; }
+        }
+      }
+      rows.push([`${n} ${q.ko}`, pts, why]);
+    }
+    if (R.core) {
+      const have = new Set(skillIdx.map((i) => R.skills[i]));
+      const miss = R.core.filter((k) => !have.has(k));
+      if (miss.length) rows.push([`핵심 스킬 없음 Missing: ${miss.join(', ')}`, miss.length * RW.coreMissing, '길드에서 배울 수 있음 (골드)']);
+    }
+    if (lvl > 0) rows.push([`결의 레벨 ${lvl} Resolve level`, lvl * RW.level, '레벨업 비용·시간 절약']);
+    if (ctx.includes('n')) rows.push(['로스터에 없는 직업 New class', RW.newClass, '파티 조합 선택지 증가']);
+    if (ctx.includes('s')) rows.push(['로스터 8명 미만 Small roster', RW.smallRoster, '교대·요양원 보낼 인원 필요']);
+    const total = rows.reduce((a, r) => a + r[1], 0);
+    const verdict = total >= RECRUIT_AT ? ['go', '영입 Recruit'] : total >= SKIP_BELOW ? ['hold', '보류: 자리·인원 상황 보고 결정 Hold'] : ['skip', '거르기 Skip'];
+    return { rows, total, verdict };
+  }
+  function renderRecruit() {
+    const st = state.r;
+    if (!CLS[st.cls]) st.cls = 'vestal';
+    const c = CLS[st.cls], R = c.recruit || {};
+    chips($('#r-cls'), D.classes.map((x) => [x.id, x.en, x.ko]), st.cls, (v) => { st.cls = v; st.sk = ''; update(); });
+    const names = st.q ? st.q.split('|').filter((n) => QBY[n]) : [];
+    const sk = st.sk ? st.sk.split('').map(Number).filter((i) => R.skills && i < R.skills.length) : [];
+    const lvl = Math.max(0, Math.min(6, parseInt(st.lvl, 10) || 0));
+    $('#r-quirks').innerHTML = names.map((n) => `<button class="chip qtok ${QBY[n].type}" data-rm="${esc(n)}">${esc(n)} <small>${esc(QBY[n].ko)}</small> ✕</button>`).join('') || '<span class="count">아직 추가한 기벽 없음</span>';
+    $('#r-skills').innerHTML = R.skills
+      ? R.skills.map((k, i) => `<button class="chip${sk.includes(i) ? ' on' : ''}${R.core.includes(k) ? ' core' : ''}" data-sk="${i}">${esc(k)}${R.core.includes(k) ? ' <small>핵심</small>' : ''}</button>`).join('')
+      : '<span class="count">이 직업은 스킬 데이터가 없어 스킬 점수를 빼고 계산해요.</span>';
+    $('#r-lvl').value = String(lvl);
+    $('#r-new').checked = st.ctx.includes('n');
+    $('#r-small').checked = st.ctx.includes('s');
+    const res = recruitScore(st.cls, names, sk, lvl, st.ctx);
+    $('#r-result').innerHTML = `<div class="score ${res.verdict[0]}"><b>${res.total}</b><span>${esc(res.verdict[1])}</span></div>
+      <table class="breakdown"><tbody>${res.rows.map(([l, p, w]) => `<tr><td>${esc(l)}<small>${esc(w)}</small></td><td class="${p > 0 ? 't1' : p < 0 ? 't-1' : 't0'}">${p > 0 ? '+' : ''}${p}</td></tr>`).join('')}</tbody></table>`;
+  }
+  (function wireRecruit() {
+    const list = $('#r-qlist');
+    list.innerHTML = D.quirks.map((q) => `<option value="${esc(q.name)}">${esc(q.ko)}</option>`).join('');
+    const byKo = Object.fromEntries(D.quirks.map((q) => [norm(q.ko), q.name]));
+    const byEn = Object.fromEntries(D.quirks.map((q) => [norm(q.name), q.name]));
+    const add = () => {
+      const raw = $('#r-qin').value.split(/[,/]/).map((x) => norm(x.trim())).filter(Boolean);
+      const cur = state.r.q ? state.r.q.split('|') : [];
+      for (const r of raw) { const n = byEn[r] || byKo[r]; if (n && !cur.includes(n)) cur.push(n); }
+      state.r.q = cur.join('|'); $('#r-qin').value = ''; update();
+    };
+    $('#r-add').addEventListener('click', add);
+    $('#r-qin').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); add(); } });
+    $('#r-qin').addEventListener('change', () => { if (byEn[norm($('#r-qin').value)]) add(); });
+    $('#r-quirks').addEventListener('click', (e) => {
+      const b = e.target.closest('[data-rm]'); if (!b) return;
+      state.r.q = state.r.q.split('|').filter((n) => n !== b.dataset.rm).join('|'); update();
+    });
+    $('#r-skills').addEventListener('click', (e) => {
+      const b = e.target.closest('[data-sk]'); if (!b) return;
+      const i = b.dataset.sk, cur = state.r.sk.split('').filter(Boolean);
+      state.r.sk = (cur.includes(i) ? cur.filter((x) => x !== i) : cur.concat(i)).sort().join(''); update();
+    });
+    $('#r-lvl').addEventListener('change', (e) => { state.r.lvl = e.target.value; update(); });
+    const ctx = () => { state.r.ctx = ($('#r-new').checked ? 'n' : '') + ($('#r-small').checked ? 's' : ''); update(); };
+    $('#r-new').addEventListener('change', ctx); $('#r-small').addEventListener('change', ctx);
+    $('#r-clear').addEventListener('click', () => { Object.assign(state.r, { q: '', sk: '', lvl: '0' }); update(); });
+    $('#r-examples').innerHTML = REXAMPLES.map(([n, cls], i) => `<button class="chip" data-ex="${i}">${esc(n)} <small>${esc(CLS[cls] ? CLS[cls].ko : cls)}</small></button>`).join('');
+    $('#r-examples').addEventListener('click', (e) => {
+      const b = e.target.closest('[data-ex]'); if (!b) return;
+      const [, cls, qs, sk] = REXAMPLES[b.dataset.ex];
+      // Week-2 roster: 4 heroes (Crusader, Highwayman, Plague Doctor, Vestal), so a Houndmaster is a new class.
+      Object.assign(state.r, { cls, q: qs.join('|'), sk: sk.join(''), lvl: '0', ctx: (cls === 'houndmaster' ? 'n' : '') + 's' });
+      update();
+    });
+    $('#r-weights').textContent = `가중치 Weights: 직업 추천 잠금 +${RW.classLock} · 공통 추천 잠금 +${RW.univLock} · 일반 긍정 +${RW.pos} · 한정 효과 긍정 +${RW.minorPos} · ✚ ${RW.tier1} · ◆ ${RW.tier2} · ○ ${RW.tier3} · 직업이 피할 기벽 추가 ${RW.classAvoid} · 공격 방식 안 맞는 부정 ${RW.offRole} · 질병 ${RW.disease} · 진홍의 저주 ${RW.curse} · 핵심 스킬 없음 ${RW.coreMissing}/개 · 레벨 +${RW.level}/레벨 · 새 직업 +${RW.newClass} · 로스터 8명 미만 +${RW.smallRoster}. 기준: ${RECRUIT_AT}점 이상 영입, ${SKIP_BELOW}~${RECRUIT_AT - 1} 보류, ${SKIP_BELOW}점 미만 거르기.`;
+  })();
 
   // ---------- CURIOS ----------
   const REGIONS = ['all', 'ruins', 'warrens', 'weald', 'cove', 'courtyard', 'farmstead', 'shared', 'special'];
@@ -388,6 +498,7 @@
     if (state.tab === 'quirks') renderQuirks();
     else if (state.tab === 'curios') renderCurios();
     else if (state.tab === 'jobs') renderJobs();
+    else if (state.tab === 'recruit') renderRecruit();
     else if (state.tab === 'provisions') renderProvisions();
     writeHash();
   }
@@ -406,7 +517,7 @@
   $('#c-search').addEventListener('input', (e) => { state.c.s = e.target.value; update(); });
 
   readHash();
-  if (!['quirks', 'jobs', 'curios', 'provisions', 'hamlet', 'map'].includes(state.tab)) state.tab = 'quirks';
+  if (!['quirks', 'jobs', 'recruit', 'curios', 'provisions', 'hamlet', 'map'].includes(state.tab)) state.tab = 'quirks';
   $('#q-search').value = state.q.s;
   $('#c-search').value = state.c.s;
   update();

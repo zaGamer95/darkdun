@@ -2415,7 +2415,24 @@ window.DD_DATA = {
 }
 ],
 "tip_en": "Slow by default, so speed quirks help less than damage/defense ones.",
-"tip_ko": "원래 느려서 속도 기벽보다 피해·방어 기벽이 효율적."
+"tip_ko": "원래 느려서 속도 기벽보다 피해·방어 기벽이 효율적.",
+"recruit": {
+"kind": "melee",
+"skills": [
+"Smite",
+"Zealous Accusation",
+"Stunning Blow",
+"Holy Lance",
+"Bulwark of Faith",
+"Battle Heal",
+"Inspiring Cry"
+],
+"core": [
+"Smite",
+"Zealous Accusation",
+"Stunning Blow"
+]
+}
 },
 {
 "id": "highwayman",
@@ -2482,7 +2499,24 @@ window.DD_DATA = {
 }
 ],
 "tip_en": "Mixed melee/ranged, so prefer quirks that apply to all skills (Deadly, Natural Swing) over melee-only or ranged-only ones.",
-"tip_ko": "근접·원거리 혼합이라 한쪽 전용 기벽보다 전체 적용 기벽 (Deadly, Natural Swing)이 낫다."
+"tip_ko": "근접·원거리 혼합이라 한쪽 전용 기벽보다 전체 적용 기벽 (Deadly, Natural Swing)이 낫다.",
+"recruit": {
+"kind": "hybrid",
+"skills": [
+"Wicked Slice",
+"Pistol Shot",
+"Point Blank Shot",
+"Grapeshot Blast",
+"Tracking Shot",
+"Duelist's Advance",
+"Open Vein"
+],
+"core": [
+"Wicked Slice",
+"Pistol Shot",
+"Duelist's Advance"
+]
+}
 },
 {
 "id": "plague_doctor",
@@ -2549,7 +2583,24 @@ window.DD_DATA = {
 }
 ],
 "tip_en": "Speed is king: a fast Blinding Gas on round 1 shuts down the enemy back row.",
-"tip_ko": "속도가 최우선: 1라운드에 Blinding Gas를 먼저 넣으면 적 후열이 묶임."
+"tip_ko": "속도가 최우선: 1라운드에 Blinding Gas를 먼저 넣으면 적 후열이 묶임.",
+"recruit": {
+"kind": "ranged",
+"skills": [
+"Noxious Blast",
+"Plague Grenade",
+"Blinding Gas",
+"Incision",
+"Battlefield Medicine",
+"Emboldening Vapours",
+"Disorienting Blast"
+],
+"core": [
+"Noxious Blast",
+"Blinding Gas",
+"Battlefield Medicine"
+]
+}
 },
 {
 "id": "vestal",
@@ -2616,7 +2667,25 @@ window.DD_DATA = {
 }
 ],
 "tip_en": "Speed and stun resist keep heals flowing; damage quirks are wasted on her.",
-"tip_ko": "속도·기절 저항이 핵심. 피해 기벽은 낭비."
+"tip_ko": "속도·기절 저항이 핵심. 피해 기벽은 낭비.",
+"recruit": {
+"kind": "ranged",
+"healer": true,
+"skills": [
+"Mace Bash",
+"Dazzling Light",
+"Divine Grace",
+"Divine Comfort",
+"Judgement",
+"Illumination",
+"Hand of Light"
+],
+"core": [
+"Divine Grace",
+"Divine Comfort",
+"Judgement"
+]
+}
 },
 {
 "id": "abomination",
@@ -2671,7 +2740,10 @@ window.DD_DATA = {
 }
 ],
 "tip_en": "Sources split between stress (H, O, S) and damage (G).",
-"tip_ko": "출처 의견 갈림: 스트레스 관리 (H, O, S) vs 피해 (G)."
+"tip_ko": "출처 의견 갈림: 스트레스 관리 (H, O, S) vs 피해 (G).",
+"recruit": {
+"kind": "melee"
+}
 },
 {
 "id": "antiquarian",
@@ -2720,7 +2792,24 @@ window.DD_DATA = {
 }
 ],
 "tip_en": "H suggests scouting/scrounger quirks if she is purely a treasure carrier.",
-"tip_ko": "보물 수집 전용이면 H는 탐색·수집 기벽 추천."
+"tip_ko": "보물 수집 전용이면 H는 탐색·수집 기벽 추천.",
+"recruit": {
+"kind": "hybrid",
+"skills": [
+"Nervous Stab",
+"Festering Vapours",
+"Invigorating Vapours",
+"Protect Me",
+"Flashpowder",
+"Get Down!",
+"Fortifying Vapours"
+],
+"core": [
+"Protect Me",
+"Invigorating Vapours",
+"Fortifying Vapours"
+]
+}
 },
 {
 "id": "arbalest",
@@ -2781,7 +2870,25 @@ window.DD_DATA = {
 }
 ],
 "tip_en": "",
-"tip_ko": ""
+"tip_ko": "",
+"recruit": {
+"kind": "ranged",
+"healer": true,
+"skills": [
+"Sniper Shot",
+"Suppressing Fire",
+"Flashbang",
+"Sniper's Mark",
+"Battlefield Bandage",
+"Rallying Flare",
+"Blindfire"
+],
+"core": [
+"Sniper Shot",
+"Sniper's Mark",
+"Battlefield Bandage"
+]
+}
 },
 {
 "id": "bounty_hunter",
@@ -2830,7 +2937,24 @@ window.DD_DATA = {
 }
 ],
 "tip_en": "",
-"tip_ko": ""
+"tip_ko": "",
+"recruit": {
+"kind": "melee",
+"skills": [
+"Collect Bounty",
+"Mark for Death",
+"Come Hither",
+"Uppercut",
+"Flashbang",
+"Finish Him",
+"Caltrops"
+],
+"core": [
+"Collect Bounty",
+"Mark for Death",
+"Uppercut"
+]
+}
 },
 {
 "id": "grave_robber",
@@ -2885,7 +3009,24 @@ window.DD_DATA = {
 }
 ],
 "tip_en": "",
-"tip_ko": ""
+"tip_ko": "",
+"recruit": {
+"kind": "hybrid",
+"skills": [
+"Pick to the Face",
+"Lunge",
+"Flashing Daggers",
+"Poison Dart",
+"Thrown Dagger",
+"Shadow Fade",
+"Toxin Trickery"
+],
+"core": [
+"Lunge",
+"Thrown Dagger",
+"Shadow Fade"
+]
+}
 },
 {
 "id": "hellion",
@@ -2940,7 +3081,24 @@ window.DD_DATA = {
 }
 ],
 "tip_en": "",
-"tip_ko": ""
+"tip_ko": "",
+"recruit": {
+"kind": "melee",
+"skills": [
+"Wicked Hack",
+"Iron Swan",
+"Barbaric YAWP!",
+"If It Bleeds",
+"Breakthrough",
+"Adrenaline Rush",
+"Bleed Out"
+],
+"core": [
+"Wicked Hack",
+"Iron Swan",
+"Adrenaline Rush"
+]
+}
 },
 {
 "id": "houndmaster",
@@ -3001,7 +3159,25 @@ window.DD_DATA = {
 }
 ],
 "tip_en": "",
-"tip_ko": ""
+"tip_ko": "",
+"recruit": {
+"kind": "ranged",
+"healer": true,
+"skills": [
+"Hound's Rush",
+"Hound's Harry",
+"Target Whistle",
+"Cry Havoc",
+"Guard Dog",
+"Lick Wounds",
+"Blackjack"
+],
+"core": [
+"Hound's Rush",
+"Target Whistle",
+"Cry Havoc"
+]
+}
 },
 {
 "id": "jester",
@@ -3050,7 +3226,24 @@ window.DD_DATA = {
 }
 ],
 "tip_en": "Party members with Tone Deaf get less from his stress heal.",
-"tip_ko": "파티원 중 Tone Deaf가 있으면 스트레스 회복 효과 감소."
+"tip_ko": "파티원 중 Tone Deaf가 있으면 스트레스 회복 효과 감소.",
+"recruit": {
+"kind": "melee",
+"skills": [
+"Dirk Stab",
+"Harvest",
+"Slice Off",
+"Battle Ballad",
+"Inspiring Tune",
+"Solo",
+"Finale"
+],
+"core": [
+"Dirk Stab",
+"Battle Ballad",
+"Inspiring Tune"
+]
+}
 },
 {
 "id": "leper",
@@ -3111,7 +3304,24 @@ window.DD_DATA = {
 }
 ],
 "tip_en": "",
-"tip_ko": ""
+"tip_ko": "",
+"recruit": {
+"kind": "melee",
+"skills": [
+"Chop",
+"Hew",
+"Purge",
+"Revenge",
+"Withstand",
+"Solemnity",
+"Intimidate"
+],
+"core": [
+"Chop",
+"Hew",
+"Revenge"
+]
+}
 },
 {
 "id": "man_at_arms",
@@ -3160,7 +3370,24 @@ window.DD_DATA = {
 }
 ],
 "tip_en": "",
-"tip_ko": ""
+"tip_ko": "",
+"recruit": {
+"kind": "melee",
+"skills": [
+"Crush",
+"Rampart",
+"Bellow",
+"Defender",
+"Retribution",
+"Command",
+"Bolster"
+],
+"core": [
+"Rampart",
+"Defender",
+"Bolster"
+]
+}
 },
 {
 "id": "musketeer",
@@ -3209,7 +3436,11 @@ window.DD_DATA = {
 }
 ],
 "tip_en": "Only H covers her.",
-"tip_ko": "H만 다룸."
+"tip_ko": "H만 다룸.",
+"recruit": {
+"kind": "ranged",
+"healer": true
+}
 },
 {
 "id": "occultist",
@@ -3252,7 +3483,25 @@ window.DD_DATA = {
 }
 ],
 "tip_en": "Party members with Ascetic get less from his heal.",
-"tip_ko": "파티원 중 Ascetic이 있으면 치유 효과 감소."
+"tip_ko": "파티원 중 Ascetic이 있으면 치유 효과 감소.",
+"recruit": {
+"kind": "ranged",
+"healer": true,
+"skills": [
+"Sacrificial Stab",
+"Abyssal Artillery",
+"Weakening Curse",
+"Wyrd Reconstruction",
+"Vulnerability Hex",
+"Hands from the Abyss",
+"Daemon's Pull"
+],
+"core": [
+"Wyrd Reconstruction",
+"Weakening Curse",
+"Vulnerability Hex"
+]
+}
 },
 {
 "id": "flagellant",
@@ -3313,7 +3562,24 @@ window.DD_DATA = {
 }
 ],
 "tip_en": "Prefer \"below 50% HP\" quirks; \"above X HP\" ones are wasted.",
-"tip_ko": "\"HP 50% 미만\" 기벽 우선, \"HP 높을 때\" 기벽은 낭비."
+"tip_ko": "\"HP 50% 미만\" 기벽 우선, \"HP 높을 때\" 기벽은 낭비.",
+"recruit": {
+"kind": "melee",
+"skills": [
+"Punish",
+"Rain of Sorrows",
+"Exsanguinate",
+"Redeem",
+"Suffer",
+"Reproach",
+"Endure"
+],
+"core": [
+"Punish",
+"Rain of Sorrows",
+"Exsanguinate"
+]
+}
 },
 {
 "id": "shieldbreaker",
@@ -3368,7 +3634,24 @@ window.DD_DATA = {
 }
 ],
 "tip_en": "",
-"tip_ko": ""
+"tip_ko": "",
+"recruit": {
+"kind": "melee",
+"skills": [
+"Pierce",
+"Puncture",
+"Adder's Kiss",
+"Impale",
+"Expose",
+"Captivate",
+"Serpent Sway"
+],
+"core": [
+"Pierce",
+"Puncture",
+"Impale"
+]
+}
 }
 ],
 "curios": [

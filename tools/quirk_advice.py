@@ -190,3 +190,44 @@ CLASSES = [
       lock=[('Tough', 'H', '', ''), ('Hard Skinned', 'H', '', ''), ('Clotter', 'H', '', ''), ('Thick Blooded', 'H', '', ''), ('Photomania', 'G', '', '')],
       avoid=MELEE_AVOID, tip_en='', tip_ko=''),
 ]
+
+# ---------- recruit scoring inputs ----------
+# kind: which attack-type quirks apply (melee / ranged / hybrid). healer: Bad Healer matters.
+# skills: the 7 combat skills in the order the game shows them. core: the ones a usable
+# standard build needs (J: our judgement). A missing core skill can be bought at the Guild.
+RECRUIT = {
+ 'crusader': dict(kind='melee', skills=['Smite', 'Zealous Accusation', 'Stunning Blow', 'Holy Lance', 'Bulwark of Faith', 'Battle Heal', 'Inspiring Cry'],
+                  core=['Smite', 'Zealous Accusation', 'Stunning Blow']),
+ 'highwayman': dict(kind='hybrid', skills=['Wicked Slice', 'Pistol Shot', 'Point Blank Shot', 'Grapeshot Blast', 'Tracking Shot', "Duelist's Advance", 'Open Vein'],
+                    core=['Wicked Slice', 'Pistol Shot', "Duelist's Advance"]),
+ 'plague_doctor': dict(kind='ranged', skills=['Noxious Blast', 'Plague Grenade', 'Blinding Gas', 'Incision', 'Battlefield Medicine', 'Emboldening Vapours', 'Disorienting Blast'],
+                       core=['Noxious Blast', 'Blinding Gas', 'Battlefield Medicine']),
+ 'vestal': dict(kind='ranged', healer=True, skills=['Mace Bash', 'Dazzling Light', 'Divine Grace', 'Divine Comfort', 'Judgement', 'Illumination', 'Hand of Light'],
+                core=['Divine Grace', 'Divine Comfort', 'Judgement']),
+ 'abomination': dict(kind='melee'),
+ 'antiquarian': dict(kind='hybrid', skills=['Nervous Stab', 'Festering Vapours', 'Invigorating Vapours', 'Protect Me', 'Flashpowder', 'Get Down!', 'Fortifying Vapours'],
+                     core=['Protect Me', 'Invigorating Vapours', 'Fortifying Vapours']),
+ 'arbalest': dict(kind='ranged', healer=True, skills=['Sniper Shot', 'Suppressing Fire', 'Flashbang', "Sniper's Mark", 'Battlefield Bandage', 'Rallying Flare', 'Blindfire'],
+                  core=['Sniper Shot', "Sniper's Mark", 'Battlefield Bandage']),
+ 'bounty_hunter': dict(kind='melee', skills=['Collect Bounty', 'Mark for Death', 'Come Hither', 'Uppercut', 'Flashbang', 'Finish Him', 'Caltrops'],
+                       core=['Collect Bounty', 'Mark for Death', 'Uppercut']),
+ 'grave_robber': dict(kind='hybrid', skills=['Pick to the Face', 'Lunge', 'Flashing Daggers', 'Poison Dart', 'Thrown Dagger', 'Shadow Fade', 'Toxin Trickery'],
+                      core=['Lunge', 'Thrown Dagger', 'Shadow Fade']),
+ 'hellion': dict(kind='melee', skills=['Wicked Hack', 'Iron Swan', 'Barbaric YAWP!', 'If It Bleeds', 'Breakthrough', 'Adrenaline Rush', 'Bleed Out'],
+                 core=['Wicked Hack', 'Iron Swan', 'Adrenaline Rush']),
+ 'houndmaster': dict(kind='ranged', healer=True, skills=["Hound's Rush", "Hound's Harry", 'Target Whistle', 'Cry Havoc', 'Guard Dog', 'Lick Wounds', 'Blackjack'],
+                     core=["Hound's Rush", 'Target Whistle', 'Cry Havoc']),
+ 'jester': dict(kind='melee', skills=['Dirk Stab', 'Harvest', 'Slice Off', 'Battle Ballad', 'Inspiring Tune', 'Solo', 'Finale'],
+                core=['Dirk Stab', 'Battle Ballad', 'Inspiring Tune']),
+ 'leper': dict(kind='melee', skills=['Chop', 'Hew', 'Purge', 'Revenge', 'Withstand', 'Solemnity', 'Intimidate'],
+               core=['Chop', 'Hew', 'Revenge']),
+ 'man_at_arms': dict(kind='melee', skills=['Crush', 'Rampart', 'Bellow', 'Defender', 'Retribution', 'Command', 'Bolster'],
+                     core=['Rampart', 'Defender', 'Bolster']),
+ 'musketeer': dict(kind='ranged', healer=True),
+ 'occultist': dict(kind='ranged', healer=True, skills=['Sacrificial Stab', 'Abyssal Artillery', 'Weakening Curse', 'Wyrd Reconstruction', 'Vulnerability Hex', 'Hands from the Abyss', "Daemon's Pull"],
+                   core=['Wyrd Reconstruction', 'Weakening Curse', 'Vulnerability Hex']),
+ 'flagellant': dict(kind='melee', skills=['Punish', 'Rain of Sorrows', 'Exsanguinate', 'Redeem', 'Suffer', 'Reproach', 'Endure'],
+                    core=['Punish', 'Rain of Sorrows', 'Exsanguinate']),
+ 'shieldbreaker': dict(kind='melee', skills=['Pierce', 'Puncture', "Adder's Kiss", 'Impale', 'Expose', 'Captivate', 'Serpent Sway'],
+                       core=['Pierce', 'Puncture', 'Impale']),
+}
