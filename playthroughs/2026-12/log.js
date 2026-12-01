@@ -365,6 +365,56 @@
       tags: ['quirks', 'resolve'],
     },
     {
+      id: 'w02-stagecoach',
+      date: '2026-12-01',
+      week: 2,
+      kind: 'town',
+      title: { en: 'Week 2 Stage Coach: upgrades and three new recruits', ko: '2주차 역마차: 업그레이드와 신규 영웅 3명' },
+      stats: [
+        { en: 'Gold', ko: '금화', value: '10,765' },
+        { en: 'Busts / Portraits / Deeds / Crests / Shards', ko: '흉상 / 초상화 / 증서 / 문장 / 파편', value: '10 / 10 / 8 / 28 / 0' },
+        { en: 'Roster', ko: '영웅 명단', value: '4 / 15' },
+        { en: 'Stage Coach upgraded', ko: '역마차 업그레이드', value: '14%' },
+        { en: 'Next Network / Barracks step', ko: '다음 네트워크 / 막사 단계', value: '8 deeds + 10 crests each · 각각 증서 8 + 문장 10' },
+        { en: 'Recruit cost', ko: '고용 비용', value: '0' },
+      ],
+      heroes: [
+        {
+          name: 'Arundel', cls: 'Vestal', cls_ko: '성녀', title: 'Seeker Vestal', resolve: 0,
+          quirks: { pos: ['Thick Blooded'], neg: ['Fear of Beasts', 'Hylomania'] },
+          stats: { hp: 24, dodge: 0, prot: '0%', spd: 4, acc: '+0', crit: '1.0%', dmg: '4-8' },
+          res: { stun: 30, blight: 40, disease: 30, deathblow: 67, move: 30, bleed: 40, debuff: 30, trap: 10 },
+          img: 'img/w02-arundel.webp',
+        },
+        {
+          name: 'Tournebulle', cls: 'Vestal', cls_ko: '성녀', title: 'Seeker Vestal', resolve: 0,
+          quirks: { pos: ["Healer's Gift", 'Eldritch Slayer'], neg: ['Nervous', 'Shocker'] },
+          stats: { hp: 24, dodge: 0, prot: '0%', spd: 4, acc: '+0', crit: '1.0%', dmg: '4-8' },
+          res: { stun: 20, blight: 30, disease: 30, deathblow: 67, move: 30, bleed: 40, debuff: 30, trap: 10 },
+          img: 'img/w02-tournebulle.webp',
+        },
+        {
+          name: 'Pont', cls: 'Houndmaster', cls_ko: '사냥개 조련사', title: 'Seeker Houndmaster', resolve: 0,
+          quirks: { pos: ['Second Wind', 'Robust'], neg: ['Bloodthirsty'] },
+          stats: { hp: 21, dodge: 10, prot: '0%', spd: 5, acc: '+0', crit: '4.0%', dmg: '4-7' },
+          res: { stun: 40, blight: 40, disease: 45, deathblow: 67, move: 40, bleed: 40, debuff: 30, trap: 40 },
+          img: 'img/w02-pont.webp',
+        },
+      ],
+      notes: [
+        {
+          en: 'Stagecoach Network and Hero Barracks each have 1 level (14% overall). The next level of each costs 8 deeds + 10 crests.',
+          ko: '역마차 네트워크와 영웅 막사 각각 1단계 (전체 14%). 다음 단계는 각각 증서 8 + 문장 10.',
+        },
+        {
+          en: 'Three free recruits offered: Arundel and Tournebulle (both Seeker Vestal) and Pont (Seeker Houndmaster). Hire decision: (to fill in).',
+          ko: '무료 영웅 3명: 아룬델, 투르느뷜 (둘 다 Seeker 성녀), 퐁 (Seeker 사냥개 조련사). 고용 결정: (기록 예정).',
+        },
+      ],
+      images: [{ src: 'img/w02-stagecoach.webp', en: 'Stage Coach, week 2 (14%)', ko: '2주차 역마차 (14%)' }],
+      tags: ['stagecoach', 'recruit', 'quirks'],
+    },
+    {
       id: 'ref-map-legend',
       date: '2026-12-01',
       week: 1,
