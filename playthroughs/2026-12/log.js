@@ -246,6 +246,7 @@
       stats: [
         { en: 'Inventory after room 1', ko: '첫 방 이후 소지품', value: 'Holy Water 2, green vial (antivenom?) 1, Food 8, Torch 8, Shovel 1, Key 1, Bandage 1, Gold 200' },
         { en: 'After strongbox + rubble', ko: '금고 + 잔해 이후', value: 'Shovel 1, Gold 450, Crests 4' },
+        { en: 'Corridor fight loot', ko: '복도 전투 전리품', value: 'Gold +1,000, Trinket 1, Medicinal Herbs 1' },
       ],
       notes: [
         {
@@ -264,15 +265,28 @@
           en: 'Next corridor: Rubble blocking the path. Cleared it with a shovel right away (2 → 1).',
           ko: '다음 복도: 길을 막은 잔해. 바로 삽으로 치움 (2 → 1).',
         },
+        {
+          en: 'Corridor fight won. Loot: 1,000 gold, 1 trinket (red, not identified yet), 1 Medicinal Herbs. The loot screenshot still shows 2 shovels in the bag, so the shovel count needs checking.',
+          ko: '복도 전투 승리. 전리품: 금화 1,000, 장신구 1개 (빨간색, 아직 미확인), 약초 1. 전리품 화면엔 삽이 아직 2개로 보여서 삽 개수는 확인 필요.',
+        },
+        {
+          en: 'After that fight the light was almost 0, and the party order had been shuffled to Reynauld, Claville, Dismas, Fecamp (front to back). Claville: 22/24 HP, 40 stress.',
+          ko: '이 전투 후 빛은 거의 0, 파티 순서가 레이놀드, 클라빌, 디스마스, 페캄 (앞에서 뒤로)으로 섞여 있음. 클라빌: 체력 22/24, 스트레스 40.',
+        },
       ],
       lessons: [
         {
           en: 'Keep light at 75+ early (Reynauld and Fecamp have Warrior of Light: +10% DMG above 75 torch).',
           ko: '초반엔 빛 75 이상 유지 (레이놀드와 페캄이 빛의 전사: 횃불 75 초과 시 피해 +10%).',
         },
+        {
+          en: 'Check rank order after each fight: shuffles can leave the Vestal in rank 2 and the Plague Doctor in rank 4, where most of their skills don\'t work as planned.',
+          ko: '전투마다 순서 확인: 섞이면 성녀가 2열, 역병 의사가 4열로 가서 스킬 대부분이 계획대로 안 됨.',
+        },
       ],
       images: [{ src: 'img/e01-strongbox.webp', en: 'Unlocked Strongbox after the first fight', ko: '첫 전투 후 잠기지 않은 금고' },
         { src: 'img/e01-rubble.webp', en: 'Rubble in the corridor (before using the shovel)', ko: '복도의 잔해 (삽 쓰기 전)' },
+        { src: 'img/e01-corridor-loot.webp', en: 'Corridor fight loot, light near 0', ko: '복도 전투 전리품, 빛 거의 0' },
       ],
       tags: ['expedition', 'ruins', 'curio', 'torch'],
     },
