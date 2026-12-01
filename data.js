@@ -741,7 +741,8 @@ window.DD_DATA = {
 "name": "Meditator",
 "ko": "명상가",
 "effects_en": "+20% Stress Heal Received from Meditation",
-"effects_ko": "수도원 명상 스트레스 회복 +20%"
+"effects_ko": "수도원 명상 스트레스 회복 +20%",
+"note_ko": "캠핑 중 스트레스 회복에는 적용 안 됨 (수도원 명상 전용)"
 },
 {
 "type": "positive",
