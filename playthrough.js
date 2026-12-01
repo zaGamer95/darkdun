@@ -23,7 +23,8 @@
   }
   function hero(run, h) {
     return `<div class="hero">
-      <h4>${esc(h.name)} <small>${esc(h.title || h.cls)} · ${esc(h.cls_ko)} · Lv ${esc(h.resolve)}</small></h4>
+      <h4>${esc(h.name)} <small>${esc(h.title || h.cls)} · ${esc(h.cls_ko)} · Lv ${esc(h.resolve)}</small>
+        <a class="joblink" href="index.html#${esc(new URLSearchParams({ tab: 'jobs', 'j.cls': h.cls.toLowerCase().replace(/ /g, '_') }).toString())}">직업별 기벽 →</a></h4>
       <ul class="hq">${h.quirks.pos.map((n) => quirk(n, 'pos')).join('')}${h.quirks.neg.map((n) => quirk(n, 'neg')).join('')}</ul>
       <dl class="mini">${STATS.map(([k, en, ko]) => `<div><dt>${en} <small>${ko}</small></dt><dd>${esc(h.stats[k])}</dd></div>`).join('')}</dl>
       <dl class="mini res">${RES.map(([k, en, ko]) => `<div><dt>${en} <small>${ko}</small></dt><dd>${esc(h.res[k])}%</dd></div>`).join('')}</dl>

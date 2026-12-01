@@ -192,5 +192,50 @@
       ],
       tags: ['roster', 'quirks', 'skills'],
     },
+    {
+      id: 'w01-first-embark',
+      date: '2026-12-01',
+      week: 1,
+      kind: 'expedition',
+      title: { en: 'First embark: Ruins, Scout (Short)', ko: '첫 출정: 폐허, 정찰 (짧은 원정)' },
+      party: [
+        { name: 'Reynauld', cls: 'Crusader (rank 1)', cls_ko: '성전사 · 1열', lvl: 1 },
+        { name: 'Dismas', cls: 'Highwayman (rank 2)', cls_ko: '노상강도 · 2열', lvl: 1 },
+        { name: 'Fecamp', cls: 'Plague Doctor (rank 3)', cls_ko: '역병 의사 · 3열', lvl: 0 },
+        { name: 'Claville', cls: 'Vestal (rank 4)', cls_ko: '성녀 · 4열', lvl: 0 },
+      ],
+      stats: [
+        { en: 'Quest', ko: '퀘스트', value: 'Ruins · Scout · 폐허 정찰' },
+        { en: 'Length / level', ko: '길이 / 레벨', value: 'Short · Apprentice (Lvl 1)' },
+        { en: 'Goal', ko: '목표', value: 'Explore 90% of rooms · 방 90% 탐험' },
+        { en: 'Rewards', ko: '보상', value: '3,000 gold + 4 crests + trinket · 금화 3,000 + 문장 4 + 장신구' },
+        { en: 'Gold', ko: '금화', value: '6,510' },
+        { en: 'Deeds / Crests', ko: '증서 / 문장', value: '6 / 12' },
+        { en: 'Roster', ko: '영웅 명단', value: '4 / 15' },
+        { en: 'Planned provisions', ko: '준비 보급품', value: 'Food 8, Torch 8, Shovel 1, Holy Water 2, Key 1, Bandage 1' },
+      ],
+      notes: [
+        {
+          en: 'Estate Map before the first embark: Ruins, Courtyard, Farmstead and the Darkest Dungeon are open; Warrens, Weald and Cove are still locked. Party name "The Usual Suspects".',
+          ko: '첫 출정 전 영지 지도: 폐허, 안뜰, 농장, 다키스트 던전 열림. 사육장, 숲, 해안 동굴은 아직 잠김. 파티 이름 "The Usual Suspects".',
+        },
+        {
+          en: 'Deeds 12 → 6 and crests 20 → 12 since the hamlet start, and the roster cap went 12 → 15: the first Stagecoach Network and Hero Barracks upgrades were bought (3 deeds + 4 crests each).',
+          ko: '햄릿 시작 대비 증서 12 → 6, 문장 20 → 12, 명단 한도 12 → 15: 역마차 네트워크와 영웅 막사 첫 단계를 각각 증서 3 + 문장 4로 구매.',
+        },
+        {
+          en: 'Provisions above are the plan before buying (from chat advice). The site\'s Provisions tab suggests a bit more for Ruins / Short: Food 12, Shovel 2, Herbs 1. Update with what was actually taken and what was left over.',
+          ko: '위 보급품은 구매 전 계획 (채팅 조언 기준). 사이트 보급품 탭의 폐허 / 짧은 원정 추천은 조금 더 많음: 음식 12, 삽 2, 약초 1. 실제 가져간 양과 남은 양은 나중에 갱신.',
+        },
+      ],
+      lessons: [
+        {
+          en: 'Week 1 heirloom spend: both first Stagecoach upgrades fit inside the starting heirlooms and leave 6 deeds / 12 crests.',
+          ko: '1주차 가보 사용: 역마차 첫 업그레이드 2개를 시작 가보로 사고도 증서 6 / 문장 12가 남음.',
+        },
+      ],
+      images: [{ src: 'img/d01-estate-map.webp', en: 'Estate Map, Ruins Scout quest selected', ko: '영지 지도, 폐허 정찰 퀘스트 선택' }],
+      tags: ['embark', 'ruins', 'provisions'],
+    },
   ],
 });

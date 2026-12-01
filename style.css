@@ -191,3 +191,4 @@ footer { max-width: 1280px; margin: 24px auto; padding: 0 16px; color: var(--mut
 .steps p { margin: 4px 0; }
 .steps small { color: var(--muted); }
 @media (max-width: 560px) { .steps .when { float: none; display: inline-block; margin-left: 4px; } }
+.joblink { float: right; font-size: .78rem; font-weight: 400; text-decoration: none; }
