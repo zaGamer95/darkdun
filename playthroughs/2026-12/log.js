@@ -779,7 +779,7 @@
       date: '2026-12-01',
       week: 4,
       kind: 'event',
-      title: { en: 'Week 4 town event: A Desert Wind (Shieldbreaker joins)', ko: '4주차 마을 이벤트: A Desert Wind (실드브레이커 합류)' },
+      title: { en: 'Week 4 report: rest results and A Desert Wind', ko: '4주차 보고: 휴식 결과와 A Desert Wind' },
       stats: [
         { en: 'Roster', ko: '영웅 명단', value: '7 / 15' },
         { en: 'Cost', ko: '비용', value: '0 (joins automatically)' },
@@ -795,6 +795,10 @@
       ],
       notes: [
         {
+          en: 'Tavern: Claville recovered 45 stress. Abbey: Pont recovered 45 stress and is no longer Abusive, but gained Enlightened (negative: from now on he will only Meditate for stress relief).',
+          ko: '주점: 클라빌 스트레스 45 회복. 수도원: 퐁 스트레스 45 회복, 학대적 해제. 대신 깨달음 획득 (부정: 이후 명상으로만 스트레스 해소).',
+        },
+        {
           en: 'After expedition 3, the town event "A Desert Wind" fired and Corbet (Seeker Shieldbreaker, The Shieldbreaker DLC) joined the roster for free, without the Stage Coach.',
           ko: '원정 3 후 마을 이벤트 "A Desert Wind"가 발생해 코르베 (Seeker 실드브레이커, Shieldbreaker DLC)가 역마차 없이 무료로 합류.',
         },
@@ -803,8 +807,17 @@
           ko: '현재 결의: 레이놀드·디스마스 2, 페캄·클라빌·퐁·투를라빌 1, 코르베 0.',
         },
       ],
-      images: [{ src: 'img/w04-desert-wind.webp', en: 'Town event: A Desert Wind', ko: '마을 이벤트: A Desert Wind' }],
-      tags: ['event', 'recruit', 'dlc'],
+      lessons: [
+        {
+          en: 'Stress-relief buildings can hand out a "will only use this activity" quirk (Pont got Enlightened at the Abbey). That limits his options later.',
+          ko: '스트레스 해소 시설에서 "이 활동만 이용" 기벽이 붙을 수 있음 (퐁이 수도원에서 깨달음 획득). 이후 선택지가 줄어듦.',
+        },
+      ],
+      images: [
+        { src: 'img/w04-report.webp', en: 'Week 4 report', ko: '4주차 보고' },
+        { src: 'img/w04-desert-wind.webp', en: 'Town event: A Desert Wind', ko: '마을 이벤트: A Desert Wind' },
+      ],
+      tags: ['event', 'recruit', 'dlc', 'stress', 'quirks'],
     },
     {
       id: 'ref-map-legend',
