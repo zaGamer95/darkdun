@@ -244,7 +244,7 @@
       kind: 'expedition',
       title: { en: 'Expedition 1: Ruins Scout (in progress)', ko: '원정 1: 폐허 정찰 (진행 중)' },
       stats: [
-        { en: 'Gold carried', ko: '소지 금화', value: '200 → 450 → 1,350 → 1,450 → 1,550 → 1,600 → 1,650' },
+        { en: 'Gold carried', ko: '소지 금화', value: '200 → 450 → 1,350 → 1,450 → 1,550 → 1,600 → 1,650 → 1,750 (+250 second stack)' },
         { en: 'Torches', ko: '횃불', value: '5' },
         { en: 'Food', ko: '음식', value: '10' },
       ],
@@ -289,6 +289,10 @@
           en: 'Route changed so the trap corridor (purple web) is crossed only once. Lower corridor curio gave Holy Water and a torch.',
           ko: '함정 복도 (보라색 거미줄)를 한 번만 지나가도록 경로 변경. 아래쪽 복도 큐리오에서 성수와 횃불 획득.',
         },
+        {
+          en: 'Curio room: won the room battle, then a Holy Fountain. Fecamp at 17/22 HP, 46 stress. Site data: by hand 50% heal 10 stress + cure + 5 HP, 50% gold or gems; with Holy Water 100% heal 20 stress + cure + 12 HP. Result: (to fill in).',
+          ko: '큐리오 방: 방 전투 승리 후 성스러운 분수 (Holy Fountain). 페캄 체력 17/22, 스트레스 46. 사이트 데이터: 맨손 50% 스트레스 10 회복 + 상태이상 치료 + 체력 5, 50% 금화 또는 보석. 성수 사용 시 100% 스트레스 20 회복 + 상태이상 치료 + 체력 12. 결과: (기록 예정).',
+        },
       ],
       lessons: [
         {
@@ -309,6 +313,7 @@
         { src: 'img/e01-heirloom-chest.webp', en: 'Heirloom Chest opened with a key: food, 50 gold, Onyx', ko: '열쇠로 연 가보 상자: 음식, 금화 50, 오닉스' },
         { src: 'img/e01-scouting-map.webp', en: 'Map revealed by scouting (see the map legend entry)', ko: '정찰로 드러난 지도 (지도 범례 항목 참고)' },
         { src: 'img/e01-lower-curio.webp', en: 'Lower corridor curio: Holy Water, torch', ko: '아래쪽 복도 큐리오: 성수, 횃불' },
+        { src: 'img/e01-holy-fountain.webp', en: 'Holy Fountain after the room battle', ko: '방 전투 후 성스러운 분수' },
       ],
       tags: ['expedition', 'ruins', 'curio', 'torch', 'loot'],
     },
