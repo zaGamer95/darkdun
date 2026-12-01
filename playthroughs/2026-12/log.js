@@ -732,6 +732,10 @@
           en: 'Alchemy Table. Site data: bare hand 50% Blight, 25% gold/gems, 25% nothing; Medicinal Herbs 100% gold/gems x2; torch sets light to 100. Result: (to fill in).',
           ko: '연금술 탁자. 사이트 데이터: 맨손 50% 중독, 25% 금화/보석, 25% 아무 일 없음. 약초 100% 금화/보석 x2. 횃불은 빛을 100으로. 결과: (기록 예정).',
         },
+        {
+          en: 'Stack of Books at light 0 (4 torches left). Site data: bare hand 22.2% positive quirk, 22.2% Stress +25, 11.1% negative quirk, 11.1% light -25, 16.7% journal, 16.7% nothing; torch = Stress +100. Advice: skip it and relight. Result: (to fill in).',
+          ko: '빛 0 상태에서 책 더미 (횃불 4개 남음). 사이트 데이터: 맨손 22.2% 긍정 기벽, 22.2% 스트레스 +25, 11.1% 부정 기벽, 11.1% 빛 -25, 16.7% 일지, 16.7% 아무 일 없음. 횃불 사용 시 스트레스 +100. 조언: 건너뛰고 횃불 켜기. 결과: (기록 예정).',
+        },
       ],
       lessons: [
         {
@@ -749,6 +753,7 @@
         { src: 'img/e03-bookshelf.webp', en: 'Bookshelf', ko: '책장' },
         { src: 'img/e03-heirloom-chest.webp', en: 'Heirloom Chest, bag full', ko: '가보 상자, 가방 가득' },
         { src: 'img/e03-alchemy-table.webp', en: 'Alchemy Table', ko: '연금술 탁자' },
+        { src: 'img/e03-stack-of-books.webp', en: 'Stack of Books at light 0', ko: '빛 0에서 책 더미' },
         { src: 'img/e03-fecamp-sheet.webp', en: 'Fecamp after the Bookshelf: Beast Slayer; Blinding Gas unequipped', ko: '책장 후 페캄: Beast Slayer, Blinding Gas 미장착' },
       ],
       sources: [{ name: 'Light Meter, Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Light_Meter' }],
