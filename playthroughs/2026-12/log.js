@@ -716,10 +716,26 @@
           en: 'Fecamp now has a rank-2 weapon too. Torches back to 10 after running out on expedition 2.',
           ko: '페캄도 2등급 무기. 원정 2에서 횃불이 떨어졌던 걸 반영해 횃불 10개.',
         },
+        {
+          en: 'Bookshelf, used with Fecamp: he gained Beast Slayer (+10 ACC, +5% CRIT vs Beast).',
+          ko: '책장을 페캄으로 사용: Beast Slayer 획득 (짐승 상대 명중 +10, 치명 +5%).',
+        },
+        {
+          en: 'Fecamp\'s sheet: Blinding Gas is learned at rank 2 but was not equipped (equipped: Noxious Blast 2, Plague Grenade 2, Emboldening Vapours 1, Disorienting Blast 2). Learned skills can be swapped in and out of the 4 slots anywhere outside combat; learning new skills and ranking up happen only at the Guild.',
+          ko: '페캄 캐릭터창: 눈멀게 하는 가스 (Blinding Gas)를 2등급으로 배웠지만 장착 안 되어 있었음 (장착: Noxious Blast 2, Plague Grenade 2, Emboldening Vapours 1, Disorienting Blast 2). 배운 스킬은 전투 밖이면 어디서든 4칸에 바꿔 낄 수 있고, 새로 배우기·등급 올리기만 길드 전용.',
+        },
+      ],
+      lessons: [
+        {
+          en: 'After Guild upgrades, re-check each hero\'s equipped 4 skills; a newly ranked skill can sit unequipped.',
+          ko: '길드 강화 후엔 영웅마다 장착된 4개 스킬을 다시 확인. 새로 올린 스킬이 장착 안 된 채로 있을 수 있음.',
+        },
       ],
       images: [
         { src: 'img/e03-quest.webp', en: 'Ruins Skirmish, party "Mixed Bag"', ko: '폐허 소탕전, 파티 "Mixed Bag"' },
         { src: 'img/e03-provisions.webp', en: 'Provisions bought', ko: '구매한 보급품' },
+        { src: 'img/e03-bookshelf.webp', en: 'Bookshelf', ko: '책장' },
+        { src: 'img/e03-fecamp-sheet.webp', en: 'Fecamp after the Bookshelf: Beast Slayer; Blinding Gas unequipped', ko: '책장 후 페캄: Beast Slayer, Blinding Gas 미장착' },
       ],
       tags: ['expedition', 'ruins', 'embark', 'provisions'],
     },
