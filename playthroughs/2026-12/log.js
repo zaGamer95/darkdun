@@ -244,8 +244,8 @@
       kind: 'expedition',
       title: { en: 'Expedition 1: Ruins Scout (in progress)', ko: '원정 1: 폐허 정찰 (진행 중)' },
       stats: [
-        { en: 'Gold carried', ko: '소지 금화', value: '200 → 450 → 1,350 → 1,450' },
-        { en: 'Torches', ko: '횃불', value: '7 (after one used)' },
+        { en: 'Gold carried', ko: '소지 금화', value: '200 → 450 → 1,350 → 1,450 → 1,550 → 1,600' },
+        { en: 'Torches', ko: '횃불', value: '6' },
       ],
       notes: [
         {
@@ -272,6 +272,14 @@
           en: 'Treasure: a key, a Move Charm and 100 gold (gold now 1,450).',
           ko: '보물: 열쇠, Move Charm, 금화 100 (현재 금화 1,450).',
         },
+        {
+          en: 'Library room fight won. Loot: 50 gold plus two other stacks (2 and 4); item names to be confirmed.',
+          ko: '서재 방 전투 승리. 전리품: 금화 50 + 다른 아이템 두 묶음 (2개, 4개). 아이템 이름은 확인 예정.',
+        },
+        {
+          en: 'Same room: a locked Heirloom Chest, opened with a key. It gave a stack of 2 items, 50 gold and one more item; item names to be confirmed. Gold now 1,600.',
+          ko: '같은 방: 잠긴 가보 상자 (Heirloom Chest)를 열쇠로 염. 보상: 아이템 2개 묶음, 금화 50, 아이템 1개. 아이템 이름은 확인 예정. 현재 금화 1,600.',
+        },
       ],
       lessons: [
         {
@@ -288,6 +296,8 @@
         { src: 'img/e01-rubble.webp', en: 'Rubble in the corridor', ko: '복도의 잔해' },
         { src: 'img/e01-corridor-loot.webp', en: 'Corridor fight loot: gold, The Blood, Jade', ko: '복도 전투 전리품: 금화, 피, 옥' },
         { src: 'img/e01-treasure.webp', en: 'Treasure: key, Move Charm, 100 gold', ko: '보물: 열쇠, Move Charm, 금화 100' },
+        { src: 'img/e01-library-loot.webp', en: 'Library room fight loot', ko: '서재 방 전투 전리품' },
+        { src: 'img/e01-heirloom-chest.webp', en: 'Heirloom Chest opened with a key', ko: '열쇠로 연 가보 상자' },
       ],
       tags: ['expedition', 'ruins', 'curio', 'torch', 'loot'],
     },
