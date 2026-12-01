@@ -21,6 +21,8 @@
 - **▲/▼ outcome colors and ★ recommended item** on curios: keyword classifier + odds in `tools/build.py`/`app.js`.
 - Town-activity quirks (God Fearing, Enlightened, Flagellant, Tippler, Gambler, Love Interest and their opposites) are all **negative**: the in-game character sheet shows them in the negative column, and gamepressure's negative list agrees. (An earlier version of this page had the first six as positive.)
 
+- **Recruit score** (`app.js`, `tools/quirk_advice.py` RECRUIT): our own weighting on top of the quirk tiers and class picks above. "Core" skills per class are our judgement; Abomination and Musketeer have no skill list yet.
+
 ## Known gaps
 
 - Quest-only base curios (Reliquary, Corrupted Altar, etc.) are not listed.

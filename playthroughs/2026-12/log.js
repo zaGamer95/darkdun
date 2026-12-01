@@ -365,6 +365,31 @@
       tags: ['quirks', 'resolve'],
     },
     {
+      id: 'w02-locked-buildings',
+      date: '2026-12-01',
+      week: 2,
+      kind: 'town',
+      title: { en: 'Back in town: which buildings are open in week 2', ko: '귀환 후 햄릿: 2주차에 열린 건물' },
+      notes: [
+        {
+          en: 'After the first Ruins Scout expedition (week 1 → 2): Abbey, Tavern and Nomad Wagon are open; the Blacksmith and the Sanitarium are still locked.',
+          ko: '첫 폐허 정찰 원정 후 (1주차 → 2주차): 수도원, 주점, 유랑 상인은 열려 있음. 대장간과 요양원은 아직 잠김.',
+        },
+        {
+          en: 'Nomad Wagon in week 2: 2 trinkets for sale at 10,000 gold each (e.g. Book of Rage, Uncommon). Wagon Size costs 10 crests, Merchant Network 8 crests for the first step. Ludo.guide says the Nomad Wagon opens in week 10, which is wrong for this run.',
+          ko: '2주차 유랑 상인: 장신구 2개 판매, 각 금화 10,000 (예: Book of Rage, 고급). 첫 단계 비용은 Wagon Size 문장 10, Merchant Network 문장 8. Ludo.guide는 10주차에 열린다고 하지만 이번 플레이와 다름.',
+        },
+      ],
+      lessons: [
+        {
+          en: 'Buildings open over the weeks, not by spending. Guide timings (Ludo.guide) are only a rough reference: Blacksmith/Guild week 3, Sanitarium week 4, first district blueprint week 10, but the Nomad Wagon was already open in week 2 here. Save deeds, portraits and crests for the Blacksmith and Guild before spending crests on the Nomad Wagon.',
+          ko: '건물은 주차가 지나면 열림 (비용 없음). 공략(Ludo.guide)의 주차는 대략적인 참고용: 대장간·길드 3주차, 요양원 4주차, 첫 구역 설계도 10주차라지만 유랑 상인은 이번 플레이에서 2주차에 이미 열려 있었음. 유랑 상인에 문장을 쓰기 전에 대장간·길드용 증서·초상화·문장을 먼저 아껴두기.',
+        },
+      ],
+      images: [{ src: 'img/d02-nomad-wagon.webp', en: 'Nomad Wagon, week 2', ko: '2주차 유랑 상인' }],
+      tags: ['hamlet', 'unlock'],
+    },
+    {
       id: 'w02-stagecoach',
       date: '2026-12-01',
       week: 2,
@@ -415,6 +440,7 @@
           ko: '사이트 영입 점수 탭 기준: 퐁 53 (보류), 아룬델 39 (거름), 투르느뷜 38 (거름). 파티에 이미 성녀(클라빌)가 있고, 새 성녀 둘 다 부정 기벽 보유 (Hylomania / Nervous + Shocker).',
         },
       ],
+      sources: [{ name: 'Recruit score tab on this site', url: 'index.html#tab=recruit' }],
       images: [{ src: 'img/w02-stagecoach.webp', en: 'Stage Coach, week 2 (14%)', ko: '2주차 역마차 (14%)' }],
       tags: ['stagecoach', 'recruit', 'quirks'],
     },
