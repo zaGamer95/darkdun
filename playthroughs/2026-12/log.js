@@ -344,6 +344,27 @@
       tags: ['expedition', 'ruins', 'curio', 'torch', 'loot', 'trap', 'victory'],
     },
     {
+      id: 'e01-quirks-gained',
+      date: '2026-12-01',
+      week: 1,
+      kind: 'expedition',
+      title: { en: 'Expedition 1 wrap-up: Resolve XP and new quirks', ko: '원정 1 정리: 결의 경험치와 새 기벽' },
+      newQuirks: [
+        { hero: 'Reynauld', note: '+2 Resolve XP', pos: ['Beast Hater'] },
+        { hero: 'Dismas', note: '+2 Resolve XP', pos: ['Unyielding'] },
+        { hero: 'Fecamp', note: '+2 Resolve XP', pos: ['Musical'], neg: ['Soft'] },
+        { hero: 'Claville', note: '+2 Resolve XP', neg: ['Shocker'] },
+      ],
+      notes: [
+        {
+          en: 'Every hero got +2 Resolve XP. Fecamp and Claville now show Resolve 1 (they started at 0).',
+          ko: '영웅 전원 결의 경험치 +2. 페캄과 클라빌도 결의 1로 표시됨 (시작은 0).',
+        },
+      ],
+      images: [{ src: 'img/e01-quirks-gained.webp', en: 'Victory screen: Resolve XP and quirks gained', ko: '승리 화면: 결의 경험치와 획득 기벽' }],
+      tags: ['quirks', 'resolve'],
+    },
+    {
       id: 'ref-map-legend',
       date: '2026-12-01',
       week: 1,

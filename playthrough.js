@@ -47,6 +47,8 @@
       </header>
       ${e.party && e.party.length ? `<ul class="party">${e.party.map((h) =>
         `<li><b>${esc(h.name)}</b> ${esc(h.cls)} <small>${esc(h.cls_ko || '')}${h.lvl != null ? ` · Lv ${esc(h.lvl)}` : ''}</small></li>`).join('')}</ul>` : ''}
+      ${e.newQuirks && e.newQuirks.length ? `<div class="heroes">${e.newQuirks.map((h) => `<div class="hero"><h4>${esc(h.hero)} <small>${esc(h.note || '')}</small></h4>
+        <ul class="hq">${(h.pos || []).map((n) => quirk(n, 'pos')).join('')}${(h.neg || []).map((n) => quirk(n, 'neg')).join('')}</ul></div>`).join('')}</div>` : ''}
       ${e.heroes && e.heroes.length ? `<div class="heroes">${e.heroes.map((h) => hero(run, h)).join('')}</div>` : ''}
       ${e.stats && e.stats.length ? `<dl class="stats">${e.stats.map(stat).join('')}</dl>` : ''}
       ${(e.notes || []).map((n) => bi(n)).join('')}
