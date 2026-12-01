@@ -180,3 +180,4 @@ footer { max-width: 1280px; margin: 24px auto; padding: 0 16px; color: var(--mut
 .skills span { background: var(--chip); border: 1px solid var(--line); border-radius: 4px; padding: 1px 6px; }
 .skills small { color: var(--muted); }
 .hero img { width: 100%; border-radius: 4px; border: 1px solid var(--line); margin-top: 6px; display: block; }
+.joblink { float: right; font-size: .78rem; font-weight: 400; text-decoration: none; }
