@@ -192,3 +192,33 @@ footer { max-width: 1280px; margin: 24px auto; padding: 0 16px; color: var(--mut
 .steps small { color: var(--muted); }
 @media (max-width: 560px) { .steps .when { float: none; display: inline-block; margin-left: 4px; } }
 .joblink { float: right; font-size: .78rem; font-weight: 400; text-decoration: none; }
+/* Provisions: inventory grid, DLC loadout basis, copy link */
+.copy-link { position: absolute; top: 14px; right: 16px; background: var(--chip); color: var(--text); border: 1px solid var(--line);
+  border-radius: 999px; padding: 5px 12px; font-size: .85rem; cursor: pointer; }
+.copy-link:hover { border-color: var(--accent); }
+.inv { display: grid; grid-template-columns: repeat(8, 1fr); gap: 4px; margin: 10px 0 4px; max-width: 520px; }
+.slot { aspect-ratio: 1; background: var(--panel2); border: 1px solid var(--line); border-radius: 4px; position: relative;
+  display: flex; flex-direction: column; justify-content: space-between; padding: 3px; font-size: .68rem; overflow: hidden; }
+.slot.empty { background: transparent; border-style: dashed; }
+.slot .nm { color: var(--muted); line-height: 1.1; word-break: keep-all; }
+.slot b { align-self: flex-end; font-size: .95rem; color: var(--text); }
+.slot i { position: absolute; right: 3px; bottom: 18px; font-style: normal; color: var(--muted); font-size: .6rem; }
+.slot.extra { border-color: var(--bad); opacity: .7; }
+.slot.it-food { border-left: 3px solid #b08850; } .slot.it-torches { border-left: 3px solid #e6a03c; }
+.slot.it-shovels { border-left: 3px solid #8c8c8c; } .slot.it-bandages { border-left: 3px solid #d9d0c0; }
+.slot.it-antivenoms { border-left: 3px solid #7fbf6a; } .slot.it-herbs { border-left: 3px solid #4f9a5a; }
+.slot.it-holyWaters { border-left: 3px solid #6aa8d8; } .slot.it-keys { border-left: 3px solid #c9a25a; }
+.slot.it-laudanum { border-left: 3px solid #a07ad0; } .slot.it-theBlood { border-left: 3px solid #c0392b; }
+.slot.it-firewood { border-left: 3px solid #7a5230; }
+tr.changed td { background: rgba(201,162,90,.15); }
+td.over { color: var(--bad); font-weight: 700; }
+.basis { display: inline-block; margin: 0 0 8px; padding: 3px 10px; border-radius: 999px; font-size: .85rem; font-weight: 600; }
+.basis-c { background: rgba(127,191,106,.18); color: var(--good); border: 1px solid var(--good); }
+.basis-e { background: rgba(230,180,80,.15); color: #e6b450; border: 1px solid #e6b450; }
+.why { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 12px; margin: 10px 0; }
+.why summary { cursor: pointer; font-weight: 600; }
+.why summary small { color: var(--muted); font-weight: 400; }
+.why ul { margin: 6px 0; padding-left: 18px; font-size: .9rem; }
+.why li small { display: block; color: var(--muted); }
+.why .src { font-size: .8rem; color: var(--muted); margin: 4px 0 0; }
+@media (max-width: 640px) { .copy-link { top: 10px; right: 10px; padding: 4px 10px; } .slot { font-size: .58rem; } }

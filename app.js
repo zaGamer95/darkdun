@@ -11,11 +11,28 @@
     tab: 'quirks',
     q: { s: '', type: 'all', group: 'all', flag: 'all' },
     c: { s: '', region: 'all', item: 'all' },
-    p: { region: 'ruins', length: 'short' },
+    p: { region: 'ruins', length: 'short', quest: '', sheet: 'v1' },
     j: { cls: 'crusader' },
     h: {},
   };
+  const STORE = 'dd1-notes-state-v1';
+  function readStored() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORE) || 'null');
+      if (!saved || typeof saved !== 'object') return;
+      if (typeof saved.tab === 'string') state.tab = saved.tab;
+      for (const g of Object.keys(state)) {
+        if (typeof state[g] !== 'object' || typeof saved[g] !== 'object' || !saved[g]) continue;
+        for (const f of Object.keys(state[g])) if (typeof saved[g][f] === 'string') state[g][f] = saved[g][f];
+      }
+    } catch (e) { /* storage blocked or corrupt: use defaults */ }
+  }
+  function saveState() {
+    try { localStorage.setItem(STORE, JSON.stringify(state)); } catch (e) { /* ignore */ }
+  }
   function readHash() {
+    // A shared link (hash) beats the visitor's last view; without a hash, restore the last view.
+    if (location.hash.length <= 1) { readStored(); return; }
     const h = new URLSearchParams(location.hash.slice(1));
     if (h.get('tab')) state.tab = h.get('tab');
     for (const [k, v] of h) {
@@ -26,8 +43,14 @@
   function writeHash() {
     const h = new URLSearchParams({ tab: state.tab });
     const g = state.tab[0];
-    for (const [f, v] of Object.entries(state[g])) if (v && v !== 'all') h.set(g + '.' + f, v);
+    for (const [f, v] of Object.entries(state[g])) {
+      if (!v || v === 'all') continue;
+      if (g === 'p' && (D.loadouts[state.p.region] ? f === 'quest' : f === 'length' || f === 'sheet')) continue;
+      if (g === 'p' && f === 'sheet' && v === 'v1') continue;
+      h.set(g + '.' + f, v);
+    }
     history.replaceState(null, '', '#' + h.toString());
+    saveState();
   }
 
   function chips(el, options, current, onPick) {
@@ -215,7 +238,9 @@
   // ---------- PROVISIONS ----------
   const P_REGIONS = ['ruins', 'warrens', 'weald', 'cove', 'courtyard', 'farmstead'];
   const LENGTHS = [['short', 'Short', '짧은 원정'], ['medium', 'Medium', '중간 원정'], ['long', 'Long', '긴 원정']];
-  const ORDER = ['food', 'torches', 'shovels', 'bandages', 'antivenoms', 'herbs', 'holyWaters', 'keys', 'laudanum', 'firewood'];
+  const ORDER = ['food', 'torches', 'shovels', 'bandages', 'antivenoms', 'herbs', 'holyWaters', 'keys', 'laudanum', 'theBlood', 'firewood'];
+  const SHEETS = [['v1', 'Classic sheet', '기존 수량'], ['now', 'Current sheet', '최신 시트 수량']];
+  const BASIS = { community: ['Community', '커뮤니티 권장', 'basis-c'], estimate: ['Estimate', '추정치', 'basis-e'] };
   const ITEM_ACT = { food: null, torches: 'torch', shovels: 'shovel', bandages: 'bandage', antivenoms: 'antivenom', herbs: 'medicinalHerb', holyWaters: 'holyWater', keys: 'skeletonKey', laudanum: 'laudanum', firewood: null, theBlood: 'theBlood' };
 
   // Tips: base regions from Darkest Companion v1 (community), DLC from wiki.gg / gamepressure, translated.
@@ -255,32 +280,71 @@
     },
   };
 
+  function loadoutTable(l) {
+    let total = 0, slots = 0;
+    const rows = ORDER.filter((k) => k in l).map((k) => {
+      const p = D.provisions[k], n = l[k];
+      total += n * p.cost; slots += Math.ceil(n / p.stack);
+      const changed = l._changed && l._changed.includes(k);
+      return `<tr class="${n ? '' : 'zero'}${changed ? ' changed' : ''}"><td>${esc(p.en)}<span class="ko">${esc(p.ko)}</span></td><td class="num qty">${n}</td>
+        <td class="num">${n ? Math.ceil(n / p.stack) : 0}</td><td class="num">${p.cost ? (n * p.cost).toLocaleString() : (k === 'theBlood' && n ? '획득만' : '—')}</td></tr>`;
+    }).join('');
+    return `<table><thead><tr><th>Item 아이템</th><th class="num">Qty 수량</th><th class="num">Slots 칸</th><th class="num">Gold 금화</th></tr></thead>
+      <tbody>${rows}</tbody><tfoot><tr><td>Total 합계</td><td></td><td class="num${slots > 16 ? ' over' : ''}">${slots} / 16</td><td class="num">${total.toLocaleString()}</td></tr></tfoot></table>
+      ${inventoryGrid(l)}`;
+  }
+  // In-game style inventory: 16 slots (2 rows of 8), each item split into full stacks.
+  function inventoryGrid(l) {
+    const cells = [];
+    for (const k of ORDER) {
+      const n = l[k] || 0, p = D.provisions[k];
+      if (!n || !p) continue;
+      for (let left = n; left > 0; left -= p.stack) cells.push({ k, n: Math.min(left, p.stack), full: left >= p.stack, p });
+    }
+    const shown = cells.slice(0, Math.max(16, cells.length));
+    while (shown.length < 16) shown.push(null);
+    return `<div class="inv" aria-label="Inventory 인벤토리">${shown.map((c, i) => c
+      ? `<div class="slot it-${c.k}${i >= 16 ? ' extra' : ''}" title="${esc(c.p.en)} ${esc(c.p.ko)} ×${c.n}"><span class="nm">${esc(c.p.ko)}</span><b>${c.n}</b>${c.full ? '' : `<i>/${c.p.stack}</i>`}</div>`
+      : '<div class="slot empty"></div>').join('')}</div>
+      ${cells.length > 16 ? '<p class="warn">⚠ 16칸을 넘습니다. 실제로는 다 못 들고 가요.</p>' : ''}`;
+  }
+
   function renderProvisions() {
     const st = state.p;
     if (!P_REGIONS.includes(st.region)) st.region = 'ruins';
     chips($('#p-region'), P_REGIONS.map((r) => [r, REGION_EN[r], D.regionKo[r]]), st.region, (v) => { st.region = v; update(); });
     const load = D.loadouts[st.region];
-    $('#p-length').style.display = load ? '' : 'none';
-    if (load) chips($('#p-length'), LENGTHS, st.length, (v) => { st.length = v; update(); });
+    const quests = D.dlcLoadouts.filter((q) => q.region === st.region);
     const tips = TIPS[st.region];
+    $('#p-sheet').style.display = load ? '' : 'none';
 
     if (load) {
-      const l = load[st.length];
-      let total = 0, slots = 0;
-      const rows = ORDER.filter((k) => k in l).map((k) => {
-        const p = D.provisions[k], n = l[k];
-        total += n * p.cost; slots += Math.ceil(n / p.stack);
-        return `<tr class="${n ? '' : 'zero'}"><td>${esc(p.en)}<span class="ko">${esc(p.ko)}</span></td><td class="num qty">${n}</td>
-          <td class="num">${n ? Math.ceil(n / p.stack) : 0}</td><td class="num">${p.cost ? (n * p.cost).toLocaleString() : '—'}</td></tr>`;
-      }).join('');
-      $('#p-table').innerHTML = `<table><thead><tr><th>Item 아이템</th><th class="num">Qty 수량</th><th class="num">Slots 칸</th><th class="num">Gold 금화</th></tr></thead>
-        <tbody>${rows}</tbody><tfoot><tr><td>Total 합계</td><td></td><td class="num">${slots} / 16</td><td class="num">${total.toLocaleString()}</td></tr></tfoot></table>`;
-      $('#p-note').innerHTML = '수량은 커뮤니티 권장치(@damp 스프레드시트, Darkest Companion 경유)입니다. 가격은 기본 상점가이며 마을 이벤트에 따라 달라질 수 있습니다. 장작은 원정 길이에 따라 자동 지급. Class extras: 사냥개 조련사 개 간식, 역병 의사 해독제 +1 등.';
+      if (!LENGTHS.some(([id]) => id === st.length)) st.length = 'short';
+      chips($('#p-length'), LENGTHS, st.length, (v) => { st.length = v; update(); });
+      chips($('#p-sheet'), SHEETS, st.sheet, (v) => { st.sheet = v; update(); });
+      const l = Object.assign({}, load[st.length]);
+      const diff = st.sheet === 'now' && D.sheetNow[st.region] && D.sheetNow[st.region][st.length];
+      if (diff) { Object.assign(l, diff); l._changed = Object.keys(diff); }
+      $('#p-table').innerHTML = loadoutTable(l);
+      $('#p-note').innerHTML = (st.sheet === 'now'
+        ? '<b>최신 시트 수량</b>: @damp 스프레드시트의 현재 값 (기존 대비 바뀐 칸은 강조). '
+        : '수량은 커뮤니티 권장치(@damp 스프레드시트, Darkest Companion 경유)입니다. ')
+        + '가격은 기본 상점가이며 마을 이벤트에 따라 달라질 수 있습니다. 장작은 원정 길이에 따라 자동 지급. Class extras: 사냥개 조련사 개 간식 2, 역병 의사 해독제 +1, 도굴꾼 삽 +1, 석궁병 붕대 +1, 성전사 성수 +1, 문둥이·광대 약초 +1.';
     } else {
-      $('#p-table').innerHTML = `<div class="tips"><h4>Provisions 준비물</h4><ul>${tips.prov.map(li).join('')}</ul></div>`;
-      $('#p-note').textContent = st.region === 'courtyard'
-        ? '안뜰은 짧/중/긴 원정이 아닌 고정 퀘스트(벌집 태우기, 피를 모아라, 보스)라 정해진 수량 대신 위키 가이드를 보여줍니다.'
-        : '농장은 웨이브 방식(견습/베테랑/무한 수확)이라 정해진 수량 대신 가이드를 보여줍니다.';
+      if (!quests.some((q) => q.id === st.quest)) st.quest = quests[0].id;
+      chips($('#p-length'), quests.map((q) => [q.id, q.en, q.ko]), st.quest, (v) => { st.quest = v; update(); });
+      const q = quests.find((x) => x.id === st.quest);
+      const [ben, bko, bcls] = BASIS[q.basis];
+      $('#p-table').innerHTML = `<p class="basis ${bcls}">${esc(ben)} · ${esc(bko)}</p>${loadoutTable(Object.assign({}, q.items))}
+        <details class="why" open><summary>왜 이 수량? <small>Why these numbers?</small></summary>
+          <ul>${q.why.map(li).join('')}</ul>
+          <p class="src">출처 Sources: ${q.sources.map((u) => `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(new URL(u).hostname.replace(/^www\./, ''))}</a>`).join(' · ')}</p>
+        </details>
+        <div class="tips"><h4>Provisions 준비물</h4><ul>${tips.prov.map(li).join('')}</ul></div>`;
+      $('#p-note').textContent = (q.basis === 'estimate'
+        ? '추정치: 이 퀘스트/모드의 수량을 직접 제시한 가이드가 없어, 위키에 나온 규칙(장작·횃불·열쇠 등)으로 계산한 값입니다. '
+        : '커뮤니티 권장: 가이드에 나온 수량을 기준으로, 빈 칸은 위키 규칙으로 채웠습니다. ')
+        + '피(The Blood)는 살 수 없고 전리품이나 진홍 양조장(주 2개)에서만 얻습니다. 수량·근거는 Darkest Companion 조사 자료(2026-11)를 번역했습니다.';
     }
     $('#p-tips').innerHTML = `<div class="tips">
       ${tips.good.length ? `<h4 class="t1">▲ Effective 잘 통함</h4><ul>${tips.good.map(li).join('')}</ul>` : ''}
@@ -329,6 +393,13 @@
   document.querySelector('.tabs').addEventListener('click', (e) => {
     const b = e.target.closest('button');
     if (b) { state.tab = b.dataset.tab; update(); }
+  });
+  const copyBtn = $('#copy-link');
+  copyBtn.addEventListener('click', async () => {
+    const label = copyBtn.innerHTML;
+    try { await navigator.clipboard.writeText(location.href); copyBtn.textContent = '복사됨 ✓'; }
+    catch (e) { window.prompt('이 링크를 복사하세요 Copy this link:', location.href); }
+    setTimeout(() => { copyBtn.innerHTML = label; }, 1500);
   });
   $('#q-search').addEventListener('input', (e) => { state.q.s = e.target.value; update(); });
   $('#c-search').addEventListener('input', (e) => { state.c.s = e.target.value; update(); });
