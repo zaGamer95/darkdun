@@ -15,6 +15,13 @@
  *     stats: [{ en: 'Gold', ko: '금화', value: '6,510' }],
  *     notes: [{ en: '', ko: '' }],      // what happened, as observed
  *     lessons: [{ en: '', ko: '' }],    // takeaways worth reusing in a guide
+ *     heroes: [{                         // full character sheet (optional)
+ *       name, cls, cls_ko, title, resolve,
+ *       quirks: { pos: ['Evasive'], neg: ['Tuckered Out'] },   // English names; KO + effect come from data.js
+ *       stats: { hp, dodge, prot, spd, acc, crit, dmg },
+ *       res: { stun, blight, disease, deathblow, move, bleed, debuff, trap },
+ *       skills: [{ en, ko }], img: 'img/xxx.webp',
+ *     }],
  *     images: [{ src: 'img/xxx.webp', en: 'caption', ko: '설명' }],
  *     tags: ['recruit', 'stagecoach'],
  *   }
@@ -37,8 +44,8 @@
       kind: 'town',
       title: { en: 'Arrival at the Hamlet', ko: '햄릿 도착 (시작 직후)' },
       party: [
-        { name: 'Reynauld', cls: 'Crusader', cls_ko: '성전사', lvl: 0 },
-        { name: 'Dismas', cls: 'Highwayman', cls_ko: '노상강도', lvl: 0 },
+        { name: 'Reynauld', cls: 'Crusader', cls_ko: '성전사', lvl: 1 },
+        { name: 'Dismas', cls: 'Highwayman', cls_ko: '노상강도', lvl: 1 },
       ],
       stats: [
         { en: 'Gold', ko: '금화', value: '6,510' },
@@ -51,8 +58,8 @@
       ],
       notes: [
         {
-          en: 'Reynauld and Dismas are the fixed starting heroes. Both at weapon 1 / armor 1, resolve level 0.',
-          ko: '레이놀드와 디스마스는 고정 시작 영웅. 둘 다 무기 1 / 방어구 1, 결의 레벨 0.',
+          en: 'Reynauld and Dismas are the fixed starting heroes. Both at weapon 1 / armor 1, resolve level 1 (the Seeker recruits are level 0).',
+          ko: '레이놀드와 디스마스는 고정 시작 영웅. 둘 다 무기 1 / 방어구 1, 결의 레벨 1 (역마차 신병은 레벨 0).',
         },
         {
           en: 'Every hamlet building shows a red "!" marker (new, not yet opened).',
@@ -102,6 +109,88 @@
         { src: 'img/d01-stagecoach-upgrades.webp', en: 'Stage Coach upgrades at 0%', ko: '역마차 업그레이드 0%' },
       ],
       tags: ['recruit', 'stagecoach'],
+    },
+    {
+      id: 'w01-starting-four',
+      date: '2026-12-01',
+      week: 1,
+      kind: 'town',
+      title: { en: 'Starting four: character sheets', ko: '시작 4인 캐릭터창' },
+      heroes: [
+        {
+          name: 'Reynauld', cls: 'Crusader', cls_ko: '성전사', title: 'Apprentice Crusader', resolve: 1,
+          quirks: { pos: ['Skilled Gambler', 'Warrior of Light'], neg: ['God Fearing', 'Kleptomaniac'] },
+          stats: { hp: 33, dodge: 5, prot: '0%', spd: 1, acc: '+0', crit: '3.0%', dmg: '6-12' },
+          res: { stun: 50, blight: 40, disease: 30, deathblow: 67, move: 50, bleed: 40, debuff: 40, trap: 20 },
+          skills: [
+            { en: 'Smite', ko: '강타' }, { en: 'Zealous Accusation', ko: '열성적인 고발' },
+            { en: 'Stunning Blow', ko: '기절의 일격' }, { en: 'Holy Lance', ko: '성스러운 창' },
+          ],
+          img: 'img/d01-hero-reynauld.webp',
+        },
+        {
+          name: 'Dismas', cls: 'Highwayman', cls_ko: '노상강도', title: 'Apprentice Highwayman', resolve: 1,
+          quirks: { pos: ['Hard Noggin', 'Quick Reflexes'], neg: ['Bloodthirsty', 'Known Cheat'] },
+          stats: { hp: 23, dodge: 10, prot: '0%', spd: 7, acc: '+0', crit: '5.0%', dmg: '5-10' },
+          res: { stun: 55, blight: 40, disease: 30, deathblow: 67, move: 40, bleed: 40, debuff: 40, trap: 50 },
+          skills: [
+            { en: 'Pistol Shot', ko: '권총 사격' }, { en: 'Grapeshot Blast', ko: '산탄 사격' },
+            { en: 'Tracking Shot', ko: '추적 사격' }, { en: 'Open Vein', ko: '정맥 절개' },
+          ],
+          img: 'img/d01-hero-dismas.webp',
+        },
+        {
+          name: 'Fecamp', cls: 'Plague Doctor', cls_ko: '역병 의사', title: 'Seeker Plague Doctor', resolve: 0,
+          quirks: { pos: ['Warrior of Light'], neg: ['Enlightened'] },
+          stats: { hp: 22, dodge: 0, prot: '0%', spd: 7, acc: '+0', crit: '2.0%', dmg: '4-7' },
+          res: { stun: 20, blight: 60, disease: 50, deathblow: 67, move: 20, bleed: 20, debuff: 50, trap: 20 },
+          skills: [
+            { en: 'Noxious Blast', ko: '유독성 폭발' }, { en: 'Plague Grenade', ko: '역병 수류탄' },
+            { en: 'Emboldening Vapours', ko: '고무 증기' }, { en: 'Disorienting Blast', ko: '혼란의 폭발' },
+          ],
+          img: 'img/d01-hero-fecamp.webp',
+        },
+        {
+          name: 'Claville', cls: 'Vestal', cls_ko: '성녀', title: 'Seeker Vestal', resolve: 0,
+          quirks: { pos: ['Evasive', 'Unyielding'], neg: ['Tuckered Out'] },
+          stats: { hp: 24, dodge: 5, prot: '0%', spd: 4, acc: '+0', crit: '1.0%', dmg: '4-8' },
+          res: { stun: 30, blight: 30, disease: 30, deathblow: 77, move: 30, bleed: 40, debuff: 30, trap: 10 },
+          skills: [
+            { en: 'Divine Grace', ko: '신의 은총' }, { en: 'Divine Comfort', ko: '신의 위안' },
+            { en: 'Illumination', ko: '계시' }, { en: 'Judgement', ko: '심판' },
+          ],
+          img: 'img/d01-hero-claville.webp',
+        },
+      ],
+      notes: [
+        {
+          en: 'Quirks are copied from the sheet: left column positive, right column negative. The game lists God Fearing and Enlightened in the negative column.',
+          ko: '기벽은 캐릭터창 그대로: 왼쪽 열 긍정, 오른쪽 열 부정. 게임은 God Fearing과 Enlightened를 부정 쪽에 표시함.',
+        },
+        {
+          en: 'Stats line up with the quirks: Dismas SPD 7 (5 + Quick Reflexes), Stun 55% (40 + Hard Noggin); Claville DODGE 5 (Evasive), Death Blow 77% (67 + Unyielding).',
+          ko: '능력치가 기벽과 맞아떨어짐: 디스마스 속도 7 (5 + 빠른 반사 신경), 기절 저항 55% (40 + 단단한 머리). 클라빌 회피 5 (회피 능숙), 죽음의 일격 저항 77% (67 + 굴하지 않음).',
+        },
+        {
+          en: 'Combat skill names are read from which slots are equipped (in-game order), not from tooltips. Check in game if one looks off. Camping skills: see the screenshots.',
+          ko: '전투 스킬 이름은 장착된 칸 위치(게임 내 순서)로 판단한 것, 툴팁 확인 아님. 이상하면 게임에서 확인. 야영 스킬은 스크린샷 참고.',
+        },
+      ],
+      lessons: [
+        {
+          en: 'Treat first: Reynauld\'s Kleptomaniac (grabs treasure curios and steals loot). Dismas\'s Bloodthirsty is a torture-curio compulsion, lower priority.',
+          ko: '우선 치료: 레이놀드의 도벽 (보물 큐리오 강제 상호작용, 전리품 훔침). 디스마스의 피에 굶주림은 고문 큐리오 강제 상호작용이라 우선순위 낮음.',
+        },
+        {
+          en: 'Worth locking later: Dismas\'s Quick Reflexes (+2 SPD).',
+          ko: '나중에 잠금 추천: 디스마스의 빠른 반사 신경 (속도 +2).',
+        },
+        {
+          en: 'Town stress relief is restricted: Reynauld only Prays (God Fearing), Fecamp only Meditates (Enlightened), Dismas can\'t use the Gambling Hall (Known Cheat).',
+          ko: '마을 스트레스 해소 제한: 레이놀드는 기도만 (신을 두려워함), 페캄은 명상만 (깨달음), 디스마스는 도박장 불가 (악명 높은 사기꾼).',
+        },
+      ],
+      tags: ['roster', 'quirks', 'skills'],
     },
   ],
 });

@@ -4,10 +4,33 @@
   const runs = window.DD_PLAYTHROUGHS || [];
   const root = document.getElementById('pt');
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const QUIRKS = Object.fromEntries(((window.DD_DATA && window.DD_DATA.quirks) || []).map((q) => [q.name, q]));
+  const RES = [['stun', 'Stun', '기절'], ['blight', 'Blight', '중독'], ['disease', 'Disease', '질병'], ['deathblow', 'Death Blow', '죽음의 일격'],
+    ['move', 'Move', '이동'], ['bleed', 'Bleed', '출혈'], ['debuff', 'Debuff', '약화'], ['trap', 'Trap', '함정']];
+  const STATS = [['hp', 'HP', '체력'], ['dodge', 'DODGE', '회피'], ['prot', 'PROT', '방어'], ['spd', 'SPD', '속도'],
+    ['acc', 'ACC', '명중'], ['crit', 'CRIT', '치명'], ['dmg', 'DMG', '피해']];
   const KIND = { town: ['Town', '마을'], expedition: ['Expedition', '원정'], event: ['Event', '이벤트'] };
 
   const bi = (o, cls = '') => `<p class="bi ${cls}"><span class="en">${esc(o.en)}</span><span class="kor">${esc(o.ko)}</span></p>`;
   const stat = (s) => `<div class="stat"><dt>${esc(s.en)} <small>${esc(s.ko)}</small></dt><dd>${esc(s.value)}</dd></div>`;
+
+  function quirk(name, sign) {
+    const q = QUIRKS[name];
+    const href = 'index.html#' + new URLSearchParams({ tab: 'quirks', 'q.s': name }).toString();
+    const n = (q && q.note_ko) || '';
+    const flag = n.includes('우선 치료') ? ' <span class="tag cure">✚ 우선 치료</span>' : n.includes('추천 잠금') ? ' <span class="tag lock">★ 잠금</span>' : '';
+    return `<li class="${sign}"><a href="${esc(href)}">${esc(name)}</a>${q ? ` <small>${esc(q.ko)}</small>${flag}<span class="qe">${esc(q.effects_ko || q.effects_en)}</span>` : ''}</li>`;
+  }
+  function hero(run, h) {
+    return `<div class="hero">
+      <h4>${esc(h.name)} <small>${esc(h.title || h.cls)} · ${esc(h.cls_ko)} · Lv ${esc(h.resolve)}</small></h4>
+      <ul class="hq">${h.quirks.pos.map((n) => quirk(n, 'pos')).join('')}${h.quirks.neg.map((n) => quirk(n, 'neg')).join('')}</ul>
+      <dl class="mini">${STATS.map(([k, en, ko]) => `<div><dt>${en} <small>${ko}</small></dt><dd>${esc(h.stats[k])}</dd></div>`).join('')}</dl>
+      <dl class="mini res">${RES.map(([k, en, ko]) => `<div><dt>${en} <small>${ko}</small></dt><dd>${esc(h.res[k])}%</dd></div>`).join('')}</dl>
+      ${h.skills ? `<p class="skills">${h.skills.map((x) => `<span>${esc(x.en)} <small>${esc(x.ko)}</small></span>`).join('')}</p>` : ''}
+      ${h.img ? `<a href="${esc(run.base + h.img)}" target="_blank" rel="noopener"><img src="${esc(run.base + h.img)}" alt="${esc(h.name)} character sheet" loading="lazy"></a>` : ''}
+    </div>`;
+  }
 
   function entry(run, e) {
     const k = KIND[e.kind] || [e.kind, ''];
@@ -23,6 +46,7 @@
       </header>
       ${e.party && e.party.length ? `<ul class="party">${e.party.map((h) =>
         `<li><b>${esc(h.name)}</b> ${esc(h.cls)} <small>${esc(h.cls_ko || '')}${h.lvl != null ? ` · Lv ${esc(h.lvl)}` : ''}</small></li>`).join('')}</ul>` : ''}
+      ${e.heroes && e.heroes.length ? `<div class="heroes">${e.heroes.map((h) => hero(run, h)).join('')}</div>` : ''}
       ${e.stats && e.stats.length ? `<dl class="stats">${e.stats.map(stat).join('')}</dl>` : ''}
       ${(e.notes || []).map((n) => bi(n)).join('')}
       ${e.lessons && e.lessons.length ? `<div class="lessons"><h4>Takeaways <small>가이드용 메모</small></h4>${e.lessons.map((n) => bi(n)).join('')}</div>` : ''}
