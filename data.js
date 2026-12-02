@@ -3792,6 +3792,7 @@ window.DD_DATA = {
 {
 "id": "ancient-artifact",
 "name": "Ancient Artifact",
+"ko": "고대 유물",
 "region": "shared",
 "options": [
 {
@@ -3799,9 +3800,9 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 100,
-"label": "Special trinket or Puzzling Trapezohedron",
+"label": "Collector trinket or Puzzling Trapezohedron",
 "amount": 3,
-"ko": "특수 장신구 또는 수수께끼의 편방다면체",
+"ko": "수집가 장신구 또는 수수께끼의 편방다면체",
 "tone": 1
 }
 ]
@@ -3812,18 +3813,18 @@ window.DD_DATA = {
 {
 "chance": 100,
 "label": "Gold or gems",
-"amount": 2.5,
+"amount": 3,
 "ko": "금화 또는 보석",
 "tone": 1
 }
 ]
 }
-],
-"ko": "고대 유물"
+]
 },
 {
 "id": "crate",
 "name": "Crate",
+"ko": "상자",
 "region": "shared",
 "options": [
 {
@@ -3843,12 +3844,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "상자"
+]
 },
 {
 "id": "discarded-pack",
 "name": "Discarded Pack",
+"ko": "버려진 배낭",
 "region": "shared",
 "options": [
 {
@@ -3856,9 +3857,8 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 60,
-"label": "Gold, gems or supplies",
-"amount": 1.5,
-"ko": "금화, 보석 또는 보급품",
+"label": "Supplies x1 + gold/gems x2 + journal entry",
+"ko": "보급품 ×1 + 금화/보석 ×2 + 일지",
 "tone": 1
 },
 {
@@ -3875,12 +3875,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "버려진 배낭"
+]
 },
 {
 "id": "eldritch-altar",
 "name": "Eldritch Altar",
+"ko": "섬뜩한 제단",
 "region": "shared",
 "options": [
 {
@@ -3917,16 +3917,15 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "섬뜩한 제단"
+]
 },
 {
 "id": "heirloom-chest",
-"name": "Heirloom Chest",
+"name": "Heirloom Chest (heirloom)",
+"ko": "Heirloom Chest (heirloom)",
 "region": "shared",
+"unsure": "The wiki lists the trap as 25% Bleed and 25% Blight next to 75% heirlooms; read here as a 25% trap split evenly.",
+"unsure_ko": "위키에는 가보 75% 옆에 출혈 25%·중독 25%로 적혀 있음. 여기선 함정 25%를 반반으로 해석.",
 "options": [
 {
 "activator": "skeletonKey",
@@ -3934,7 +3933,7 @@ window.DD_DATA = {
 {
 "chance": 100,
 "label": "Heirlooms",
-"amount": 3,
+"amount": 4,
 "ko": "가보",
 "tone": 1
 }
@@ -3957,36 +3956,93 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 75,
-"label": "Gold or gems",
+"label": "Heirlooms",
 "amount": 2,
-"ko": "금화 또는 보석",
+"ko": "가보",
 "tone": 1
 },
 {
 "chance": 12.5,
-"label": "Bleed",
-"ko": "출혈",
+"label": "Bleed (trapped)",
+"ko": "출혈 (함정)",
 "tone": -1
 },
 {
 "chance": 12.5,
-"label": "Blight",
-"ko": "중독",
+"label": "Blight (trapped)",
+"ko": "중독 (함정)",
 "tone": -1
 }
 ]
 }
-],
-"unsure": "The wiki lists two variants: one gives heirlooms (key ×4, antivenom ×3), the other any loot (key ×3, shovel 66.7% ×2). Merged here.",
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "가보 상자",
-"unsure_ko": "위키에는 2종이 있음: 가보형 (열쇠 ×4, 해독제 ×3)과 전리품형 (열쇠 ×3, 삽 66.7% ×2). 여기선 합쳐서 표시."
+]
+},
+{
+"id": "heirloom-chest-loot",
+"name": "Heirloom Chest (loot)",
+"ko": "Heirloom Chest (loot)",
+"region": "shared",
+"options": [
+{
+"activator": "skeletonKey",
+"outcomes": [
+{
+"chance": 100,
+"label": "Any loot",
+"amount": 3,
+"ko": "무작위 전리품",
+"tone": 1
+}
+]
+},
+{
+"activator": "shovel",
+"outcomes": [
+{
+"chance": 66.7,
+"label": "Any loot",
+"amount": 2,
+"ko": "무작위 전리품",
+"tone": 1
+},
+{
+"chance": 33.3,
+"label": "Nothing",
+"ko": "아무 일 없음",
+"tone": 0
+}
+]
+},
+{
+"activator": "nothing",
+"outcomes": [
+{
+"chance": 50,
+"label": "Any loot",
+"amount": 2,
+"ko": "무작위 전리품",
+"tone": 1
+},
+{
+"chance": 25,
+"label": "Bleed (trapped)",
+"ko": "출혈 (함정)",
+"tone": -1
+},
+{
+"chance": 25,
+"label": "Blight (trapped)",
+"ko": "중독 (함정)",
+"tone": -1
+}
+]
+}
+]
 },
 {
 "id": "sack",
 "name": "Sack",
+"ko": "자루",
 "region": "shared",
 "options": [
 {
@@ -4006,15 +4062,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "자루"
+]
 },
 {
 "id": "sconce",
 "name": "Sconce",
+"ko": "벽 촛대",
 "region": "shared",
 "options": [
 {
@@ -4028,12 +4081,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "벽 촛대"
+]
 },
 {
 "id": "shamblers-altar",
 "name": "Shambler's Altar",
+"ko": "섐블러의 제단",
 "region": "shared",
 "options": [
 {
@@ -4058,12 +4111,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "섐블러의 제단"
+]
 },
 {
 "id": "unlocked-strongbox",
 "name": "Unlocked Strongbox",
+"ko": "열린 금고",
 "region": "shared",
 "options": [
 {
@@ -4078,18 +4131,18 @@ window.DD_DATA = {
 },
 {
 "chance": 25,
-"label": "Blight",
-"ko": "중독",
+"label": "Blight (trapped)",
+"ko": "중독 (함정)",
 "tone": -1
 }
 ]
 }
-],
-"ko": "열린 금고"
+]
 },
 {
 "id": "ruins-alchemy-table",
 "name": "Alchemy Table",
+"ko": "연금술 탁자",
 "region": "ruins",
 "options": [
 {
@@ -4138,12 +4191,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "연금술 탁자"
+]
 },
 {
 "id": "ruins-altar-of-light",
 "name": "Altar of Light",
+"ko": "빛의 제단",
 "region": "ruins",
 "options": [
 {
@@ -4168,12 +4221,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "빛의 제단"
+]
 },
 {
 "id": "ruins-bookshelf",
 "name": "Bookshelf",
+"ko": "책장",
 "region": "ruins",
 "options": [
 {
@@ -4217,15 +4270,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "책장"
+]
 },
 {
 "id": "ruins-confession-booth",
 "name": "Confession Booth",
+"ko": "고해실",
 "region": "ruins",
 "options": [
 {
@@ -4250,8 +4300,8 @@ window.DD_DATA = {
 },
 {
 "chance": 25,
-"label": "Gold or trinket",
-"ko": "금화 또는 장신구",
+"label": "Gold/trinket x6 + journal entry",
+"ko": "금화/장신구 ×6 + 일지",
 "tone": 1
 },
 {
@@ -4262,15 +4312,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "고해실"
+]
 },
 {
 "id": "ruins-decorative-urn",
 "name": "Decorative Urn",
+"ko": "장식 항아리",
 "region": "ruins",
 "options": [
 {
@@ -4278,9 +4325,8 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 100,
-"label": "Gold or trinket",
-"amount": 2,
-"ko": "금화 또는 장신구",
+"label": "Gems/trinket x2 + gems x2",
+"ko": "보석/장신구 ×2 + 보석 ×2",
 "tone": 1
 }
 ]
@@ -4300,46 +4346,43 @@ window.DD_DATA = {
 "activator": "nothing",
 "outcomes": [
 {
-"chance": 44,
-"label": "Gold or trinket",
-"amount": 2,
-"ko": "금화 또는 장신구",
+"chance": 44.4,
+"label": "Gems/trinket x1 + gems x2",
+"ko": "보석/장신구 ×1 + 보석 ×2",
 "tone": 1
 },
 {
-"chance": 22,
+"chance": 22.2,
 "label": "Blight",
 "ko": "중독",
 "tone": -1
 },
 {
-"chance": 7,
+"chance": 7.4,
 "label": "Creeping Cough disease",
 "ko": "질병: 지독한 기침",
 "tone": -1
 },
 {
-"chance": 3,
+"chance": 3.7,
 "label": "Random disease",
 "ko": "무작위 질병",
 "tone": -1
 },
 {
-"chance": 22,
+"chance": 22.2,
 "label": "Nothing",
 "ko": "아무 일 없음",
 "tone": 0
 }
 ]
 }
-],
-"unsure": "Odds are rounded (they add up to 98%); not yet checked against the wiki.",
-"ko": "장식 항아리",
-"unsure_ko": "확률이 반올림됨 (합계 98%). 위키 대조 전."
+]
 },
 {
 "id": "ruins-holy-fountain",
 "name": "Holy Fountain",
+"ko": "성스러운 샘",
 "region": "ruins",
 "options": [
 {
@@ -4370,12 +4413,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "성스러운 샘"
+]
 },
 {
 "id": "ruins-iron-maiden",
 "name": "Iron Maiden",
+"ko": "철의 처녀",
 "region": "ruins",
 "options": [
 {
@@ -4384,6 +4427,7 @@ window.DD_DATA = {
 {
 "chance": 100,
 "label": "Any loot",
+"amount": 2,
 "ko": "무작위 전리품",
 "tone": 1
 }
@@ -4406,13 +4450,13 @@ window.DD_DATA = {
 "tone": -1
 },
 {
-"chance": 13,
+"chance": 13.3,
 "label": "Tetanus disease",
 "ko": "질병: 파상풍",
 "tone": -1
 },
 {
-"chance": 6,
+"chance": 6.7,
 "label": "Random disease",
 "ko": "무작위 질병",
 "tone": -1
@@ -4425,12 +4469,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "철의 처녀"
+]
 },
 {
 "id": "ruins-locked-display-cabinet",
 "name": "Locked Display Cabinet",
+"ko": "잠긴 진열장",
 "region": "ruins",
 "options": [
 {
@@ -4438,9 +4482,8 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 100,
-"label": "Gold, gems or heirlooms",
-"amount": 2.5,
-"ko": "금화, 보석 또는 가보",
+"label": "Gold/heirlooms x3 + gold/gems x2",
+"ko": "금화/가보 ×3 + 금화/보석 ×2",
 "tone": 1
 }
 ]
@@ -4450,9 +4493,8 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 100,
-"label": "Gold, gems or heirlooms",
-"amount": 2,
-"ko": "금화, 보석 또는 가보",
+"label": "Gold/heirlooms x2 + gold/gems x2",
+"ko": "금화/가보 ×2 + 금화/보석 ×2",
 "tone": 1
 }
 ]
@@ -4462,25 +4504,24 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 50,
-"label": "Bleed",
-"amount": 2,
-"ko": "출혈",
+"label": "Bleed (trapped)",
+"ko": "출혈 (함정)",
 "tone": -1
 },
 {
 "chance": 50,
-"label": "Blight",
-"ko": "중독",
+"label": "Blight (trapped)",
+"ko": "중독 (함정)",
 "tone": -1
 }
 ]
 }
-],
-"ko": "잠긴 진열장"
+]
 },
 {
 "id": "ruins-locked-sarcophagus",
 "name": "Locked Sarcophagus",
+"ko": "잠긴 석관",
 "region": "ruins",
 "options": [
 {
@@ -4488,9 +4529,8 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 100,
-"label": "Gold, gems or heirlooms",
-"amount": 1.5,
-"ko": "금화, 보석 또는 가보",
+"label": "Gold/heirlooms x2 + gold/trinket x1",
+"ko": "금화/가보 ×2 + 금화/장신구 ×1",
 "tone": 1
 }
 ]
@@ -4500,8 +4540,8 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 100,
-"label": "Gold, gems or heirlooms",
-"ko": "금화, 보석 또는 가보",
+"label": "Gold/heirlooms x1 + gold/trinket x1",
+"ko": "금화/가보 ×1 + 금화/장신구 ×1",
 "tone": 1
 }
 ]
@@ -4511,25 +4551,24 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 50,
-"label": "Bleed",
-"amount": 2,
-"ko": "출혈",
+"label": "Bleed (trapped)",
+"ko": "출혈 (함정)",
 "tone": -1
 },
 {
 "chance": 50,
-"label": "Blight",
-"ko": "중독",
+"label": "Blight (trapped)",
+"ko": "중독 (함정)",
 "tone": -1
 }
 ]
 }
-],
-"ko": "잠긴 석관"
+]
 },
 {
 "id": "ruins-sarcophagus",
 "name": "Sarcophagus",
+"ko": "석관",
 "region": "ruins",
 "options": [
 {
@@ -4556,12 +4595,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "석관"
+]
 },
 {
 "id": "ruins-suit-of-armor",
 "name": "Suit of Armor",
+"ko": "갑옷",
 "region": "ruins",
 "options": [
 {
@@ -4587,15 +4626,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "갑옷"
+]
 },
 {
 "id": "warrens-bone-altar",
 "name": "Bone Altar",
+"ko": "뼈 제단",
 "region": "warrens",
 "options": [
 {
@@ -4604,28 +4640,28 @@ window.DD_DATA = {
 {
 "chance": 100,
 "label": "Buff +15% DMG, +10 ACC, +5% CRT, Cure Status Effects",
-"amount": 2,
 "ko": "버프 피해 +15%, 명중 +10, 치명 +5%, 상태 이상 치료",
 "tone": 1
 }
 ]
 }
-],
-"ko": "뼈 제단"
+]
 },
 {
 "id": "warrens-dinner-cart",
 "name": "Dinner Cart",
+"ko": "음식 수레",
 "region": "warrens",
+"unsure": "Gamepressure lists the 12.5% disease as random; the wiki (checked Nov 2026) says The Black Plague. Herbs result from Gamepressure (Companion had gold, food or trinket x2).",
+"unsure_ko": "12.5% 질병: 고게임프레셔는 무작위 질병, 위키(11월 확인)는 흑사병. 약초 결과는 고게임프레셔 기준 (이전 데이터: 금화/식량/장신구 ×2).",
 "options": [
 {
 "activator": "medicinalHerb",
 "outcomes": [
 {
 "chance": 100,
-"label": "Gold, food or trinket",
-"amount": 2,
-"ko": "금화, 식량 또는 장신구",
+"label": "Food x3 + gold/supplies x1",
+"ko": "식량 ×3 + 금화/보급품 ×1",
 "tone": 1
 }
 ]
@@ -4659,15 +4695,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "음식 수레"
+]
 },
 {
 "id": "warrens-makeshift-dining-table",
 "name": "Makeshift Dining Table",
+"ko": "임시 식탁",
 "region": "warrens",
 "options": [
 {
@@ -4675,9 +4708,8 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 100,
-"label": "Food + gold or supplies",
-"amount": 2,
-"ko": "식량 + 금화 또는 보급품",
+"label": "Food x2 + gold/supplies x1",
+"ko": "식량 ×2 + 금화/보급품 ×1",
 "tone": 1
 }
 ]
@@ -4712,16 +4744,15 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "임시 식탁"
+]
 },
 {
 "id": "warrens-moonshine-barrel",
 "name": "Moonshine Barrel",
+"ko": "밀주 통",
 "region": "warrens",
+"unsure": "Herbs: Darkest Companion says +30% DMG until camp, Gamepressure says -30% DMG. Not settled; the wiki Warrens section could not be read.",
+"unsure_ko": "약초 결과가 출처마다 다름: Darkest Companion은 캠프까지 피해 +30%, 고게임프레셔는 피해 -30%. 위키 미확인.",
 "options": [
 {
 "activator": "medicinalHerb",
@@ -4739,9 +4770,8 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 33.3,
-"label": "Gold, food or supplies",
-"amount": 1,
-"ko": "금화, 식량 또는 보급품",
+"label": "Food x1 + gold/supplies x1",
+"ko": "식량 ×1 + 금화/보급품 ×1",
 "tone": 1
 },
 {
@@ -4764,15 +4794,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "밀주 통"
+]
 },
 {
 "id": "warrens-occult-scrawlings",
 "name": "Occult Scrawlings",
+"ko": "오컬트 낙서",
 "region": "warrens",
 "options": [
 {
@@ -4816,15 +4843,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "오컬트 낙서"
+]
 },
 {
 "id": "warrens-pile-of-bones",
 "name": "Pile of Bones",
+"ko": "뼈 무더기",
 "region": "warrens",
 "options": [
 {
@@ -4869,12 +4893,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "뼈 무더기"
+]
 },
 {
 "id": "warrens-pile-of-scrolls",
 "name": "Pile of Scrolls",
+"ko": "두루마리 더미",
 "region": "warrens",
 "options": [
 {
@@ -4929,15 +4953,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "두루마리 더미"
+]
 },
 {
 "id": "warrens-rack-of-blades",
 "name": "Rack of Blades",
+"ko": "칼날 진열대",
 "region": "warrens",
 "options": [
 {
@@ -4945,9 +4966,8 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 100,
-"label": "Gold, gems or food",
-"amount": 1.5,
-"ko": "금화, 보석 또는 식량",
+"label": "Gold/gems x2 + food x1",
+"ko": "금화/보석 ×2 + 식량 ×1",
 "tone": 1
 }
 ]
@@ -4957,8 +4977,8 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 40,
-"label": "Gold, gems or food",
-"ko": "금화, 보석 또는 식량",
+"label": "Gold/gems x1 + food x1",
+"ko": "금화/보석 ×1 + 식량 ×1",
 "tone": 1
 },
 {
@@ -4975,12 +4995,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "칼날 진열대"
+]
 },
 {
 "id": "warrens-sacrificial-stone",
 "name": "Sacrificial Stone",
+"ko": "제물석",
 "region": "warrens",
 "options": [
 {
@@ -5012,15 +5032,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "제물석"
+]
 },
 {
 "id": "stack-of-books",
 "name": "Stack of Books",
+"ko": "책 더미",
 "region": "shared",
 "options": [
 {
@@ -5075,15 +5092,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "책 더미"
+]
 },
 {
 "id": "weald-ancient-coffin",
 "name": "Ancient Coffin",
+"ko": "고대 관",
 "region": "weald",
 "options": [
 {
@@ -5116,15 +5130,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "고대 관"
+]
 },
 {
 "id": "weald-beast-carcass",
 "name": "Beast Carcass",
+"ko": "짐승 사체",
 "region": "weald",
 "options": [
 {
@@ -5174,15 +5185,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "짐승 사체"
+]
 },
 {
 "id": "weald-eerie-spiderweb",
 "name": "Eerie Spiderweb",
+"ko": "으스스한 거미줄",
 "region": "weald",
 "options": [
 {
@@ -5190,9 +5198,8 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 100,
-"label": "Gold, gems or trinket",
-"amount": 1.5,
-"ko": "금화, 보석 또는 장신구",
+"label": "Gold/gems x2 + gems/trinket x1",
+"ko": "금화/보석 ×2 + 보석/장신구 ×1",
 "tone": 1
 }
 ]
@@ -5202,8 +5209,8 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 40,
-"label": "Gold, gems or trinket",
-"ko": "금화, 보석 또는 장신구",
+"label": "Gold/gems x1 + gems/trinket x1",
+"ko": "금화/보석 ×1 + 보석/장신구 ×1",
 "tone": 1
 },
 {
@@ -5226,13 +5233,15 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "으스스한 거미줄"
+]
 },
 {
 "id": "weald-left-luggage",
 "name": "Left Luggage",
+"ko": "버려진 짐",
 "region": "weald",
+"unsure": "Bare hands 50% = any loot x4 per Gamepressure (Darkest Companion had x1). Wiki not checked.",
+"unsure_ko": "맨손 50% 전리품 ×4는 고게임프레셔 기준 (이전 데이터는 ×1). 위키 미확인.",
 "options": [
 {
 "activator": "skeletonKey",
@@ -5263,8 +5272,8 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 50,
-"label": "Any loot",
-"ko": "무작위 전리품",
+"label": "Any loot x4 + journal entry",
+"ko": "전리품 ×4 + 일지",
 "tone": 1
 },
 {
@@ -5275,12 +5284,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "버려진 짐"
+]
 },
 {
 "id": "weald-mummified-remains",
 "name": "Mummified Remains",
+"ko": "미라화된 유해",
 "region": "weald",
 "options": [
 {
@@ -5318,12 +5327,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "미라화된 유해"
+]
 },
 {
 "id": "weald-old-tree",
 "name": "Old Tree",
+"ko": "고목",
 "region": "weald",
 "options": [
 {
@@ -5362,12 +5371,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "고목"
+]
 },
 {
 "id": "weald-pristine-fountain",
 "name": "Pristine Fountain",
+"ko": "깨끗한 샘",
 "region": "weald",
 "options": [
 {
@@ -5392,12 +5401,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "깨끗한 샘"
+]
 },
 {
 "id": "weald-shallow-grave",
 "name": "Shallow Grave",
+"ko": "얕은 무덤",
 "region": "weald",
 "options": [
 {
@@ -5429,22 +5438,23 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "얕은 무덤"
+]
 },
 {
 "id": "weald-travelers-tent",
 "name": "Traveler's Tent",
+"ko": "여행자의 천막",
 "region": "weald",
+"unsure": "Loot amount per Gamepressure (x4 + x4); Darkest Companion had x2. Wiki not checked.",
+"unsure_ko": "전리품 수량은 고게임프레셔 기준 (×4 + ×4). 이전 데이터는 ×2. 위키 미확인.",
 "options": [
 {
 "activator": "nothing",
 "outcomes": [
 {
 "chance": 37.5,
-"label": "Gold, supplies or heirlooms",
-"amount": 2,
-"ko": "금화, 보급품 또는 가보",
+"label": "Gold/supplies x4 + gold/heirlooms x4",
+"ko": "금화/보급품 ×4 + 금화/가보 ×4",
 "tone": 1
 },
 {
@@ -5467,12 +5477,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "여행자의 천막"
+]
 },
 {
 "id": "weald-troubling-effigy",
 "name": "Troubling Effigy",
+"ko": "불길한 인형",
 "region": "weald",
 "options": [
 {
@@ -5527,12 +5537,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "불길한 인형"
+]
 },
 {
 "id": "cove-barnacle-crusted-chest",
 "name": "Barnacle Crusted Chest",
+"ko": "따개비 낀 상자",
 "region": "cove",
 "options": [
 {
@@ -5571,13 +5581,15 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "따개비 낀 상자"
+]
 },
 {
 "id": "cove-bas-relief",
 "name": "Bas-Relief",
+"ko": "얕은 돋을새김",
 "region": "cove",
+"unsure": "Gamepressure: 66.7% positive / 33.3% negative quirk, no disease. Kept the wiki split (Nov 2026).",
+"unsure_ko": "고게임프레셔는 긍정 66.7%/부정 33.3%(질병 없음). 위키(11월 확인) 기준 유지.",
 "options": [
 {
 "activator": "shovel",
@@ -5613,16 +5625,15 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "얕은 돋을새김"
+]
 },
 {
 "id": "cove-brackish-tidepool",
 "name": "Brackish Tide Pool",
+"ko": "짠물 웅덩이",
 "region": "cove",
+"unsure": "Antivenom: Gamepressure gives both stress -5 and heal 5 HP. Kept the wiki 50/50 split (Nov 2026).",
+"unsure_ko": "해독제: 고게임프레셔는 스트레스 -5와 HP 5 회복을 둘 다 줌. 위키(11월 확인)의 50/50 유지.",
 "options": [
 {
 "activator": "antivenom",
@@ -5658,16 +5669,15 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "짠물 웅덩이"
+]
 },
 {
 "id": "cove-eerie-coral",
 "name": "Eerie Coral",
+"ko": "으스스한 산호",
 "region": "cove",
+"unsure": "Herbs: Darkest Companion says purge a negative quirk, Gamepressure says stress -5 and heal 5 HP. Not settled.",
+"unsure_ko": "약초 결과가 출처마다 다름: Darkest Companion은 부정 기벽 1개 제거, 고게임프레셔는 스트레스 -5·HP 5 회복. 미확정.",
 "options": [
 {
 "activator": "medicinalHerb",
@@ -5703,12 +5713,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "으스스한 산호"
+]
 },
 {
 "id": "cove-fish-idol",
 "name": "Fish Idol",
+"ko": "물고기 우상",
 "region": "cove",
 "options": [
 {
@@ -5739,15 +5749,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "물고기 우상"
+]
 },
 {
 "id": "cove-giant-fish-carcass",
 "name": "Fish Carcass",
+"ko": "물고기 사체",
 "region": "cove",
 "options": [
 {
@@ -5796,15 +5803,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "물고기 사체"
+]
 },
 {
 "id": "cove-giant-oyster",
 "name": "Giant Oyster",
+"ko": "거대 굴",
 "region": "cove",
 "options": [
 {
@@ -5854,12 +5858,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"ko": "거대 굴"
+]
 },
 {
 "id": "cove-ships-figurehead",
 "name": "Ship's Figurehead",
+"ko": "선수상",
 "region": "cove",
 "options": [
 {
@@ -5879,15 +5883,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios"
-],
-"ko": "선수상"
+]
 },
 {
 "id": "pile-of-strange-bones",
 "name": "Pile of Strange Bones",
+"ko": "기묘한 뼈 무더기",
 "region": "courtyard",
 "dlc": "crimson-court",
 "options": [
@@ -5949,18 +5950,16 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
-],
-"ko": "기묘한 뼈 무더기"
+]
 },
 {
 "id": "bloodflowers",
 "name": "Bloodflowers",
+"ko": "피꽃",
 "region": "courtyard",
 "dlc": "crimson-court",
+"unsure": "Shovel: Gamepressure says 66.7% gems/heirlooms x2, 33.3% any loot x1; Companion says heirlooms x2 + any loot x1. Not settled.",
+"unsure_ko": "삽 결과가 출처마다 다름: 고게임프레셔는 66.7% 보석/가보 ×2, 33.3% 전리품 ×1. 이전 데이터는 가보 ×2 + 전리품 ×1. 미확정.",
 "options": [
 {
 "activator": "shovel",
@@ -6037,18 +6036,15 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
-],
-"ko": "피꽃"
+]
 },
 {
 "id": "damned-fountain",
 "name": "Damned Fountain",
+"ko": "저주받은 분수",
 "region": "courtyard",
 "dlc": "crimson-court",
+"unsure": "Wiki loot row says 'Any Loot x2 + 16.7% Bleed'; may be a typo for The Blood (other Courtyard curios use '+16.7% The Blood'). Kept as written.",
 "options": [
 {
 "activator": "holyWater",
@@ -6097,19 +6093,16 @@ window.DD_DATA = {
 ]
 }
 ],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
-],
-"unsure": "Wiki loot row says 'Any Loot x2 + 16.7% Bleed'; may be a typo for The Blood (other Courtyard curios use '+16.7% The Blood'). Kept as written.",
-"ko": "저주받은 분수",
 "unsure_ko": "위키의 '전리품 ×2 + 16.7% 출혈'은 '피'의 오타일 수 있음. 위키 그대로 표기."
 },
 {
 "id": "disturbing-diversion",
 "name": "Disturbing Diversion",
+"ko": "불온한 여흥",
 "region": "courtyard",
 "dlc": "crimson-court",
+"unsure": "Stress: Companion/wiki +25, Gamepressure +15.",
+"unsure_ko": "스트레스 수치: 이전 데이터(위키) +25, 고게임프레셔 +15.",
 "options": [
 {
 "activator": "shovel",
@@ -6158,18 +6151,16 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
-],
-"ko": "불온한 여흥"
+]
 },
 {
 "id": "forgotten-delicacies",
 "name": "Forgotten Delicacies",
+"ko": "잊힌 진미",
 "region": "courtyard",
 "dlc": "crimson-court",
+"unsure": "20% loot: Companion/wiki gold/supplies x4, Gamepressure x2.",
+"unsure_ko": "20% 전리품: 이전 데이터(위키) 금화/보급품 ×4, 고게임프레셔 ×2.",
 "options": [
 {
 "activator": "medicinalHerb",
@@ -6223,18 +6214,15 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
-],
-"ko": "잊힌 진미"
+]
 },
 {
 "id": "hooded-shrew",
 "name": "Hooded Shrew",
+"ko": "두건 쓴 뒤쥐",
 "region": "courtyard",
 "dlc": "crimson-court",
+"unsure": "Wiki by-hand odds sum to 93.1%; an outcome (~6.9%) is likely missing on the wiki.",
 "options": [
 {
 "activator": "theBlood",
@@ -6278,17 +6266,12 @@ window.DD_DATA = {
 ]
 }
 ],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
-],
-"unsure": "Wiki by-hand odds sum to 93.1%; an outcome (~6.9%) is likely missing on the wiki.",
-"ko": "두건 쓴 뒤쥐",
 "unsure_ko": "위키 확률 합계 93.1%. 약 6.9% 결과 하나가 누락된 듯."
 },
 {
 "id": "throbbing-cocoons",
 "name": "Throbbing Cocoons",
+"ko": "고동치는 고치",
 "region": "courtyard",
 "dlc": "crimson-court",
 "options": [
@@ -6327,16 +6310,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
-],
-"ko": "고동치는 고치"
+]
 },
 {
 "id": "thronging-hive",
 "name": "Thronging Hive",
+"ko": "우글거리는 벌집",
 "region": "courtyard",
 "dlc": "crimson-court",
 "options": [
@@ -6370,16 +6349,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
-],
-"ko": "우글거리는 벌집"
+]
 },
 {
 "id": "wine-crate",
 "name": "Wine Crate",
+"ko": "와인 상자",
 "region": "courtyard",
 "dlc": "crimson-court",
 "options": [
@@ -6446,19 +6421,15 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
-"https://darkestdungeon.wiki.gg/wiki/The_Courtyard"
-],
-"ko": "와인 상자"
+]
 },
 {
 "id": "wizened-shrew",
 "name": "Wizened Shrew",
+"ko": "쭈글쭈글한 뒤쥐",
 "region": "courtyard",
 "dlc": "crimson-court",
+"unsure": "Wiki lists two separate 'Nothing' rows (33.3% + 16.7%); first one's flavor implies a positive effect but none is given.",
 "options": [
 {
 "activator": "theBlood",
@@ -6502,17 +6473,12 @@ window.DD_DATA = {
 ]
 }
 ],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
-],
-"unsure": "Wiki lists two separate 'Nothing' rows (33.3% + 16.7%); first one's flavor implies a positive effect but none is given.",
-"ko": "쭈글쭈글한 뒤쥐",
 "unsure_ko": "위키에 '아무 일 없음'이 두 줄 (33.3% + 16.7%)."
 },
 {
 "id": "winemakers-reserve",
 "name": "Winemaker's Reserve",
+"ko": "양조가의 비장품",
 "region": "courtyard",
 "dlc": "crimson-court",
 "where": "Only during 'Gather the Blood' quest",
@@ -6529,17 +6495,12 @@ window.DD_DATA = {
 ]
 }
 ],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
-"https://darkestdungeon.wiki.gg/wiki/The_Courtyard"
-],
-"ko": "양조가의 비장품",
 "where_ko": "'피를 모아라(Gather the Blood)' 퀘스트에서만"
 },
 {
 "id": "lost-treasure-box",
 "name": "Lost Treasure Box",
+"ko": "잃어버린 보물 상자",
 "region": "courtyard",
 "dlc": "crimson-court",
 "where": "Treasure room. Tip: a key swaps the trinkets for random loot.",
@@ -6567,17 +6528,12 @@ window.DD_DATA = {
 ]
 }
 ],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
-"https://darkestdungeon.wiki.gg/wiki/The_Courtyard"
-],
-"ko": "잃어버린 보물 상자",
 "where_ko": "보물방. 팁: 열쇠를 쓰면 장신구가 무작위 전리품으로 바뀜"
 },
 {
 "id": "trinket-chest",
 "name": "Trinket Chest",
+"ko": "장신구 상자",
 "region": "courtyard",
 "dlc": "crimson-court",
 "where": "Only during main Courtyard campaign (boss quests)",
@@ -6605,17 +6561,12 @@ window.DD_DATA = {
 ]
 }
 ],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
-"https://darkestdungeon.wiki.gg/wiki/The_Courtyard"
-],
-"ko": "장신구 상자",
 "where_ko": "안뜰 메인(보스) 퀘스트에서만"
 },
 {
 "id": "corrupted-harvest",
 "name": "Corrupted Harvest",
+"ko": "오염된 수확물",
 "region": "farmstead",
 "dlc": "color-of-madness",
 "options": [
@@ -6630,19 +6581,15 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
-"https://darkestdungeon.wiki.gg/wiki/Farmstead"
-],
-"ko": "오염된 수확물"
+]
 },
 {
 "id": "fresh-harvest",
 "name": "Fresh Harvest",
+"ko": "신선한 수확물",
 "region": "farmstead",
 "dlc": "color-of-madness",
+"unsure": "Wiki doesn't say if single hero or party (Plentiful Bounty explicitly says party); likely single hero.",
 "options": [
 {
 "activator": "nothing",
@@ -6656,18 +6603,12 @@ window.DD_DATA = {
 ]
 }
 ],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
-"https://darkestdungeon.wiki.gg/wiki/Farmstead"
-],
-"unsure": "Wiki doesn't say if single hero or party (Plentiful Bounty explicitly says party); likely single hero.",
-"ko": "신선한 수확물",
 "unsure_ko": "영웅 1명인지 파티 전체인지 위키에 없음 (아마 1명)."
 },
 {
 "id": "gleaming-shards",
 "name": "Gleaming Shards",
+"ko": "빛나는 파편",
 "region": "farmstead",
 "dlc": "color-of-madness",
 "options": [
@@ -6682,17 +6623,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
-"https://darkestdungeon.wiki.gg/wiki/Farmstead"
-],
-"ko": "빛나는 파편"
+]
 },
 {
 "id": "millers-hearth",
 "name": "Miller's Hearth",
+"ko": "방앗간 주인의 화로",
 "region": "farmstead",
 "dlc": "color-of-madness",
 "options": [
@@ -6707,17 +6643,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
-"https://darkestdungeon.wiki.gg/wiki/Farmstead"
-],
-"ko": "방앗간 주인의 화로"
+]
 },
 {
 "id": "plentiful-bounty",
 "name": "Plentiful Bounty",
+"ko": "풍성한 수확",
 "region": "farmstead",
 "dlc": "color-of-madness",
 "options": [
@@ -6732,19 +6663,15 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
-"https://darkestdungeon.wiki.gg/wiki/Farmstead"
-],
-"ko": "풍성한 수확"
+]
 },
 {
 "id": "rotted-fare",
 "name": "Rotted Fare",
+"ko": "썩은 음식",
 "region": "farmstead",
 "dlc": "color-of-madness",
+"unsure": "Wiki doesn't say single hero or party (Corrupted Harvest explicitly says party); likely single hero.",
 "options": [
 {
 "activator": "nothing",
@@ -6758,18 +6685,12 @@ window.DD_DATA = {
 ]
 }
 ],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
-"https://darkestdungeon.wiki.gg/wiki/Farmstead"
-],
-"unsure": "Wiki doesn't say single hero or party (Corrupted Harvest explicitly says party); likely single hero.",
-"ko": "썩은 음식",
 "unsure_ko": "영웅 1명인지 파티 전체인지 위키에 없음 (아마 1명)."
 },
 {
 "id": "stockpile",
 "name": "Stockpile",
+"ko": "비축품",
 "region": "farmstead",
 "dlc": "color-of-madness",
 "options": [
@@ -6801,17 +6722,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
-"https://darkestdungeon.wiki.gg/wiki/Farmstead"
-],
-"ko": "비축품"
+]
 },
 {
 "id": "mildred",
 "name": "Mildred",
+"ko": "밀드레드",
 "region": "farmstead",
 "dlc": "color-of-madness",
 "options": [
@@ -6826,17 +6742,12 @@ window.DD_DATA = {
 }
 ]
 }
-],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
-"https://darkestdungeon.wiki.gg/wiki/Farmstead"
-],
-"ko": "밀드레드"
+]
 },
 {
 "id": "brigands-tent",
 "name": "Brigand's Tent",
+"ko": "산적의 천막",
 "region": "special",
 "where": "Old Road (not in Stygian mode)",
 "options": [
@@ -6853,16 +6764,12 @@ window.DD_DATA = {
 ]
 }
 ],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
-],
-"ko": "산적의 천막",
 "where_ko": "옛 길 (스틱스 모드 제외)"
 },
 {
 "id": "bandits-trapped-chest",
 "name": "Bandit's Trapped Chest",
+"ko": "산적의 함정 상자",
 "region": "special",
 "where": "Old Road",
 "options": [
@@ -6890,16 +6797,12 @@ window.DD_DATA = {
 ]
 }
 ],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
-],
-"ko": "산적의 함정 상자",
 "where_ko": "옛 길"
 },
 {
 "id": "ancestors-knapsack",
 "name": "Ancestor's Knapsack",
+"ko": "선조의 배낭",
 "region": "special",
 "where": "Darkest Dungeon or Wolves at the Door",
 "options": [
@@ -6915,16 +6818,12 @@ window.DD_DATA = {
 ]
 }
 ],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
-],
-"ko": "선조의 배낭",
 "where_ko": "다키스트 던전 또는 문 앞의 늑대들 이벤트"
 },
 {
 "id": "forgotten-strongbox",
 "name": "Forgotten Strongbox",
+"ko": "잊힌 금고",
 "region": "special",
 "dlc": "crimson-court",
 "where": "Courtyard boss (epic) quests; four variants, each gives its colored key",
@@ -6941,16 +6840,12 @@ window.DD_DATA = {
 ]
 }
 ],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
-],
-"ko": "잊힌 금고",
 "where_ko": "안뜰 보스(에픽) 퀘스트. 4종, 각자 색 열쇠 제공"
 },
 {
 "id": "iron-crown",
 "name": "Iron Crown",
+"ko": "철의 왕관",
 "region": "special",
 "where": "Darkest Dungeon, quest 2 (cannot interact without Hand of Glory)",
 "options": [
@@ -6966,16 +6861,12 @@ window.DD_DATA = {
 ]
 }
 ],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
-],
-"ko": "철의 왕관",
 "where_ko": "다키스트 던전 2번째 퀘스트 (영광의 손 필요)"
 },
 {
 "id": "locus-beacon",
 "name": "Locus Beacon",
+"ko": "궤적의 봉화",
 "region": "special",
 "where": "Darkest Dungeon, quest 3",
 "options": [
@@ -6991,16 +6882,12 @@ window.DD_DATA = {
 ]
 }
 ],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
-],
-"ko": "궤적의 봉화",
 "where_ko": "다키스트 던전 3번째 퀘스트"
 },
 {
 "id": "transcendent-terror",
 "name": "Transcendent Terror",
+"ko": "초월적 공포",
 "region": "special",
 "where": "Old Road (Stygian mode only)",
 "options": [
@@ -7016,16 +6903,12 @@ window.DD_DATA = {
 ]
 }
 ],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
-],
-"ko": "초월적 공포",
 "where_ko": "옛 길 (스틱스 모드 전용)"
 },
 {
 "id": "throbbing-cocoons-infestation",
 "name": "Throbbing Cocoons (Infestation)",
+"ko": "고동치는 고치 (감염)",
 "region": "special",
 "dlc": "crimson-court",
 "where": "Base dungeons (corridor) at high Crimson Court infestation",
@@ -7042,12 +6925,51 @@ window.DD_DATA = {
 ]
 }
 ],
-"sources": [
-"https://darkestdungeon.wiki.gg/wiki/Curios",
-"https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
-],
-"ko": "고동치는 고치 (감염)",
 "where_ko": "진홍의 궁정 감염도가 높을 때 기본 던전 복도"
+},
+{
+"id": "reliquary",
+"name": "Reliquary",
+"ko": "Reliquary",
+"region": "special",
+"quest": true,
+"where": "Gather quests",
+"options": [
+{
+"activator": "nothing",
+"outcomes": [
+{
+"chance": 100,
+"label": "Holy Relic (quest item)",
+"ko": "성유물 (퀘스트 아이템)",
+"tone": 0
+}
+]
+}
+],
+"where_ko": "수집 퀘스트"
+},
+{
+"id": "corrupted-altar",
+"name": "Corrupted Altar",
+"ko": "Corrupted Altar",
+"region": "special",
+"quest": true,
+"where": "Activate quests",
+"options": [
+{
+"activator": "consecratedEssence",
+"outcomes": [
+{
+"chance": 100,
+"label": "Quest progress",
+"ko": "퀘스트 진행",
+"tone": 1
+}
+]
+}
+],
+"where_ko": "활성화 퀘스트"
 }
 ],
 "provisions": {
@@ -7706,6 +7628,10 @@ window.DD_DATA = {
 "handOfGlory": {
 "en": "Hand of Glory",
 "ko": "영광의 손"
+},
+"consecratedEssence": {
+"en": "Consecrated Essence (quest item)",
+"ko": "축성된 정수 (퀘스트 아이템)"
 }
 }
 };

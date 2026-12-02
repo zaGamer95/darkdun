@@ -3,7 +3,7 @@
 | Data | Source | Notes |
 |---|---|---|
 | Quirks, diseases, Crimson Curse | [Darkest Dungeon Wiki: Quirks](https://darkestdungeon.wiki.gg/wiki/Quirks), [Disease](https://darkestdungeon.wiki.gg/wiki/Diseases), [Crimson Curse](https://darkestdungeon.wiki.gg/wiki/Crimson_Curse) (CC BY-SA), read Nov 2026 | Transcribed into `tools/quirks.tsv`. Effect text kept as on the wiki. |
-| Curios | [Darkest Companion](https://github.com/ArnaudRinquin/darkest-companion) data (MIT, © Arnaud Rinquin), which was checked against [wiki.gg Curios](https://darkestdungeon.wiki.gg/wiki/Curios) in Nov 2026 | Raw files copied to `tools/source/`; the project's own wiki corrections are re-applied in `tools/port_curios.py`. Only data was copied, no code was run. |
+| Curios | [Darkest Companion](https://github.com/ArnaudRinquin/darkest-companion) data (MIT, © Arnaud Rinquin), which was checked against [wiki.gg Curios](https://darkestdungeon.wiki.gg/wiki/Curios) in Nov 2026 | Maintained in `data/curios.json` (one entry per curio: items, outcomes, %, sources, `checked` date, `unsure` when sources disagree). Audited 2026-12-02: shared + Ruins against wiki.gg Curios; Warrens, Weald, Cove, Courtyard against [Gamepressure](https://www.gamepressure.com/darkestdungeon/warrens-1/z38362) (the wiki's later sections could not be read). Original Companion files kept in `tools/source/`. Only data was copied, no code was run. |
 | Base-region loadouts | @damp's community spreadsheet, via Darkest Companion | Two sets: the classic (v1) numbers, and the spreadsheet's current values (long food 20→24 etc., listed in Darkest Companion's SOURCES.md) behind the 최신 시트 수량 toggle, in `tools/dlc_loadouts.py` `SHEET_NOW`. |
 | Courtyard quest / Farmstead mode loadouts | Darkest Companion `src/data/loadouts.dlc.ts` (MIT), built from gamepressure, ludo.guide, wiki.gg and a Steam thread | Ported to `tools/dlc_loadouts.py` with Korean reasons. Each is labelled Community (a guide gives numbers) or Estimate (no guide gives counts). Quest names in Korean are unofficial. |
 | Region tips | Darkest Companion (base regions: community; Courtyard/Farmstead: wiki.gg, gamepressure) | Translated. |
@@ -28,5 +28,6 @@
 
 ## Known gaps
 
-- Quest-only base curios (Reliquary, Corrupted Altar, etc.) are not listed.
+- Quest-only curios: only Reliquary and Corrupted Altar are listed so far.
+- Farmstead and special curios are not re-checked yet (Gamepressure gives no odds for Farmstead).
 - Some curio odds are flagged ⚠ on the page where the wiki itself is inconsistent.
