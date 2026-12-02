@@ -416,6 +416,7 @@
       <div class="meta"><span class="tag">${esc(reg)}</span>${c.dlc ? `<span class="tag dlc">${esc(DLC[c.dlc === 'crimson-court' ? 'CC' : 'CoM'])}</span>` : ''}</div>
       ${c.where ? `<p class="where">${esc(c.where)}<br>${esc(c.where_ko || '')}</p>` : ''}
       ${opts}
+      ${c.seen ? `<p class="where">✔ ${esc(c.seen_ko || c.seen)}</p>` : ''}
       ${c.unsure ? `<p class="warn">⚠ ${esc(c.unsure_ko || c.unsure)}</p>` : ''}
     </article>`;
   }
