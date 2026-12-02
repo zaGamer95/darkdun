@@ -26,6 +26,12 @@
 - **Shieldbreaker skill set** (Class picks): Steam discussions [Best way to build a Shieldbreaker](https://steamcommunity.com/app/262060/discussions/0/1500126447408301500), [Is Shieldbreaker OP?](https://steamcommunity.com/app/262060/discussions/0/1709564118768435060) (2017-18), skill list from [wiki.gg Shieldbreaker](https://darkestdungeon.wiki.gg/wiki/Shieldbreaker).
 - **Duelist** (The Fire's Edge DLC, 2026): skills from [wiki.gg Duelist](https://darkestdungeon.wiki.gg/wiki/Duelist_(Darkest_Dungeon)), DLC info from [Shacknews](https://www.shacknews.com/article/150100/darkest-dungeon-the-fires-edge-dlc-announcement). Lock/avoid picks are our reasoning (J); no community guides yet. The Runaway is not added yet.
 
+- **Positive lock tiers** (★★ must / ★ recommended / △ situational / ✗ not worth a lock, general and per class; `tools/quirk_advice.py` POS_TIER, CLASS_TIER), read Dec 2026:
+  - T: [dera112's quirk tier sheet](https://docs.google.com/spreadsheets/d/1htY2nkPxlGWpc7ML0ePLfmjPT5AdrEhJi-UhYd1QVXo/edit)
+  - ST: Steam discussions [1](https://steamcommunity.com/app/262060/discussions/0/135508489633793792), [2](https://steamcommunity.com/app/262060/discussions/0/4841941418356337919), [3](https://steamcommunity.com/app/262060/discussions/0/2592234299535800548), [4](https://steamcommunity.com/app/262060/discussions/0/135509823671531073) (2017-2022)
+  - [gamepressure, Positive quirks](https://www.gamepressure.com/darkestdungeon/positive/z4842f), plus the H/G/O/S guides above.
+  - Role-mismatch skips (melee-only quirks on ranged classes etc.) are generated in `tools/build.py`.
+
 ## Known gaps
 
 - Quest-only curios: only Reliquary and Corrupted Altar are listed so far.

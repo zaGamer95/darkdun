@@ -8,6 +8,8 @@ Source keys (see SOURCES.md):
   G  = Gamers Decide "Best quirks for every hero" (2019)
   O  = GOG forum, Lexor "Quirks: my list of preferred ones" (2018, pre Color of Madness)
   S  = Steam discussion, Panfilo "Quick rundown of fun quirks to lock on class" (2017)
+  T  = dera112's community quirk tier sheet (Google Sheets, S-E tiers)
+  ST = Steam discussions on what to lock (2017-2022; see SOURCES.md)
   J  = this page's own reasoning from the class's skills (no outside source)
 """
 
@@ -63,25 +65,104 @@ _t(3, 'Tone Deaf, Scientific, Ascetic', 'Only matters with a Jester / Vestal / O
 _t(3, 'Bad Healer', 'Treat first on a healer (Vestal, Occultist, Arbalest/Musketeer bandage, Houndmaster); harmless on others.',
    '힐러(성녀, 오컬티스트, 석궁/머스킷 붕대, 사냥개 조련사)라면 우선 치료. 나머지 직업은 무해.')
 
-# ---------- universal positive locks ----------
-LOCK = {
-    'Quick Reflexes': ('Permanent +2 SPD: acting first matters for every class (GP, S, O).', '항상 속도 +2. 선공은 모든 직업에 중요 (GP, S, O).'),
-    'Steady': ('-10% stress from everything (GP, H).', '모든 스트레스 -10% (GP, H).'),
-    'Tough': ('+10% max HP (GP, H, G).', '최대 HP +10% (GP, H, G).'),
-    'Hard Skinned': ('+10% PROT; best on front-liners (GP, H, O).', '방어 +10%. 전열에 특히 좋음 (GP, H, O).'),
-    'Evasive': ('+5 DODGE at all times (GP).', '항상 회피 +5 (GP).'),
-    'Luminous': ('+2 SPD and +5 DODGE at all times.', '항상 속도 +2, 회피 +5.'),
-    'On Guard': ('+4 SPD, +5 DODGE on round 1 (GP, S). O dislikes first-round speed quirks.', '1라운드 속도 +4, 회피 +5 (GP, S). O는 1라운드 한정 속도 기벽을 비추.'),
-    'Quickdraw': ('+4 SPD on round 1 (GP, S).', '1라운드 속도 +4 (GP, S).'),
-    'Slugger': ('+10% melee damage (GP, S). Melee heroes only.', '근접 피해 +10% (GP, S). 근접 영웅 전용.'),
-    'Precise Striker': ('+5% melee crit (GP, S). Melee heroes only.', '근접 치명 +5% (GP, S). 근접 영웅 전용.'),
-    'Unerring': ('+10% ranged damage (GP, H). Ranged heroes only.', '원거리 피해 +10% (GP, H). 원거리 영웅 전용.'),
-    'Eagle Eye': ('+5% ranged crit (GP, H). Ranged heroes only.', '원거리 치명 +5% (GP, H). 원거리 영웅 전용.'),
-    'Hot to Trot': ('Big round-1 damage/ACC/crit spike (G, H).', '1라운드 피해·명중·치명 대폭 상승 (G, H).'),
-}
+# ---------- positive quirk lock tiers (general) ----------
+# must = lock on almost anyone, rec = lock when it fits the hero's role, ok = nice to have but
+# usually not worth one of 3 lock slots, no = don't spend a lock on it. Per-class picks below override.
+POS_TIER = {}
 
-# ---------- per class ----------
-# lock / avoid: list of (quirk, src, why_en, why_ko). Quirk names must exist in quirks.tsv.
+def _p(tier, names, en, ko):
+    for n in names.split(', '):
+        POS_TIER[n] = dict(ptier=tier, pwhy_en=en, pwhy_ko=ko)
+
+_p('must', 'Quick Reflexes, Luminous', 'Permanent speed for every class: acting first is the strongest universal stat (T: S-tier; ST).',
+   '모든 직업에 항상 적용되는 속도. 선공이 가장 범용적인 능력치 (T: S티어, ST).')
+_p('rec', 'Slugger, Precise Striker, Natural Swing', 'Melee damage / crit / accuracy. Lock on melee heroes (T, ST, GP); useless on ranged.',
+   '근접 피해·치명·명중. 근접 영웅이면 잠금 (T, ST, GP). 원거리 영웅에겐 무의미.')
+_p('rec', 'Unerring, Eagle Eye', 'Ranged damage / crit. Lock on ranged heroes (GP, H, ST).', '원거리 피해·치명. 원거리 영웅이면 잠금 (GP, H, ST).')
+_p('rec', 'Deadly', 'Crit on every skill; good on hybrids (H, S). Small number (+2%).', '모든 스킬 치명 증가. 혼합형에 좋음 (H, S). 수치는 작음 (+2%).')
+_p('rec', 'On Guard, Quickdraw', 'Round-1 speed. Strong per ST and GP; T and O rate them lower because they only help the first turn.',
+   '1라운드 속도. ST·GP는 강하다고 평가, T·O는 첫 턴만이라 한 단계 낮게 봄.')
+_p('rec', 'Hot to Trot', 'Huge round-1 damage/ACC/crit (T: S-tier, G, H). First round only.', '1라운드 피해·명중·치명 대폭 상승 (T: S티어, G, H). 첫 라운드 한정.')
+_p('rec', 'Steady, Resilient', 'Less stress taken / more stress healed. ST calls -stress a universal lock; T rates them B-C.',
+   '받는 스트레스 감소 / 스트레스 회복 증가. ST는 공통 잠금감, T는 B~C티어.')
+_p('rec', 'Tough, Hard Skinned, Evasive', 'Survivability: lock on front-liners and tanks (ST, GP, H). T rates them B: weaker on back-liners.',
+   '생존력. 전열·탱커라면 잠금 (ST, GP, H). T는 B티어: 후열엔 효율 낮음.')
+_p('rec', 'Hippocratic', '+20% healing done: instant lock on a healer (T: S-tier, ST). Useless on non-healers.', '치유량 +20%: 힐러라면 바로 잠금 (T: S티어, ST). 힐러가 아니면 무의미.')
+_p('rec', 'Hard Noggin, Clotter, Unyielding', 'Stun / bleed / Death\'s Door resist. T rates A for guarders, healers and riposters; some ST posters call resists not worth the gold.',
+   '기절·출혈·죽음의 문턱 저항. T는 보호·힐러·반격 직업에 A티어. ST 일부는 저항 기벽은 돈값 못 한다고 봄.')
+_p('rec', 'Beast Slayer, Eldritch Slayer, Man Slayer, Unholy Slayer, Beast Hater, Eldritch Hater, Mankind Hater, Unholy Hater',
+   'Strong vs one enemy type. Lock when it matches the class\'s specialty or your main region (H, O, S).',
+   '특정 적 종류 상대로 강함. 직업 특화나 주로 도는 지역과 맞으면 잠금 (H, O, S).')
+_p('ok', 'Warrior of Light, Early Riser, Photomania, Night Owl, Lurker',
+   'Only works at one torch level (above 75 or below 26). Good if you commit to light or dark runs; otherwise not worth a lock (T: A for Warrior of Light; ST: "OK, not great").',
+   '횃불이 특정 구간(75 초과 / 26 미만)일 때만 작동. 밝게·어둡게 운영을 고정한다면 괜찮지만 아니면 잠금은 아까움 (T: Warrior of Light A티어, ST: "괜찮지만 대단하진 않음").')
+_p('ok', 'Natural Eye', '+5 ranged ACC. T: C-tier, few heroes need it.', '원거리 명중 +5. T: C티어, 필요한 영웅이 적음.')
+_p('ok', 'Fairweather Fighter, Second Wind, Clutch Hitter, Last Gasp, Daredevil',
+   'HP-threshold quirks. Only reliable on heroes built around that HP range (Flagellant for the low-HP ones). T: Daredevil anti-synergises with normal play.',
+   'HP 구간 조건부. 그 HP 구간에서 싸우는 직업에만 확실함 (저체력은 고행자). T: Daredevil은 일반 운영과 상충.')
+_p('ok', 'Thick Blooded, Robust, Balanced, Gifted, Stress Faster, Irrepressible',
+   'Minor or niche (resists, healing received, food). Keep them, but lock only if nothing better (T: B-D).',
+   '작거나 틈새 효과 (저항, 받는 치유, 식량). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D).')
+_p('no', 'Fated', 'Only converts some misses: about 1% effective at normal accuracy (ST calculation; T: E-tier).',
+   '빗나감 일부만 명중으로 바꿈. 보통 명중률에선 실효 약 1% (ST 계산, T: E티어).')
+_p('no', 'Ruins Adventurer, Warrens Adventurer, Weald Adventurer, Cove Adventurer, Ruins Tactician, Warrens Tactician, Weald Tactician, Cove Tactician, Ruins Explorer, Warrens Explorer, Weald Explorer, Cove Explorer, Ruins Scrounger, Warrens Scrounger, Weald Scrounger, Cove Scrounger',
+   'One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.',
+   '한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음.')
+_p('no', 'Armor Tinker, Weapon Tinker, Skilled Gambler, Meditator, Nymphomania', 'Town-only effects (T: waste of a slot).', '마을에서만 효과 (T: 슬롯 낭비).')
+_p('no', 'Musical, Spiritual, Gothic', 'Only boosts one other class\'s heal (Jester / Vestal / Occultist) on this hero (T: C-D).', '특정 직업(광대/성녀/오컬티스트)의 회복을 받을 때만 효과 (T: C~D).')
+_p('no', 'Healer\'s Gift, Fast Healer, Stout', 'Camping heals only (T: low).', '캠핑 치유에만 적용 (T: 낮음).')
+_p('no', 'Natural', 'Only with no trinkets equipped, and trinkets are worth more (T).', '장신구를 하나도 안 낄 때만 효과. 장신구가 더 가치 있음 (T).')
+_p('no', 'Back Tracker', 'Backtracking stress only.', '뒤로 걸을 때 스트레스만.')
+_p('no', 'Husk Slayer, Scythemaster', 'Farmstead (Color of Madness) enemies only.', '농장(Color of Madness) 적에게만.')
+_p('ok', "Corvid's Eye, Corvid's Grace, Corvid's Resilience", 'From the Shrieker fight. Corvid\'s Eye (+8 ACC) is rated highly (T: S; ST lock it on a Musketeer).',
+   '슈리커 원정 보상. Corvid\'s Eye(명중 +8)는 평가가 높음 (T: S티어, ST: 머스킷병에 잠금).')
+_p('auto', 'Prismatic Isolation, Prismatic Stability, Prismatic Solidity, Prismatic Coagulation, Prismatic Purity, Prismatic Calm, Prismatic Force, Prismatic Speed, Prismatic Precision, Prismatic Eye',
+   'Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).',
+   '자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T).')
+_p('no', 'Twilight Dreamer', 'Auto-upgrades; only removable at the Sanitarium. Not a lock target.', '자동 강화, 요양원에서만 제거. 잠글 대상 아님.')
+
+# Kept for older code paths: universal "lock-worthy" = must + rec tiers.
+LOCK = {n: (v['pwhy_en'], v['pwhy_ko']) for n, v in POS_TIER.items() if v['ptier'] in ('must', 'rec')}
+
+# ---------- per-class lock tiers ----------
+# must: the class's top locks. skip: positives that look good but aren't worth a lock on this class.
+# Role-mismatch quirks (melee-only on ranged heroes etc.) are added automatically in build.py.
+CLASS_TIER = {
+ 'crusader': dict(must=['Slugger', 'Hard Skinned'], add=[('Natural Swing', 'ST', '+5 melee ACC on all his attacks.', '모든 공격이 근접이라 명중 +5.'), ('Precise Striker', 'ST', 'Melee crit.', '근접 치명.')],
+                  skip=[('Warrior of Light', 'T, ST', 'Only above 75 torch. Slugger gives the same +10% (melee) with no condition, so lock Slugger first.', '횃불 75 초과일 때만. Slugger가 조건 없이 같은 +10%(근접)라 Slugger 먼저.'),
+                        ('Quick Reflexes', 'J', 'Base SPD 1: +2 rarely makes him act first. Not wrong, just lower value than on fast classes.', '기본 속도 1이라 +2로는 선공이 잘 안 바뀜. 틀린 건 아니지만 빠른 직업보다 가치가 낮음.')]),
+ 'highwayman': dict(must=['Quick Reflexes', 'Deadly'], skip=[('Slugger', 'J', 'Only half his skills are melee.', '스킬 절반만 근접.'), ('Unerring', 'J', 'Only half his skills are ranged.', '스킬 절반만 원거리.')]),
+ 'plague_doctor': dict(must=['Quick Reflexes', 'Luminous'], add=[('Luminous', 'T, ST', 'Speed for round-1 Blinding Gas.', '1라운드 Blinding Gas용 속도.')],
+                       skip=[('Unerring', 'J', 'Her damage is mostly blight ticks, which ranged damage quirks barely help.', '피해 대부분이 중독(지속 피해)이라 원거리 피해 기벽 효과가 적음.'), ('Eagle Eye', 'J', 'Same: blight does not crit.', '동일: 중독은 치명타가 없음.')]),
+ 'vestal': dict(must=['Quick Reflexes', 'Hippocratic'], add=[('Luminous', 'T, ST', 'Speed.', '속도.')],
+                skip=[('Deadly', 'J', 'She rarely attacks.', '거의 공격하지 않음.'), ('Unerring', 'J', 'Same.', '동일.'), ('Eagle Eye', 'J', 'Same.', '동일.')]),
+ 'abomination': dict(must=['Slugger', 'Precise Striker'], add=[('Precise Striker', 'T', 'Melee crit.', '근접 치명.'), ('Natural Swing', 'ST', 'Melee ACC.', '근접 명중.'), ('Thick Blooded', 'T', 'T names him a best pick for blight resist.', 'T가 중독 저항 기벽 최적 직업으로 꼽음.')],
+                     skip=[('Photomania', 'T', 'T: worst class for stress quirks, he heals his own stress (Absolution). H, O, S disagree.', 'T: 자기 스트레스를 직접 회복(Absolution)해서 스트레스 기벽 효율 최저. H·O·S는 반대 의견.')]),
+ 'antiquarian': dict(must=['Quick Reflexes', 'Evasive'], add=[('Luminous', 'T', 'Speed + dodge.', '속도 + 회피.')],
+                     skip=[('Slugger', 'ST', 'Some players say locks are wasted on her unless speed/dodge.', '속도·회피 외 잠금은 낭비라는 의견 (ST).')]),
+ 'arbalest': dict(must=['Eagle Eye', 'Unerring'], add=[('Hippocratic', 'ST', 'Battlefield Bandage counts as healing.', 'Battlefield Bandage도 치유라 적용.'), ('Natural Eye', 'J', 'Ranged ACC.', '원거리 명중.')],
+                  skip=[('On Guard', 'J', 'Very slow class; round-1 speed rarely flips turn order.', '매우 느린 직업이라 1라운드 속도로 순서가 잘 안 바뀜.')]),
+ 'bounty_hunter': dict(must=['Precise Striker', 'Man Slayer'], add=[('Slugger', 'J', 'Melee damage.', '근접 피해.'), ('Natural Swing', 'ST', 'Melee ACC.', '근접 명중.')]),
+ 'grave_robber': dict(must=['Evasive', 'Deadly'], add=[('Quick Reflexes', 'T', 'Speed.', '속도.'), ('Luminous', 'H', 'Speed + dodge.', '속도 + 회피.')],
+                      skip=[('Natural', 'T', 'Only without trinkets; her dodge trinkets are worth more.', '장신구 없을 때만. 회피 장신구가 더 가치 있음.')]),
+ 'hellion': dict(must=['Slugger', 'Precise Striker'], add=[('Quick Reflexes', 'J', 'Speed.', '속도.')],
+                 skip=[('Warrior of Light', 'T, ST', 'Torch above 75 only; Slugger does the same with no condition.', '횃불 75 초과만. Slugger가 조건 없이 같은 효과.')]),
+ 'houndmaster': dict(must=['Quick Reflexes', 'Beast Slayer'], add=[('Unerring', 'J', 'His attacks count as ranged.', '공격이 원거리 판정.')],
+                     skip=[('Weald Tactician', 'T', 'Weald only.', '잡목숲 전용.')]),
+ 'jester': dict(must=['Quick Reflexes', 'Luminous'], add=[('Luminous', 'T', 'T names him a best pick for speed quirks.', 'T가 속도 기벽 최적 직업으로 꼽음.'), ('Precise Striker', 'J', 'Melee crit (Dirk Stab, Harvest).', '근접 치명 (Dirk Stab, Harvest).')],
+                skip=[('Musical', 'T', 'Boosts stress heal received from a Jester; useless on the Jester himself.', '광대의 회복을 "받을 때" 효과라 광대 본인에겐 무의미.')]),
+ 'leper': dict(must=['Natural Swing', 'Slugger'], add=[('Slugger', 'J', 'His whole kit is heavy melee.', '전부 강한 근접 공격.'), ('Precise Striker', 'J', 'Melee crit.', '근접 치명.')],
+               skip=[('Fated', 'T, ST', 'Even on a low-accuracy Leper, Natural Swing does more; Fated only converts some misses.', '명중 낮은 나병 환자라도 Natural Swing이 더 나음. Fated는 빗나감 일부만 바꿈.')]),
+ 'man_at_arms': dict(must=['Tough', 'Hard Skinned'], add=[('Gifted', 'ST', 'More healing received on the guard (ST).', '보호 역할이라 받는 치유 증가 (ST).'), ('Quick Reflexes', 'J', 'Guard before enemies act.', '적보다 먼저 보호.')]),
+ 'musketeer': dict(must=['Eagle Eye', 'Unerring'], add=[("Corvid's Eye", 'ST', 'ST: lock it on a Musketeer.', 'ST: 머스킷병에 잠금 추천.'), ('Natural Eye', 'J', 'Ranged ACC.', '원거리 명중.')]),
+ 'occultist': dict(must=['Quick Reflexes', 'Hippocratic'], add=[('Clotter', 'T', 'T names him for bleed resist (his heal can bleed).', 'T 추천: 본인 치유가 출혈을 걸 수 있음.'), ('Luminous', 'J', 'Speed.', '속도.')]),
+ 'flagellant': dict(must=['Last Gasp', 'Second Wind'], add=[('Slugger', 'J', 'Melee damage.', '근접 피해.'), ('Precise Striker', 'J', 'Melee crit.', '근접 치명.')],
+                    skip=[('Fairweather Fighter', 'J', 'He fights at low HP by design.', '설계상 저체력으로 싸움.'), ('Tough', 'J', 'Fine, but low-HP quirks fit him better.', '나쁘진 않지만 저체력 기벽이 더 맞음.')]),
+ 'shieldbreaker': dict(must=['Quick Reflexes', 'Tough'], add=[('Quick Reflexes', 'T', 'T names her a best pick for speed.', 'T가 속도 기벽 최적 직업으로 꼽음.'), ('Precise Striker', 'T', 'T best pick.', 'T 최적 직업.'), ('Unyielding', 'ST', 'ST: Unyielding, Hard Noggin, Clotter.', 'ST 추천.'), ('Hard Noggin', 'ST', '', '')],
+                       skip=[('Slugger', 'ST', 'One Steam player says to skip it on her; sources disagree.', 'Steam 한 플레이어는 비추. 의견 갈림.')]),
+ 'duelist': dict(must=['Quick Reflexes', 'Evasive'], add=[('Luminous', 'J', 'Speed + dodge.', '속도 + 회피.')]),
+ 'runaway': dict(must=['Quick Reflexes', 'Luminous']),
+}
 MELEE_AVOID = [('Torn Rotator', 'J', 'Melee damage down.', '근접 피해 감소.'),
                ('Weak Grip', 'J', 'Melee crit down.', '근접 치명 감소.')]
 RANGED_AVOID = [('Scattering', 'J', 'Ranged damage down.', '원거리 피해 감소.'),
@@ -97,8 +178,7 @@ CLASSES = [
       lock=[('Unholy Slayer', 'H, O', 'His skills already favour Unholy targets; Ruins is full of them.', '스킬이 부정 상대에 강함. 폐허에 부정 적이 많음.'),
             ('Hard Skinned', 'H, G, O', 'He sits in rank 1-2 and takes hits.', '1~2열에서 맞는 역할.'),
             ('Tough', 'H', 'More HP for a tank.', '탱커 HP 증가.'),
-            ('Slugger', 'S', 'All main attacks are melee.', '주력 공격이 모두 근접.'),
-            ('Warrior of Light', 'S, J', 'Crusader parties usually keep the torch high.', '성전사 파티는 보통 횃불을 높게 유지.')],
+            ('Slugger', 'S', 'All main attacks are melee.', '주력 공격이 모두 근접.')],
       avoid=MELEE_AVOID + TANK_AVOID + [('Slow Reflexes', 'J', 'Already slow (base SPD 1).', '기본 속도 1로 이미 느림.')],
       tip_en='Slow by default, so speed quirks help less than damage/defense ones.', tip_ko='원래 느려서 속도 기벽보다 피해·방어 기벽이 효율적.'),
  dict(id='highwayman', en='Highwayman', ko='노상강도', role_en='Hybrid: Pistol Shot / Grapeshot (ranged) and Wicked Slice / Point Blank (melee)',
@@ -159,7 +239,7 @@ CLASSES = [
       avoid=[('Clumsy', 'J', 'Dodge build.', '회피 빌드.'), ('Slow Reflexes', 'J', 'Speed.', '속도.')], tip_en='', tip_ko=''),
  dict(id='hellion', en='Hellion', ko='헬리온', role_en='Melee damage', role_ko='근접 딜러',
       lock=[('Precise Striker', 'H, S', 'Melee crit.', '근접 치명.'), ('Slugger', 'G, S', 'Melee damage.', '근접 피해.'), ('Deadly', 'H, G', 'Crit.', '치명.'),
-            ('Natural Swing', 'H', 'ACC.', '명중.'), ('Warrior of Light', 'S', 'Bright-light parties.', '밝은 파티.')],
+            ('Natural Swing', 'H', 'ACC.', '명중.')],
       avoid=MELEE_AVOID, tip_en='', tip_ko=''),
  dict(id='houndmaster', en='Houndmaster', ko='사냥개 조련사', role_en='Anti-Beast, guard, stress heal; ranged-type attacks', role_ko='짐승 특화, 보호, 스트레스 회복',
       lock=[('Beast Slayer', 'H, O', 'Skills favour Beasts; Weald/Warrens.', '짐승 특화. 잡목숲·사육장.'), ('Beast Hater', 'H', '', ''), ('Hard Noggin', 'O', '', ''),

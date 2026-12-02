@@ -275,3 +275,6 @@ table.unlocks td:last-child { font-size: .88rem; color: var(--muted); }
 .primer.cost tbody td:nth-child(3) { white-space: nowrap; }
 @media (max-width: 560px) { .primer.cost td .ko { display: block; margin-left: 0; } }
 .primer.cost table { min-width: 500px; }
+.tag.must { color: #1a1300; background: #e8c15a; border-color: #e8c15a; font-weight: 700; }
+.tag.nolock { color: var(--bad); }
+.tag.okq { color: var(--muted); }
