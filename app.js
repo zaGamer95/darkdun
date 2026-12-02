@@ -213,6 +213,9 @@
     ['Grancourt', 'runaway', ['Evasive', 'Precise Striker', 'Scientific'], [0, 2, 4, 5], ''],
     ['Mallilie', 'musketeer', ['Ruins Adventurer', 'Gambler'], [0, 1, 3, 4], 'n'],
     ['Faintree', 'bounty_hunter', ['Fated', 'Plutomania', 'Deviant Tastes'], [0, 2, 3, 4], 'n'],
+    ['Paumera', 'flagellant', ['Back Tracker', 'Fear of Eldritch'], [0, 1, 2, 6], ''],
+    ['Tirel', 'flagellant', ['Hard Noggin', 'Weapon Tinker', 'Mercurial', 'Nocturnal'], [0, 1, 4, 6], ''],
+    ['Tourneville', 'abomination', ['Quickdraw', 'Second Wind', 'Satanophobia'], [], 'n'],
   ];
   function quirkPts(c, n) {
     const q = QBY[n], kind = (c.recruit && c.recruit.kind) || 'hybrid';
