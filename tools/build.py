@@ -42,11 +42,10 @@ WHERE_KO = {
  'Darkest Dungeon, quest 2 (cannot interact without Hand of Glory)': '다키스트 던전 2번째 퀘스트 (영광의 손 필요)',
  'Darkest Dungeon, quest 3': '다키스트 던전 3번째 퀘스트',
  'Old Road (Stygian mode only)': '옛 길 (스틱스 모드 전용)',
+ 'Gather quests': '수집 퀘스트', 'Activate quests': '활성화 퀘스트',
  'Base dungeons (corridor) at high Crimson Court infestation': '진홍의 궁정 감염도가 높을 때 기본 던전 복도',
 }
 UNSURE_KO = {
- 'ruins-decorative-urn': '확률이 반올림됨 (합계 98%). 위키 대조 전.',
- 'heirloom-chest': '위키에는 2종이 있음: 가보형 (열쇠 ×4, 해독제 ×3)과 전리품형 (열쇠 ×3, 삽 66.7% ×2). 여기선 합쳐서 표시.',
  'damned-fountain': "위키의 '전리품 ×2 + 16.7% 출혈'은 '피'의 오타일 수 있음. 위키 그대로 표기.",
  'hooded-shrew': '위키 확률 합계 93.1%. 약 6.9% 결과 하나가 누락된 듯.',
  'wizened-shrew': "위키에 '아무 일 없음'이 두 줄 (33.3% + 16.7%).",
@@ -64,12 +63,13 @@ def tone(l):
     if g and not b: return 1
     if l.startswith('Any loot +') or l.startswith('Food x') : return 1
     return -1 if b else 0
-curios = json.load(open(os.path.join(HERE, 'source', 'curios.json')))
+curios = json.load(open(os.path.join(HERE, '..', 'data', 'curios.json')))['curios']
 missing = set()
 for c in curios:
-    c['ko'] = NAMES.get(c['name']) or missing.add(c['name']) or c['name']
+    c['ko'] = c.get('ko') or NAMES.get(c['name']) or missing.add(c['name']) or c['name']
     if c.get('where'): c['where_ko'] = WHERE_KO.get(c['where'], c['where'])
-    if c.get('unsure'): c['unsure_ko'] = UNSURE_KO.get(c['id'], c['unsure'])
+    if c.get('unsure'): c['unsure_ko'] = c.get('unsure_ko') or UNSURE_KO.get(c['id'], c['unsure'])
+    for k in ('sources', 'checked'): c.pop(k, None)
     c.pop('description', None)
     for o in c['options']:
         for x in o['outcomes']:

@@ -1,0 +1,3075 @@
+{
+ "_about": "Darkest Dungeon 1 curios: every item option and outcome with chance %. Single source of truth: edit this file, then run python3 tools/build.py. Amount = number of loot draws. checked = date the entry was compared against the sources listed. unsure = sources disagree.",
+ "updated": "2026-12-02",
+ "count": 80,
+ "regions": {
+  "shared": "Any base dungeon",
+  "ruins": "Ruins",
+  "warrens": "Warrens",
+  "weald": "Weald",
+  "cove": "Cove",
+  "courtyard": "Courtyard (The Crimson Court)",
+  "farmstead": "Farmstead (The Color of Madness)",
+  "special": "Quest / event / special"
+ },
+ "activators": [
+  "nothing",
+  "torch",
+  "shovel",
+  "skeletonKey",
+  "antivenom",
+  "bandage",
+  "medicinalHerb",
+  "holyWater",
+  "laudanum",
+  "dogTreats",
+  "theBlood",
+  "handOfGlory",
+  "consecratedEssence"
+ ],
+ "curios": [
+  {
+   "id": "ancient-artifact",
+   "name": "Ancient Artifact",
+   "ko": "고대 유물",
+   "region": "shared",
+   "checked": "2026-12-02",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Gold or gems",
+       "amount": 3
+      }
+     ]
+    },
+    {
+     "activator": "skeletonKey",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Collector trinket or Puzzling Trapezohedron",
+       "amount": 3
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "crate",
+   "name": "Crate",
+   "ko": "상자",
+   "region": "shared",
+   "checked": "2026-12-02",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 75,
+       "label": "Heirlooms"
+      },
+      {
+       "chance": 25,
+       "label": "Nothing"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "discarded-pack",
+   "name": "Discarded Pack",
+   "ko": "버려진 배낭",
+   "region": "shared",
+   "checked": "2026-12-02",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 60,
+       "label": "Supplies x1 + gold/gems x2 + journal entry"
+      },
+      {
+       "chance": 20,
+       "label": "Scouting"
+      },
+      {
+       "chance": 20,
+       "label": "Nothing"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "eldritch-altar",
+   "name": "Eldritch Altar",
+   "ko": "섬뜩한 제단",
+   "region": "shared",
+   "checked": "2026-12-02",
+   "description": "A weird and unnatural statuette that appears to be an item of unholy worship.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 40,
+       "label": "Stress +25"
+      },
+      {
+       "chance": 10,
+       "label": "Purge a negative quirk"
+      },
+      {
+       "chance": 50,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "holyWater",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Purge a negative quirk"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "heirloom-chest",
+   "name": "Heirloom Chest (heirloom)",
+   "ko": "Heirloom Chest (heirloom)",
+   "region": "shared",
+   "checked": "2026-12-02",
+   "unsure": "The wiki lists the trap as 25% Bleed and 25% Blight next to 75% heirlooms; read here as a 25% trap split evenly.",
+   "unsure_ko": "위키에는 가보 75% 옆에 출혈 25%·중독 25%로 적혀 있음. 여기선 함정 25%를 반반으로 해석.",
+   "description": "A chest with your family's sigil.",
+   "options": [
+    {
+     "activator": "skeletonKey",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Heirlooms",
+       "amount": 4
+      }
+     ]
+    },
+    {
+     "activator": "antivenom",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Heirlooms",
+       "amount": 3
+      }
+     ]
+    },
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 75,
+       "label": "Heirlooms",
+       "amount": 2
+      },
+      {
+       "chance": 12.5,
+       "label": "Bleed (trapped)"
+      },
+      {
+       "chance": 12.5,
+       "label": "Blight (trapped)"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "heirloom-chest-loot",
+   "name": "Heirloom Chest (loot)",
+   "ko": "Heirloom Chest (loot)",
+   "region": "shared",
+   "checked": "2026-12-02",
+   "description": "A chest with your family's sigil.",
+   "options": [
+    {
+     "activator": "skeletonKey",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Any loot",
+       "amount": 3
+      }
+     ]
+    },
+    {
+     "activator": "shovel",
+     "outcomes": [
+      {
+       "chance": 66.7,
+       "label": "Any loot",
+       "amount": 2
+      },
+      {
+       "chance": 33.3,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 50,
+       "label": "Any loot",
+       "amount": 2
+      },
+      {
+       "chance": 25,
+       "label": "Bleed (trapped)"
+      },
+      {
+       "chance": 25,
+       "label": "Blight (trapped)"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "sack",
+   "name": "Sack",
+   "ko": "자루",
+   "region": "shared",
+   "checked": "2026-12-02",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 75,
+       "label": "Gold"
+      },
+      {
+       "chance": 25,
+       "label": "Nothing"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "sconce",
+   "name": "Sconce",
+   "ko": "벽 촛대",
+   "region": "shared",
+   "checked": "2026-12-02",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Torch"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "shamblers-altar",
+   "name": "Shambler's Altar",
+   "ko": "섐블러의 제단",
+   "region": "shared",
+   "checked": "2026-12-02",
+   "description": "It says: \"The sacrifice of fire is the gate to ruin! Place a torch if you crave the void!\"",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "torch",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Summon Shambler"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "unlocked-strongbox",
+   "name": "Unlocked Strongbox",
+   "ko": "열린 금고",
+   "region": "shared",
+   "checked": "2026-12-02",
+   "description": "A long-forgotten strongbox sits on the cold stone floor, its contents unknown.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 75,
+       "label": "Any loot",
+       "amount": 2
+      },
+      {
+       "chance": 25,
+       "label": "Blight (trapped)"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "ruins-alchemy-table",
+   "name": "Alchemy Table",
+   "ko": "연금술 탁자",
+   "region": "ruins",
+   "checked": "2026-12-02",
+   "description": "A partially intact set of experimental equipment.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 50,
+       "label": "Blight"
+      },
+      {
+       "chance": 25,
+       "label": "Gold or gems"
+      },
+      {
+       "chance": 25,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "torch",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Set light to 100"
+      }
+     ]
+    },
+    {
+     "activator": "medicinalHerb",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Gold or gems",
+       "amount": 2
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "ruins-altar-of-light",
+   "name": "Altar of Light",
+   "ko": "빛의 제단",
+   "region": "ruins",
+   "checked": "2026-12-02",
+   "description": "A small holy altar seems out of place against the backdrop of corruption.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Buff 20 DMG until camp"
+      }
+     ]
+    },
+    {
+     "activator": "holyWater",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Buff 30 DMG until camp"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "ruins-bookshelf",
+   "name": "Bookshelf",
+   "ko": "책장",
+   "region": "ruins",
+   "checked": "2026-12-02",
+   "description": "A bookshelf full of old, leather-bound books.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 20,
+       "label": "Scouting"
+      },
+      {
+       "chance": 20,
+       "label": "Stress +15"
+      },
+      {
+       "chance": 13.3,
+       "label": "Gain random positive quirk"
+      },
+      {
+       "chance": 6.7,
+       "label": "Gain random negative quirk"
+      },
+      {
+       "chance": 20,
+       "label": "Journal entry"
+      },
+      {
+       "chance": 20,
+       "label": "Nothing"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "ruins-confession-booth",
+   "name": "Confession Booth",
+   "ko": "고해실",
+   "region": "ruins",
+   "checked": "2026-12-02",
+   "description": "A forsaken confession booth. It hasn't been used in years.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 50,
+       "label": "Stress +15"
+      },
+      {
+       "chance": 25,
+       "label": "Gold/trinket x6 + journal entry"
+      },
+      {
+       "chance": 25,
+       "label": "Purge a negative quirk"
+      }
+     ]
+    },
+    {
+     "activator": "holyWater",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Stress heal 30"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "ruins-decorative-urn",
+   "name": "Decorative Urn",
+   "ko": "장식 항아리",
+   "region": "ruins",
+   "checked": "2026-12-02",
+   "description": "An urn holds ashes of the departed.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 44.4,
+       "label": "Gems/trinket x1 + gems x2"
+      },
+      {
+       "chance": 22.2,
+       "label": "Blight"
+      },
+      {
+       "chance": 7.4,
+       "label": "Creeping Cough disease"
+      },
+      {
+       "chance": 3.7,
+       "label": "Random disease"
+      },
+      {
+       "chance": 22.2,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "holyWater",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Gems/trinket x2 + gems x2"
+      }
+     ]
+    },
+    {
+     "activator": "shovel",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Gain Guilty Conscience negative quirk"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "ruins-holy-fountain",
+   "name": "Holy Fountain",
+   "ko": "성스러운 샘",
+   "region": "ruins",
+   "checked": "2026-12-02",
+   "description": "An ornate fountain of holy purport.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 50,
+       "label": "Heal 10 stress, cure status effect, heal 5 HP"
+      },
+      {
+       "chance": 50,
+       "label": "Gold or gems"
+      }
+     ]
+    },
+    {
+     "activator": "holyWater",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Heal 20 stress, cure status effect, heal 12 HP"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "ruins-iron-maiden",
+   "name": "Iron Maiden",
+   "ko": "철의 처녀",
+   "region": "ruins",
+   "checked": "2026-12-02",
+   "description": "A rusty iron maiden stands against the wall, clasped shut.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 40,
+       "label": "Any loot",
+       "amount": 2
+      },
+      {
+       "chance": 20,
+       "label": "Gain Claustrophobia negative quirk"
+      },
+      {
+       "chance": 13.3,
+       "label": "Tetanus disease"
+      },
+      {
+       "chance": 6.7,
+       "label": "Random disease"
+      },
+      {
+       "chance": 20,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "medicinalHerb",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Any loot",
+       "amount": 2
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "ruins-locked-display-cabinet",
+   "name": "Locked Display Cabinet",
+   "ko": "잠긴 진열장",
+   "region": "ruins",
+   "checked": "2026-12-02",
+   "description": "There could be valuables left inside, but this cabinet is locked.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 50,
+       "label": "Bleed (trapped)"
+      },
+      {
+       "chance": 50,
+       "label": "Blight (trapped)"
+      }
+     ]
+    },
+    {
+     "activator": "skeletonKey",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Gold/heirlooms x3 + gold/gems x2"
+      }
+     ]
+    },
+    {
+     "activator": "shovel",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Gold/heirlooms x2 + gold/gems x2"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "ruins-locked-sarcophagus",
+   "name": "Locked Sarcophagus",
+   "ko": "잠긴 석관",
+   "region": "ruins",
+   "checked": "2026-12-02",
+   "description": "An ornate sarcophagus. It's locked.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 50,
+       "label": "Bleed (trapped)"
+      },
+      {
+       "chance": 50,
+       "label": "Blight (trapped)"
+      }
+     ]
+    },
+    {
+     "activator": "skeletonKey",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Gold/heirlooms x2 + gold/trinket x1"
+      }
+     ]
+    },
+    {
+     "activator": "shovel",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Gold/heirlooms x1 + gold/trinket x1"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "ruins-sarcophagus",
+   "name": "Sarcophagus",
+   "ko": "석관",
+   "region": "ruins",
+   "checked": "2026-12-02",
+   "description": "An ornate sarcophagus. It is slightly ajar.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 60,
+       "label": "Gold or heirlooms",
+       "amount": 2
+      },
+      {
+       "chance": 20,
+       "label": "Gain Thanatophobia negative quirk"
+      },
+      {
+       "chance": 20,
+       "label": "Nothing"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "ruins-suit-of-armor",
+   "name": "Suit of Armor",
+   "ko": "갑옷",
+   "region": "ruins",
+   "checked": "2026-12-02",
+   "description": "An antique suit of armor stands amidst the ruins.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 75,
+       "label": "Buff 10 DODGE, 15% PROT until camp"
+      },
+      {
+       "chance": 12.5,
+       "label": "Gain Ruins Adventurer positive quirk"
+      },
+      {
+       "chance": 12.5,
+       "label": "Gain Ruins Tactician positive quirk"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "warrens-bone-altar",
+   "name": "Bone Altar",
+   "ko": "뼈 제단",
+   "region": "warrens",
+   "checked": "2026-12-02",
+   "description": "A dark altar with skulls prominently on display. A strange power can be felt in its presence.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Buff +15% DMG, +10 ACC, +5% CRT, Cure Status Effects"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
+   ]
+  },
+  {
+   "id": "warrens-dinner-cart",
+   "name": "Dinner Cart",
+   "ko": "음식 수레",
+   "region": "warrens",
+   "checked": "2026-12-02",
+   "unsure": "Gamepressure lists the 12.5% disease as random; the wiki (checked Nov 2026) says The Black Plague. Herbs result from Gamepressure (Companion had gold, food or trinket x2).",
+   "unsure_ko": "12.5% 질병: 고게임프레셔는 무작위 질병, 위키(11월 확인)는 흑사병. 약초 결과는 고게임프레셔 기준 (이전 데이터: 금화/식량/장신구 ×2).",
+   "description": "A cart of human remains. It looks much like a feeding trough. Disgusting.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 37.5,
+       "label": "Food + gold or trinket"
+      },
+      {
+       "chance": 25,
+       "label": "Blight"
+      },
+      {
+       "chance": 12.5,
+       "label": "The Black Plague disease"
+      },
+      {
+       "chance": 25,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "medicinalHerb",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Food x3 + gold/supplies x1"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
+   ]
+  },
+  {
+   "id": "warrens-makeshift-dining-table",
+   "name": "Makeshift Dining Table",
+   "ko": "임시 식탁",
+   "region": "warrens",
+   "checked": "2026-12-02",
+   "description": "An oddly assembled dining table. There might still be food scraps around.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 25,
+       "label": "Food + gold or supplies",
+       "amount": 1
+      },
+      {
+       "chance": 25,
+       "label": "Blight"
+      },
+      {
+       "chance": 25,
+       "label": "Tapeworm disease"
+      },
+      {
+       "chance": 25,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "medicinalHerb",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Food x2 + gold/supplies x1"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
+   ]
+  },
+  {
+   "id": "warrens-moonshine-barrel",
+   "name": "Moonshine Barrel",
+   "ko": "밀주 통",
+   "region": "warrens",
+   "checked": "2026-12-02",
+   "unsure": "Herbs: Darkest Companion says +30% DMG until camp, Gamepressure says -30% DMG. Not settled; the wiki Warrens section could not be read.",
+   "unsure_ko": "약초 결과가 출처마다 다름: Darkest Companion은 캠프까지 피해 +30%, 고게임프레셔는 피해 -30%. 위키 미확인.",
+   "description": "A barrel that reeks of powerful liquors.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 33.3,
+       "label": "Food x1 + gold/supplies x1"
+      },
+      {
+       "chance": 33.3,
+       "label": "Blight"
+      },
+      {
+       "chance": 11.1,
+       "label": "Gain Tippler negative quirk"
+      },
+      {
+       "chance": 22.2,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "medicinalHerb",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Buff 30% DMG until camp"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
+   ]
+  },
+  {
+   "id": "warrens-occult-scrawlings",
+   "name": "Occult Scrawlings",
+   "ko": "오컬트 낙서",
+   "region": "warrens",
+   "checked": "2026-12-02",
+   "description": "Scrawlings written on what looks like stretched and tanned human flesh...",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 33.3,
+       "label": "Gain random positive quirk",
+       "amount": 1
+      },
+      {
+       "chance": 25,
+       "label": "Stress +25"
+      },
+      {
+       "chance": 16.7,
+       "label": "Gain random negative quirk"
+      },
+      {
+       "chance": 25,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "holyWater",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Debuff 20 DODGE"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
+   ]
+  },
+  {
+   "id": "warrens-pile-of-bones",
+   "name": "Pile of Bones",
+   "ko": "뼈 무더기",
+   "region": "warrens",
+   "checked": "2026-12-02",
+   "description": "All that's left of a previous adventurer, perhaps.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 25,
+       "label": "Any loot",
+       "amount": 2
+      },
+      {
+       "chance": 25,
+       "label": "Random disease"
+      },
+      {
+       "chance": 25,
+       "label": "Gain Bloodthirsty negative quirk"
+      },
+      {
+       "chance": 25,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "holyWater",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Any loot",
+       "amount": 2
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
+   ]
+  },
+  {
+   "id": "warrens-pile-of-scrolls",
+   "name": "Pile of Scrolls",
+   "ko": "두루마리 더미",
+   "region": "warrens",
+   "checked": "2026-12-02",
+   "description": "A bunch of scrolls. The cursive is sloppy and difficult to read.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 28.6,
+       "label": "Scouting"
+      },
+      {
+       "chance": 14.3,
+       "label": "Stress +15"
+      },
+      {
+       "chance": 9.5,
+       "label": "Gain random positive quirk"
+      },
+      {
+       "chance": 4.8,
+       "label": "Gain random negative quirk"
+      },
+      {
+       "chance": 14.3,
+       "label": "Journal entry"
+      },
+      {
+       "chance": 28.6,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "torch",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Purge a negative quirk"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
+   ]
+  },
+  {
+   "id": "warrens-rack-of-blades",
+   "name": "Rack of Blades",
+   "ko": "칼날 진열대",
+   "region": "warrens",
+   "checked": "2026-12-02",
+   "description": "A rack of dulled, rusty knives. They are covered in fresh blood.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 40,
+       "label": "Gold/gems x1 + food x1"
+      },
+      {
+       "chance": 40,
+       "label": "Bleed"
+      },
+      {
+       "chance": 20,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "bandage",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Gold/gems x2 + food x1"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
+   ]
+  },
+  {
+   "id": "warrens-sacrificial-stone",
+   "name": "Sacrificial Stone",
+   "ko": "제물석",
+   "region": "warrens",
+   "checked": "2026-12-02",
+   "description": "A stone used for ancient, barbaric rituals.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 50,
+       "label": "Stress +50"
+      },
+      {
+       "chance": 25,
+       "label": "Purge a negative quirk"
+      },
+      {
+       "chance": 12.5,
+       "label": "Gain Warrens Explorer positive quirk"
+      },
+      {
+       "chance": 12.5,
+       "label": "Gain Warrens Scrounger positive quirk"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
+   ]
+  },
+  {
+   "id": "stack-of-books",
+   "name": "Stack of Books",
+   "ko": "책 더미",
+   "region": "shared",
+   "checked": "2026-12-02",
+   "description": "A stack of literary treasures in an unlikely location.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 22.2,
+       "label": "Gain random positive quirk"
+      },
+      {
+       "chance": 22.2,
+       "label": "Stress +25"
+      },
+      {
+       "chance": 11.1,
+       "label": "Gain random negative quirk"
+      },
+      {
+       "chance": 11.1,
+       "label": "Decrease light by 25"
+      },
+      {
+       "chance": 16.7,
+       "label": "Journal entry"
+      },
+      {
+       "chance": 16.7,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "torch",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Stress +100"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "weald-ancient-coffin",
+   "name": "Ancient Coffin",
+   "ko": "고대 관",
+   "region": "weald",
+   "checked": "2026-12-02",
+   "description": "An old coffin. It is slightly ajar.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 50,
+       "label": "Gold or heirlooms",
+       "amount": 2
+      },
+      {
+       "chance": 8.3,
+       "label": "Gain Weald Adventurer positive quirk"
+      },
+      {
+       "chance": 8.3,
+       "label": "Gain Weald Explorer positive quirk"
+      },
+      {
+       "chance": 33.3,
+       "label": "Nothing"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
+   ]
+  },
+  {
+   "id": "weald-beast-carcass",
+   "name": "Beast Carcass",
+   "ko": "짐승 사체",
+   "region": "weald",
+   "checked": "2026-12-02",
+   "description": "Something has recently mutilated this creature...",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 42.9,
+       "label": "Food"
+      },
+      {
+       "chance": 19,
+       "label": "Random disease"
+      },
+      {
+       "chance": 9.5,
+       "label": "Rabies disease"
+      },
+      {
+       "chance": 14.3,
+       "label": "Gain Zoophobia negative quirk"
+      },
+      {
+       "chance": 14.3,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "medicinalHerb",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Food",
+       "amount": 2
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
+   ]
+  },
+  {
+   "id": "weald-eerie-spiderweb",
+   "name": "Eerie Spiderweb",
+   "ko": "으스스한 거미줄",
+   "region": "weald",
+   "checked": "2026-12-02",
+   "description": "A spiderweb with a strange glow to it. There might be something behind it.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 40,
+       "label": "Gold/gems x1 + gems/trinket x1"
+      },
+      {
+       "chance": 10,
+       "label": "Gain Slow Reflexes negative quirk"
+      },
+      {
+       "chance": 10,
+       "label": "Gain Slowdraw negative quirk"
+      },
+      {
+       "chance": 40,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "bandage",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Gold/gems x2 + gems/trinket x1"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
+   ]
+  },
+  {
+   "id": "weald-left-luggage",
+   "name": "Left Luggage",
+   "ko": "버려진 짐",
+   "region": "weald",
+   "checked": "2026-12-02",
+   "unsure": "Bare hands 50% = any loot x4 per Gamepressure (Darkest Companion had x1). Wiki not checked.",
+   "unsure_ko": "맨손 50% 전리품 ×4는 고게임프레셔 기준 (이전 데이터는 ×1). 위키 미확인.",
+   "description": "Someone dropped this recently. Probably on the run. It has a lock on it.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 50,
+       "label": "Any loot x4 + journal entry"
+      },
+      {
+       "chance": 50,
+       "label": "Blight"
+      }
+     ]
+    },
+    {
+     "activator": "skeletonKey",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Any loot",
+       "amount": 3
+      }
+     ]
+    },
+    {
+     "activator": "antivenom",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Any loot",
+       "amount": 3
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
+   ]
+  },
+  {
+   "id": "weald-mummified-remains",
+   "name": "Mummified Remains",
+   "ko": "미라화된 유해",
+   "region": "weald",
+   "checked": "2026-12-02",
+   "description": "Ancient remains. The body looks well preserved.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 40,
+       "label": "Gold or trinket"
+      },
+      {
+       "chance": 40,
+       "label": "Blight"
+      },
+      {
+       "chance": 20,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "bandage",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Gold or trinket",
+       "amount": 2
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
+   ]
+  },
+  {
+   "id": "weald-old-tree",
+   "name": "Old Tree",
+   "ko": "고목",
+   "region": "weald",
+   "checked": "2026-12-02",
+   "description": "This tree has a huge hole in the trunk. Perhaps there's something inside...",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 50,
+       "label": "Any loot",
+       "amount": 2
+      },
+      {
+       "chance": 25,
+       "label": "Blight"
+      },
+      {
+       "chance": 25,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "antivenom",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Any loot",
+       "amount": 3
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
+   ]
+  },
+  {
+   "id": "weald-pristine-fountain",
+   "name": "Pristine Fountain",
+   "ko": "깨끗한 샘",
+   "region": "weald",
+   "checked": "2026-12-02",
+   "description": "A beautiful fountain. It looks unaffected by the surrounding chaos.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Stress heal 20"
+      }
+     ]
+    },
+    {
+     "activator": "holyWater",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Stress heal 30"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
+   ]
+  },
+  {
+   "id": "weald-shallow-grave",
+   "name": "Shallow Grave",
+   "ko": "얕은 무덤",
+   "region": "weald",
+   "checked": "2026-12-02",
+   "description": "A grave, dug in haste.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 50,
+       "label": "Blight"
+      },
+      {
+       "chance": 50,
+       "label": "Random disease"
+      }
+     ]
+    },
+    {
+     "activator": "shovel",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Gems or heirlooms",
+       "amount": 3
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
+   ]
+  },
+  {
+   "id": "weald-travelers-tent",
+   "name": "Traveler's Tent",
+   "ko": "여행자의 천막",
+   "region": "weald",
+   "checked": "2026-12-02",
+   "unsure": "Loot amount per Gamepressure (x4 + x4); Darkest Companion had x2. Wiki not checked.",
+   "unsure_ko": "전리품 수량은 고게임프레셔 기준 (×4 + ×4). 이전 데이터는 ×2. 위키 미확인.",
+   "description": "Someone has camped here recently.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 37.5,
+       "label": "Gold/supplies x4 + gold/heirlooms x4"
+      },
+      {
+       "chance": 37.5,
+       "label": "Scouting"
+      },
+      {
+       "chance": 12.5,
+       "label": "Stress +25"
+      },
+      {
+       "chance": 12.5,
+       "label": "Nothing"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
+   ]
+  },
+  {
+   "id": "weald-troubling-effigy",
+   "name": "Troubling Effigy",
+   "ko": "불길한 인형",
+   "region": "weald",
+   "checked": "2026-12-02",
+   "description": "An unsettling effigy erected in service to a mysterious god.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 18.7,
+       "label": "Gain random positive quirk"
+      },
+      {
+       "chance": 18.7,
+       "label": "Gain random negative quirk"
+      },
+      {
+       "chance": 18.7,
+       "label": "Bleed"
+      },
+      {
+       "chance": 9.4,
+       "label": "Blight"
+      },
+      {
+       "chance": 9.4,
+       "label": "Stress +15"
+      },
+      {
+       "chance": 25,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "holyWater",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Gain random positive quirk"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
+   ]
+  },
+  {
+   "id": "cove-barnacle-crusted-chest",
+   "name": "Barnacle Crusted Chest",
+   "ko": "따개비 낀 상자",
+   "region": "cove",
+   "checked": "2026-12-02",
+   "description": "A treasure chest blanketed in barnacles.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 50,
+       "label": "Gold, gems, heirlooms or supplies",
+       "amount": 2
+      },
+      {
+       "chance": 25,
+       "label": "Bleed"
+      },
+      {
+       "chance": 25,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "shovel",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Any loot",
+       "amount": 3
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://www.gamepressure.com/darkestdungeon/the-cove/z48363"
+   ]
+  },
+  {
+   "id": "cove-bas-relief",
+   "name": "Bas-Relief",
+   "ko": "얕은 돋을새김",
+   "region": "cove",
+   "checked": "2026-12-02",
+   "unsure": "Gamepressure: 66.7% positive / 33.3% negative quirk, no disease. Kept the wiki split (Nov 2026).",
+   "unsure_ko": "고게임프레셔는 긍정 66.7%/부정 33.3%(질병 없음). 위키(11월 확인) 기준 유지.",
+   "description": "A puzzingly ancient sculpture of dizzying implication...",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 66.7,
+       "label": "Gain random positive quirk"
+      },
+      {
+       "chance": 22.2,
+       "label": "Gain random negative quirk"
+      },
+      {
+       "chance": 11.1,
+       "label": "Random disease"
+      }
+     ]
+    },
+    {
+     "activator": "shovel",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Stress +100"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://www.gamepressure.com/darkestdungeon/the-cove/z48363"
+   ]
+  },
+  {
+   "id": "cove-brackish-tidepool",
+   "name": "Brackish Tide Pool",
+   "ko": "짠물 웅덩이",
+   "region": "cove",
+   "checked": "2026-12-02",
+   "unsure": "Antivenom: Gamepressure gives both stress -5 and heal 5 HP. Kept the wiki 50/50 split (Nov 2026).",
+   "unsure_ko": "해독제: 고게임프레셔는 스트레스 -5와 HP 5 회복을 둘 다 줌. 위키(11월 확인)의 50/50 유지.",
+   "description": "A pool of water cupped in smooth stone. Its color looks sightly off...",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 75,
+       "label": "Buff 33% Bleed, Blight, Disease and Debuff resist until camp"
+      },
+      {
+       "chance": 25,
+       "label": "Random disease"
+      }
+     ]
+    },
+    {
+     "activator": "antivenom",
+     "outcomes": [
+      {
+       "chance": 50,
+       "label": "Heal 5 HP"
+      },
+      {
+       "chance": 50,
+       "label": "Stress heal 6"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://www.gamepressure.com/darkestdungeon/the-cove/z48363"
+   ]
+  },
+  {
+   "id": "cove-eerie-coral",
+   "name": "Eerie Coral",
+   "ko": "으스스한 산호",
+   "region": "cove",
+   "checked": "2026-12-02",
+   "unsure": "Herbs: Darkest Companion says purge a negative quirk, Gamepressure says stress -5 and heal 5 HP. Not settled.",
+   "unsure_ko": "약초 결과가 출처마다 다름: Darkest Companion은 부정 기벽 1개 제거, 고게임프레셔는 스트레스 -5·HP 5 회복. 미확정.",
+   "description": "There is something odd about this coral.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 50,
+       "label": "Stress heal 10"
+      },
+      {
+       "chance": 25,
+       "label": "Stress +25"
+      },
+      {
+       "chance": 25,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "medicinalHerb",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Purge a negative quirk"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://www.gamepressure.com/darkestdungeon/the-cove/z48363"
+   ]
+  },
+  {
+   "id": "cove-fish-idol",
+   "name": "Fish Idol",
+   "ko": "물고기 우상",
+   "region": "cove",
+   "checked": "2026-12-02",
+   "description": "A strange presence is felt near this statue of worship.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 50,
+       "label": "Debuff -25% DMG, -10 ACC until camp"
+      },
+      {
+       "chance": 50,
+       "label": "Debuff -12 DODGE until camp"
+      }
+     ]
+    },
+    {
+     "activator": "holyWater",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Buff 18% DMG until camp"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://www.gamepressure.com/darkestdungeon/the-cove/z48363"
+   ]
+  },
+  {
+   "id": "cove-giant-fish-carcass",
+   "name": "Fish Carcass",
+   "ko": "물고기 사체",
+   "region": "cove",
+   "checked": "2026-12-02",
+   "description": "A stuffed sea creature has washed ashore. Wonder that it ate...",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 16.7,
+       "label": "Gold, gems or supplies"
+      },
+      {
+       "chance": 16.7,
+       "label": "The Red Plague disease"
+      },
+      {
+       "chance": 11.1,
+       "label": "Blight"
+      },
+      {
+       "chance": 5.6,
+       "label": "Bleed"
+      },
+      {
+       "chance": 50,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "medicinalHerb",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Gems or trinkets ×2, gems or gold, supplies ×2"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://www.gamepressure.com/darkestdungeon/the-cove/z48363"
+   ]
+  },
+  {
+   "id": "cove-giant-oyster",
+   "name": "Giant Oyster",
+   "ko": "거대 굴",
+   "region": "cove",
+   "checked": "2026-12-02",
+   "description": "A live oyster. Who knows what value it hides...",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 40,
+       "label": "Gold or trinket",
+       "amount": 2
+      },
+      {
+       "chance": 40,
+       "label": "Bleed"
+      },
+      {
+       "chance": 20,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "shovel",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Gold or trinket",
+       "amount": 3
+      }
+     ]
+    },
+    {
+     "activator": "dogTreats",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Buff 25 DODGE"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://www.gamepressure.com/darkestdungeon/the-cove/z48363"
+   ]
+  },
+  {
+   "id": "cove-ships-figurehead",
+   "name": "Ship's Figurehead",
+   "ko": "선수상",
+   "region": "cove",
+   "checked": "2026-12-02",
+   "description": "The figurehead emits a marvelous aura.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 66.7,
+       "label": "Stress heal 25-30"
+      },
+      {
+       "chance": 33.3,
+       "label": "Buff 20% DMG, 4 SPD until camp"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://www.gamepressure.com/darkestdungeon/the-cove/z48363"
+   ]
+  },
+  {
+   "id": "pile-of-strange-bones",
+   "name": "Pile of Strange Bones",
+   "ko": "기묘한 뼈 무더기",
+   "region": "courtyard",
+   "dlc": "crimson-court",
+   "checked": "2026-12-02",
+   "description": "A heap of peculiar bones and dusty sinew litters the floor.",
+   "options": [
+    {
+     "activator": "bandage",
+     "outcomes": [
+      {
+       "chance": 50,
+       "label": "Any loot"
+      },
+      {
+       "chance": 50,
+       "label": "The Blood"
+      }
+     ]
+    },
+    {
+     "activator": "theBlood",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Fight: Supplicant, Sycophant, Esquire"
+      }
+     ]
+    },
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 50,
+       "label": "Bleed"
+      },
+      {
+       "chance": 20,
+       "label": "Any loot + 16.7% The Blood",
+       "amount": 2
+      },
+      {
+       "chance": 10,
+       "label": "Crimson Curse"
+      },
+      {
+       "chance": 20,
+       "label": "Nothing"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://www.gamepressure.com/darkestdungeon/curios-and-obstacles/z39dc3"
+   ]
+  },
+  {
+   "id": "bloodflowers",
+   "name": "Bloodflowers",
+   "ko": "피꽃",
+   "region": "courtyard",
+   "dlc": "crimson-court",
+   "checked": "2026-12-02",
+   "unsure": "Shovel: Gamepressure says 66.7% gems/heirlooms x2, 33.3% any loot x1; Companion says heirlooms x2 + any loot x1. Not settled.",
+   "unsure_ko": "삽 결과가 출처마다 다름: 고게임프레셔는 66.7% 보석/가보 ×2, 33.3% 전리품 ×1. 이전 데이터는 가보 ×2 + 전리품 ×1. 미확정.",
+   "description": "The soil is soaked through with half-clotted blood which seemingly feeds these vital blooms.",
+   "options": [
+    {
+     "activator": "shovel",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Heirlooms x2 + any loot x1"
+      }
+     ]
+    },
+    {
+     "activator": "holyWater",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Stress +15"
+      }
+     ]
+    },
+    {
+     "activator": "theBlood",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Nothing"
+      }
+     ]
+    },
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 38.5,
+       "label": "Stress +15"
+      },
+      {
+       "chance": 23.1,
+       "label": "Scouting"
+      },
+      {
+       "chance": 15.3,
+       "label": "Any loot + 16.7% The Blood",
+       "amount": 2
+      },
+      {
+       "chance": 5.1,
+       "label": "Tetanus disease"
+      },
+      {
+       "chance": 2.5,
+       "label": "Random disease"
+      },
+      {
+       "chance": 15.3,
+       "label": "Nothing"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://www.gamepressure.com/darkestdungeon/curios-and-obstacles/z39dc3"
+   ]
+  },
+  {
+   "id": "damned-fountain",
+   "name": "Damned Fountain",
+   "ko": "저주받은 분수",
+   "region": "courtyard",
+   "dlc": "crimson-court",
+   "checked": "2026-12-02",
+   "unsure": "Wiki loot row says 'Any Loot x2 + 16.7% Bleed'; may be a typo for The Blood (other Courtyard curios use '+16.7% The Blood'). Kept as written.",
+   "description": "A bubbling fountain spews crimson ichor from some damnable source.",
+   "options": [
+    {
+     "activator": "holyWater",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Stress heal 30"
+      }
+     ]
+    },
+    {
+     "activator": "torch",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Stress +5"
+      }
+     ]
+    },
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 60,
+       "label": "Bleed"
+      },
+      {
+       "chance": 20,
+       "label": "Crimson Curse"
+      },
+      {
+       "chance": 20,
+       "label": "Any loot + 16.7% Bleed",
+       "amount": 2
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://www.gamepressure.com/darkestdungeon/curios-and-obstacles/z39dc3"
+   ]
+  },
+  {
+   "id": "disturbing-diversion",
+   "name": "Disturbing Diversion",
+   "ko": "불온한 여흥",
+   "region": "courtyard",
+   "dlc": "crimson-court",
+   "checked": "2026-12-02",
+   "unsure": "Stress: Companion/wiki +25, Gamepressure +15.",
+   "unsure_ko": "스트레스 수치: 이전 데이터(위키) +25, 고게임프레셔 +15.",
+   "description": "Mouldering evidence of a society's depravity.",
+   "options": [
+    {
+     "activator": "shovel",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Heirlooms",
+       "amount": 3
+      }
+     ]
+    },
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 40,
+       "label": "Stress +25"
+      },
+      {
+       "chance": 15,
+       "label": "Random positive quirk"
+      },
+      {
+       "chance": 15,
+       "label": "Random negative quirk"
+      },
+      {
+       "chance": 10,
+       "label": "Any loot x2 + 16.7% The Blood x2"
+      },
+      {
+       "chance": 20,
+       "label": "Nothing"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://www.gamepressure.com/darkestdungeon/curios-and-obstacles/z39dc3"
+   ]
+  },
+  {
+   "id": "forgotten-delicacies",
+   "name": "Forgotten Delicacies",
+   "ko": "잊힌 진미",
+   "region": "courtyard",
+   "dlc": "crimson-court",
+   "checked": "2026-12-02",
+   "unsure": "20% loot: Companion/wiki gold/supplies x4, Gamepressure x2.",
+   "unsure_ko": "20% 전리품: 이전 데이터(위키) 금화/보급품 ×4, 고게임프레셔 ×2.",
+   "description": "An anachronistic mixture of both rotted and fresh victuals adorn the cart.",
+   "options": [
+    {
+     "activator": "medicinalHerb",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Food x2 + gold/supplies x1"
+      }
+     ]
+    },
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 20,
+       "label": "Gold/supplies x4 + supplies x1 + 25% The Blood"
+      },
+      {
+       "chance": 20,
+       "label": "Negative quirk: Stress Eater"
+      },
+      {
+       "chance": 20,
+       "label": "Blight"
+      },
+      {
+       "chance": 13.3,
+       "label": "Crimson Curse"
+      },
+      {
+       "chance": 6.7,
+       "label": "Random disease"
+      },
+      {
+       "chance": 20,
+       "label": "Nothing"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://www.gamepressure.com/darkestdungeon/curios-and-obstacles/z39dc3"
+   ]
+  },
+  {
+   "id": "hooded-shrew",
+   "name": "Hooded Shrew",
+   "ko": "두건 쓴 뒤쥐",
+   "region": "courtyard",
+   "dlc": "crimson-court",
+   "checked": "2026-12-02",
+   "unsure": "Wiki by-hand odds sum to 93.1%; an outcome (~6.9%) is likely missing on the wiki.",
+   "description": "A mysterious figure, not fully human, not fully insect, kneels here on the ground.",
+   "options": [
+    {
+     "activator": "theBlood",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Non-set trinkets",
+       "amount": 2
+      }
+     ]
+    },
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 42.8,
+       "label": "Stress +15"
+      },
+      {
+       "chance": 28.5,
+       "label": "Any loot"
+      },
+      {
+       "chance": 7.6,
+       "label": "Random disease"
+      },
+      {
+       "chance": 14.2,
+       "label": "Nothing"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://www.gamepressure.com/darkestdungeon/curios-and-obstacles/z39dc3"
+   ]
+  },
+  {
+   "id": "throbbing-cocoons",
+   "name": "Throbbing Cocoons",
+   "ko": "고동치는 고치",
+   "region": "courtyard",
+   "dlc": "crimson-court",
+   "checked": "2026-12-02",
+   "description": "Shifting and bulging organisms hide behind translucent walls.",
+   "options": [
+    {
+     "activator": "torch",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Stress heal 30"
+      }
+     ]
+    },
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 75,
+       "label": "Fight: Supplicant, Sycophant, Esquire"
+      },
+      {
+       "chance": 12.5,
+       "label": "Any loot + 16.7% The Blood",
+       "amount": 3
+      },
+      {
+       "chance": 12.5,
+       "label": "Nothing"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://www.gamepressure.com/darkestdungeon/curios-and-obstacles/z39dc3"
+   ]
+  },
+  {
+   "id": "thronging-hive",
+   "name": "Thronging Hive",
+   "ko": "우글거리는 벌집",
+   "region": "courtyard",
+   "dlc": "crimson-court",
+   "checked": "2026-12-02",
+   "description": "The hive is twisted and unnatural - the work of cursed vermin.",
+   "options": [
+    {
+     "activator": "torch",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Any loot + 16.7% The Blood",
+       "amount": 3
+      }
+     ]
+    },
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 75,
+       "label": "Any loot + 20% The Blood",
+       "amount": 2
+      },
+      {
+       "chance": 25,
+       "label": "Bleed"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://www.gamepressure.com/darkestdungeon/curios-and-obstacles/z39dc3"
+   ]
+  },
+  {
+   "id": "wine-crate",
+   "name": "Wine Crate",
+   "ko": "와인 상자",
+   "region": "courtyard",
+   "dlc": "crimson-court",
+   "checked": "2026-12-02",
+   "description": "You can see that some of the bottles are still intact.",
+   "options": [
+    {
+     "activator": "shovel",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Firewood"
+      }
+     ]
+    },
+    {
+     "activator": "antivenom",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Stress heal 30"
+      }
+     ]
+    },
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 41.7,
+       "label": "The Blood (33.3%) x2 + any loot x1 + gold/supplies x4"
+      },
+      {
+       "chance": 16.7,
+       "label": "Crimson Curse"
+      },
+      {
+       "chance": 16.7,
+       "label": "Negative quirk: Tippler"
+      },
+      {
+       "chance": 8.3,
+       "label": "Scouting"
+      },
+      {
+       "chance": 8.3,
+       "label": "Bleed"
+      },
+      {
+       "chance": 8.3,
+       "label": "Nothing"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://darkestdungeon.wiki.gg/wiki/The_Courtyard",
+    "https://www.gamepressure.com/darkestdungeon/curios-and-obstacles/z39dc3"
+   ]
+  },
+  {
+   "id": "wizened-shrew",
+   "name": "Wizened Shrew",
+   "ko": "쭈글쭈글한 뒤쥐",
+   "region": "courtyard",
+   "dlc": "crimson-court",
+   "checked": "2026-12-02",
+   "unsure": "Wiki lists two separate 'Nothing' rows (33.3% + 16.7%); first one's flavor implies a positive effect but none is given.",
+   "description": "This appears to be an elderly but shunned member of this damned court.",
+   "options": [
+    {
+     "activator": "theBlood",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Non-set trinkets",
+       "amount": 3
+      }
+     ]
+    },
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 33.3,
+       "label": "Scouting"
+      },
+      {
+       "chance": 16.7,
+       "label": "Random disease"
+      },
+      {
+       "chance": 33.3,
+       "label": "Nothing (strange ritual, 'results seem positive')"
+      },
+      {
+       "chance": 16.7,
+       "label": "Nothing"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://www.gamepressure.com/darkestdungeon/curios-and-obstacles/z39dc3"
+   ]
+  },
+  {
+   "id": "winemakers-reserve",
+   "name": "Winemaker's Reserve",
+   "ko": "양조가의 비장품",
+   "region": "courtyard",
+   "dlc": "crimson-court",
+   "where": "Only during 'Gather the Blood' quest",
+   "checked": "2026-12-02",
+   "description": "Bottles of The Blood disguised as wine.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "The Blood x3-5"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://darkestdungeon.wiki.gg/wiki/The_Courtyard",
+    "https://www.gamepressure.com/darkestdungeon/curios-and-obstacles/z39dc3"
+   ]
+  },
+  {
+   "id": "lost-treasure-box",
+   "name": "Lost Treasure Box",
+   "ko": "잃어버린 보물 상자",
+   "region": "courtyard",
+   "dlc": "crimson-court",
+   "where": "Treasure room. Tip: a key swaps the trinkets for random loot.",
+   "checked": "2026-12-02",
+   "description": "This chest must hold some kind of loot.",
+   "options": [
+    {
+     "activator": "skeletonKey",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Heirlooms x2 + any loot x1"
+      }
+     ]
+    },
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Any loot x1 + non-set trinket x2 + gems x1"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://darkestdungeon.wiki.gg/wiki/The_Courtyard",
+    "https://www.gamepressure.com/darkestdungeon/curios-and-obstacles/z39dc3"
+   ]
+  },
+  {
+   "id": "trinket-chest",
+   "name": "Trinket Chest",
+   "ko": "장신구 상자",
+   "region": "courtyard",
+   "dlc": "crimson-court",
+   "where": "Only during main Courtyard campaign (boss quests)",
+   "checked": "2026-12-02",
+   "options": [
+    {
+     "activator": "skeletonKey",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Heirlooms x2 + any loot x1"
+      }
+     ]
+    },
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Set trinket"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://darkestdungeon.wiki.gg/wiki/The_Courtyard",
+    "https://www.gamepressure.com/darkestdungeon/curios-and-obstacles/z39dc3"
+   ]
+  },
+  {
+   "id": "corrupted-harvest",
+   "name": "Corrupted Harvest",
+   "ko": "오염된 수확물",
+   "region": "farmstead",
+   "dlc": "color-of-madness",
+   "description": "Take up the axe. Blow off some steam.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Party stress heal 60"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Farmstead",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://www.gamepressure.com/darkestdungeon/new-curios/zdb17c"
+   ]
+  },
+  {
+   "id": "fresh-harvest",
+   "name": "Fresh Harvest",
+   "ko": "신선한 수확물",
+   "region": "farmstead",
+   "dlc": "color-of-madness",
+   "unsure": "Wiki doesn't say if single hero or party (Plentiful Bounty explicitly says party); likely single hero.",
+   "description": "Tantalizing provisions to renew a body.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Heal 90% max HP"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Farmstead",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://www.gamepressure.com/darkestdungeon/new-curios/zdb17c"
+   ]
+  },
+  {
+   "id": "gleaming-shards",
+   "name": "Gleaming Shards",
+   "ko": "빛나는 파편",
+   "region": "farmstead",
+   "dlc": "color-of-madness",
+   "description": "Glittering crystals spill onto the ground.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Comet Shards x5-15"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Farmstead",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://www.gamepressure.com/darkestdungeon/new-curios/zdb17c"
+   ]
+  },
+  {
+   "id": "millers-hearth",
+   "name": "Miller's Hearth",
+   "ko": "방앗간 주인의 화로",
+   "region": "farmstead",
+   "dlc": "color-of-madness",
+   "description": "The fireplace is slowly coming apart but looks functional.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Camp (acts as firewood)"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Farmstead",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://www.gamepressure.com/darkestdungeon/new-curios/zdb17c"
+   ]
+  },
+  {
+   "id": "plentiful-bounty",
+   "name": "Plentiful Bounty",
+   "ko": "풍성한 수확",
+   "region": "farmstead",
+   "dlc": "color-of-madness",
+   "description": "Tantalizing provisions to renew our energies.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Party heal 65% max HP"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Farmstead",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://www.gamepressure.com/darkestdungeon/new-curios/zdb17c"
+   ]
+  },
+  {
+   "id": "rotted-fare",
+   "name": "Rotted Fare",
+   "ko": "썩은 음식",
+   "region": "farmstead",
+   "dlc": "color-of-madness",
+   "unsure": "Wiki doesn't say single hero or party (Corrupted Harvest explicitly says party); likely single hero.",
+   "description": "Take up the hatchet. Blow off some steam.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Stress heal 100"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Farmstead",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://www.gamepressure.com/darkestdungeon/new-curios/zdb17c"
+   ]
+  },
+  {
+   "id": "stockpile",
+   "name": "Stockpile",
+   "ko": "비축품",
+   "region": "farmstead",
+   "dlc": "color-of-madness",
+   "description": "Useful supplies for this harrowing journey.",
+   "options": [
+    {
+     "activator": "skeletonKey",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Food x6-12 + any supplies + trinket"
+      }
+     ]
+    },
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 66.7,
+       "label": "Laudanum, medicinal herbs or food"
+      },
+      {
+       "chance": 33.3,
+       "label": "Nothing"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Farmstead",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://www.gamepressure.com/darkestdungeon/new-curios/zdb17c"
+   ]
+  },
+  {
+   "id": "mildred",
+   "name": "Mildred",
+   "ko": "밀드레드",
+   "region": "farmstead",
+   "dlc": "color-of-madness",
+   "description": "This anguished creature does not seem hostile, yet.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Mildred's Locket trinket (first time); any trinket or shards after"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Farmstead",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data",
+    "https://www.gamepressure.com/darkestdungeon/new-curios/zdb17c"
+   ]
+  },
+  {
+   "id": "brigands-tent",
+   "name": "Brigand's Tent",
+   "ko": "산적의 천막",
+   "region": "special",
+   "where": "Old Road (not in Stygian mode)",
+   "description": "Clearly where the ambushers camp.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Any loot",
+       "amount": 2
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
+   ]
+  },
+  {
+   "id": "bandits-trapped-chest",
+   "name": "Bandit's Trapped Chest",
+   "ko": "산적의 함정 상자",
+   "region": "special",
+   "where": "Old Road",
+   "description": "Something is not quite right with this one...",
+   "options": [
+    {
+     "activator": "skeletonKey",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Trinkets",
+       "amount": 2
+      }
+     ]
+    },
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Blight (trapped)"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
+   ]
+  },
+  {
+   "id": "ancestors-knapsack",
+   "name": "Ancestor's Knapsack",
+   "ko": "선조의 배낭",
+   "region": "special",
+   "where": "Darkest Dungeon or Wolves at the Door",
+   "description": "A chest untouched for centuries. There's a locked compartment on the side of it.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Gold/gems x5 + ancestral trinket x1"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
+   ]
+  },
+  {
+   "id": "forgotten-strongbox",
+   "name": "Forgotten Strongbox",
+   "ko": "잊힌 금고",
+   "region": "special",
+   "dlc": "crimson-court",
+   "where": "Courtyard boss (epic) quests; four variants, each gives its colored key",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Colored key for the boss quest"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
+   ]
+  },
+  {
+   "id": "iron-crown",
+   "name": "Iron Crown",
+   "ko": "철의 왕관",
+   "region": "special",
+   "where": "Darkest Dungeon, quest 2 (cannot interact without Hand of Glory)",
+   "description": "We can light this with a Hand of Glory.",
+   "options": [
+    {
+     "activator": "handOfGlory",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Quest progress 1/3"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
+   ]
+  },
+  {
+   "id": "locus-beacon",
+   "name": "Locus Beacon",
+   "ko": "궤적의 봉화",
+   "region": "special",
+   "where": "Darkest Dungeon, quest 3",
+   "description": "This must be it - the beginning of the end.",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Completes quest"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
+   ]
+  },
+  {
+   "id": "transcendent-terror",
+   "name": "Transcendent Terror",
+   "ko": "초월적 공포",
+   "region": "special",
+   "where": "Old Road (Stygian mode only)",
+   "description": "Surely nothing good can come of a dialogue with the dead...?",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Stress +100"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
+   ]
+  },
+  {
+   "id": "throbbing-cocoons-infestation",
+   "name": "Throbbing Cocoons (Infestation)",
+   "ko": "고동치는 고치 (감염)",
+   "region": "special",
+   "dlc": "crimson-court",
+   "where": "Base dungeons (corridor) at high Crimson Court infestation",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Fight: Gatekeeper + Manservants/Supplicants/Sycophants"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios",
+    "https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data"
+   ]
+  },
+  {
+   "id": "reliquary",
+   "name": "Reliquary",
+   "ko": "Reliquary",
+   "region": "special",
+   "quest": true,
+   "where": "Gather quests",
+   "options": [
+    {
+     "activator": "nothing",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Holy Relic (quest item)"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  },
+  {
+   "id": "corrupted-altar",
+   "name": "Corrupted Altar",
+   "ko": "Corrupted Altar",
+   "region": "special",
+   "quest": true,
+   "where": "Activate quests",
+   "options": [
+    {
+     "activator": "consecratedEssence",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Quest progress"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://darkestdungeon.wiki.gg/wiki/Curios"
+   ]
+  }
+ ]
+}
