@@ -1061,11 +1061,11 @@
       tags: ['weald', 'skirmish', 'quirks', 'curios'],
     },
     {
-      id: 'w06-roster',
+      id: 'w07-roster',
       date: '2026-12-02',
-      week: 6,
+      week: 7,
       kind: 'town',
-      title: { en: 'Week 6 roster: 15 / 15, character sheets', ko: '6주차 로스터: 15/15, 캐릭터창 갱신' },
+      title: { en: 'Week 7 roster: 15 / 15, character sheets', ko: '7주차 로스터: 15/15, 캐릭터창 갱신' },
       heroes: [
         {
           name: 'Reynauld', cls: 'Crusader', cls_ko: '성전사', title: 'Adventurer Crusader', resolve: 2,
@@ -1153,6 +1153,52 @@
           ko: '아직 고정 안 됨(제거 비용 저렴): 투를라빌 Thanatophobia·Weak Grip·God Fearing, 클라빌 Shocker·Unquiet Mind·Calm, 폰트 Enlightened·Winded·Germophobe, 페캉 Enlightened, 시그먼 Ascetic·Germophobe, 코르벳 Deviant Tastes.' },
       ],
       tags: ['roster', 'quirks', 'recruit'],
+    },
+    {
+      id: 'e07-warrens-scout',
+      date: '2026-12-02',
+      week: 7,
+      kind: 'expedition',
+      title: { en: 'Expedition 7: Warrens short scout (Victory)', ko: '원정 7: 사육장 짧은 정찰 (승리)' },
+      party: [
+        { name: 'Reynauld', cls: 'Crusader', cls_ko: '성전사', lvl: 2 },
+        { name: 'Dismas', cls: 'Highwayman', cls_ko: '노상강도', lvl: 3 },
+        { name: 'Pont', cls: 'Houndmaster', cls_ko: '사냥개 조련사', lvl: 2 },
+        { name: 'Claville', cls: 'Vestal', cls_ko: '성녀', lvl: 2 },
+      ],
+      newQuirks: [
+        { hero: 'Reynauld', neg: ['Necromania'] },
+        { hero: 'Pont', note: 'reached Resolve 2 · 결의 2 달성' },
+        { hero: 'Claville', note: 'lost Unquiet Mind (Pile of Scrolls) · 두루마리 더미로 불안한 마음 제거', pos: ['Cove Scrounger'] },
+      ],
+      stats: [
+        { en: 'Result', ko: '결과', value: 'Victory · 승리' },
+        { en: 'Quest', ko: '퀘스트', value: 'Warrens · Short · Scout (Apprentice)' },
+        { en: 'Quest reward', ko: '퀘스트 보상', value: '3,000 gold + 3 deeds + 1 trinket' },
+        { en: 'Collected treasure', ko: '획득 재화', value: '5,900' },
+        { en: 'Heirlooms (busts / portraits / deeds / crests)', ko: '가보 (흉상/초상화/증서/문장)', value: '2 / 2 / 0 / 16' },
+      ],
+      notes: [
+        { en: 'Moonshine Barrel + Medicinal Herbs: Dismas got +30% DMG until camp.',
+          ko: '밀주 통 + 약초: 디스마스 캠프까지 피해 +30%.' },
+        { en: 'Eldritch Altar opened bare-handed by mistake: Pont +25 stress. (Site data: Holy Water purges a negative quirk 100%; bare hand is 40% +25 stress, 10% purge, 50% nothing.)',
+          ko: '섬뜩한 제단을 실수로 맨손으로 열어서 폰트 스트레스 +25. (사이트 데이터: 성수면 100% 부정 기벽 제거, 맨손은 40% 스트레스 +25, 10% 제거, 50% 없음.)' },
+        { en: 'Pile of Scrolls + torch: purges a negative quirk 100%. Claville lost Unquiet Mind.',
+          ko: '두루마리 더미 + 횃불: 100% 부정 기벽 제거. 클라빌의 불안한 마음(Unquiet Mind)이 사라짐.' },
+        { en: 'Also used a Pile of Bones.',
+          ko: '뼈 무더기도 사용.' },
+        { en: 'Reynauld gained Necromania (negative: 40% forced interaction with body curios).',
+          ko: '레이널드가 시체 애호(Necromania) 획득 (부정: 시체 큐리오 40% 강제 상호작용).' },
+      ],
+      lessons: [
+        { en: 'A free quirk cure in the dungeon: Pile of Scrolls + torch (Warrens) and Eldritch Altar + Holy Water both purge a negative quirk 100%. Use the item, never bare hands, on the Altar.',
+          ko: '던전 안 무료 기벽 치료: 두루마리 더미 + 횃불(사육장), 섬뜩한 제단 + 성수 모두 100% 부정 기벽 제거. 제단은 맨손 말고 꼭 성수로.' },
+      ],
+      images: [
+        { src: 'img/e07-victory.webp', en: 'Victory: 3,000 gold + 3 deeds + trinket, 5,900 treasure, heirlooms 2 / 2 / 0 / 16', ko: '승리: 금화 3,000 + 증서 3 + 장신구, 재화 5,900, 가보 2/2/0/16' },
+        { src: 'img/e07-results.webp', en: 'Reynauld Necromania, Claville Cove Scrounger, Pont Resolve 2', ko: '레이널드 시체 애호, 클라빌 해안 동굴 수집가, 폰트 결의 2' },
+      ],
+      tags: ['warrens', 'scout', 'quirks', 'curios'],
     },
     {
       id: 'ref-map-legend',
