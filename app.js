@@ -210,6 +210,9 @@
     ['Grimoult', 'hellion', ['Warrens Adventurer', 'Egomania'], [0, 3, 4, 5], 'n'],
     ['Vaubadon', 'flagellant', ['Beast Hater', 'Unholy Hater', 'The Yips'], [0, 2, 5, 6], 'n'],
     ['Pont', 'antiquarian', ['Luminous', 'Curious'], [2, 3, 4, 6], 'n'],
+    ['Grancourt', 'runaway', ['Evasive', 'Precise Striker', 'Scientific'], [0, 2, 4, 5], ''],
+    ['Mallilie', 'musketeer', ['Ruins Adventurer', 'Gambler'], [0, 1, 3, 4], 'n'],
+    ['Faintree', 'bounty_hunter', ['Fated', 'Plutomania', 'Deviant Tastes'], [0, 2, 3, 4], 'n'],
   ];
   function quirkPts(c, n) {
     const q = QBY[n], kind = (c.recruit && c.recruit.kind) || 'hybrid';
