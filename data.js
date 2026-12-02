@@ -6112,8 +6112,8 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 100,
-"label": "Debuff 20 DODGE",
-"ko": "회피 -20 디버프",
+"label": "Debuff -20 DODGE until camp",
+"ko": "캠프까지 회피 -20 (약화)",
 "tone": -1
 }
 ]
