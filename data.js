@@ -9,6 +9,11 @@ window.DD_DATA = {
 "effects_en": "+15% DMG and -15% Stress vs Beast",
 "effects_ko": "짐승 상대 피해 +15%, 스트레스 -15%",
 "pair": "Fear of Beasts",
+"ptier": "rec",
+"pwhy_en": "Strong vs one enemy type. Lock when it matches the class's specialty or your main region (H, O, S).",
+"pwhy_ko": "특정 적 종류 상대로 강함. 직업 특화나 주로 도는 지역과 맞으면 잠금 (H, O, S).",
+"lock_en": "Strong vs one enemy type. Lock when it matches the class's specialty or your main region (H, O, S).",
+"lock_ko": "특정 적 종류 상대로 강함. 직업 특화나 주로 도는 지역과 맞으면 잠금 (H, O, S).",
 "classes": [
 "houndmaster"
 ]
@@ -21,6 +26,11 @@ window.DD_DATA = {
 "effects_en": "+10 ACC and +5% CRIT vs Beast",
 "effects_ko": "짐승 상대 명중 +10, 치명 +5%",
 "pair": "Zoophobia",
+"ptier": "rec",
+"pwhy_en": "Strong vs one enemy type. Lock when it matches the class's specialty or your main region (H, O, S).",
+"pwhy_ko": "특정 적 종류 상대로 강함. 직업 특화나 주로 도는 지역과 맞으면 잠금 (H, O, S).",
+"lock_en": "Strong vs one enemy type. Lock when it matches the class's specialty or your main region (H, O, S).",
+"lock_ko": "특정 적 종류 상대로 강함. 직업 특화나 주로 도는 지역과 맞으면 잠금 (H, O, S).",
 "classes": [
 "houndmaster"
 ]
@@ -33,7 +43,13 @@ window.DD_DATA = {
 "effects_en": "+15% Bleed Resist",
 "effects_ko": "출혈 저항 +15%",
 "pair": "Anemic",
+"ptier": "rec",
+"pwhy_en": "Stun / bleed / Death's Door resist. T rates A for guarders, healers and riposters; some ST posters call resists not worth the gold.",
+"pwhy_ko": "기절·출혈·죽음의 문턱 저항. T는 보호·힐러·반격 직업에 A티어. ST 일부는 저항 기벽은 돈값 못 한다고 봄.",
+"lock_en": "Stun / bleed / Death's Door resist. T rates A for guarders, healers and riposters; some ST posters call resists not worth the gold.",
+"lock_ko": "기절·출혈·죽음의 문턱 저항. T는 보호·힐러·반격 직업에 A티어. ST 일부는 저항 기벽은 돈값 못 한다고 봄.",
 "classes": [
+"occultist",
 "flagellant",
 "shieldbreaker"
 ]
@@ -46,6 +62,9 @@ window.DD_DATA = {
 "effects_en": "+5% CRIT if HP below 50%",
 "effects_ko": "HP 50% 미만 시 치명 +5%",
 "pair": "Dud Hitter",
+"ptier": "ok",
+"pwhy_en": "HP-threshold quirks. Only reliable on heroes built around that HP range (Flagellant for the low-HP ones). T: Daredevil anti-synergises with normal play.",
+"pwhy_ko": "HP 구간 조건부. 그 HP 구간에서 싸우는 직업에만 확실함 (저체력은 고행자). T: Daredevil은 일반 운영과 상충.",
 "classes": [
 "flagellant"
 ]
@@ -57,7 +76,10 @@ window.DD_DATA = {
 "ko": "해안 동굴 모험가",
 "effects_en": "-20% Stress in Cove",
 "effects_ko": "해안 동굴에서 스트레스 -20%",
-"pair": "Cove Phobe"
+"pair": "Cove Phobe",
+"ptier": "no",
+"pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
+"pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
 },
 {
 "type": "positive",
@@ -67,6 +89,11 @@ window.DD_DATA = {
 "effects_en": "+2% CRIT",
 "effects_ko": "치명 +2%",
 "pair": "Misses the Spot",
+"ptier": "rec",
+"pwhy_en": "Crit on every skill; good on hybrids (H, S). Small number (+2%).",
+"pwhy_ko": "모든 스킬 치명 증가. 혼합형에 좋음 (H, S). 수치는 작음 (+2%).",
+"lock_en": "Crit on every skill; good on hybrids (H, S). Small number (+2%).",
+"lock_ko": "모든 스킬 치명 증가. 혼합형에 좋음 (H, S). 수치는 작음 (+2%).",
 "classes": [
 "highwayman",
 "arbalest",
@@ -84,8 +111,11 @@ window.DD_DATA = {
 "effects_ko": "원거리 스킬 치명 +5%",
 "pair": "Flawed Release",
 "note_ko": "원거리 영웅",
-"lock_en": "+5% ranged crit (GP, H). Ranged heroes only.",
-"lock_ko": "원거리 치명 +5% (GP, H). 원거리 영웅 전용.",
+"ptier": "rec",
+"pwhy_en": "Ranged damage / crit. Lock on ranged heroes (GP, H, ST).",
+"pwhy_ko": "원거리 피해·치명. 원거리 영웅이면 잠금 (GP, H, ST).",
+"lock_en": "Ranged damage / crit. Lock on ranged heroes (GP, H, ST).",
+"lock_ko": "원거리 피해·치명. 원거리 영웅이면 잠금 (GP, H, ST).",
 "classes": [
 "arbalest",
 "musketeer",
@@ -100,6 +130,9 @@ window.DD_DATA = {
 "effects_en": "+2 SPD if Torch above 75",
 "effects_ko": "횃불 75 초과 시 속도 +2",
 "pair": "Nocturnal",
+"ptier": "ok",
+"pwhy_en": "Only works at one torch level (above 75 or below 26). Good if you commit to light or dark runs; otherwise not worth a lock (T: A for Warrior of Light; ST: \"OK, not great\").",
+"pwhy_ko": "횃불이 특정 구간(75 초과 / 26 미만)일 때만 작동. 밝게·어둡게 운영을 고정한다면 괜찮지만 아니면 잠금은 아까움 (T: Warrior of Light A티어, ST: \"괜찮지만 대단하진 않음\").",
 "classes": [
 "plague_doctor",
 "vestal",
@@ -114,7 +147,12 @@ window.DD_DATA = {
 "ko": "이계 혐오",
 "effects_en": "+15% DMG and -15% Stress vs Eldritch",
 "effects_ko": "이계 상대 피해 +15%, 스트레스 -15%",
-"pair": "Fear of Eldritch"
+"pair": "Fear of Eldritch",
+"ptier": "rec",
+"pwhy_en": "Strong vs one enemy type. Lock when it matches the class's specialty or your main region (H, O, S).",
+"pwhy_ko": "특정 적 종류 상대로 강함. 직업 특화나 주로 도는 지역과 맞으면 잠금 (H, O, S).",
+"lock_en": "Strong vs one enemy type. Lock when it matches the class's specialty or your main region (H, O, S).",
+"lock_ko": "특정 적 종류 상대로 강함. 직업 특화나 주로 도는 지역과 맞으면 잠금 (H, O, S)."
 },
 {
 "type": "positive",
@@ -123,6 +161,11 @@ window.DD_DATA = {
 "ko": "이계 학살자",
 "effects_en": "+10 ACC and +5% CRIT vs Eldritch",
 "effects_ko": "이계 상대 명중 +10, 치명 +5%",
+"ptier": "rec",
+"pwhy_en": "Strong vs one enemy type. Lock when it matches the class's specialty or your main region (H, O, S).",
+"pwhy_ko": "특정 적 종류 상대로 강함. 직업 특화나 주로 도는 지역과 맞으면 잠금 (H, O, S).",
+"lock_en": "Strong vs one enemy type. Lock when it matches the class's specialty or your main region (H, O, S).",
+"lock_ko": "특정 적 종류 상대로 강함. 직업 특화나 주로 도는 지역과 맞으면 잠금 (H, O, S).",
 "classes": [
 "arbalest",
 "grave_robber",
@@ -137,8 +180,11 @@ window.DD_DATA = {
 "effects_en": "+5 DODGE",
 "effects_ko": "회피 +5",
 "pair": "Clumsy",
-"lock_en": "+5 DODGE at all times (GP).",
-"lock_ko": "항상 회피 +5 (GP).",
+"ptier": "rec",
+"pwhy_en": "Survivability: lock on front-liners and tanks (ST, GP, H). T rates them B: weaker on back-liners.",
+"pwhy_ko": "생존력. 전열·탱커라면 잠금 (ST, GP, H). T는 B티어: 후열엔 효율 낮음.",
+"lock_en": "Survivability: lock on front-liners and tanks (ST, GP, H). T rates them B: weaker on back-liners.",
+"lock_ko": "생존력. 전열·탱커라면 잠금 (ST, GP, H). T는 B티어: 후열엔 효율 낮음.",
 "classes": [
 "antiquarian",
 "grave_robber",
@@ -155,7 +201,13 @@ window.DD_DATA = {
 "effects_en": "+20% Healing Received",
 "effects_ko": "받는 치유 +20%",
 "pair": "Infirm",
-"dlc": "CoM"
+"dlc": "CoM",
+"ptier": "ok",
+"pwhy_en": "Minor or niche (resists, healing received, food). Keep them, but lock only if nothing better (T: B-D).",
+"pwhy_ko": "작거나 틈새 효과 (저항, 받는 치유, 식량). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D).",
+"classes": [
+"man_at_arms"
+]
 },
 {
 "type": "positive",
@@ -165,7 +217,10 @@ window.DD_DATA = {
 "effects_en": "Wyrd Reconstruction: +25% Healing Received",
 "effects_ko": "기괴한 재구성(오컬티스트)으로 받는 치유 +25%",
 "pair": "Ascetic",
-"dlc": "CoM"
+"dlc": "CoM",
+"ptier": "no",
+"pwhy_en": "Only boosts one other class's heal (Jester / Vestal / Occultist) on this hero (T: C-D).",
+"pwhy_ko": "특정 직업(광대/성녀/오컬티스트)의 회복을 받을 때만 효과 (T: C~D)."
 },
 {
 "type": "positive",
@@ -175,10 +230,16 @@ window.DD_DATA = {
 "effects_en": "+15% Stun Resist",
 "effects_ko": "기절 저항 +15%",
 "pair": "Shocker",
+"ptier": "rec",
+"pwhy_en": "Stun / bleed / Death's Door resist. T rates A for guarders, healers and riposters; some ST posters call resists not worth the gold.",
+"pwhy_ko": "기절·출혈·죽음의 문턱 저항. T는 보호·힐러·반격 직업에 A티어. ST 일부는 저항 기벽은 돈값 못 한다고 봄.",
+"lock_en": "Stun / bleed / Death's Door resist. T rates A for guarders, healers and riposters; some ST posters call resists not worth the gold.",
+"lock_ko": "기절·출혈·죽음의 문턱 저항. T는 보호·힐러·반격 직업에 A티어. ST 일부는 저항 기벽은 돈값 못 한다고 봄.",
 "classes": [
 "vestal",
 "houndmaster",
-"man_at_arms"
+"man_at_arms",
+"shieldbreaker"
 ]
 },
 {
@@ -190,8 +251,14 @@ window.DD_DATA = {
 "effects_ko": "치유 스킬 효과 +20%",
 "pair": "Bad Healer",
 "dlc": "CoM",
+"ptier": "rec",
+"pwhy_en": "+20% healing done: instant lock on a healer (T: S-tier, ST). Useless on non-healers.",
+"pwhy_ko": "치유량 +20%: 힐러라면 바로 잠금 (T: S티어, ST). 힐러가 아니면 무의미.",
+"lock_en": "+20% healing done: instant lock on a healer (T: S-tier, ST). Useless on non-healers.",
+"lock_ko": "치유량 +20%: 힐러라면 바로 잠금 (T: S티어, ST). 힐러가 아니면 무의미.",
 "classes": [
 "vestal",
+"arbalest",
 "musketeer",
 "occultist"
 ]
@@ -203,7 +270,10 @@ window.DD_DATA = {
 "ko": "불굴",
 "effects_en": "+5% Virtue Chance",
 "effects_ko": "미덕 확률 +5%",
-"pair": "Mercurial"
+"pair": "Mercurial",
+"ptier": "ok",
+"pwhy_en": "Minor or niche (resists, healing received, food). Keep them, but lock only if nothing better (T: B-D).",
+"pwhy_ko": "작거나 틈새 효과 (저항, 받는 치유, 식량). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D)."
 },
 {
 "type": "positive",
@@ -213,6 +283,9 @@ window.DD_DATA = {
 "effects_en": "+1 SPD if HP below 50%",
 "effects_ko": "HP 50% 미만 시 속도 +1",
 "pair": "Winded",
+"ptier": "ok",
+"pwhy_en": "HP-threshold quirks. Only reliable on heroes built around that HP range (Flagellant for the low-HP ones). T: Daredevil anti-synergises with normal play.",
+"pwhy_ko": "HP 구간 조건부. 그 HP 구간에서 싸우는 직업에만 확실함 (저체력은 고행자). T: Daredevil은 일반 운영과 상충.",
 "classes": [
 "flagellant"
 ]
@@ -225,6 +298,9 @@ window.DD_DATA = {
 "effects_en": "+10% DMG if Torch below 26",
 "effects_ko": "횃불 26 미만 시 피해 +10%",
 "pair": "Night Blindness",
+"ptier": "ok",
+"pwhy_en": "Only works at one torch level (above 75 or below 26). Good if you commit to light or dark runs; otherwise not worth a lock (T: A for Warrior of Light; ST: \"OK, not great\").",
+"pwhy_ko": "횃불이 특정 구간(75 초과 / 26 미만)일 때만 작동. 밝게·어둡게 운영을 고정한다면 괜찮지만 아니면 잠금은 아까움 (T: Warrior of Light A티어, ST: \"괜찮지만 대단하진 않음\").",
 "classes": [
 "jester"
 ]
@@ -238,11 +314,21 @@ window.DD_DATA = {
 "effects_ko": "속도 +2, 회피 +5",
 "pair": "Fading",
 "dlc": "CoM",
-"lock_en": "+2 SPD and +5 DODGE at all times.",
-"lock_ko": "항상 속도 +2, 회피 +5.",
+"ptier": "must",
+"pwhy_en": "Permanent speed for every class: acting first is the strongest universal stat (T: S-tier; ST).",
+"pwhy_ko": "모든 직업에 항상 적용되는 속도. 선공이 가장 범용적인 능력치 (T: S티어, ST).",
+"lock_en": "Permanent speed for every class: acting first is the strongest universal stat (T: S-tier; ST).",
+"lock_ko": "모든 직업에 항상 적용되는 속도. 선공이 가장 범용적인 능력치 (T: S티어, ST).",
 "classes": [
 "highwayman",
+"plague_doctor",
+"vestal",
+"antiquarian",
+"grave_robber",
 "houndmaster",
+"jester",
+"occultist",
+"duelist",
 "runaway"
 ]
 },
@@ -254,6 +340,11 @@ window.DD_DATA = {
 "effects_en": "+15% DMG and -15% Stress vs Human",
 "effects_ko": "인간 상대 피해 +15%, 스트레스 -15%",
 "pair": "Fear of Mankind",
+"ptier": "rec",
+"pwhy_en": "Strong vs one enemy type. Lock when it matches the class's specialty or your main region (H, O, S).",
+"pwhy_ko": "특정 적 종류 상대로 강함. 직업 특화나 주로 도는 지역과 맞으면 잠금 (H, O, S).",
+"lock_en": "Strong vs one enemy type. Lock when it matches the class's specialty or your main region (H, O, S).",
+"lock_ko": "특정 적 종류 상대로 강함. 직업 특화나 주로 도는 지역과 맞으면 잠금 (H, O, S).",
 "classes": [
 "bounty_hunter"
 ]
@@ -266,6 +357,11 @@ window.DD_DATA = {
 "effects_en": "+10 ACC and +5% CRIT vs Human",
 "effects_ko": "인간 상대 명중 +10, 치명 +5%",
 "pair": "Automatonophobia",
+"ptier": "rec",
+"pwhy_en": "Strong vs one enemy type. Lock when it matches the class's specialty or your main region (H, O, S).",
+"pwhy_ko": "특정 적 종류 상대로 강함. 직업 특화나 주로 도는 지역과 맞으면 잠금 (H, O, S).",
+"lock_en": "Strong vs one enemy type. Lock when it matches the class's specialty or your main region (H, O, S).",
+"lock_ko": "특정 적 종류 상대로 강함. 직업 특화나 주로 도는 지역과 맞으면 잠금 (H, O, S).",
 "classes": [
 "bounty_hunter"
 ]
@@ -278,7 +374,10 @@ window.DD_DATA = {
 "effects_en": "Inspiring Tune: +25% Stress Heal Received",
 "effects_ko": "고무적인 선율(광대)로 받는 스트레스 회복 +25%",
 "pair": "Tone Deaf",
-"dlc": "CoM"
+"dlc": "CoM",
+"ptier": "no",
+"pwhy_en": "Only boosts one other class's heal (Jester / Vestal / Occultist) on this hero (T: C-D).",
+"pwhy_ko": "특정 직업(광대/성녀/오컬티스트)의 회복을 받을 때만 효과 (T: C~D)."
 },
 {
 "type": "positive",
@@ -288,8 +387,13 @@ window.DD_DATA = {
 "effects_en": "+5 ACC Ranged Skills",
 "effects_ko": "원거리 스킬 명중 +5",
 "pair": "Lazy Eye",
+"ptier": "ok",
+"pwhy_en": "+5 ranged ACC. T: C-tier, few heroes need it.",
+"pwhy_ko": "원거리 명중 +5. T: C티어, 필요한 영웅이 적음.",
 "classes": [
-"plague_doctor"
+"plague_doctor",
+"arbalest",
+"musketeer"
 ]
 },
 {
@@ -300,8 +404,16 @@ window.DD_DATA = {
 "effects_en": "+5 ACC",
 "effects_ko": "명중 +5",
 "pair": "The Yips",
+"ptier": "rec",
+"pwhy_en": "Melee damage / crit / accuracy. Lock on melee heroes (T, ST, GP); useless on ranged.",
+"pwhy_ko": "근접 피해·치명·명중. 근접 영웅이면 잠금 (T, ST, GP). 원거리 영웅에겐 무의미.",
+"lock_en": "Melee damage / crit / accuracy. Lock on melee heroes (T, ST, GP); useless on ranged.",
+"lock_ko": "근접 피해·치명·명중. 근접 영웅이면 잠금 (T, ST, GP). 원거리 영웅에겐 무의미.",
 "classes": [
+"crusader",
 "highwayman",
+"abomination",
+"bounty_hunter",
 "hellion",
 "leper",
 "duelist"
@@ -315,6 +427,9 @@ window.DD_DATA = {
 "effects_en": "+2 SPD if Torch below 26",
 "effects_ko": "횃불 26 미만 시 속도 +2",
 "pair": "Diurnal",
+"ptier": "ok",
+"pwhy_en": "Only works at one torch level (above 75 or below 26). Good if you commit to light or dark runs; otherwise not worth a lock (T: A for Warrior of Light; ST: \"OK, not great\").",
+"pwhy_ko": "횃불이 특정 구간(75 초과 / 26 미만)일 때만 작동. 밝게·어둡게 운영을 고정한다면 괜찮지만 아니면 잠금은 아까움 (T: Warrior of Light A티어, ST: \"괜찮지만 대단하진 않음\").",
 "classes": [
 "jester"
 ]
@@ -327,8 +442,11 @@ window.DD_DATA = {
 "effects_en": "+4 SPD and +5 DODGE on First Round",
 "effects_ko": "첫 라운드 속도 +4, 회피 +5",
 "pair": "Off Guard",
-"lock_en": "+4 SPD, +5 DODGE on round 1 (GP, S). O dislikes first-round speed quirks.",
-"lock_ko": "1라운드 속도 +4, 회피 +5 (GP, S). O는 1라운드 한정 속도 기벽을 비추.",
+"ptier": "rec",
+"pwhy_en": "Round-1 speed. Strong per ST and GP; T and O rate them lower because they only help the first turn.",
+"pwhy_ko": "1라운드 속도. ST·GP는 강하다고 평가, T·O는 첫 턴만이라 한 단계 낮게 봄.",
+"lock_en": "Round-1 speed. Strong per ST and GP; T and O rate them lower because they only help the first turn.",
+"lock_ko": "1라운드 속도. ST·GP는 강하다고 평가, T·O는 첫 턴만이라 한 단계 낮게 봄.",
 "classes": [
 "grave_robber"
 ]
@@ -341,6 +459,9 @@ window.DD_DATA = {
 "effects_en": "-20% Stress if Torch above 75",
 "effects_ko": "횃불 75 초과 시 스트레스 -20%",
 "pair": "Phengophobia",
+"ptier": "ok",
+"pwhy_en": "Only works at one torch level (above 75 or below 26). Good if you commit to light or dark runs; otherwise not worth a lock (T: A for Warrior of Light; ST: \"OK, not great\").",
+"pwhy_ko": "횃불이 특정 구간(75 초과 / 26 미만)일 때만 작동. 밝게·어둡게 운영을 고정한다면 괜찮지만 아니면 잠금은 아까움 (T: Warrior of Light A티어, ST: \"괜찮지만 대단하진 않음\").",
 "classes": [
 "plague_doctor",
 "abomination",
@@ -356,11 +477,20 @@ window.DD_DATA = {
 "effects_ko": "근접 스킬 치명 +5%",
 "pair": "Weak Grip",
 "note_ko": "근접 영웅",
-"lock_en": "+5% melee crit (GP, S). Melee heroes only.",
-"lock_ko": "근접 치명 +5% (GP, S). 근접 영웅 전용.",
+"ptier": "rec",
+"pwhy_en": "Melee damage / crit / accuracy. Lock on melee heroes (T, ST, GP); useless on ranged.",
+"pwhy_ko": "근접 피해·치명·명중. 근접 영웅이면 잠금 (T, ST, GP). 원거리 영웅에겐 무의미.",
+"lock_en": "Melee damage / crit / accuracy. Lock on melee heroes (T, ST, GP); useless on ranged.",
+"lock_ko": "근접 피해·치명·명중. 근접 영웅이면 잠금 (T, ST, GP). 원거리 영웅에겐 무의미.",
 "classes": [
+"crusader",
+"abomination",
 "bounty_hunter",
-"hellion"
+"hellion",
+"jester",
+"leper",
+"flagellant",
+"shieldbreaker"
 ]
 },
 {
@@ -371,8 +501,11 @@ window.DD_DATA = {
 "effects_en": "+4 SPD on First Round",
 "effects_ko": "첫 라운드 속도 +4",
 "pair": "Slowdraw",
-"lock_en": "+4 SPD on round 1 (GP, S).",
-"lock_ko": "1라운드 속도 +4 (GP, S)."
+"ptier": "rec",
+"pwhy_en": "Round-1 speed. Strong per ST and GP; T and O rate them lower because they only help the first turn.",
+"pwhy_ko": "1라운드 속도. ST·GP는 강하다고 평가, T·O는 첫 턴만이라 한 단계 낮게 봄.",
+"lock_en": "Round-1 speed. Strong per ST and GP; T and O rate them lower because they only help the first turn.",
+"lock_ko": "1라운드 속도. ST·GP는 강하다고 평가, T·O는 첫 턴만이라 한 단계 낮게 봄."
 },
 {
 "type": "positive",
@@ -382,17 +515,24 @@ window.DD_DATA = {
 "effects_en": "+2 SPD",
 "effects_ko": "속도 +2",
 "pair": "Slow Reflexes",
-"lock_en": "Permanent +2 SPD: acting first matters for every class (GP, S, O).",
-"lock_ko": "항상 속도 +2. 선공은 모든 직업에 중요 (GP, S, O).",
+"ptier": "must",
+"pwhy_en": "Permanent speed for every class: acting first is the strongest universal stat (T: S-tier; ST).",
+"pwhy_ko": "모든 직업에 항상 적용되는 속도. 선공이 가장 범용적인 능력치 (T: S티어, ST).",
+"lock_en": "Permanent speed for every class: acting first is the strongest universal stat (T: S-tier; ST).",
+"lock_ko": "모든 직업에 항상 적용되는 속도. 선공이 가장 범용적인 능력치 (T: S티어, ST).",
 "classes": [
 "highwayman",
 "plague_doctor",
 "vestal",
 "antiquarian",
 "bounty_hunter",
+"grave_robber",
+"hellion",
 "houndmaster",
 "jester",
+"man_at_arms",
 "occultist",
+"shieldbreaker",
 "duelist",
 "runaway"
 ]
@@ -404,7 +544,12 @@ window.DD_DATA = {
 "ko": "회복력",
 "effects_en": "+10% Stress Heal Received",
 "effects_ko": "받는 스트레스 회복 +10%",
-"pair": "Ruminator"
+"pair": "Ruminator",
+"ptier": "rec",
+"pwhy_en": "Less stress taken / more stress healed. ST calls -stress a universal lock; T rates them B-C.",
+"pwhy_ko": "받는 스트레스 감소 / 스트레스 회복 증가. ST는 공통 잠금감, T는 B~C티어.",
+"lock_en": "Less stress taken / more stress healed. ST calls -stress a universal lock; T rates them B-C.",
+"lock_ko": "받는 스트레스 감소 / 스트레스 회복 증가. ST는 공통 잠금감, T는 B~C티어."
 },
 {
 "type": "positive",
@@ -413,7 +558,10 @@ window.DD_DATA = {
 "ko": "건장함",
 "effects_en": "+15% Disease Resist",
 "effects_ko": "질병 저항 +15%",
-"pair": "Sickly"
+"pair": "Sickly",
+"ptier": "ok",
+"pwhy_en": "Minor or niche (resists, healing received, food). Keep them, but lock only if nothing better (T: B-D).",
+"pwhy_ko": "작거나 틈새 효과 (저항, 받는 치유, 식량). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D)."
 },
 {
 "type": "positive",
@@ -422,7 +570,10 @@ window.DD_DATA = {
 "ko": "폐허 모험가",
 "effects_en": "-20% Stress in Ruins",
 "effects_ko": "폐허에서 스트레스 -20%",
-"pair": "Ruins Phobe"
+"pair": "Ruins Phobe",
+"ptier": "no",
+"pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
+"pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
 },
 {
 "type": "positive",
@@ -432,6 +583,9 @@ window.DD_DATA = {
 "effects_en": "+10% DMG if HP below 50%",
 "effects_ko": "HP 50% 미만 시 피해 +10%",
 "pair": "Tuckered Out",
+"ptier": "ok",
+"pwhy_en": "HP-threshold quirks. Only reliable on heroes built around that HP range (Flagellant for the low-HP ones). T: Daredevil anti-synergises with normal play.",
+"pwhy_ko": "HP 구간 조건부. 그 HP 구간에서 싸우는 직업에만 확실함 (저체력은 고행자). T: Daredevil은 일반 운영과 상충.",
 "classes": [
 "flagellant"
 ]
@@ -443,7 +597,10 @@ window.DD_DATA = {
 "ko": "노련한 도박꾼",
 "effects_en": "+12.9% chance of winning money and +13.3% chance of winning trinkets while Gambling",
 "effects_ko": "도박 시 금화 획득 +12.9%, 장신구 획득 +13.3%",
-"pair": "Bad Gambler"
+"pair": "Bad Gambler",
+"ptier": "no",
+"pwhy_en": "Town-only effects (T: waste of a slot).",
+"pwhy_ko": "마을에서만 효과 (T: 슬롯 낭비)."
 },
 {
 "type": "positive",
@@ -454,12 +611,18 @@ window.DD_DATA = {
 "effects_ko": "근접 스킬 피해 +10%",
 "pair": "Torn Rotator",
 "note_ko": "근접 영웅",
-"lock_en": "+10% melee damage (GP, S). Melee heroes only.",
-"lock_ko": "근접 피해 +10% (GP, S). 근접 영웅 전용.",
+"ptier": "rec",
+"pwhy_en": "Melee damage / crit / accuracy. Lock on melee heroes (T, ST, GP); useless on ranged.",
+"pwhy_ko": "근접 피해·치명·명중. 근접 영웅이면 잠금 (T, ST, GP). 원거리 영웅에겐 무의미.",
+"lock_en": "Melee damage / crit / accuracy. Lock on melee heroes (T, ST, GP); useless on ranged.",
+"lock_ko": "근접 피해·치명·명중. 근접 영웅이면 잠금 (T, ST, GP). 원거리 영웅에겐 무의미.",
 "classes": [
 "crusader",
 "abomination",
-"hellion"
+"bounty_hunter",
+"hellion",
+"leper",
+"flagellant"
 ]
 },
 {
@@ -470,7 +633,10 @@ window.DD_DATA = {
 "effects_en": "Divine Grace, Divine Comfort: +25% Healing Received",
 "effects_ko": "신성한 은총·위안(성녀)으로 받는 치유 +25%",
 "pair": "Scientific",
-"dlc": "CoM"
+"dlc": "CoM",
+"ptier": "no",
+"pwhy_en": "Only boosts one other class's heal (Jester / Vestal / Occultist) on this hero (T: C-D).",
+"pwhy_ko": "특정 직업(광대/성녀/오컬티스트)의 회복을 받을 때만 효과 (T: C~D)."
 },
 {
 "type": "positive",
@@ -480,8 +646,11 @@ window.DD_DATA = {
 "effects_en": "-10% Stress",
 "effects_ko": "스트레스 -10%",
 "pair": "Nervous",
-"lock_en": "-10% stress from everything (GP, H).",
-"lock_ko": "모든 스트레스 -10% (GP, H).",
+"ptier": "rec",
+"pwhy_en": "Less stress taken / more stress healed. ST calls -stress a universal lock; T rates them B-C.",
+"pwhy_ko": "받는 스트레스 감소 / 스트레스 회복 증가. ST는 공통 잠금감, T는 B~C티어.",
+"lock_en": "Less stress taken / more stress healed. ST calls -stress a universal lock; T rates them B-C.",
+"lock_ko": "받는 스트레스 감소 / 스트레스 회복 증가. ST는 공통 잠금감, T는 B~C티어.",
 "classes": [
 "plague_doctor",
 "vestal",
@@ -496,6 +665,9 @@ window.DD_DATA = {
 "effects_en": "-100% Food Consumed if Stress above 50",
 "effects_ko": "스트레스 50 초과 시 식량 소모 -100%",
 "pair": "Stress Eater",
+"ptier": "ok",
+"pwhy_en": "Minor or niche (resists, healing received, food). Keep them, but lock only if nothing better (T: B-D).",
+"pwhy_ko": "작거나 틈새 효과 (저항, 받는 치유, 식량). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D).",
 "classes": [
 "flagellant"
 ]
@@ -508,7 +680,11 @@ window.DD_DATA = {
 "effects_en": "+10% Blight Resist",
 "effects_ko": "중독 저항 +10%",
 "pair": "Thin Blooded",
+"ptier": "ok",
+"pwhy_en": "Minor or niche (resists, healing received, food). Keep them, but lock only if nothing better (T: B-D).",
+"pwhy_ko": "작거나 틈새 효과 (저항, 받는 치유, 식량). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D).",
 "classes": [
+"abomination",
 "shieldbreaker"
 ]
 },
@@ -520,8 +696,11 @@ window.DD_DATA = {
 "effects_en": "+10% MAX HP",
 "effects_ko": "최대 HP +10%",
 "pair": "Fragile",
-"lock_en": "+10% max HP (GP, H, G).",
-"lock_ko": "최대 HP +10% (GP, H, G).",
+"ptier": "rec",
+"pwhy_en": "Survivability: lock on front-liners and tanks (ST, GP, H). T rates them B: weaker on back-liners.",
+"pwhy_ko": "생존력. 전열·탱커라면 잠금 (ST, GP, H). T는 B티어: 후열엔 효율 낮음.",
+"lock_en": "Survivability: lock on front-liners and tanks (ST, GP, H). T rates them B: weaker on back-liners.",
+"lock_ko": "생존력. 전열·탱커라면 잠금 (ST, GP, H). T는 B티어: 후열엔 효율 낮음.",
 "classes": [
 "crusader",
 "highwayman",
@@ -541,8 +720,11 @@ window.DD_DATA = {
 "effects_ko": "방어 +10%",
 "pair": "Soft",
 "note_ko": "탱커",
-"lock_en": "+10% PROT; best on front-liners (GP, H, O).",
-"lock_ko": "방어 +10%. 전열에 특히 좋음 (GP, H, O).",
+"ptier": "rec",
+"pwhy_en": "Survivability: lock on front-liners and tanks (ST, GP, H). T rates them B: weaker on back-liners.",
+"pwhy_ko": "생존력. 전열·탱커라면 잠금 (ST, GP, H). T는 B티어: 후열엔 효율 낮음.",
+"lock_en": "Survivability: lock on front-liners and tanks (ST, GP, H). T rates them B: weaker on back-liners.",
+"lock_ko": "생존력. 전열·탱커라면 잠금 (ST, GP, H). T는 B티어: 후열엔 효율 낮음.",
 "classes": [
 "crusader",
 "leper",
@@ -557,7 +739,12 @@ window.DD_DATA = {
 "ko": "부정한 것 혐오",
 "effects_en": "+15% DMG and -15% Stress vs Unholy",
 "effects_ko": "불경 상대 피해 +15%, 스트레스 -15%",
-"pair": "Fear of Unholy"
+"pair": "Fear of Unholy",
+"ptier": "rec",
+"pwhy_en": "Strong vs one enemy type. Lock when it matches the class's specialty or your main region (H, O, S).",
+"pwhy_ko": "특정 적 종류 상대로 강함. 직업 특화나 주로 도는 지역과 맞으면 잠금 (H, O, S).",
+"lock_en": "Strong vs one enemy type. Lock when it matches the class's specialty or your main region (H, O, S).",
+"lock_ko": "특정 적 종류 상대로 강함. 직업 특화나 주로 도는 지역과 맞으면 잠금 (H, O, S)."
 },
 {
 "type": "positive",
@@ -567,6 +754,11 @@ window.DD_DATA = {
 "effects_en": "+10 ACC and +5% CRIT vs Unholy",
 "effects_ko": "불경 상대 명중 +10, 치명 +5%",
 "pair": "Satanophobia",
+"ptier": "rec",
+"pwhy_en": "Strong vs one enemy type. Lock when it matches the class's specialty or your main region (H, O, S).",
+"pwhy_ko": "특정 적 종류 상대로 강함. 직업 특화나 주로 도는 지역과 맞으면 잠금 (H, O, S).",
+"lock_en": "Strong vs one enemy type. Lock when it matches the class's specialty or your main region (H, O, S).",
+"lock_ko": "특정 적 종류 상대로 강함. 직업 특화나 주로 도는 지역과 맞으면 잠금 (H, O, S).",
 "classes": [
 "crusader"
 ]
@@ -580,10 +772,14 @@ window.DD_DATA = {
 "effects_ko": "원거리 스킬 피해 +10%",
 "pair": "Scattering",
 "note_ko": "원거리 영웅",
-"lock_en": "+10% ranged damage (GP, H). Ranged heroes only.",
-"lock_ko": "원거리 피해 +10% (GP, H). 원거리 영웅 전용.",
+"ptier": "rec",
+"pwhy_en": "Ranged damage / crit. Lock on ranged heroes (GP, H, ST).",
+"pwhy_ko": "원거리 피해·치명. 원거리 영웅이면 잠금 (GP, H, ST).",
+"lock_en": "Ranged damage / crit. Lock on ranged heroes (GP, H, ST).",
+"lock_ko": "원거리 피해·치명. 원거리 영웅이면 잠금 (GP, H, ST).",
 "classes": [
 "arbalest",
+"houndmaster",
 "musketeer"
 ]
 },
@@ -595,10 +791,16 @@ window.DD_DATA = {
 "effects_en": "+10% Death Blow Resist",
 "effects_ko": "죽음의 일격 저항 +10%",
 "pair": "Weak Grip on Life",
+"ptier": "rec",
+"pwhy_en": "Stun / bleed / Death's Door resist. T rates A for guarders, healers and riposters; some ST posters call resists not worth the gold.",
+"pwhy_ko": "기절·출혈·죽음의 문턱 저항. T는 보호·힐러·반격 직업에 A티어. ST 일부는 저항 기벽은 돈값 못 한다고 봄.",
+"lock_en": "Stun / bleed / Death's Door resist. T rates A for guarders, healers and riposters; some ST posters call resists not worth the gold.",
+"lock_ko": "기절·출혈·죽음의 문턱 저항. T는 보호·힐러·반격 직업에 A티어. ST 일부는 저항 기벽은 돈값 못 한다고 봄.",
 "classes": [
 "vestal",
 "antiquarian",
-"occultist"
+"occultist",
+"shieldbreaker"
 ]
 },
 {
@@ -608,7 +810,10 @@ window.DD_DATA = {
 "ko": "사육장 모험가",
 "effects_en": "-20% Stress in Warrens",
 "effects_ko": "사육장에서 스트레스 -20%",
-"pair": "Warrens Phobe"
+"pair": "Warrens Phobe",
+"ptier": "no",
+"pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
+"pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
 },
 {
 "type": "positive",
@@ -618,10 +823,9 @@ window.DD_DATA = {
 "effects_en": "+10% DMG if Torch above 75",
 "effects_ko": "횃불 75 초과 시 피해 +10%",
 "pair": "Light Sensitive",
-"classes": [
-"crusader",
-"hellion"
-]
+"ptier": "ok",
+"pwhy_en": "Only works at one torch level (above 75 or below 26). Good if you commit to light or dark runs; otherwise not worth a lock (T: A for Warrior of Light; ST: \"OK, not great\").",
+"pwhy_ko": "횃불이 특정 구간(75 초과 / 26 미만)일 때만 작동. 밝게·어둡게 운영을 고정한다면 괜찮지만 아니면 잠금은 아까움 (T: Warrior of Light A티어, ST: \"괜찮지만 대단하진 않음\")."
 },
 {
 "type": "positive",
@@ -630,7 +834,10 @@ window.DD_DATA = {
 "ko": "잡목숲 모험가",
 "effects_en": "-20% Stress in Weald",
 "effects_ko": "잡목숲에서 스트레스 -20%",
-"pair": "Weald Phobe"
+"pair": "Weald Phobe",
+"ptier": "no",
+"pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
+"pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
 },
 {
 "type": "positive",
@@ -638,7 +845,10 @@ window.DD_DATA = {
 "name": "Armor Tinker",
 "ko": "갑옷 손재주",
 "effects_en": "-20% Armor Upgrade Cost at the Blacksmith",
-"effects_ko": "대장간 방어구 강화 비용 -20%"
+"effects_ko": "대장간 방어구 강화 비용 -20%",
+"ptier": "no",
+"pwhy_en": "Town-only effects (T: waste of a slot).",
+"pwhy_ko": "마을에서만 효과 (T: 슬롯 낭비)."
 },
 {
 "type": "positive",
@@ -646,7 +856,10 @@ window.DD_DATA = {
 "name": "Back Tracker",
 "ko": "뒷걸음 추적자",
 "effects_en": "No Stress penalty when walking backwards",
-"effects_ko": "뒤로 걸어도 스트레스 없음"
+"effects_ko": "뒤로 걸어도 스트레스 없음",
+"ptier": "no",
+"pwhy_en": "Backtracking stress only.",
+"pwhy_ko": "뒤로 걸을 때 스트레스만."
 },
 {
 "type": "positive",
@@ -654,7 +867,10 @@ window.DD_DATA = {
 "name": "Balanced",
 "ko": "균형 감각",
 "effects_en": "+15% Move Resist",
-"effects_ko": "이동 저항 +15%"
+"effects_ko": "이동 저항 +15%",
+"ptier": "ok",
+"pwhy_en": "Minor or niche (resists, healing received, food). Keep them, but lock only if nothing better (T: B-D).",
+"pwhy_ko": "작거나 틈새 효과 (저항, 받는 치유, 식량). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D)."
 },
 {
 "type": "positive",
@@ -662,7 +878,10 @@ window.DD_DATA = {
 "name": "Cove Explorer",
 "ko": "해안 동굴 탐험가",
 "effects_en": "+10% Scouting Chance in Cove",
-"effects_ko": "해안 동굴 정찰 확률 +10%"
+"effects_ko": "해안 동굴 정찰 확률 +10%",
+"ptier": "no",
+"pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
+"pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
 },
 {
 "type": "positive",
@@ -670,7 +889,10 @@ window.DD_DATA = {
 "name": "Cove Scrounger",
 "ko": "해안 동굴 수집가",
 "effects_en": "+5% Scouting Chance in Cove",
-"effects_ko": "해안 동굴 정찰 확률 +5%"
+"effects_ko": "해안 동굴 정찰 확률 +5%",
+"ptier": "no",
+"pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
+"pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
 },
 {
 "type": "positive",
@@ -678,7 +900,10 @@ window.DD_DATA = {
 "name": "Cove Tactician",
 "ko": "해안 동굴 전술가",
 "effects_en": "+15% DMG in Cove",
-"effects_ko": "해안 동굴에서 피해 +15%"
+"effects_ko": "해안 동굴에서 피해 +15%",
+"ptier": "no",
+"pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
+"pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
 },
 {
 "type": "positive",
@@ -687,7 +912,10 @@ window.DD_DATA = {
 "ko": "무모한 자",
 "effects_en": "+15 DODGE if HP below 25%",
 "effects_ko": "HP 25% 미만 시 회피 +15",
-"dlc": "CoM"
+"dlc": "CoM",
+"ptier": "ok",
+"pwhy_en": "HP-threshold quirks. Only reliable on heroes built around that HP range (Flagellant for the low-HP ones). T: Daredevil anti-synergises with normal play.",
+"pwhy_ko": "HP 구간 조건부. 그 HP 구간에서 싸우는 직업에만 확실함 (저체력은 고행자). T: Daredevil은 일반 운영과 상충."
 },
 {
 "type": "positive",
@@ -696,7 +924,10 @@ window.DD_DATA = {
 "ko": "순풍의 전사",
 "effects_en": "+20% DMG if HP above 99%",
 "effects_ko": "HP 99% 초과 시 피해 +20%",
-"dlc": "CoM"
+"dlc": "CoM",
+"ptier": "ok",
+"pwhy_en": "HP-threshold quirks. Only reliable on heroes built around that HP range (Flagellant for the low-HP ones). T: Daredevil anti-synergises with normal play.",
+"pwhy_ko": "HP 구간 조건부. 그 HP 구간에서 싸우는 직업에만 확실함 (저체력은 고행자). T: Daredevil은 일반 운영과 상충."
 },
 {
 "type": "positive",
@@ -704,7 +935,10 @@ window.DD_DATA = {
 "name": "Fast Healer",
 "ko": "빠른 치유자",
 "effects_en": "+10% Healing Skills while Camping",
-"effects_ko": "캠핑 중 치유 스킬 +10%"
+"effects_ko": "캠핑 중 치유 스킬 +10%",
+"ptier": "no",
+"pwhy_en": "Camping heals only (T: low).",
+"pwhy_ko": "캠핑 치유에만 적용 (T: 낮음)."
 },
 {
 "type": "positive",
@@ -713,6 +947,9 @@ window.DD_DATA = {
 "ko": "운명적",
 "effects_en": "10% chance to turn any MISS into a HIT",
 "effects_ko": "빗나감을 10% 확률로 명중으로 전환",
+"ptier": "no",
+"pwhy_en": "Only converts some misses: about 1% effective at normal accuracy (ST calculation; T: E-tier).",
+"pwhy_ko": "빗나감 일부만 명중으로 바꿈. 보통 명중률에선 실효 약 1% (ST 계산, T: E티어).",
 "classes": [
 "leper"
 ]
@@ -723,7 +960,10 @@ window.DD_DATA = {
 "name": "Healer's Gift",
 "ko": "치유자의 재능",
 "effects_en": "+20% Healing Skills while Camping",
-"effects_ko": "캠핑 중 치유 스킬 +20%"
+"effects_ko": "캠핑 중 치유 스킬 +20%",
+"ptier": "no",
+"pwhy_en": "Camping heals only (T: low).",
+"pwhy_ko": "캠핑 치유에만 적용 (T: 낮음)."
 },
 {
 "type": "positive",
@@ -733,8 +973,11 @@ window.DD_DATA = {
 "effects_en": "+25% DMG, +20 ACC, +5% CRIT on First Round",
 "effects_ko": "첫 라운드 피해 +25%, 명중 +20, 치명 +5%",
 "dlc": "CoM",
-"lock_en": "Big round-1 damage/ACC/crit spike (G, H).",
-"lock_ko": "1라운드 피해·명중·치명 대폭 상승 (G, H).",
+"ptier": "rec",
+"pwhy_en": "Huge round-1 damage/ACC/crit (T: S-tier, G, H). First round only.",
+"pwhy_ko": "1라운드 피해·명중·치명 대폭 상승 (T: S티어, G, H). 첫 라운드 한정.",
+"lock_en": "Huge round-1 damage/ACC/crit (T: S-tier, G, H). First round only.",
+"lock_ko": "1라운드 피해·명중·치명 대폭 상승 (T: S티어, G, H). 첫 라운드 한정.",
 "classes": [
 "abomination",
 "leper"
@@ -747,7 +990,10 @@ window.DD_DATA = {
 "ko": "명상가",
 "effects_en": "+20% Stress Heal Received from Meditation",
 "effects_ko": "수도원 명상 스트레스 회복 +20%",
-"note_ko": "캠핑 중 스트레스 회복에는 적용 안 됨 (수도원 명상 전용)"
+"note_ko": "캠핑 중 스트레스 회복에는 적용 안 됨 (수도원 명상 전용)",
+"ptier": "no",
+"pwhy_en": "Town-only effects (T: waste of a slot).",
+"pwhy_ko": "마을에서만 효과 (T: 슬롯 낭비)."
 },
 {
 "type": "positive",
@@ -757,6 +1003,9 @@ window.DD_DATA = {
 "effects_en": "+20% MAX HP, +20% Healing Received, +3 SPD while wearing no trinkets",
 "effects_ko": "장신구 미착용 시 최대 HP +20%, 받는 치유 +20%, 속도 +3",
 "dlc": "CoM",
+"ptier": "no",
+"pwhy_en": "Only with no trinkets equipped, and trinkets are worth more (T).",
+"pwhy_ko": "장신구를 하나도 안 낄 때만 효과. 장신구가 더 가치 있음 (T).",
 "classes": [
 "grave_robber"
 ]
@@ -767,7 +1016,10 @@ window.DD_DATA = {
 "name": "Nymphomania",
 "ko": "색정광",
 "effects_en": "+20% Stress Heal Received from Brothel",
-"effects_ko": "사창가 스트레스 회복 +20%"
+"effects_ko": "사창가 스트레스 회복 +20%",
+"ptier": "no",
+"pwhy_en": "Town-only effects (T: waste of a slot).",
+"pwhy_ko": "마을에서만 효과 (T: 슬롯 낭비)."
 },
 {
 "type": "positive",
@@ -775,7 +1027,10 @@ window.DD_DATA = {
 "name": "Ruins Explorer",
 "ko": "폐허 탐험가",
 "effects_en": "+10% Scouting Chance in Ruins",
-"effects_ko": "폐허 정찰 확률 +10%"
+"effects_ko": "폐허 정찰 확률 +10%",
+"ptier": "no",
+"pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
+"pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
 },
 {
 "type": "positive",
@@ -783,7 +1038,10 @@ window.DD_DATA = {
 "name": "Ruins Scrounger",
 "ko": "폐허 수집가",
 "effects_en": "+5% Scouting Chance in Ruins",
-"effects_ko": "폐허 정찰 확률 +5%"
+"effects_ko": "폐허 정찰 확률 +5%",
+"ptier": "no",
+"pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
+"pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
 },
 {
 "type": "positive",
@@ -791,7 +1049,10 @@ window.DD_DATA = {
 "name": "Ruins Tactician",
 "ko": "폐허 전술가",
 "effects_en": "+15% DMG in Ruins",
-"effects_ko": "폐허에서 피해 +15%"
+"effects_ko": "폐허에서 피해 +15%",
+"ptier": "no",
+"pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
+"pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
 },
 {
 "type": "positive",
@@ -799,7 +1060,10 @@ window.DD_DATA = {
 "name": "Stout",
 "ko": "튼튼함",
 "effects_en": "+15% Healing Skills while Camping",
-"effects_ko": "캠핑 중 치유 스킬 +15%"
+"effects_ko": "캠핑 중 치유 스킬 +15%",
+"ptier": "no",
+"pwhy_en": "Camping heals only (T: low).",
+"pwhy_ko": "캠핑 치유에만 적용 (T: 낮음)."
 },
 {
 "type": "positive",
@@ -809,7 +1073,10 @@ window.DD_DATA = {
 "effects_en": "Ignores Stealth (One per roster)",
 "effects_ko": "은신 무시 (로스터당 1명)",
 "dlc": "CoM",
-"note_ko": "자동 강화, 요양원에서만 제거"
+"note_ko": "자동 강화, 요양원에서만 제거",
+"ptier": "no",
+"pwhy_en": "Auto-upgrades; only removable at the Sanitarium. Not a lock target.",
+"pwhy_ko": "자동 강화, 요양원에서만 제거. 잠글 대상 아님."
 },
 {
 "type": "positive",
@@ -817,7 +1084,10 @@ window.DD_DATA = {
 "name": "Warrens Explorer",
 "ko": "사육장 탐험가",
 "effects_en": "+10% Scouting Chance in Warrens",
-"effects_ko": "사육장 정찰 확률 +10%"
+"effects_ko": "사육장 정찰 확률 +10%",
+"ptier": "no",
+"pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
+"pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
 },
 {
 "type": "positive",
@@ -825,7 +1095,10 @@ window.DD_DATA = {
 "name": "Warrens Scrounger",
 "ko": "사육장 수집가",
 "effects_en": "+5% Scouting Chance in Warrens",
-"effects_ko": "사육장 정찰 확률 +5%"
+"effects_ko": "사육장 정찰 확률 +5%",
+"ptier": "no",
+"pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
+"pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
 },
 {
 "type": "positive",
@@ -833,7 +1106,10 @@ window.DD_DATA = {
 "name": "Warrens Tactician",
 "ko": "사육장 전술가",
 "effects_en": "+15% DMG in Warrens",
-"effects_ko": "사육장에서 피해 +15%"
+"effects_ko": "사육장에서 피해 +15%",
+"ptier": "no",
+"pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
+"pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
 },
 {
 "type": "positive",
@@ -841,7 +1117,10 @@ window.DD_DATA = {
 "name": "Weald Explorer",
 "ko": "잡목숲 탐험가",
 "effects_en": "+10% Scouting Chance in Weald",
-"effects_ko": "잡목숲 정찰 확률 +10%"
+"effects_ko": "잡목숲 정찰 확률 +10%",
+"ptier": "no",
+"pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
+"pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
 },
 {
 "type": "positive",
@@ -849,7 +1128,10 @@ window.DD_DATA = {
 "name": "Weald Scrounger",
 "ko": "잡목숲 수집가",
 "effects_en": "+5% Scouting Chance in Weald",
-"effects_ko": "잡목숲 정찰 확률 +5%"
+"effects_ko": "잡목숲 정찰 확률 +5%",
+"ptier": "no",
+"pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
+"pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
 },
 {
 "type": "positive",
@@ -858,6 +1140,9 @@ window.DD_DATA = {
 "ko": "잡목숲 전술가",
 "effects_en": "+15% DMG in Weald",
 "effects_ko": "잡목숲에서 피해 +15%",
+"ptier": "no",
+"pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
+"pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음.",
 "classes": [
 "houndmaster"
 ]
@@ -868,7 +1153,10 @@ window.DD_DATA = {
 "name": "Weapon Tinker",
 "ko": "무기 손재주",
 "effects_en": "-20% Weapon Upgrade Cost at the Blacksmith",
-"effects_ko": "대장간 무기 강화 비용 -20%"
+"effects_ko": "대장간 무기 강화 비용 -20%",
+"ptier": "no",
+"pwhy_en": "Town-only effects (T: waste of a slot).",
+"pwhy_ko": "마을에서만 효과 (T: 슬롯 낭비)."
 },
 {
 "type": "negative",
@@ -1941,7 +2229,13 @@ window.DD_DATA = {
 "ko": "까마귀의 눈",
 "effects_en": "+8 ACC; +8% Scouting Chance",
 "effects_ko": "명중 +8, 정찰 확률 +8%",
-"note_ko": "슈리커 원정 전용"
+"note_ko": "슈리커 원정 전용",
+"ptier": "ok",
+"pwhy_en": "From the Shrieker fight. Corvid's Eye (+8 ACC) is rated highly (T: S; ST lock it on a Musketeer).",
+"pwhy_ko": "슈리커 원정 보상. Corvid's Eye(명중 +8)는 평가가 높음 (T: S티어, ST: 머스킷병에 잠금).",
+"classes": [
+"musketeer"
+]
 },
 {
 "type": "positive",
@@ -1950,7 +2244,10 @@ window.DD_DATA = {
 "ko": "까마귀의 우아함",
 "effects_en": "+6 DODGE; +25% Move Resist",
 "effects_ko": "회피 +6, 이동 저항 +25%",
-"note_ko": "슈리커 원정 전용"
+"note_ko": "슈리커 원정 전용",
+"ptier": "ok",
+"pwhy_en": "From the Shrieker fight. Corvid's Eye (+8 ACC) is rated highly (T: S; ST lock it on a Musketeer).",
+"pwhy_ko": "슈리커 원정 보상. Corvid's Eye(명중 +8)는 평가가 높음 (T: S티어, ST: 머스킷병에 잠금)."
 },
 {
 "type": "positive",
@@ -1959,7 +2256,10 @@ window.DD_DATA = {
 "ko": "까마귀의 회복력",
 "effects_en": "+33% Disease Resist",
 "effects_ko": "질병 저항 +33%",
-"note_ko": "슈리커 원정 전용"
+"note_ko": "슈리커 원정 전용",
+"ptier": "ok",
+"pwhy_en": "From the Shrieker fight. Corvid's Eye (+8 ACC) is rated highly (T: S; ST lock it on a Musketeer).",
+"pwhy_ko": "슈리커 원정 보상. Corvid's Eye(명중 +8)는 평가가 높음 (T: S티어, ST: 머스킷병에 잠금)."
 },
 {
 "type": "negative",
@@ -1996,7 +2296,10 @@ window.DD_DATA = {
 "effects_en": "+25% Debuff Resist",
 "effects_ko": "약화 저항 +25%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 처치 보상 1번째. 자동 잠금 (잠금 3개 한도에 미포함)"
+"note_ko": "별에서 온 것 처치 보상 1번째. 자동 잠금 (잠금 3개 한도에 미포함)",
+"ptier": "auto",
+"pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
+"pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
 },
 {
 "type": "positive",
@@ -2006,7 +2309,10 @@ window.DD_DATA = {
 "effects_en": "+25% Move Resist",
 "effects_ko": "이동 저항 +25%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 2번째"
+"note_ko": "별에서 온 것 보상 2번째",
+"ptier": "auto",
+"pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
+"pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
 },
 {
 "type": "positive",
@@ -2016,7 +2322,10 @@ window.DD_DATA = {
 "effects_en": "+25% Stun Resist",
 "effects_ko": "기절 저항 +25%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 3번째"
+"note_ko": "별에서 온 것 보상 3번째",
+"ptier": "auto",
+"pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
+"pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
 },
 {
 "type": "positive",
@@ -2026,7 +2335,10 @@ window.DD_DATA = {
 "effects_en": "+25% Bleed Resist",
 "effects_ko": "출혈 저항 +25%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 4번째"
+"note_ko": "별에서 온 것 보상 4번째",
+"ptier": "auto",
+"pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
+"pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
 },
 {
 "type": "positive",
@@ -2036,7 +2348,10 @@ window.DD_DATA = {
 "effects_en": "+25% Blight Resist",
 "effects_ko": "중독 저항 +25%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 5번째"
+"note_ko": "별에서 온 것 보상 5번째",
+"ptier": "auto",
+"pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
+"pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
 },
 {
 "type": "positive",
@@ -2046,7 +2361,10 @@ window.DD_DATA = {
 "effects_en": "-30% Stress",
 "effects_ko": "스트레스 -30%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 6번째"
+"note_ko": "별에서 온 것 보상 6번째",
+"ptier": "auto",
+"pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
+"pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
 },
 {
 "type": "positive",
@@ -2056,7 +2374,10 @@ window.DD_DATA = {
 "effects_en": "+15% DMG",
 "effects_ko": "피해 +15%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 7번째"
+"note_ko": "별에서 온 것 보상 7번째",
+"ptier": "auto",
+"pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
+"pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
 },
 {
 "type": "positive",
@@ -2066,7 +2387,10 @@ window.DD_DATA = {
 "effects_en": "+3 SPD",
 "effects_ko": "속도 +3",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 8번째"
+"note_ko": "별에서 온 것 보상 8번째",
+"ptier": "auto",
+"pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
+"pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
 },
 {
 "type": "positive",
@@ -2076,7 +2400,10 @@ window.DD_DATA = {
 "effects_en": "+4% CRIT",
 "effects_ko": "치명 +4%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 9번째"
+"note_ko": "별에서 온 것 보상 9번째",
+"ptier": "auto",
+"pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
+"pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
 },
 {
 "type": "positive",
@@ -2086,7 +2413,10 @@ window.DD_DATA = {
 "effects_en": "+8 ACC",
 "effects_ko": "명중 +8",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 10번째"
+"note_ko": "별에서 온 것 보상 10번째",
+"ptier": "auto",
+"pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
+"pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
 },
 {
 "type": "positive",
@@ -2096,7 +2426,10 @@ window.DD_DATA = {
 "effects_en": "+10 ACC and +5% CRIT vs Husk",
 "effects_ko": "허물 상대 명중 +10, 치명 +5%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 11번째"
+"note_ko": "별에서 온 것 보상 11번째",
+"ptier": "no",
+"pwhy_en": "Farmstead (Color of Madness) enemies only.",
+"pwhy_ko": "농장(Color of Madness) 적에게만."
 },
 {
 "type": "positive",
@@ -2106,7 +2439,10 @@ window.DD_DATA = {
 "effects_en": "+15% DMG vs Husk",
 "effects_ko": "허물 상대 피해 +15%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 12번째"
+"note_ko": "별에서 온 것 보상 12번째",
+"ptier": "no",
+"pwhy_en": "Farmstead (Color of Madness) enemies only.",
+"pwhy_ko": "농장(Color of Madness) 적에게만."
 },
 {
 "type": "disease",
@@ -2363,34 +2699,46 @@ window.DD_DATA = {
 "role_ko": "전열 근접, 부정(Unholy) 특화, 스트레스 회복 (Inspiring Cry)",
 "lock": [
 {
-"q": "Unholy Slayer",
-"src": "H, O",
-"en": "His skills already favour Unholy targets; Ruins is full of them.",
-"ko": "스킬이 부정 상대에 강함. 폐허에 부정 적이 많음."
+"q": "Slugger",
+"src": "S",
+"en": "All main attacks are melee.",
+"ko": "주력 공격이 모두 근접.",
+"must": true
 },
 {
 "q": "Hard Skinned",
 "src": "H, G, O",
 "en": "He sits in rank 1-2 and takes hits.",
-"ko": "1~2열에서 맞는 역할."
+"ko": "1~2열에서 맞는 역할.",
+"must": true
+},
+{
+"q": "Unholy Slayer",
+"src": "H, O",
+"en": "His skills already favour Unholy targets; Ruins is full of them.",
+"ko": "스킬이 부정 상대에 강함. 폐허에 부정 적이 많음.",
+"must": false
 },
 {
 "q": "Tough",
 "src": "H",
 "en": "More HP for a tank.",
-"ko": "탱커 HP 증가."
+"ko": "탱커 HP 증가.",
+"must": false
 },
 {
-"q": "Slugger",
-"src": "S",
-"en": "All main attacks are melee.",
-"ko": "주력 공격이 모두 근접."
+"q": "Natural Swing",
+"src": "ST",
+"en": "+5 melee ACC on all his attacks.",
+"ko": "모든 공격이 근접이라 명중 +5.",
+"must": false
 },
 {
-"q": "Warrior of Light",
-"src": "S, J",
-"en": "Crusader parties usually keep the torch high.",
-"ko": "성전사 파티는 보통 횃불을 높게 유지."
+"q": "Precise Striker",
+"src": "ST",
+"en": "Melee crit.",
+"ko": "근접 치명.",
+"must": false
 }
 ],
 "avoid": [
@@ -2427,6 +2775,42 @@ window.DD_DATA = {
 ],
 "tip_en": "Slow by default, so speed quirks help less than damage/defense ones.",
 "tip_ko": "원래 느려서 속도 기벽보다 피해·방어 기벽이 효율적.",
+"must": [
+"Slugger",
+"Hard Skinned"
+],
+"skip": [
+{
+"q": "Warrior of Light",
+"src": "T, ST",
+"en": "Only above 75 torch. Slugger gives the same +10% (melee) with no condition, so lock Slugger first.",
+"ko": "횃불 75 초과일 때만. Slugger가 조건 없이 같은 +10%(근접)라 Slugger 먼저."
+},
+{
+"q": "Quick Reflexes",
+"src": "J",
+"en": "Base SPD 1: +2 rarely makes him act first. Not wrong, just lower value than on fast classes.",
+"ko": "기본 속도 1이라 +2로는 선공이 잘 안 바뀜. 틀린 건 아니지만 빠른 직업보다 가치가 낮음."
+},
+{
+"q": "Unerring",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Eagle Eye",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Natural Eye",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+}
+],
 "recruit": {
 "rec": [
 "Smite",
@@ -2464,31 +2848,36 @@ window.DD_DATA = {
 "q": "Quick Reflexes",
 "src": "H, O",
 "en": "Speed lets him kill before enemies act.",
-"ko": "선공으로 적이 행동하기 전에 처치."
+"ko": "선공으로 적이 행동하기 전에 처치.",
+"must": true
 },
 {
 "q": "Deadly",
 "src": "H",
 "en": "Crit on both melee and ranged skills.",
-"ko": "근접·원거리 모두 치명 증가."
+"ko": "근접·원거리 모두 치명 증가.",
+"must": true
 },
 {
 "q": "Luminous",
 "src": "H",
 "en": "+2 SPD, +5 DODGE.",
-"ko": "속도 +2, 회피 +5."
+"ko": "속도 +2, 회피 +5.",
+"must": false
 },
 {
 "q": "Natural Swing",
 "src": "G",
 "en": "+5 ACC on all skills.",
-"ko": "모든 스킬 명중 +5."
+"ko": "모든 스킬 명중 +5.",
+"must": false
 },
 {
 "q": "Tough",
 "src": "G",
 "en": "Low base HP (23 at level 0).",
-"ko": "기본 HP가 낮음 (0레벨 23)."
+"ko": "기본 HP가 낮음 (0레벨 23).",
+"must": false
 }
 ],
 "avoid": [
@@ -2519,6 +2908,30 @@ window.DD_DATA = {
 ],
 "tip_en": "Mixed melee/ranged, so prefer quirks that apply to all skills (Deadly, Natural Swing) over melee-only or ranged-only ones.",
 "tip_ko": "근접·원거리 혼합이라 한쪽 전용 기벽보다 전체 적용 기벽 (Deadly, Natural Swing)이 낫다.",
+"must": [
+"Quick Reflexes",
+"Deadly"
+],
+"skip": [
+{
+"q": "Slugger",
+"src": "J",
+"en": "Only half his skills are melee.",
+"ko": "스킬 절반만 근접."
+},
+{
+"q": "Unerring",
+"src": "J",
+"en": "Only half his skills are ranged.",
+"ko": "스킬 절반만 원거리."
+},
+{
+"q": "Hippocratic",
+"src": "J",
+"en": "Not a healer.",
+"ko": "힐러가 아님."
+}
+],
 "recruit": {
 "rec": [
 "Wicked Slice",
@@ -2556,31 +2969,43 @@ window.DD_DATA = {
 "q": "Quick Reflexes",
 "src": "O",
 "en": "Blinding Gas must land before the back row acts.",
-"ko": "Blinding Gas는 적 후열보다 먼저 써야 의미 있음."
+"ko": "Blinding Gas는 적 후열보다 먼저 써야 의미 있음.",
+"must": true
+},
+{
+"q": "Luminous",
+"src": "T, ST",
+"en": "Speed for round-1 Blinding Gas.",
+"ko": "1라운드 Blinding Gas용 속도.",
+"must": true
 },
 {
 "q": "Early Riser",
 "src": "O",
 "en": "+2 SPD with the torch above 75.",
-"ko": "횃불 75 초과 시 속도 +2."
+"ko": "횃불 75 초과 시 속도 +2.",
+"must": false
 },
 {
 "q": "Steady",
 "src": "H",
 "en": "Less stress; she is often the stress sink.",
-"ko": "스트레스 감소."
+"ko": "스트레스 감소.",
+"must": false
 },
 {
 "q": "Photomania",
 "src": "H",
 "en": "-20% stress in bright light.",
-"ko": "밝을 때 스트레스 -20%."
+"ko": "밝을 때 스트레스 -20%.",
+"must": false
 },
 {
 "q": "Natural Eye",
 "src": "G",
 "en": "+5 ranged ACC for blights/stuns.",
-"ko": "원거리 명중 +5 (중독·기절 적중)."
+"ko": "원거리 명중 +5 (중독·기절 적중).",
+"must": false
 }
 ],
 "avoid": [
@@ -2611,6 +3036,42 @@ window.DD_DATA = {
 ],
 "tip_en": "Speed is king: a fast Blinding Gas on round 1 shuts down the enemy back row.",
 "tip_ko": "속도가 최우선: 1라운드에 Blinding Gas를 먼저 넣으면 적 후열이 묶임.",
+"must": [
+"Quick Reflexes",
+"Luminous"
+],
+"skip": [
+{
+"q": "Unerring",
+"src": "J",
+"en": "Her damage is mostly blight ticks, which ranged damage quirks barely help.",
+"ko": "피해 대부분이 중독(지속 피해)이라 원거리 피해 기벽 효과가 적음."
+},
+{
+"q": "Eagle Eye",
+"src": "J",
+"en": "Same: blight does not crit.",
+"ko": "동일: 중독은 치명타가 없음."
+},
+{
+"q": "Slugger",
+"src": "J",
+"en": "Melee-only quirk; this class attacks at range.",
+"ko": "근접 전용 기벽인데 원거리 직업."
+},
+{
+"q": "Precise Striker",
+"src": "J",
+"en": "Melee-only quirk; this class attacks at range.",
+"ko": "근접 전용 기벽인데 원거리 직업."
+},
+{
+"q": "Natural Swing",
+"src": "J",
+"en": "Melee-only quirk; this class attacks at range.",
+"ko": "근접 전용 기벽인데 원거리 직업."
+}
+],
 "recruit": {
 "rec": [
 "Noxious Blast",
@@ -2648,37 +3109,50 @@ window.DD_DATA = {
 "q": "Quick Reflexes",
 "src": "O",
 "en": "Heal before enemies hit again.",
-"ko": "적이 다시 때리기 전에 치유."
-},
-{
-"q": "Early Riser",
-"src": "G",
-"en": "G's top Vestal pick (+2 SPD in bright light).",
-"ko": "G의 성녀 1순위 (밝을 때 속도 +2)."
+"ko": "적이 다시 때리기 전에 치유.",
+"must": true
 },
 {
 "q": "Hippocratic",
 "src": "H",
 "en": "+20% healing done.",
-"ko": "치유량 +20%."
+"ko": "치유량 +20%.",
+"must": true
+},
+{
+"q": "Early Riser",
+"src": "G",
+"en": "G's top Vestal pick (+2 SPD in bright light).",
+"ko": "G의 성녀 1순위 (밝을 때 속도 +2).",
+"must": false
 },
 {
 "q": "Hard Noggin",
 "src": "H, O",
 "en": "A stunned healer loses a whole turn.",
-"ko": "힐러가 기절하면 한 턴 통째로 손해."
+"ko": "힐러가 기절하면 한 턴 통째로 손해.",
+"must": false
 },
 {
 "q": "Steady",
 "src": "G",
 "en": "Less stress.",
-"ko": "스트레스 감소."
+"ko": "스트레스 감소.",
+"must": false
 },
 {
 "q": "Unyielding",
 "src": "O",
 "en": "Survive Death's Door more often.",
-"ko": "죽음의 문턱 생존률 증가."
+"ko": "죽음의 문턱 생존률 증가.",
+"must": false
+},
+{
+"q": "Luminous",
+"src": "T, ST",
+"en": "Speed.",
+"ko": "속도.",
+"must": false
 }
 ],
 "avoid": [
@@ -2703,6 +3177,48 @@ window.DD_DATA = {
 ],
 "tip_en": "Speed and stun resist keep heals flowing; damage quirks are wasted on her.",
 "tip_ko": "속도·기절 저항이 핵심. 피해 기벽은 낭비.",
+"must": [
+"Quick Reflexes",
+"Hippocratic"
+],
+"skip": [
+{
+"q": "Deadly",
+"src": "J",
+"en": "She rarely attacks.",
+"ko": "거의 공격하지 않음."
+},
+{
+"q": "Unerring",
+"src": "J",
+"en": "Same.",
+"ko": "동일."
+},
+{
+"q": "Eagle Eye",
+"src": "J",
+"en": "Same.",
+"ko": "동일."
+},
+{
+"q": "Slugger",
+"src": "J",
+"en": "Melee-only quirk; this class attacks at range.",
+"ko": "근접 전용 기벽인데 원거리 직업."
+},
+{
+"q": "Precise Striker",
+"src": "J",
+"en": "Melee-only quirk; this class attacks at range.",
+"ko": "근접 전용 기벽인데 원거리 직업."
+},
+{
+"q": "Natural Swing",
+"src": "J",
+"en": "Melee-only quirk; this class attacks at range.",
+"ko": "근접 전용 기벽인데 원거리 직업."
+}
+],
 "recruit": {
 "rec": [
 "Dazzling Light",
@@ -2738,28 +3254,53 @@ window.DD_DATA = {
 "role_ko": "근접 딜러, 변신 (파티 스트레스 유발)",
 "lock": [
 {
+"q": "Slugger",
+"src": "S",
+"en": "Melee damage.",
+"ko": "근접 피해.",
+"must": true
+},
+{
+"q": "Precise Striker",
+"src": "T",
+"en": "Melee crit.",
+"ko": "근접 치명.",
+"must": true
+},
+{
 "q": "Steady",
 "src": "H, O, S",
 "en": "Transforming stresses him.",
-"ko": "변신하면 스트레스를 받음."
+"ko": "변신하면 스트레스를 받음.",
+"must": false
 },
 {
 "q": "Photomania",
 "src": "H, O",
 "en": "-20% stress in bright light.",
-"ko": "밝을 때 스트레스 -20%."
+"ko": "밝을 때 스트레스 -20%.",
+"must": false
 },
 {
 "q": "Hot to Trot",
 "src": "G",
 "en": "G's top pick for burst.",
-"ko": "G의 1순위 (폭딜)."
+"ko": "G의 1순위 (폭딜).",
+"must": false
 },
 {
-"q": "Slugger",
-"src": "S",
-"en": "Melee damage.",
-"ko": "근접 피해."
+"q": "Natural Swing",
+"src": "ST",
+"en": "Melee ACC.",
+"ko": "근접 명중.",
+"must": false
+},
+{
+"q": "Thick Blooded",
+"src": "T",
+"en": "T names him a best pick for blight resist.",
+"ko": "T가 중독 저항 기벽 최적 직업으로 꼽음.",
+"must": false
 }
 ],
 "avoid": [
@@ -2784,6 +3325,36 @@ window.DD_DATA = {
 ],
 "tip_en": "Sources split between stress (H, O, S) and damage (G).",
 "tip_ko": "출처 의견 갈림: 스트레스 관리 (H, O, S) vs 피해 (G).",
+"must": [
+"Slugger",
+"Precise Striker"
+],
+"skip": [
+{
+"q": "Unerring",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Eagle Eye",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Natural Eye",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Hippocratic",
+"src": "J",
+"en": "Not a healer.",
+"ko": "힐러가 아님."
+}
+],
 "recruit": {
 "kind": "melee"
 }
@@ -2799,25 +3370,36 @@ window.DD_DATA = {
 "q": "Quick Reflexes",
 "src": "G, O",
 "en": "She acts for buffs and guards: speed matters.",
-"ko": "버프·보호에 속도 중요."
+"ko": "버프·보호에 속도 중요.",
+"must": true
 },
 {
 "q": "Evasive",
 "src": "G",
 "en": "Survives in the back row.",
-"ko": "후열 생존."
+"ko": "후열 생존.",
+"must": true
 },
 {
 "q": "Early Riser",
 "src": "O",
 "en": "Speed.",
-"ko": "속도."
+"ko": "속도.",
+"must": false
 },
 {
 "q": "Unyielding",
 "src": "O",
 "en": "Low HP class.",
-"ko": "HP가 낮은 직업."
+"ko": "HP가 낮은 직업.",
+"must": false
+},
+{
+"q": "Luminous",
+"src": "T",
+"en": "Speed + dodge.",
+"ko": "속도 + 회피.",
+"must": false
 }
 ],
 "avoid": [
@@ -2836,6 +3418,24 @@ window.DD_DATA = {
 ],
 "tip_en": "H suggests scouting/scrounger quirks if she is purely a treasure carrier.",
 "tip_ko": "보물 수집 전용이면 H는 탐색·수집 기벽 추천.",
+"must": [
+"Quick Reflexes",
+"Evasive"
+],
+"skip": [
+{
+"q": "Slugger",
+"src": "ST",
+"en": "Some players say locks are wasted on her unless speed/dodge.",
+"ko": "속도·회피 외 잠금은 낭비라는 의견 (ST)."
+},
+{
+"q": "Hippocratic",
+"src": "J",
+"en": "Not a healer.",
+"ko": "힐러가 아님."
+}
+],
 "recruit": {
 "kind": "hybrid",
 "skills": [
@@ -2865,25 +3465,43 @@ window.DD_DATA = {
 "q": "Eagle Eye",
 "src": "H, G, O, S",
 "en": "All sources agree.",
-"ko": "모든 출처 일치."
+"ko": "모든 출처 일치.",
+"must": true
 },
 {
 "q": "Unerring",
 "src": "H, G, S",
 "en": "Ranged damage.",
-"ko": "원거리 피해."
+"ko": "원거리 피해.",
+"must": true
 },
 {
 "q": "Deadly",
 "src": "S",
 "en": "Crit.",
-"ko": "치명."
+"ko": "치명.",
+"must": false
 },
 {
 "q": "Eldritch Slayer",
 "src": "O",
 "en": "Cove/Darkest Dungeon.",
-"ko": "해안·다키스트 던전."
+"ko": "해안·다키스트 던전.",
+"must": false
+},
+{
+"q": "Hippocratic",
+"src": "ST",
+"en": "Battlefield Bandage counts as healing.",
+"ko": "Battlefield Bandage도 치유라 적용.",
+"must": false
+},
+{
+"q": "Natural Eye",
+"src": "J",
+"en": "Ranged ACC.",
+"ko": "원거리 명중.",
+"must": false
 }
 ],
 "avoid": [
@@ -2914,6 +3532,36 @@ window.DD_DATA = {
 ],
 "tip_en": "",
 "tip_ko": "",
+"must": [
+"Eagle Eye",
+"Unerring"
+],
+"skip": [
+{
+"q": "On Guard",
+"src": "J",
+"en": "Very slow class; round-1 speed rarely flips turn order.",
+"ko": "매우 느린 직업이라 1라운드 속도로 순서가 잘 안 바뀜."
+},
+{
+"q": "Slugger",
+"src": "J",
+"en": "Melee-only quirk; this class attacks at range.",
+"ko": "근접 전용 기벽인데 원거리 직업."
+},
+{
+"q": "Precise Striker",
+"src": "J",
+"en": "Melee-only quirk; this class attacks at range.",
+"ko": "근접 전용 기벽인데 원거리 직업."
+},
+{
+"q": "Natural Swing",
+"src": "J",
+"en": "Melee-only quirk; this class attacks at range.",
+"ko": "근접 전용 기벽인데 원거리 직업."
+}
+],
 "recruit": {
 "kind": "ranged",
 "healer": true,
@@ -2941,28 +3589,46 @@ window.DD_DATA = {
 "role_ko": "근접 딜러, 인간 특화, 표식",
 "lock": [
 {
+"q": "Precise Striker",
+"src": "G, S",
+"en": "Melee crit.",
+"ko": "근접 치명.",
+"must": true
+},
+{
 "q": "Man Slayer",
 "src": "H, O, S",
 "en": "Skills already favour Human targets.",
-"ko": "스킬이 인간 상대 특화."
+"ko": "스킬이 인간 상대 특화.",
+"must": true
 },
 {
 "q": "Mankind Hater",
 "src": "H, G, S",
 "en": "Same.",
-"ko": "동일."
-},
-{
-"q": "Precise Striker",
-"src": "G, S",
-"en": "Melee crit.",
-"ko": "근접 치명."
+"ko": "동일.",
+"must": false
 },
 {
 "q": "Quick Reflexes",
 "src": "O",
 "en": "Speed.",
-"ko": "속도."
+"ko": "속도.",
+"must": false
+},
+{
+"q": "Slugger",
+"src": "J",
+"en": "Melee damage.",
+"ko": "근접 피해.",
+"must": false
+},
+{
+"q": "Natural Swing",
+"src": "ST",
+"en": "Melee ACC.",
+"ko": "근접 명중.",
+"must": false
 }
 ],
 "avoid": [
@@ -2981,6 +3647,36 @@ window.DD_DATA = {
 ],
 "tip_en": "",
 "tip_ko": "",
+"must": [
+"Precise Striker",
+"Man Slayer"
+],
+"skip": [
+{
+"q": "Unerring",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Eagle Eye",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Natural Eye",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Hippocratic",
+"src": "J",
+"en": "Not a healer.",
+"ko": "힐러가 아님."
+}
+],
 "recruit": {
 "kind": "melee",
 "skills": [
@@ -3007,34 +3703,53 @@ window.DD_DATA = {
 "role_ko": "회피·치명 혼합 딜러",
 "lock": [
 {
-"q": "Deadly",
-"src": "H, S",
-"en": "Crit build.",
-"ko": "치명 빌드."
-},
-{
 "q": "Evasive",
 "src": "H",
 "en": "Dodge build.",
-"ko": "회피 빌드."
+"ko": "회피 빌드.",
+"must": true
+},
+{
+"q": "Deadly",
+"src": "H, S",
+"en": "Crit build.",
+"ko": "치명 빌드.",
+"must": true
 },
 {
 "q": "On Guard",
 "src": "H, G",
 "en": "Round-1 speed + dodge.",
-"ko": "1라운드 속도·회피."
+"ko": "1라운드 속도·회피.",
+"must": false
 },
 {
 "q": "Eldritch Slayer",
 "src": "H, O",
 "en": "",
-"ko": ""
+"ko": "",
+"must": false
 },
 {
 "q": "Natural",
 "src": "G",
 "en": "Only if you run her without trinkets.",
-"ko": "장신구 없이 쓸 때만."
+"ko": "장신구 없이 쓸 때만.",
+"must": false
+},
+{
+"q": "Quick Reflexes",
+"src": "T",
+"en": "Speed.",
+"ko": "속도.",
+"must": false
+},
+{
+"q": "Luminous",
+"src": "H",
+"en": "Speed + dodge.",
+"ko": "속도 + 회피.",
+"must": false
 }
 ],
 "avoid": [
@@ -3053,6 +3768,18 @@ window.DD_DATA = {
 ],
 "tip_en": "",
 "tip_ko": "",
+"must": [
+"Evasive",
+"Deadly"
+],
+"skip": [
+{
+"q": "Hippocratic",
+"src": "J",
+"en": "Not a healer.",
+"ko": "힐러가 아님."
+}
+],
 "recruit": {
 "kind": "hybrid",
 "skills": [
@@ -3079,34 +3806,39 @@ window.DD_DATA = {
 "role_ko": "근접 딜러",
 "lock": [
 {
-"q": "Precise Striker",
-"src": "H, S",
-"en": "Melee crit.",
-"ko": "근접 치명."
-},
-{
 "q": "Slugger",
 "src": "G, S",
 "en": "Melee damage.",
-"ko": "근접 피해."
+"ko": "근접 피해.",
+"must": true
+},
+{
+"q": "Precise Striker",
+"src": "H, S",
+"en": "Melee crit.",
+"ko": "근접 치명.",
+"must": true
 },
 {
 "q": "Deadly",
 "src": "H, G",
 "en": "Crit.",
-"ko": "치명."
+"ko": "치명.",
+"must": false
 },
 {
 "q": "Natural Swing",
 "src": "H",
 "en": "ACC.",
-"ko": "명중."
+"ko": "명중.",
+"must": false
 },
 {
-"q": "Warrior of Light",
-"src": "S",
-"en": "Bright-light parties.",
-"ko": "밝은 파티."
+"q": "Quick Reflexes",
+"src": "J",
+"en": "Speed.",
+"ko": "속도.",
+"must": false
 }
 ],
 "avoid": [
@@ -3125,6 +3857,42 @@ window.DD_DATA = {
 ],
 "tip_en": "",
 "tip_ko": "",
+"must": [
+"Slugger",
+"Precise Striker"
+],
+"skip": [
+{
+"q": "Warrior of Light",
+"src": "T, ST",
+"en": "Torch above 75 only; Slugger does the same with no condition.",
+"ko": "횃불 75 초과만. Slugger가 조건 없이 같은 효과."
+},
+{
+"q": "Unerring",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Eagle Eye",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Natural Eye",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Hippocratic",
+"src": "J",
+"en": "Not a healer.",
+"ko": "힐러가 아님."
+}
+],
 "recruit": {
 "kind": "melee",
 "skills": [
@@ -3151,40 +3919,53 @@ window.DD_DATA = {
 "role_ko": "짐승 특화, 보호, 스트레스 회복",
 "lock": [
 {
+"q": "Quick Reflexes",
+"src": "O",
+"en": "",
+"ko": "",
+"must": true
+},
+{
 "q": "Beast Slayer",
 "src": "H, O",
 "en": "Skills favour Beasts; Weald/Warrens.",
-"ko": "짐승 특화. 잡목숲·사육장."
+"ko": "짐승 특화. 잡목숲·사육장.",
+"must": true
 },
 {
 "q": "Beast Hater",
 "src": "H",
 "en": "",
-"ko": ""
+"ko": "",
+"must": false
 },
 {
 "q": "Hard Noggin",
 "src": "O",
 "en": "",
-"ko": ""
-},
-{
-"q": "Quick Reflexes",
-"src": "O",
-"en": "",
-"ko": ""
+"ko": "",
+"must": false
 },
 {
 "q": "Luminous",
 "src": "G",
 "en": "",
-"ko": ""
+"ko": "",
+"must": false
 },
 {
 "q": "Weald Tactician",
 "src": "G",
 "en": "",
-"ko": ""
+"ko": "",
+"must": false
+},
+{
+"q": "Unerring",
+"src": "J",
+"en": "His attacks count as ranged.",
+"ko": "공격이 원거리 판정.",
+"must": false
 }
 ],
 "avoid": [
@@ -3203,6 +3984,30 @@ window.DD_DATA = {
 ],
 "tip_en": "",
 "tip_ko": "",
+"must": [
+"Quick Reflexes",
+"Beast Slayer"
+],
+"skip": [
+{
+"q": "Slugger",
+"src": "J",
+"en": "Melee-only quirk; this class attacks at range.",
+"ko": "근접 전용 기벽인데 원거리 직업."
+},
+{
+"q": "Precise Striker",
+"src": "J",
+"en": "Melee-only quirk; this class attacks at range.",
+"ko": "근접 전용 기벽인데 원거리 직업."
+},
+{
+"q": "Natural Swing",
+"src": "J",
+"en": "Melee-only quirk; this class attacks at range.",
+"ko": "근접 전용 기벽인데 원거리 직업."
+}
+],
 "recruit": {
 "rec": [
 "Hound's Rush",
@@ -3238,28 +4043,46 @@ window.DD_DATA = {
 "role_ko": "근접, 스트레스 회복 (Inspiring Tune), 속도 버프",
 "lock": [
 {
-"q": "Evasive",
-"src": "H, O",
-"en": "",
-"ko": ""
-},
-{
 "q": "Quick Reflexes",
 "src": "O",
 "en": "",
-"ko": ""
+"ko": "",
+"must": true
+},
+{
+"q": "Luminous",
+"src": "T",
+"en": "T names him a best pick for speed quirks.",
+"ko": "T가 속도 기벽 최적 직업으로 꼽음.",
+"must": true
+},
+{
+"q": "Evasive",
+"src": "H, O",
+"en": "",
+"ko": "",
+"must": false
 },
 {
 "q": "Night Owl",
 "src": "G",
 "en": "Dark-torch runs.",
-"ko": "어두운 횃불 운영 시."
+"ko": "어두운 횃불 운영 시.",
+"must": false
 },
 {
 "q": "Lurker",
 "src": "G",
 "en": "Dark-torch runs.",
-"ko": "어두운 횃불 운영 시."
+"ko": "어두운 횃불 운영 시.",
+"must": false
+},
+{
+"q": "Precise Striker",
+"src": "J",
+"en": "Melee crit (Dirk Stab, Harvest).",
+"ko": "근접 치명 (Dirk Stab, Harvest).",
+"must": false
 }
 ],
 "avoid": [
@@ -3278,6 +4101,42 @@ window.DD_DATA = {
 ],
 "tip_en": "Party members with Tone Deaf get less from his stress heal.",
 "tip_ko": "파티원 중 Tone Deaf가 있으면 스트레스 회복 효과 감소.",
+"must": [
+"Quick Reflexes",
+"Luminous"
+],
+"skip": [
+{
+"q": "Musical",
+"src": "T",
+"en": "Boosts stress heal received from a Jester; useless on the Jester himself.",
+"ko": "광대의 회복을 \"받을 때\" 효과라 광대 본인에겐 무의미."
+},
+{
+"q": "Unerring",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Eagle Eye",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Natural Eye",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Hippocratic",
+"src": "J",
+"en": "Not a healer.",
+"ko": "힐러가 아님."
+}
+],
 "recruit": {
 "kind": "melee",
 "skills": [
@@ -3307,31 +4166,50 @@ window.DD_DATA = {
 "q": "Natural Swing",
 "src": "H, O",
 "en": "Fixes his accuracy.",
-"ko": "낮은 명중 보완."
+"ko": "낮은 명중 보완.",
+"must": true
+},
+{
+"q": "Slugger",
+"src": "J",
+"en": "His whole kit is heavy melee.",
+"ko": "전부 강한 근접 공격.",
+"must": true
 },
 {
 "q": "Hot to Trot",
 "src": "H",
 "en": "",
-"ko": ""
+"ko": "",
+"must": false
 },
 {
 "q": "Fated",
 "src": "G",
 "en": "Turns misses into hits.",
-"ko": "빗나감을 명중으로."
+"ko": "빗나감을 명중으로.",
+"must": false
 },
 {
 "q": "Tough",
 "src": "S",
 "en": "",
-"ko": ""
+"ko": "",
+"must": false
 },
 {
 "q": "Hard Skinned",
 "src": "S",
 "en": "",
-"ko": ""
+"ko": "",
+"must": false
+},
+{
+"q": "Precise Striker",
+"src": "J",
+"en": "Melee crit.",
+"ko": "근접 치명.",
+"must": false
 }
 ],
 "avoid": [
@@ -3356,6 +4234,36 @@ window.DD_DATA = {
 ],
 "tip_en": "",
 "tip_ko": "",
+"must": [
+"Natural Swing",
+"Slugger"
+],
+"skip": [
+{
+"q": "Unerring",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Eagle Eye",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Natural Eye",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Hippocratic",
+"src": "J",
+"en": "Not a healer.",
+"ko": "힐러가 아님."
+}
+],
 "recruit": {
 "kind": "melee",
 "skills": [
@@ -3385,25 +4293,43 @@ window.DD_DATA = {
 "q": "Tough",
 "src": "H, G, S",
 "en": "",
-"ko": ""
+"ko": "",
+"must": true
 },
 {
 "q": "Hard Skinned",
 "src": "H, O, S",
 "en": "",
-"ko": ""
+"ko": "",
+"must": true
 },
 {
 "q": "Hard Noggin",
 "src": "H, O",
 "en": "",
-"ko": ""
+"ko": "",
+"must": false
 },
 {
 "q": "Evasive",
 "src": "S",
 "en": "",
-"ko": ""
+"ko": "",
+"must": false
+},
+{
+"q": "Gifted",
+"src": "ST",
+"en": "More healing received on the guard (ST).",
+"ko": "보호 역할이라 받는 치유 증가 (ST).",
+"must": false
+},
+{
+"q": "Quick Reflexes",
+"src": "J",
+"en": "Guard before enemies act.",
+"ko": "적보다 먼저 보호.",
+"must": false
 }
 ],
 "avoid": [
@@ -3422,6 +4348,36 @@ window.DD_DATA = {
 ],
 "tip_en": "",
 "tip_ko": "",
+"must": [
+"Tough",
+"Hard Skinned"
+],
+"skip": [
+{
+"q": "Unerring",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Eagle Eye",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Natural Eye",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Hippocratic",
+"src": "J",
+"en": "Not a healer.",
+"ko": "힐러가 아님."
+}
+],
 "recruit": {
 "kind": "melee",
 "skills": [
@@ -3451,19 +4407,36 @@ window.DD_DATA = {
 "q": "Eagle Eye",
 "src": "H",
 "en": "",
-"ko": ""
+"ko": "",
+"must": true
 },
 {
 "q": "Unerring",
 "src": "H",
 "en": "",
-"ko": ""
+"ko": "",
+"must": true
 },
 {
 "q": "Hippocratic",
 "src": "H",
 "en": "If used as a healer.",
-"ko": "힐러로 쓸 때."
+"ko": "힐러로 쓸 때.",
+"must": false
+},
+{
+"q": "Corvid's Eye",
+"src": "ST",
+"en": "ST: lock it on a Musketeer.",
+"ko": "ST: 머스킷병에 잠금 추천.",
+"must": false
+},
+{
+"q": "Natural Eye",
+"src": "J",
+"en": "Ranged ACC.",
+"ko": "원거리 명중.",
+"must": false
 }
 ],
 "avoid": [
@@ -3488,6 +4461,30 @@ window.DD_DATA = {
 ],
 "tip_en": "Only H covers her.",
 "tip_ko": "H만 다룸.",
+"must": [
+"Eagle Eye",
+"Unerring"
+],
+"skip": [
+{
+"q": "Slugger",
+"src": "J",
+"en": "Melee-only quirk; this class attacks at range.",
+"ko": "근접 전용 기벽인데 원거리 직업."
+},
+{
+"q": "Precise Striker",
+"src": "J",
+"en": "Melee-only quirk; this class attacks at range.",
+"ko": "근접 전용 기벽인데 원거리 직업."
+},
+{
+"q": "Natural Swing",
+"src": "J",
+"en": "Melee-only quirk; this class attacks at range.",
+"ko": "근접 전용 기벽인데 원거리 직업."
+}
+],
 "recruit": {
 "kind": "ranged",
 "healer": true
@@ -3501,28 +4498,46 @@ window.DD_DATA = {
 "role_ko": "힐러 / 이계 특화 / 표식",
 "lock": [
 {
+"q": "Quick Reflexes",
+"src": "O",
+"en": "",
+"ko": "",
+"must": true
+},
+{
 "q": "Hippocratic",
 "src": "H, G",
 "en": "",
-"ko": ""
+"ko": "",
+"must": true
 },
 {
 "q": "Eldritch Slayer",
 "src": "H, G, O, S",
 "en": "",
-"ko": ""
-},
-{
-"q": "Quick Reflexes",
-"src": "O",
-"en": "",
-"ko": ""
+"ko": "",
+"must": false
 },
 {
 "q": "Unyielding",
 "src": "O",
 "en": "",
-"ko": ""
+"ko": "",
+"must": false
+},
+{
+"q": "Clotter",
+"src": "T",
+"en": "T names him for bleed resist (his heal can bleed).",
+"ko": "T 추천: 본인 치유가 출혈을 걸 수 있음.",
+"must": false
+},
+{
+"q": "Luminous",
+"src": "J",
+"en": "Speed.",
+"ko": "속도.",
+"must": false
 }
 ],
 "avoid": [
@@ -3535,6 +4550,30 @@ window.DD_DATA = {
 ],
 "tip_en": "Party members with Ascetic get less from his heal.",
 "tip_ko": "파티원 중 Ascetic이 있으면 치유 효과 감소.",
+"must": [
+"Quick Reflexes",
+"Hippocratic"
+],
+"skip": [
+{
+"q": "Slugger",
+"src": "J",
+"en": "Melee-only quirk; this class attacks at range.",
+"ko": "근접 전용 기벽인데 원거리 직업."
+},
+{
+"q": "Precise Striker",
+"src": "J",
+"en": "Melee-only quirk; this class attacks at range.",
+"ko": "근접 전용 기벽인데 원거리 직업."
+},
+{
+"q": "Natural Swing",
+"src": "J",
+"en": "Melee-only quirk; this class attacks at range.",
+"ko": "근접 전용 기벽인데 원거리 직업."
+}
+],
 "recruit": {
 "kind": "ranged",
 "healer": true,
@@ -3565,31 +4604,50 @@ window.DD_DATA = {
 "q": "Last Gasp",
 "src": "H, G, S",
 "en": "He spends time below 50% HP.",
-"ko": "50% HP 미만에서 활동."
+"ko": "50% HP 미만에서 활동.",
+"must": true
 },
 {
 "q": "Second Wind",
 "src": "H, S",
 "en": "",
-"ko": ""
+"ko": "",
+"must": true
 },
 {
 "q": "Clutch Hitter",
 "src": "H",
 "en": "",
-"ko": ""
+"ko": "",
+"must": false
 },
 {
 "q": "Clotter",
 "src": "H",
 "en": "Bleed resist.",
-"ko": "출혈 저항."
+"ko": "출혈 저항.",
+"must": false
 },
 {
 "q": "Stress Faster",
 "src": "G",
 "en": "",
-"ko": ""
+"ko": "",
+"must": false
+},
+{
+"q": "Slugger",
+"src": "J",
+"en": "Melee damage.",
+"ko": "근접 피해.",
+"must": false
+},
+{
+"q": "Precise Striker",
+"src": "J",
+"en": "Melee crit.",
+"ko": "근접 치명.",
+"must": false
 }
 ],
 "avoid": [
@@ -3614,6 +4672,48 @@ window.DD_DATA = {
 ],
 "tip_en": "Prefer \"below 50% HP\" quirks; \"above X HP\" ones are wasted.",
 "tip_ko": "\"HP 50% 미만\" 기벽 우선, \"HP 높을 때\" 기벽은 낭비.",
+"must": [
+"Last Gasp",
+"Second Wind"
+],
+"skip": [
+{
+"q": "Fairweather Fighter",
+"src": "J",
+"en": "He fights at low HP by design.",
+"ko": "설계상 저체력으로 싸움."
+},
+{
+"q": "Tough",
+"src": "J",
+"en": "Fine, but low-HP quirks fit him better.",
+"ko": "나쁘진 않지만 저체력 기벽이 더 맞음."
+},
+{
+"q": "Unerring",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Eagle Eye",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Natural Eye",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Hippocratic",
+"src": "J",
+"en": "Not a healer.",
+"ko": "힐러가 아님."
+}
+],
 "recruit": {
 "kind": "melee",
 "skills": [
@@ -3640,34 +4740,67 @@ window.DD_DATA = {
 "role_ko": "방어 관통 근접 (Shieldbreaker DLC)",
 "lock": [
 {
+"q": "Quick Reflexes",
+"src": "T",
+"en": "T names her a best pick for speed.",
+"ko": "T가 속도 기벽 최적 직업으로 꼽음.",
+"must": true
+},
+{
 "q": "Tough",
 "src": "H",
 "en": "",
-"ko": ""
+"ko": "",
+"must": true
 },
 {
 "q": "Hard Skinned",
 "src": "H",
 "en": "",
-"ko": ""
+"ko": "",
+"must": false
 },
 {
 "q": "Clotter",
 "src": "H",
 "en": "",
-"ko": ""
+"ko": "",
+"must": false
 },
 {
 "q": "Thick Blooded",
 "src": "H",
 "en": "",
-"ko": ""
+"ko": "",
+"must": false
 },
 {
 "q": "Photomania",
 "src": "G",
 "en": "",
-"ko": ""
+"ko": "",
+"must": false
+},
+{
+"q": "Precise Striker",
+"src": "T",
+"en": "T best pick.",
+"ko": "T 최적 직업.",
+"must": false
+},
+{
+"q": "Unyielding",
+"src": "ST",
+"en": "ST: Unyielding, Hard Noggin, Clotter.",
+"ko": "ST 추천.",
+"must": false
+},
+{
+"q": "Hard Noggin",
+"src": "ST",
+"en": "",
+"ko": "",
+"must": false
 }
 ],
 "avoid": [
@@ -3686,6 +4819,42 @@ window.DD_DATA = {
 ],
 "tip_en": "",
 "tip_ko": "",
+"must": [
+"Quick Reflexes",
+"Tough"
+],
+"skip": [
+{
+"q": "Slugger",
+"src": "ST",
+"en": "One Steam player says to skip it on her; sources disagree.",
+"ko": "Steam 한 플레이어는 비추. 의견 갈림."
+},
+{
+"q": "Unerring",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Eagle Eye",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Natural Eye",
+"src": "J",
+"en": "Ranged-only quirk; this class fights in melee.",
+"ko": "원거리 전용 기벽인데 근접 직업."
+},
+{
+"q": "Hippocratic",
+"src": "J",
+"en": "Not a healer.",
+"ko": "힐러가 아님."
+}
+],
 "recruit": {
 "rec": [
 "Pierce",
@@ -3723,31 +4892,43 @@ window.DD_DATA = {
 "q": "Quick Reflexes",
 "src": "J",
 "en": "Speed: she is built to act first and reposition.",
-"ko": "선공·자리 이동이 핵심이라 속도."
+"ko": "선공·자리 이동이 핵심이라 속도.",
+"must": true
 },
 {
 "q": "Evasive",
 "src": "J",
 "en": "Low HP and dodge-based defense (wiki: low HP and DODGE).",
-"ko": "HP·회피가 낮아 (위키) 회피 보강."
+"ko": "HP·회피가 낮아 (위키) 회피 보강.",
+"must": true
 },
 {
 "q": "Deadly",
 "src": "J",
 "en": "Mixed melee/ranged skills, so an all-skills crit quirk.",
-"ko": "근접·원거리 혼합이라 전체 치명 기벽."
+"ko": "근접·원거리 혼합이라 전체 치명 기벽.",
+"must": false
 },
 {
 "q": "Natural Swing",
 "src": "J",
 "en": "+5 ACC on all skills.",
-"ko": "모든 스킬 명중 +5."
+"ko": "모든 스킬 명중 +5.",
+"must": false
 },
 {
 "q": "Tough",
 "src": "J",
 "en": "Low max HP.",
-"ko": "최대 HP가 낮음."
+"ko": "최대 HP가 낮음.",
+"must": false
+},
+{
+"q": "Luminous",
+"src": "J",
+"en": "Speed + dodge.",
+"ko": "속도 + 회피.",
+"must": false
 }
 ],
 "avoid": [
@@ -3778,6 +4959,18 @@ window.DD_DATA = {
 ],
 "tip_en": "New class: no community build guides yet; picks here are reasoning from the wiki description.",
 "tip_ko": "신규 직업이라 커뮤니티 공략이 아직 적음. 여기 추천은 위키 설명을 바탕으로 한 판단.",
+"must": [
+"Quick Reflexes",
+"Evasive"
+],
+"skip": [
+{
+"q": "Hippocratic",
+"src": "J",
+"en": "Not a healer.",
+"ko": "힐러가 아님."
+}
+],
 "recruit": {
 "kind": "hybrid",
 "all_skills": true,
@@ -3803,31 +4996,36 @@ window.DD_DATA = {
 "q": "Quick Reflexes",
 "src": "W",
 "en": "Wiki strategy: speed is key, Burn needs her to act early.",
-"ko": "위키 공략: 속도가 핵심. 먼저 행동해야 화상이 빨리 쌓임."
+"ko": "위키 공략: 속도가 핵심. 먼저 행동해야 화상이 빨리 쌓임.",
+"must": true
 },
 {
 "q": "Luminous",
 "src": "W",
 "en": "Named by the wiki strategy page (+2 SPD, +5 DODGE).",
-"ko": "위키 공략 추천 (속도 +2, 회피 +5)."
+"ko": "위키 공략 추천 (속도 +2, 회피 +5).",
+"must": true
 },
 {
 "q": "Early Riser",
 "src": "W",
 "en": "Named by the wiki strategy page; +2 SPD above 75 torch, and her skills add torch.",
-"ko": "위키 공략 추천. 횃불 75 초과 시 속도 +2, 본인 스킬이 횃불을 올림."
+"ko": "위키 공략 추천. 횃불 75 초과 시 속도 +2, 본인 스킬이 횃불을 올림.",
+"must": false
 },
 {
 "q": "Eagle Eye",
 "src": "W",
 "en": "Wiki strategy: boosts Firefly (ranged).",
-"ko": "위키 공략: Firefly(원거리) 강화."
+"ko": "위키 공략: Firefly(원거리) 강화.",
+"must": false
 },
 {
 "q": "Tough",
 "src": "J",
 "en": "Average HP (22 at level 0).",
-"ko": "HP 보통 (0레벨 22)."
+"ko": "HP 보통 (0레벨 22).",
+"must": false
 }
 ],
 "avoid": [
@@ -3858,6 +5056,18 @@ window.DD_DATA = {
 ],
 "tip_en": "Stun and enemy-moving partners (Occultist, Plague Doctor, Bounty Hunter) fit her; two Runaways stack Burn for Backdraft (wiki strategy).",
 "tip_ko": "기절·적 이동 스킬을 가진 동료(오컬티스트, 역병 의사, 현상금 사냥꾼)와 궁합이 좋음. 도망자 2명이면 화상이 더 쌓여 Backdraft가 강해짐 (위키 공략).",
+"must": [
+"Quick Reflexes",
+"Luminous"
+],
+"skip": [
+{
+"q": "Hippocratic",
+"src": "J",
+"en": "Not a healer.",
+"ko": "힐러가 아님."
+}
+],
 "recruit": {
 "rec": [
 "Firefly",

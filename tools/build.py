@@ -10,10 +10,35 @@ dko = {r['name'].replace('The ', '', 1) if r['name'].startswith('The ') else r['
 dko.update({r['name']: r['ko'] for r in rows if r['type']=='disease'})
 import quirk_advice as QA
 names = {r['name'] for r in rows}
-bad = [n for n in list(QA.NEG_TIER) + list(QA.LOCK) if n not in names]
+pos_names = {r['name'] for r in rows if r['type'] == 'positive'}
+# Merge per-class lock tiers: lock entries get tier must/rec; skip = class skips + role mismatches.
+MELEE_ONLY, RANGED_ONLY = ['Slugger', 'Precise Striker', 'Natural Swing'], ['Unerring', 'Eagle Eye', 'Natural Eye']
 for c in QA.CLASSES:
-    bad += [x[0] for x in c['lock'] + c['avoid'] if x[0] not in names]
+    T = QA.CLASS_TIER.get(c['id'], {})
+    lock = list(c['lock'])
+    for x in T.get('add', []):
+        if x[0] not in [y[0] for y in lock]: lock.append(x)
+    for m in T.get('must', []):
+        if m not in [y[0] for y in lock]: sys.exit('%s must-lock %s has no lock entry' % (c['id'], m))
+    must = T.get('must', [])
+    lock.sort(key=lambda x: (x[0] not in must, must.index(x[0]) if x[0] in must else 0))
+    c['lock'] = lock
+    c['must'] = must
+    kind = QA.RECRUIT[c['id']].get('kind', 'hybrid')
+    auto = []
+    if kind == 'ranged': auto += [(n, 'J', 'Melee-only quirk; this class attacks at range.', '근접 전용 기벽인데 원거리 직업.') for n in MELEE_ONLY]
+    if kind == 'melee': auto += [(n, 'J', 'Ranged-only quirk; this class fights in melee.', '원거리 전용 기벽인데 근접 직업.') for n in RANGED_ONLY]
+    if not QA.RECRUIT[c['id']].get('healer') and c['id'] not in ('crusader', 'plague_doctor'):
+        auto.append(('Hippocratic', 'J', 'Not a healer.', '힐러가 아님.'))
+    locked = {x[0] for x in lock}
+    skip = [x for x in T.get('skip', []) + auto if x[0] not in locked]
+    seen = set(); c['skip'] = [x for x in skip if not (x[0] in seen or seen.add(x[0]))]
+bad = [n for n in list(QA.NEG_TIER) + list(QA.POS_TIER) if n not in names]
+for c in QA.CLASSES:
+    bad += [x[0] for x in c['lock'] + c['avoid'] + c['skip'] if x[0] not in names]
 if bad: sys.exit('quirk_advice names not in quirks.tsv: %s' % sorted(set(bad)))
+untiered_pos = sorted(pos_names - set(QA.POS_TIER))
+if untiered_pos: print('positive quirks without a lock tier:', untiered_pos)
 liked = {}
 for c in QA.CLASSES:
     for x in c['lock']: liked.setdefault(x[0], []).append(c['id'])
@@ -25,11 +50,14 @@ for r in rows:
     else: q.pop('note_ko', None)
     t = QA.NEG_TIER.get(r['name'])
     if t and r['type'] == 'negative': q.update(tier=t['tier'], why_en=t['why_en'], why_ko=t['why_ko'])
+    pt = QA.POS_TIER.get(r['name'])
+    if pt and r['type'] == 'positive': q.update(pt)
     if r['name'] in QA.LOCK: q['lock_en'], q['lock_ko'] = QA.LOCK[r['name']]
     if r['name'] in liked: q['classes'] = liked[r['name']]
     quirks.append(q)
-classes = [dict(c, recruit=QA.RECRUIT[c['id']], lock=[dict(q=a, src=b, en=e, ko=k) for a, b, e, k in c['lock']],
-                avoid=[dict(q=a, src=b, en=e, ko=k) for a, b, e, k in c['avoid']]) for c in QA.CLASSES]
+classes = [dict(c, recruit=QA.RECRUIT[c['id']], lock=[dict(q=a, src=b, en=e, ko=k, must=a in c['must']) for a, b, e, k in c['lock']],
+                avoid=[dict(q=a, src=b, en=e, ko=k) for a, b, e, k in c['avoid']],
+                skip=[dict(q=a, src=b, en=e, ko=k) for a, b, e, k in c['skip']]) for c in QA.CLASSES]
 untiered = sorted(r['name'] for r in rows if r['type'] == 'negative' and r['name'] not in QA.NEG_TIER)
 if untiered: print('negative quirks without a tier:', untiered)
 WHERE_KO = {

@@ -79,8 +79,9 @@
     ['disease', 'Disease', '일반 질병'],
     ['curse', 'Crimson Curse', '진홍의 저주'],
   ];
-  const FLAGS = [['all', 'Any', '전체'], ['lock', '★ Lock-worthy', '추천 잠금'], ['cure', '✚ Treat ASAP', '최우선 치료'],
+  const FLAGS = [['all', 'Any', '전체'], ['must', '★★ Must lock', '필수 잠금'], ['lock', '★ Lock-worthy', '필수+추천 잠금'], ['nolock', '✗ Not worth a lock', '잠금 비추'], ['cure', '✚ Treat ASAP', '최우선 치료'],
     ['soon', '◆ Treat soon', '여유 될 때 치료'], ['minor', '○ Can ignore', '무시 가능'], ['base', 'Base game only', '본편만'], ['dlc', 'DLC only', 'DLC만']];
+  const PTIER = { must: ['must', '★★ 필수 잠금 Must lock'], rec: ['lock', '★ 추천 잠금 Lock if it fits'], ok: ['okq', '△ 상황부 Situational'], no: ['nolock', '✗ 잠금 비추 Not worth a lock'], auto: ['okq', '◇ 자동 잠금 Auto-locked'] };
   const TIER = { 1: ['cure', '✚ 최우선 치료 Treat ASAP'], 2: ['soon', '◆ 여유 될 때 치료 Treat soon'], 3: ['minor', '○ 무시 가능 Can ignore'] };
   const CLS = Object.fromEntries((D.classes || []).map((c) => [c.id, c]));
   const QBY = Object.fromEntries(D.quirks.map((q) => [q.name, q]));
@@ -101,6 +102,8 @@
       if (st.type !== 'all' && q.type !== st.type) return false;
       if (st.group !== 'all' && q.group !== st.group) return false;
       if (st.flag === 'lock' && !q.lock_en) return false;
+      if (st.flag === 'must' && q.ptier !== 'must') return false;
+      if (st.flag === 'nolock' && q.ptier !== 'no') return false;
       if (st.flag === 'cure' && q.tier !== 1) return false;
       if (st.flag === 'soon' && q.tier !== 2) return false;
       if (st.flag === 'minor' && q.tier !== 3) return false;
@@ -117,11 +120,11 @@
     const tags = [
       `<span class="tag">${TYPE_KO[q.type]} · ${esc(GROUP_KO[q.group])}</span>`,
       q.dlc ? `<span class="tag dlc">${esc(DLC[q.dlc])}</span>` : '',
-      q.lock_en ? '<span class="tag lock">★ 추천 잠금</span>' : '',
+      q.ptier ? `<span class="tag ${PTIER[q.ptier][0]}">${PTIER[q.ptier][1]}</span>` : '',
       q.tier ? `<span class="tag ${TIER[q.tier][0]}">${TIER[q.tier][1]}</span>` : '',
     ].join('');
     const extra = q.note_ko || '';
-    const why = q.tier ? [q.why_ko, q.why_en] : q.lock_en ? [q.lock_ko, q.lock_en] : null;
+    const why = q.tier ? [q.why_ko, q.why_en] : q.ptier ? [q.pwhy_ko, q.pwhy_en] : null;
     const cls = (q.classes || []).filter((id) => CLS[id]);
     return `<article class="card ${q.type}">
       <h3>${esc(q.name)}<span class="ko">${esc(q.ko)}</span></h3>
@@ -158,7 +161,10 @@
     if (!CLS[st.cls]) st.cls = D.classes[0].id;
     chips($('#j-cls'), D.classes.map((c) => [c.id, c.en, c.ko]), st.cls, (v) => { st.cls = v; update(); });
     const c = CLS[st.cls];
-    const univ = D.quirks.filter((q) => q.lock_en);
+    const byT = (t) => D.quirks.filter((q) => q.ptier === t);
+    const groups = (t) => { const m = new Map(); for (const q of byT(t)) { const k = q.pwhy_ko; if (!m.has(k)) m.set(k, []); m.get(k).push(q); } return [...m]; };
+    const tierGrouped = (t, title, cls) => `<div class="card ${cls}"><h4>${title}</h4><ul class="plist">${groups(t).map(([why, qs]) => `<li class="${t === 'no' ? 'bad' : 'good'}">${qs.map((q) => `<button class="qlink" data-q="${esc(q.name)}">${esc(q.name)}</button> <span class="ko">${esc(q.ko)}</span>`).join(', ')}<span class="why-inline">${esc(why)}<small>${esc(qs[0].pwhy_en)}</small></span></li>`).join('')}</ul></div>`;
+    const mustL = c.lock.filter((x) => x.must), recL = c.lock.filter((x) => !x.must);
     const worst = D.quirks.filter((q) => q.tier === 1);
     $('#j-body').innerHTML = `
       <div class="card class-head"><h3>${esc(c.en)}<span class="ko">${esc(c.ko)}</span></h3>
@@ -166,13 +172,21 @@
         ${c.tip_ko ? `<p class="why">${esc(c.tip_ko)}<small>${esc(c.tip_en)}</small></p>` : ''}
         ${c.recruit && c.recruit.rec ? `<p class="skills-rec"><b>추천 전투 스킬 4개 Recommended skills:</b> ${c.recruit.rec.map(esc).join(' · ')}<small>${esc(c.recruit.rec_ko)} ${esc(c.recruit.rec_en)}</small></p>` : ''}</div>
       <div class="picks">
-        <div class="card positive"><h4>★ Lock these 잠글 기벽</h4><ul class="plist">${c.lock.map((x) => pickRow(x, 'good')).join('')}</ul></div>
+        <div class="card positive"><h4>★★ 필수 잠금 Must lock</h4><ul class="plist">${mustL.map((x) => pickRow(x, 'good')).join('')}</ul>
+          <h4>★ 추천 잠금 Recommended</h4><ul class="plist">${recL.map((x) => pickRow(x, 'good')).join('')}</ul>
+          ${(c.skip || []).length ? `<h4>✗ 이 직업엔 잠금 비추 Not worth a lock here</h4><ul class="plist">${c.skip.map((x) => pickRow(x, 'bad')).join('')}</ul>` : ''}</div>
         <div class="card negative"><h4>✚ Avoid / remove 피하거나 지울 기벽</h4>
           <ul class="plist">${c.avoid.map((x) => pickRow(x, 'bad')).join('')}</ul>
           <p class="note-line">+ 모든 직업 공통 최우선 치료 (All classes, treat ASAP): ${worst.map((q) => `<button class="qlink" data-q="${esc(q.name)}">${esc(q.name)}</button>`).join(', ')}</p></div>
       </div>
-      <h3 class="section-h">모든 직업 공통 추천 잠금 <small>Good on almost anyone</small></h3>
-      <ul class="plist card">${univ.map((q) => `<li class="good"><button class="qlink" data-q="${esc(q.name)}">${esc(q.name)}</button> <span class="ko">${esc(q.ko)}</span> <span class="eff-inline">${esc(q.effects_en)}</span><span class="why-inline">${esc(q.lock_ko)}</span></li>`).join('')}</ul>`;
+      <h3 class="section-h">공통 긍정 기벽 잠금 등급 <small>Positive quirk lock tiers, all classes</small></h3>
+      <p class="legend">요양원 잠금은 영웅당 3개까지라 "항상 작동하는가"가 기준이에요. 직업별 추천이 위 등급보다 우선해요.</p>
+      <div class="picks">
+        ${tierGrouped('must', '★★ 필수 잠금 Must lock', 'positive')}
+        ${tierGrouped('rec', '★ 추천 잠금: 역할에 맞으면 Lock if it fits the role', 'positive')}
+        ${tierGrouped('ok', '△ 상황부: 유지는 좋지만 잠금은 후순위 Situational', '')}
+        ${tierGrouped('no', '✗ 잠금 비추천 Not worth a lock', 'negative')}
+      </div>`;
   }
   $('#j-body').addEventListener('click', (e) => {
     const b = e.target.closest('[data-q]');
@@ -227,7 +241,7 @@
       if ((kind === 'ranged' && MELEE_Q.includes(n)) || (kind === 'melee' && RANGED_Q.includes(n))) return [0, '이 직업 공격 방식에 적용 안 됨'];
       if (c.lock.some((x) => x.q === n)) return [RW.classLock, '이 직업 추천 잠금'];
       if (q.lock_en && !(kind === 'hybrid' && (MELEE_Q.includes(n) || RANGED_Q.includes(n)))) return [RW.univLock, '공통 추천 잠금'];
-      if (MINOR_POS.test(n)) return [RW.minorPos, '마을·탐색·특정 파티원 한정 효과'];
+      if (q.ptier === 'no' || MINOR_POS.test(n)) return [RW.minorPos, '잠금 비추 등급: 지역·마을·특정 조건 한정 효과'];
       return [RW.pos, '일반 긍정 기벽'];
     }
     if ((kind === 'ranged' && MELEE_NEG.includes(n)) || (kind === 'melee' && RANGED_NEG.includes(n))) return [RW.offRole, '이 직업엔 거의 영향 없음'];
