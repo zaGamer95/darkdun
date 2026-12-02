@@ -216,6 +216,9 @@
     ['Paumera', 'flagellant', ['Back Tracker', 'Fear of Eldritch'], [0, 1, 2, 6], ''],
     ['Tirel', 'flagellant', ['Hard Noggin', 'Weapon Tinker', 'Mercurial', 'Nocturnal'], [0, 1, 4, 6], ''],
     ['Tourneville', 'abomination', ['Quickdraw', 'Second Wind', 'Satanophobia'], [], 'n'],
+    ['Baudry', 'vestal', ['Evasive', 'Quick Reflexes', 'Gambler'], [0, 2, 3, 6], ''],
+    ['Dacre', 'antiquarian', ['Evasive', 'Necromania'], [1, 4, 5, 6], 'n'],
+    ['Hendry', 'highwayman', ['Gothic', 'Antsy'], [0, 1, 4, 5], ''],
   ];
   function quirkPts(c, n) {
     const q = QBY[n], kind = (c.recruit && c.recruit.kind) || 'hybrid';
