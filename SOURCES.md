@@ -39,3 +39,6 @@
 - Some curio odds are flagged ⚠ on the page where the wiki itself is inconsistent.
 - Runaway class picks (The Fire's Edge, 2026-12-02): darkestdungeon.wiki.gg "Runaway (Darkest Dungeon)" and its /Strategy page (skill order, speed quirks, partners); 9Puz Fire's Edge Runaway guide (2026-08-19) for cross-checks.
 - Town events tab (2026-12-02): darkestdungeon.fandom.com Town Events (wiki.gg page unreachable), wiki.gg Courtyard for Burn the Hives.
+
+## Quests tab (2026-12-02)
+Fixed/recurring quests and rewards (`#tab=quests`): darkestdungeon.wiki.gg pages Expeditions, Choosing a quest, Bosses (Darkest Dungeon), Trinkets (Darkest Dungeon) (Trophies, Trinket Sets), Courtyard and its quest pages, Farmstead, Comet Shard, Darkest Dungeon (location), Wolves at the Door, The Shrieker, Blueprint, Game Modes, The Fire's Edge, Districts. Read through the wiki API on 2026-12-02. "Boss quest stays until killed" is an inference, marked in the page.

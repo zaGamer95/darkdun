@@ -278,3 +278,8 @@ table.unlocks td:last-child { font-size: .88rem; color: var(--muted); }
 .tag.must { color: #1a1300; background: #e8c15a; border-color: #e8c15a; font-weight: 700; }
 .tag.nolock { color: var(--bad); }
 .tag.okq { color: var(--muted); }
+/* quests tab */
+table.settable td { vertical-align: top; font-size: .88rem; }
+table.settable td:last-child { color: inherit; }
+tr.muted-row td { opacity: .7; }
+#tab-quests h4.section-h { margin-top: 18px; }
