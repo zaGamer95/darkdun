@@ -16,6 +16,7 @@
     r: { cls: 'vestal', q: '', sk: '', lvl: '0', ctx: '' },
     h: {},
     m: {},
+    e: {},
   };
   const STORE = 'dd1-notes-state-v1';
   function readStored() {
@@ -562,7 +563,7 @@
 
   function load() {
     readHash();
-    if (!['quirks', 'jobs', 'recruit', 'curios', 'provisions', 'hamlet', 'map'].includes(state.tab)) state.tab = 'quirks';
+    if (!['quirks', 'jobs', 'recruit', 'curios', 'provisions', 'hamlet', 'events', 'map'].includes(state.tab)) state.tab = 'quirks';
     $('#q-search').value = state.q.s;
     $('#c-search').value = state.c.s;
     update();
