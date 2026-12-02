@@ -1174,7 +1174,7 @@
       stats: [
         { en: 'Result', ko: '결과', value: 'Victory · 승리' },
         { en: 'Quest', ko: '퀘스트', value: 'Warrens · Short · Scout (Apprentice)' },
-        { en: 'Quest reward', ko: '퀘스트 보상', value: '3,000 gold + 3 deeds + 1 trinket' },
+        { en: 'Quest reward', ko: '퀘스트 보상', value: '3,000 gold + 3 deeds + Healing Armlet' },
         { en: 'Collected treasure', ko: '획득 재화', value: '5,900' },
         { en: 'Heirlooms (busts / portraits / deeds / crests)', ko: '가보 (흉상/초상화/증서/문장)', value: '2 / 2 / 0 / 16' },
       ],
@@ -1187,6 +1187,8 @@
           ko: '두루마리 더미 + 횃불: 100% 부정 기벽 제거. 클라빌의 불안한 마음(Unquiet Mind)이 사라짐.' },
         { en: 'Also used a Pile of Bones.',
           ko: '뼈 무더기도 사용.' },
+        { en: "Trinkets: Healing Armlet (Leper only, Common, +20% Healing Received) from the quest reward; Stun Stone (Common, +10% Stun Skill Chance, -1 SPD) from a battle.",
+          ko: '장신구: 퀘스트 보상 Healing Armlet(나병환자 전용, 일반, 받는 치유 +20%), 전투 보상 Stun Stone(일반, 기절 스킬 확률 +10%, 속도 -1).' },
         { en: 'Reynauld gained Necromania (negative: 40% forced interaction with body curios).',
           ko: '레이널드가 시체 애호(Necromania) 획득 (부정: 시체 큐리오 40% 강제 상호작용).' },
       ],
@@ -1195,7 +1197,8 @@
           ko: '던전 안 무료 기벽 치료: 두루마리 더미 + 횃불(사육장), 섬뜩한 제단 + 성수 모두 100% 부정 기벽 제거. 제단은 맨손 말고 꼭 성수로.' },
       ],
       images: [
-        { src: 'img/e07-victory.webp', en: 'Victory: 3,000 gold + 3 deeds + trinket, 5,900 treasure, heirlooms 2 / 2 / 0 / 16', ko: '승리: 금화 3,000 + 증서 3 + 장신구, 재화 5,900, 가보 2/2/0/16' },
+        { src: 'img/e07-victory.webp', en: 'Victory: 3,000 gold + 3 deeds + Healing Armlet, 5,900 treasure, heirlooms 2 / 2 / 0 / 16', ko: '승리: 금화 3,000 + 증서 3 + Healing Armlet, 재화 5,900, 가보 2/2/0/16' },
+        { src: 'img/e07-trinkets.webp', en: 'Healing Armlet (quest) and Stun Stone (battle)', ko: 'Healing Armlet(퀘스트), Stun Stone(전투)' },
         { src: 'img/e07-results.webp', en: 'Reynauld Necromania, Claville Cove Scrounger, Pont Resolve 2', ko: '레이널드 시체 애호, 클라빌 해안 동굴 수집가, 폰트 결의 2' },
       ],
       tags: ['warrens', 'scout', 'quirks', 'curios'],
