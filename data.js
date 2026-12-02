@@ -88,7 +88,8 @@ window.DD_DATA = {
 "lock_ko": "원거리 치명 +5% (GP, H). 원거리 영웅 전용.",
 "classes": [
 "arbalest",
-"musketeer"
+"musketeer",
+"runaway"
 ]
 },
 {
@@ -102,7 +103,8 @@ window.DD_DATA = {
 "classes": [
 "plague_doctor",
 "vestal",
-"antiquarian"
+"antiquarian",
+"runaway"
 ]
 },
 {
@@ -240,7 +242,8 @@ window.DD_DATA = {
 "lock_ko": "항상 속도 +2, 회피 +5.",
 "classes": [
 "highwayman",
-"houndmaster"
+"houndmaster",
+"runaway"
 ]
 },
 {
@@ -390,7 +393,8 @@ window.DD_DATA = {
 "houndmaster",
 "jester",
 "occultist",
-"duelist"
+"duelist",
+"runaway"
 ]
 },
 {
@@ -524,7 +528,8 @@ window.DD_DATA = {
 "leper",
 "man_at_arms",
 "shieldbreaker",
-"duelist"
+"duelist",
+"runaway"
 ]
 },
 {
@@ -3784,6 +3789,98 @@ window.DD_DATA = {
 "Flèche",
 "Coup de Grâce",
 "The Boot"
+]
+}
+},
+{
+"id": "runaway",
+"en": "Runaway",
+"ko": "도망자",
+"role_en": "Burn damage-over-time and torch light, best in ranks 2-3; hides in the back with Run and Hide (The Fire's Edge DLC, 2026).",
+"role_ko": "화상(Burn) 지속 피해와 횃불 회복, 2~3열이 주 위치. Run and Hide로 뒤로 빠져 은신 (The Fire's Edge DLC, 2026).",
+"lock": [
+{
+"q": "Quick Reflexes",
+"src": "W",
+"en": "Wiki strategy: speed is key, Burn needs her to act early.",
+"ko": "위키 공략: 속도가 핵심. 먼저 행동해야 화상이 빨리 쌓임."
+},
+{
+"q": "Luminous",
+"src": "W",
+"en": "Named by the wiki strategy page (+2 SPD, +5 DODGE).",
+"ko": "위키 공략 추천 (속도 +2, 회피 +5)."
+},
+{
+"q": "Early Riser",
+"src": "W",
+"en": "Named by the wiki strategy page; +2 SPD above 75 torch, and her skills add torch.",
+"ko": "위키 공략 추천. 횃불 75 초과 시 속도 +2, 본인 스킬이 횃불을 올림."
+},
+{
+"q": "Eagle Eye",
+"src": "W",
+"en": "Wiki strategy: boosts Firefly (ranged).",
+"ko": "위키 공략: Firefly(원거리) 강화."
+},
+{
+"q": "Tough",
+"src": "J",
+"en": "Average HP (22 at level 0).",
+"ko": "HP 보통 (0레벨 22)."
+}
+],
+"avoid": [
+{
+"q": "Slow Reflexes",
+"src": "W",
+"en": "Wiki strategy: remove speed-down quirks early.",
+"ko": "위키 공략: 속도 감소 기벽은 일찍 치료."
+},
+{
+"q": "Off Guard",
+"src": "J",
+"en": "Round-1 speed down.",
+"ko": "1라운드 속도 감소."
+},
+{
+"q": "Nocturnal",
+"src": "J",
+"en": "-2 SPD above 75 torch, and her skills raise the torch.",
+"ko": "횃불 75 초과 시 속도 -2인데 본인 스킬이 횃불을 올림."
+},
+{
+"q": "Fragile",
+"src": "J",
+"en": "",
+"ko": ""
+}
+],
+"tip_en": "Stun and enemy-moving partners (Occultist, Plague Doctor, Bounty Hunter) fit her; two Runaways stack Burn for Backdraft (wiki strategy).",
+"tip_ko": "기절·적 이동 스킬을 가진 동료(오컬티스트, 역병 의사, 현상금 사냥꾼)와 궁합이 좋음. 도망자 2명이면 화상이 더 쌓여 Backdraft가 강해짐 (위키 공략).",
+"recruit": {
+"rec": [
+"Firefly",
+"Run and Hide",
+"Hearthlight",
+"Controlled Burn"
+],
+"rec_en": "Mid/back ranks. Run and Hide is almost always equipped (wiki strategy). Firefly and Controlled Burn apply Burn from range, Hearthlight lights the torch and buffs the party's ACC/CRIT vs Burning. Searing Strike is her front-rank attack; Backdraft cashes in big Burn stacks.",
+"rec_ko": "중·후열용. Run and Hide는 거의 항상 장착 (위키 공략). Firefly·Controlled Burn은 원거리 화상, Hearthlight는 횃불 + 파티 명중·화상 대상 치명 버프. Searing Strike는 앞열 공격, Backdraft는 화상을 많이 쌓은 뒤 터뜨리는 스킬.",
+"kind": "hybrid",
+"skills": [
+"Searing Strike",
+"Firefly",
+"Run and Hide",
+"Ransack",
+"Hearthlight",
+"Controlled Burn",
+"Backdraft"
+],
+"core": [
+"Firefly",
+"Run and Hide",
+"Hearthlight"
 ]
 }
 }

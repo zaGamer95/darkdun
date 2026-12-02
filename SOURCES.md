@@ -31,3 +31,4 @@
 - Quest-only curios: only Reliquary and Corrupted Altar are listed so far.
 - Farmstead and special curios are not re-checked yet (Gamepressure gives no odds for Farmstead).
 - Some curio odds are flagged ⚠ on the page where the wiki itself is inconsistent.
+- Runaway class picks (The Fire's Edge, 2026-12-02): darkestdungeon.wiki.gg "Runaway (Darkest Dungeon)" and its /Strategy page (skill order, speed quirks, partners); 9Puz Fire's Edge Runaway guide (2026-08-19) for cross-checks.
