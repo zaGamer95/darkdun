@@ -2,7 +2,7 @@
 and per-class lock / avoid picks. These are judgement calls, not game data.
 
 Source keys (see SOURCES.md):
-  W  = darkestdungeon.wiki.gg Quirks (Darkest Dungeon) page (effects, mechanics)
+  W  = darkestdungeon.wiki.gg Quirks (Darkest Dungeon) page (effects, mechanics); for Runaway, its Strategy page
   GP = gamepressure "Recommended positive and negative quirks"
   H  = High Ground Gaming "Best quirks for each class" (2023/24, covers DLC)
   G  = Gamers Decide "Best quirks for every hero" (2019)
@@ -199,6 +199,17 @@ CLASSES = [
       avoid=[('Slow Reflexes', 'J', 'Speed down.', '속도 감소.'), ('Clumsy', 'J', 'Dodge down.', '회피 감소.'), ('Fragile', 'J', 'Already low HP.', '이미 HP가 낮음.'),
              ('Off Guard', 'J', 'Round-1 speed and dodge down.', '1라운드 속도·회피 감소.')],
       tip_en='New class: no community build guides yet; picks here are reasoning from the wiki description.', tip_ko='신규 직업이라 커뮤니티 공략이 아직 적음. 여기 추천은 위키 설명을 바탕으로 한 판단.'),
+ dict(id='runaway', en='Runaway', ko='도망자', role_en="Burn damage-over-time and torch light, best in ranks 2-3; hides in the back with Run and Hide (The Fire's Edge DLC, 2026).",
+      role_ko="화상(Burn) 지속 피해와 횃불 회복, 2~3열이 주 위치. Run and Hide로 뒤로 빠져 은신 (The Fire's Edge DLC, 2026).",
+      lock=[('Quick Reflexes', 'W', 'Wiki strategy: speed is key, Burn needs her to act early.', '위키 공략: 속도가 핵심. 먼저 행동해야 화상이 빨리 쌓임.'),
+            ('Luminous', 'W', 'Named by the wiki strategy page (+2 SPD, +5 DODGE).', '위키 공략 추천 (속도 +2, 회피 +5).'),
+            ('Early Riser', 'W', 'Named by the wiki strategy page; +2 SPD above 75 torch, and her skills add torch.', '위키 공략 추천. 횃불 75 초과 시 속도 +2, 본인 스킬이 횃불을 올림.'),
+            ('Eagle Eye', 'W', 'Wiki strategy: boosts Firefly (ranged).', '위키 공략: Firefly(원거리) 강화.'),
+            ('Tough', 'J', 'Average HP (22 at level 0).', 'HP 보통 (0레벨 22).')],
+      avoid=[('Slow Reflexes', 'W', 'Wiki strategy: remove speed-down quirks early.', '위키 공략: 속도 감소 기벽은 일찍 치료.'),
+             ('Off Guard', 'J', 'Round-1 speed down.', '1라운드 속도 감소.'), ('Nocturnal', 'J', '-2 SPD above 75 torch, and her skills raise the torch.', '횃불 75 초과 시 속도 -2인데 본인 스킬이 횃불을 올림.'), ('Fragile', 'J', '', '')],
+      tip_en="Stun and enemy-moving partners (Occultist, Plague Doctor, Bounty Hunter) fit her; two Runaways stack Burn for Backdraft (wiki strategy).",
+      tip_ko="기절·적 이동 스킬을 가진 동료(오컬티스트, 역병 의사, 현상금 사냥꾼)와 궁합이 좋음. 도망자 2명이면 화상이 더 쌓여 Backdraft가 강해짐 (위키 공략)."),
 ]
 
 # ---------- recruit scoring inputs ----------
@@ -206,6 +217,9 @@ CLASSES = [
 # skills: the 7 combat skills in the order the game shows them. core: the ones a usable
 # standard build needs (J: our judgement). A missing core skill can be bought at the Guild.
 RECRUIT = {
+ 'runaway': dict(rec=['Firefly', 'Run and Hide', 'Hearthlight', 'Controlled Burn'], rec_en="Mid/back ranks. Run and Hide is almost always equipped (wiki strategy). Firefly and Controlled Burn apply Burn from range, Hearthlight lights the torch and buffs the party's ACC/CRIT vs Burning. Searing Strike is her front-rank attack; Backdraft cashes in big Burn stacks.", rec_ko="중·후열용. Run and Hide는 거의 항상 장착 (위키 공략). Firefly·Controlled Burn은 원거리 화상, Hearthlight는 횃불 + 파티 명중·화상 대상 치명 버프. Searing Strike는 앞열 공격, Backdraft는 화상을 많이 쌓은 뒤 터뜨리는 스킬.", kind='hybrid',
+                skills=['Searing Strike', 'Firefly', 'Run and Hide', 'Ransack', 'Hearthlight', 'Controlled Burn', 'Backdraft'],
+                core=['Firefly', 'Run and Hide', 'Hearthlight']),
  'duelist': dict(kind='hybrid', all_skills=True, skills=['Anticipation', 'Touché', 'Feint', 'Disengage', 'Flèche', 'Coup de Grâce', 'The Boot']),
  'crusader': dict(rec=['Smite', 'Zealous Accusation', 'Stunning Blow', 'Inspiring Cry'], rec_en="Rank 1-2 tank. Inspiring Cry is his stress heal and Death's Door revive (GP). Holy Lance only works from rank 3-4 (GP).", rec_ko='1~2열 탱커. Inspiring Cry는 스트레스 회복 겸 죽음의 문턱 구출용 (GP). Holy Lance는 3~4열에서만 쓸 수 있음 (GP).', kind='melee', skills=['Smite', 'Zealous Accusation', 'Stunning Blow', 'Holy Lance', 'Bulwark of Faith', 'Battle Heal', 'Inspiring Cry'],
                   core=['Smite', 'Zealous Accusation', 'Stunning Blow']),

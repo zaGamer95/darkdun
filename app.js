@@ -204,6 +204,11 @@
     ['Sigman', 'arbalest', ['Ruins Adventurer', 'Ascetic', 'Germophobe'], [0, 3, 4, 6], 'ns'],
     ['Chartres', 'duelist', ['Musical', 'Natural Eye', 'Paranormania', 'Thin Blooded'], [0, 1, 2, 3, 4, 5, 6], 'ns'],
     ['Mallory', 'occultist', ['Tough', 'Claustrophobia', 'Winded'], [0, 3, 5, 6], 's'],
+    ['Thibault', 'runaway', ['Beast Hater', 'Ruins Explorer', 'Claustrophobia'], [0, 1, 4, 5], 'n'],
+    ['Brimou', 'duelist', ['Nymphomania', 'Hard Noggin', 'Automatonophobia', 'Enlightened'], [0, 1, 2, 3, 4, 5, 6], 'n'],
+    ['Grimoult', 'hellion', ['Warrens Adventurer', 'Egomania'], [0, 3, 4, 5], 'n'],
+    ['Vaubadon', 'flagellant', ['Beast Hater', 'Unholy Hater', 'The Yips'], [0, 2, 5, 6], 'n'],
+    ['Pont', 'antiquarian', ['Luminous', 'Curious'], [2, 3, 4, 6], 'n'],
   ];
   function quirkPts(c, n) {
     const q = QBY[n], kind = (c.recruit && c.recruit.kind) || 'hybrid';
