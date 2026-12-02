@@ -1330,7 +1330,7 @@
           ko: '마을 이벤트 "Cornerstones": 광장 주변 빈 땅에 장인·상인이 들어오고 설계도(Blueprint) 1장 지급. 설계도로 구역(DLC 마을 건물) 하나를 지을 수 있고, 이후 설계도는 Veteran 이상 보스에서 획득.' },
         { en: 'This matches the site\'s Hamlet tab, which lists the Cornerstone event at week 10 (7 to 10). The District costs are on that tab too.',
           ko: '사이트 마을 업그레이드 탭에 적힌 10주차(7~10주차) Cornerstone 이벤트와 일치. 구역 비용도 그 탭에 정리돼 있음.' },
-        { en: 'Grancourt (Runaway) gained Resolution: no more drinking at the Tavern's Bar. Gambling and the Brothel, plus the Abbey, still work.',
+        { en: 'Grancourt (Runaway) gained Resolution: no more drinking at the Tavern Bar. Gambling and the Brothel, plus the Abbey, still work.',
           ko: '그랑쿠르(도망자)가 금주 결심(Resolution) 획득: 주점의 술집(Bar)은 못 씀. 도박·유곽과 수도원은 그대로 이용 가능.' },
         { en: 'Dismas: Bloodthirsty (locked) removed, and Luminous (+2 SPD, +5 DODGE) locked in with reinforcement therapy.',
           ko: '디스마스: 고정돼 있던 피에 굶주림(Bloodthirsty) 제거, 빛나는(Luminous, 속도 +2·회피 +5)을 강화 치료로 고정.' },
