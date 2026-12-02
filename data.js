@@ -4848,8 +4848,6 @@ window.DD_DATA = {
 "name": "Moonshine Barrel",
 "ko": "밀주 통",
 "region": "warrens",
-"unsure": "Herbs: Darkest Companion says +30% DMG until camp, Gamepressure says -30% DMG. Not settled; the wiki Warrens section could not be read.",
-"unsure_ko": "약초 결과가 출처마다 다름: Darkest Companion은 캠프까지 피해 +30%, 고게임프레셔는 피해 -30%. 위키 미확인.",
 "options": [
 {
 "activator": "medicinalHerb",

@@ -934,8 +934,6 @@
    "ko": "밀주 통",
    "region": "warrens",
    "checked": "2026-12-02",
-   "unsure": "Herbs: Darkest Companion says +30% DMG until camp, Gamepressure says -30% DMG. Not settled; the wiki Warrens section could not be read.",
-   "unsure_ko": "약초 결과가 출처마다 다름: Darkest Companion은 캠프까지 피해 +30%, 고게임프레셔는 피해 -30%. 위키 미확인.",
    "description": "A barrel that reeks of powerful liquors.",
    "options": [
     {
@@ -970,6 +968,7 @@
     }
    ],
    "sources": [
+    "In-game check, 2026-12-02 playthrough: Medicinal Herbs gave +30% DMG (Until Camp); Gamepressure's -30% is wrong",
     "https://darkestdungeon.wiki.gg/wiki/Curios",
     "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
    ]
