@@ -986,6 +986,37 @@
       tags: ['warrens', 'skirmish', 'quirks', 'disease', 'affliction'],
     },
     {
+      id: 'w06-stress-relief',
+      date: '2026-12-02',
+      week: 6,
+      kind: 'town',
+      title: { en: 'Week 6 report: stress relief after expedition 4', ko: '6주차 보고: 원정 4 이후 스트레스 회복' },
+      newQuirks: [
+        { hero: 'Claville', note: 'from the Abbey (Meditation) · 수도원 명상 중 획득', neg: ['Unquiet Mind'] },
+      ],
+      stats: [
+        { en: 'Corbet (Tavern)', ko: '코르벳 (주점)', value: '-45 stress, no longer Hopeless' },
+        { en: 'Tourlaville (Abbey, Prayer)', ko: '투를라빌 (수도원 기도)', value: '-55 stress, no longer Masochistic' },
+        { en: 'Claville (Abbey, Meditation)', ko: '클라빌 (수도원 명상)', value: '-56 stress, no longer Fearful' },
+      ],
+      notes: [
+        { en: 'All three afflictions from expedition 4 were cleared by one week of stress relief.',
+          ko: '원정 4에서 생긴 붕괴 3개가 스트레스 회복 1주일로 모두 풀림.' },
+        { en: 'Tourlaville "has been inspired with holy worship and wishes to remain in Prayer": a town event that keeps the hero in that activity next week too.',
+          ko: '투를라빌은 "신앙에 감화되어 기도를 계속하고 싶어 함": 다음 주에도 같은 시설에 머무르는 마을 이벤트.' },
+        { en: 'Claville "could not achieve a meditative state" and gained Unquiet Mind (cannot Meditate in the Cloister). Prayer and Flagellation in the Abbey still work, and so does the Tavern.',
+          ko: '클라빌은 "명상에 들지 못해" 불안한 마음(Unquiet Mind, 회랑 명상 불가) 획득. 수도원의 기도·채찍질과 주점은 그대로 이용 가능.' },
+      ],
+      lessons: [
+        { en: 'Stress-relief buildings can add a negative quirk or keep a hero for an extra week, so plan around a hero being unavailable.',
+          ko: '스트레스 회복 시설은 부정 기벽을 붙이거나 영웅을 한 주 더 붙잡을 수 있음. 그 영웅이 빠질 수 있다고 보고 계획할 것.' },
+      ],
+      images: [
+        { src: 'img/w06-stress-relief.webp', en: 'Week 6 report: Tavern and Abbey results', ko: '6주차 보고: 주점·수도원 결과' },
+      ],
+      tags: ['town', 'stress', 'affliction', 'quirks'],
+    },
+    {
       id: 'ref-map-legend',
       date: '2026-12-01',
       week: 1,
