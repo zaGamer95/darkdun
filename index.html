@@ -20,6 +20,7 @@
     <button role="tab" data-tab="curios">Curios <span>큐리오</span></button>
     <button role="tab" data-tab="provisions">Provisions <span>보급품</span></button>
     <button role="tab" data-tab="hamlet">Hamlet <span>마을 업그레이드</span></button>
+    <button role="tab" data-tab="events">Town events <span>마을 이벤트</span></button>
     <button role="tab" data-tab="map">Map <span>지도 범례</span></button>
     <a href="playthrough.html">Playthrough <span>플레이 기록</span></a>
   </nav>
@@ -182,6 +183,79 @@
     </details>
   </section>
   <!-- MAP LEGEND -->
+  <section id="tab-events" class="panel" hidden>
+    <p class="legend">마을 소식꾼(Hear Ye, Hear Ye!) 이벤트 목록. 효과·조건은 Darkest Dungeon Fandom 위키 Town Events 표 기준이고, 조건이 비어 있으면 무작위(주간 추첨)예요. 이벤트 빈도는 게임 옵션에서 조절 가능. <small>Source: darkestdungeon.fandom.com Town Events, wiki.gg Courtyard. Fire's Edge town events beyond the hero event are not documented yet.</small></p>
+    <details class="primer" open><summary><b>The Town is Abuzz!</b> 가 계속 뜬다면</summary><p>Crimson Court 이벤트예요. 3주차 <i>A Maddening Whine</i>으로 정원(Courtyard)의 첫 퀘스트 <b>Burn the Hives</b>가 열리는데, 이 퀘스트를 안 깨고 두면 이 이벤트가 반복해서 나와요. Burn the Hives를 깨면 멈춰요. 단, 첫 정원 퀘스트를 깨면 다른 지역에도 흡혈 모기(Bloodsucker)가 나오고 진홍의 저주 감염 위험이 생겨요.</p></details>
+    <h3 class="section-h">Next quest 다음 원정</h3>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th>Event 이벤트</th><th>Effect 효과</th><th>Trigger 조건</th></tr></thead><tbody>
+      <tr><td>+ <b>Bumper Crop</b></td><td>보급품 100% 할인</td><td>무작위</td></tr>
+      <tr><td>+ <b>Supply Run</b></td><td>보급품 50% 할인</td><td>무작위</td></tr>
+      <tr><td>− <b>Lost Shipment</b></td><td>보급품 수량 -50%</td><td>무작위</td></tr>
+      <tr><td>+ <b>Sunshine in the Thicket</b></td><td>숲(Weald) 원정: 결의 경험치 +33%, 피해 +15%</td><td>무작위</td></tr>
+      <tr><td>+ <b>Silence in The Crypts</b></td><td>폐허(Ruins) 원정: 결의 경험치 +33%, 피해 +15%</td><td>무작위</td></tr>
+      <tr><td>+ <b>Fresh Air in the Tunnels</b></td><td>사육장(Warrens) 원정: 결의 경험치 +33%, 피해 +15%</td><td>무작위</td></tr>
+      <tr><td>+ <b>Gentle Tide</b></td><td>만(Cove) 원정: 결의 경험치 +33%, 피해 +15%</td><td>무작위</td></tr>
+      <tr><td>+ <b>Helping Hand</b></td><td>레벨 제한 해제</td><td>무작위</td></tr>
+      <tr><td>+ <b>Valiant Spirit</b></td><td>미덕 확률 +15%</td><td>무작위</td></tr>
+      <tr><td>− <b>The Dark is Rising</b></td><td>미덕 확률 -15%</td><td>무작위</td></tr>
+      <tr><td>+ <b>In Radiance</b> <span class="ko">(Crimson Court)</span></td><td>이번 주 횃불이 훨씬 천천히 줄어듦</td><td>무작위</td></tr>
+      <tr><td>+ <b>The Lights</b> <span class="ko">(Color of Madness)</span></td><td>이번 주 얻는 파편(Shard) 2배</td><td>무작위</td></tr>
+    </tbody></table></div>
+    <h3 class="section-h">Town activities 마을 시설</h3>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th>Event 이벤트</th><th>Effect 효과</th><th>Trigger 조건</th></tr></thead><tbody>
+      <tr><td>+ <b>A Ray of Sunlight</b></td><td>스트레스 회복 시설 효과 증가</td><td>무작위</td></tr>
+      <tr><td>− <b>The Miserable Dark</b></td><td>스트레스 회복 시설 효과 감소</td><td>무작위</td></tr>
+      <tr><td>+ <b>One Good Week</b></td><td>대기 중인 영웅 스트레스 회복 +200%</td><td>무작위</td></tr>
+      <tr><td>+ <b>Town Fair</b></td><td>스트레스 회복 시설·요양원 무료</td><td>무작위</td></tr>
+      <tr><td>+ <b>Mardis Gras</b></td><td>주점(술집·도박장·사창가) 무료</td><td>무작위</td></tr>
+      <tr><td>+ <b>All Saints Day</b></td><td>수도원(회랑·성당·고행실) 무료</td><td>무작위</td></tr>
+      <tr><td>+ <b>Caregivers Convention</b></td><td>요양원 무료</td><td>무작위</td></tr>
+      <tr><td>+ <b>Medical Breakthrough</b></td><td>요양원 치료 시설 무료</td><td>무작위</td></tr>
+      <tr><td>− <b>Absent Abbot</b></td><td>성당(Transept) 잠김, 회랑·고행실 50% 할인</td><td>무작위</td></tr>
+      <tr><td>− <b>Noisy Repairs</b></td><td>회랑(Cloister) 잠김, 성당·고행실 50% 할인</td><td>무작위</td></tr>
+      <tr><td>− <b>Cell Cleaning</b></td><td>고행실 잠김, 회랑·성당 50% 할인</td><td>무작위</td></tr>
+      <tr><td>− <b>Empty Kegs</b></td><td>술집 잠김, 도박장·사창가 50% 할인</td><td>무작위</td></tr>
+      <tr><td>− <b>Daylight Robbery</b></td><td>도박장 잠김, 술집·사창가 50% 할인</td><td>무작위</td></tr>
+      <tr><td>− <b>Laundry Day</b></td><td>사창가 잠김, 술집·도박장 50% 할인</td><td>무작위</td></tr>
+      <tr><td>+ <b>Lost and Found</b></td><td>무기 업그레이드 1회 무료</td><td>무작위</td></tr>
+      <tr><td>+ <b>A Job Well Done</b></td><td>방어구 업그레이드 1회 무료</td><td>무작위</td></tr>
+      <tr><td>+ <b>Labour Force</b></td><td>건물 업그레이드 1회 무료</td><td>무작위</td></tr>
+      <tr><td>+ <b>Nomad New Year</b></td><td>유랑 상인 장신구 50% 할인</td><td>무작위</td></tr>
+      <tr><td>+ <b>Labour Force Cornerstone</b> <span class="ko">(Crimson Court)</span></td><td>설계도(Blueprint) 1장</td><td>7~10주차 중 1번</td></tr>
+    </tbody></table></div>
+    <h3 class="section-h">Heroes 영웅</h3>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th>Event 이벤트</th><th>Effect 효과</th><th>Trigger 조건</th></tr></thead><tbody>
+      <tr><td>+ <b>A Day Long Awaited</b></td><td>이번 주 역마차 영웅 +6명</td><td>무작위</td></tr>
+      <tr><td>+ <b>Call of the Crusade</b></td><td>성전사 2명 로스터 합류</td><td>무작위</td></tr>
+      <tr><td>+ <b>Holy Gathering</b></td><td>성녀 2명 합류</td><td>무작위</td></tr>
+      <tr><td>+ <b>Wyrd Council</b></td><td>오컬티스트 2명 합류</td><td>무작위</td></tr>
+      <tr><td>+ <b>Leper Colony</b></td><td>나병환자 2명 합류</td><td>무작위</td></tr>
+      <tr><td>+ <b>Revelry</b></td><td>헬리온 2명 합류</td><td>무작위</td></tr>
+      <tr><td>+ <b>Rumor of Riches</b></td><td>현상금 사냥꾼 2명 합류</td><td>무작위</td></tr>
+      <tr><td>+ <b>Antique Roadshow</b></td><td>골동품 수집가 2명 합류</td><td>무작위</td></tr>
+      <tr><td>+ <b>Blood Pilgrimage</b> <span class="ko">(Crimson Court)</span></td><td>고행자 2명 합류</td><td>무작위</td></tr>
+      <tr><td>+ <b>Blood Scourge</b> <span class="ko">(Crimson Court)</span></td><td>역마차에 고행자 등장</td><td>5주차, 1번</td></tr>
+      <tr><td>+ <b>A Desert Wind</b> <span class="ko">(Shieldbreaker)</span></td><td>방패파괴자 1명 합류</td><td>3주차 이후 1번</td></tr>
+      <tr><td>+ <b>The Adder&#x27;s Kiss</b> <span class="ko">(Shieldbreaker)</span></td><td>방패파괴자 2명 합류</td><td>무작위</td></tr>
+      <tr><td>+ <b>The Fire&#x27;s Edge</b> <span class="ko">(The Fire&#x27;s Edge)</span></td><td>결투가 + 도망자 1명씩 합류 (2026 Dec 플레이에서 직접 확인)</td><td>무작위</td></tr>
+      <tr><td>+ <b>Laying Low / The Plague / Rats Among Us …</b></td><td>대기 중인 해당 직업 결의 +1 (노상강도·역병 의사·사냥개 조련사·광대·도굴꾼·괴물·석궁수/머스킷병·중장보병)</td><td>무작위</td></tr>
+      <tr><td>+ <b>Experienced Hero for Hire</b> <span class="ko">(Color of Madness)</span></td><td>파편 20개로 결의 6 영웅 구매</td><td>무작위</td></tr>
+    </tbody></table></div>
+    <h3 class="section-h">Special 특수</h3>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th>Event 이벤트</th><th>Effect 효과</th><th>Trigger 조건</th></tr></thead><tbody>
+      <tr><td>+ <b>A Maddening Whine</b> <span class="ko">(Crimson Court)</span></td><td>플롯 퀘스트 Burn the Hives(정원) 등장</td><td>3주차, 1번</td></tr>
+      <tr><td>− <b>The Town is Abuzz!</b> <span class="ko">(Crimson Court)</span></td><td>마을 스트레스 회복 효과 약간 감소</td><td>Burn the Hives가 열렸는데 안 깼을 때. 깰 때까지 반복</td></tr>
+      <tr><td>− <b>Heresy in the Blood</b> <span class="ko">(Crimson Court)</span></td><td>다음 원정에 광신도(Fanatic) 출현 가능</td><td>진홍의 저주 영웅 2명 이상 출발 시 (2~3명 20%, 4명 75%)</td></tr>
+      <tr><td>+ <b>A Veil Lifted</b> <span class="ko">(Crimson Court)</span></td><td>모든 영웅 진홍의 저주 제거</td><td>남작·자작·백작부인 처치 후</td></tr>
+      <tr><td>− <b>A Thief in the Night</b></td><td>슈리커가 장신구 8개 훔쳐감</td><td>플롯 (슈리커)</td></tr>
+      <tr><td>+ <b>Shrieker&#x27;s Prize</b></td><td>숲에 슈리커 플롯 퀘스트 등장</td><td>무작위</td></tr>
+      <tr><td>+ <b>Brigand Incursion</b></td><td>Wolves at the Door (레벨 6 방어전) 발생</td><td>무작위</td></tr>
+      <tr><td>+ <b>From Beyond</b></td><td>묘지 영웅 3명 중 1명 부활</td><td>무작위</td></tr>
+      <tr><td>+ <b>Shard Harvest</b> <span class="ko">(Color of Madness)</span></td><td>파편 +25</td><td>무작위</td></tr>
+      <tr><td>+ <b>Crystaline Focii</b> <span class="ko">(Color of Madness)</span></td><td>파편 30개: 전원 스트레스 50 회복</td><td>무작위</td></tr>
+      <tr><td>+ <b>They Made a Tonic</b> <span class="ko">(Color of Madness)</span></td><td>파편 30개: 영웅마다 질병 1개 치료 (진홍의 저주 포함)</td><td>무작위</td></tr>
+    </tbody></table></div>
+  </section>
   <section id="tab-map" class="panel" hidden>
     <p class="legend">던전 화면 오른쪽 아래 미니맵의 아이콘 뜻. 위키(darkestdungeon.wiki.gg <i>Dungeon Map</i>) 설명을 기준으로, 실제 플레이에서 본 모습과 대조해 정리. <small>DD1 in-game dungeon map legend, checked against the wiki.</small></p>
 
