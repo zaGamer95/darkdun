@@ -7571,6 +7571,8 @@ window.DD_DATA = {
 ]
 }
 ],
+"seen": "In-game check (2026-12 playthrough, week 10): The Blood gave 2 Common non-set trinkets (Defender's Seal, Speed Stone).",
+"seen_ko": "실제 플레이 확인 (2026-12 플레이 10주차): 피를 주니 일반 등급 세트 외 장신구 2개 (Defender's Seal, Speed Stone).",
 "unsure_ko": "위키 확률 합계 93.1%. 약 6.9% 결과 하나가 누락된 듯."
 },
 {
