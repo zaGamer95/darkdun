@@ -22,12 +22,28 @@ a { color: var(--accent); }
   padding: 12px 16px 0; backdrop-filter: blur(4px); }
 .brand h1 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: 1.5rem; color: var(--accent); letter-spacing: .02em; }
 .brand .sub { margin: 2px 0 8px; color: var(--muted); font-size: .85rem; }
-.tabs { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
-.tabs button, .tabs a { flex-shrink: 0; white-space: nowrap; }
-.tabs button, .tabs a { text-decoration: none; background: none; border: 0; border-bottom: 3px solid transparent; color: var(--muted);
-  padding: 8px 14px; font-size: 1rem; cursor: pointer; font-weight: 600; }
-.tabs button span, .tabs a span { font-weight: 400; font-size: .85em; margin-left: 4px; }
-.tabs button[aria-selected="true"], .tabs a[aria-current="page"] { color: var(--text); border-bottom-color: var(--accent); }
+.tabs { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; margin: 0 -16px -1px; padding: 0 16px;
+  scroll-padding: 0 32px; overscroll-behavior-x: contain; }
+.tabs::-webkit-scrollbar { display: none; }
+.tabs.more-right { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); }
+.tabs.more-left { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 40px), transparent);
+  mask-image: linear-gradient(to left, #000 calc(100% - 40px), transparent); }
+.tabs.more-left.more-right { -webkit-mask-image: linear-gradient(to right, transparent, #000 40px, #000 calc(100% - 40px), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 40px, #000 calc(100% - 40px), transparent); }
+.tabs button, .tabs a { flex: 0 0 auto; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
+  min-width: 84px; padding: 7px 12px 6px; white-space: nowrap; text-decoration: none; cursor: pointer; font: inherit; line-height: 1.2;
+  color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-bottom-color: transparent;
+  border-radius: 8px 8px 0 0; transition: background .12s, color .12s, border-color .12s; }
+.tabs .ko { font-size: .95rem; font-weight: 700; }
+.tabs .en { font-size: .72rem; font-weight: 500; letter-spacing: .02em; opacity: .85; }
+.tabs button:hover, .tabs a:hover { color: var(--text); background: var(--panel2); border-color: #5a4a3c; border-bottom-color: transparent; }
+.tabs button:focus-visible, .tabs a:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+.tabs button[aria-selected="true"], .tabs a[aria-current="page"] { color: var(--accent); background: var(--bg);
+  border-color: var(--accent) var(--line) var(--bg); box-shadow: inset 0 3px 0 var(--accent); }
+.tabs button[aria-selected="true"] .en, .tabs a[aria-current="page"] .en { color: var(--text); }
+.tabs .tab-link { margin-left: auto; border-style: dashed; border-bottom-style: solid; border-bottom-color: transparent; }
+.tabs .tab-link .en::after { content: " ↗"; }
 
 main { max-width: 1280px; margin: 0 auto; padding: 16px; }
 .controls { display: flex; flex-direction: column; gap: 8px; margin-bottom: 8px; }
@@ -106,8 +122,9 @@ tfoot td { font-weight: 700; }
 footer { max-width: 1280px; margin: 24px auto; padding: 0 16px; color: var(--muted); font-size: .8rem; }
 .empty { color: var(--muted); padding: 20px; text-align: center; }
 @media (max-width: 520px) {
-  .tabs button, .tabs a { padding: 8px 4px; font-size: .9rem; flex: 1; text-align: center; }
-  .tabs button span, .tabs a span { display: block; margin: 0; }
+  .tabs button, .tabs a { min-width: 72px; padding: 6px 9px 5px; }
+  .tabs .ko { font-size: .88rem; }
+  .tabs .en { font-size: .66rem; }
   .grid { grid-template-columns: 1fr; }
 }
 
@@ -261,7 +278,6 @@ td.over { color: var(--bad); font-weight: 700; }
 .score.go { border-left: 6px solid var(--good); } .score.hold { border-left: 6px solid #d39a4a; } .score.skip { border-left: 6px solid var(--bad); }
 .breakdown td small { display: block; color: var(--muted); font-size: .8rem; }
 .breakdown td:last-child { text-align: right; width: 4em; font-variant-numeric: tabular-nums; font-weight: 600; }
-@media (min-width: 900px) { .tabs { flex-wrap: wrap; } }
 .table-wrap { overflow-x: auto; max-width: 860px; }
 table.unlocks td small.en { color: var(--muted); }
 table.unlocks td:last-child { font-size: .88rem; color: var(--muted); }
