@@ -3232,10 +3232,10 @@ window.DD_DATA = {
 "healer": true,
 "skills": [
 "Mace Bash",
+"Judgement",
 "Dazzling Light",
 "Divine Grace",
 "Divine Comfort",
-"Judgement",
 "Illumination",
 "Hand of Light"
 ],
@@ -4720,10 +4720,10 @@ window.DD_DATA = {
 "Punish",
 "Rain of Sorrows",
 "Exsanguinate",
-"Redeem",
-"Suffer",
 "Reclaim",
-"Endure"
+"Redeem",
+"Endure",
+"Suffer"
 ],
 "core": [
 "Punish",
