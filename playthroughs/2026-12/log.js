@@ -826,7 +826,7 @@
       kind: 'town',
       title: { en: 'Sigman hired, Sanitarium upgraded', ko: '시그먼 영입, 요양원 업그레이드' },
       newQuirks: [
-        { hero: 'Reynauld', note: 'in the Treatment Ward · 치료 병동 배치',
+        { hero: 'Reynauld', note: 'before treatment (Kleptomaniac removed afterwards) · 치료 전 (이후 도벽 제거됨)',
           pos: ['Skilled Gambler', 'Warrior of Light', 'Beast Hater', 'Eldritch Slayer', 'Ruins Adventurer'],
           neg: ['God Fearing', 'Kleptomaniac', 'Known Cheat'] },
       ],
@@ -1059,6 +1059,37 @@
         { src: 'img/e06-results.webp', en: 'New quirks; Dismas reaches Resolve 3', ko: '새 기벽, 디스마스 결의 3' },
       ],
       tags: ['weald', 'skirmish', 'quirks', 'curios'],
+    },
+    {
+      id: 'w06-roster',
+      date: '2026-12-02',
+      week: 6,
+      kind: 'town',
+      title: { en: 'Week 6 roster: 15 / 15, Reynauld sheet update', ko: '6주차 로스터: 15/15, 레이널드 캐릭터창 갱신' },
+      heroes: [
+        {
+          name: 'Reynauld', cls: 'Crusader', cls_ko: '성전사', title: 'Adventurer Crusader', resolve: 2,
+          quirks: { pos: ['Beast Hater', 'Ruins Adventurer', 'Skilled Gambler', 'Eldritch Slayer', 'Warrior of Light'], neg: ['God Fearing', 'Known Cheat', 'Weald Phobe'] },
+          stats: { hp: 44, dodge: 10, prot: '0%', spd: 1, acc: '+0', crit: '4.0%', dmg: '7-14' },
+          res: { stun: 60, blight: 50, disease: 30, deathblow: 67, move: 60, bleed: 50, debuff: 50, trap: 30 },
+          img: 'img/w06-reynauld.webp',
+        },
+      ],
+      stats: [
+        { en: 'Roster', ko: '로스터', value: '15 / 15' },
+        { en: 'Resolve 1+', ko: '결의 1 이상', value: 'Reynauld, Dismas, Fecamp, Claville, Pont, Tourlaville, Corbet, Sigman' },
+        { en: 'Resolve 0 (new recruits)', ko: '결의 0 (신병)', value: 'Grancourt, Tourneville, Mallilie, Vaubadon, Brimou' },
+        { en: 'Dismissed', ko: '방출', value: 'Tirel (score 49), Paumera (54) this week; Thibault earlier' },
+      ],
+      notes: [
+        { en: 'Kleptomaniac is gone (removed in week 4 for 4,000). God Fearing and Known Cheat are now both locked (skull icon). Weald Phobe came from expedition 5.',
+          ko: '도벽은 4주차에 4,000으로 제거 완료. God Fearing과 Known Cheat는 둘 다 고정(해골 아이콘). Weald Phobe는 원정 5에서 생김.' },
+        { en: 'The Diseases box is empty: the Ennui from expedition 5 no longer shows.',
+          ko: '질병 칸이 비어 있음: 원정 5에서 걸린 권태(Ennui)가 더 이상 표시되지 않음.' },
+        { en: 'Weapon and armor are both rank 2.',
+          ko: '무기·방어구 모두 2단계.' },
+      ],
+      tags: ['roster', 'quirks', 'recruit'],
     },
     {
       id: 'ref-map-legend',
