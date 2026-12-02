@@ -53,6 +53,7 @@ input[type=search]:focus { outline: 2px solid var(--accent); outline-offset: -1p
 .meta { display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 0; }
 .tag { font-size: .72rem; padding: 1px 7px; border-radius: 4px; background: var(--panel2); color: var(--muted); border: 1px solid var(--line); }
 .tag.lock { color: #1a1300; background: var(--accent); border-color: var(--accent); }
+.tag.fixed { color: #fff; background: #5a4a3a; border-color: #5a4a3a; }
 .tag.cure { color: #fff; background: #8a2f26; border-color: #8a2f26; }
 .tag.dlc { color: #cbb2ff; }
 .eff { margin: 4px 0 0; }

@@ -14,20 +14,22 @@
   const bi = (o, cls = '') => `<p class="bi ${cls}"><span class="en">${esc(o.en)}</span><span class="kor">${esc(o.ko)}</span></p>`;
   const stat = (s) => `<div class="stat"><dt>${esc(s.en)} <small>${esc(s.ko)}</small></dt><dd>${esc(s.value)}</dd></div>`;
 
-  function quirk(name, sign) {
+  function quirk(name, sign, locked) {
     const q = QUIRKS[name];
     const href = 'index.html#' + new URLSearchParams({ tab: 'quirks', 'q.s': name }).toString();
     const n = (q && q.note_ko) || '';
     const flag = n.includes('우선 치료') ? ' <span class="tag cure">✚ 우선 치료</span>' : n.includes('추천 잠금') ? ' <span class="tag lock">★ 잠금</span>' : '';
-    return `<li class="${sign}"><a href="${esc(href)}">${esc(name)}</a>${q ? ` <small>${esc(q.ko)}</small>${flag}<span class="qe">${esc(q.effects_ko || q.effects_en)}</span>` : ''}</li>`;
+    const fixed = locked && locked.includes(name) ? ' <span class="tag fixed" title="Locked quirk">🔒 고정</span>' : '';
+    return `<li class="${sign}"><a href="${esc(href)}">${esc(name)}</a>${fixed}${q ? ` <small>${esc(q.ko)}</small>${flag}<span class="qe">${esc(q.effects_ko || q.effects_en)}</span>` : ''}</li>`;
   }
   function hero(run, h) {
     return `<div class="hero">
       <h4>${esc(h.name)} <small>${esc(h.title || h.cls)} · ${esc(h.cls_ko)} · Lv ${esc(h.resolve)}</small>
         <a class="joblink" href="index.html#${esc(new URLSearchParams({ tab: 'jobs', 'j.cls': h.cls.toLowerCase().replace(/ /g, '_') }).toString())}">직업별 기벽 →</a></h4>
-      <ul class="hq">${h.quirks.pos.map((n) => quirk(n, 'pos')).join('')}${h.quirks.neg.map((n) => quirk(n, 'neg')).join('')}</ul>
+      <ul class="hq">${h.quirks.pos.map((n) => quirk(n, 'pos', h.locked)).join('')}${h.quirks.neg.map((n) => quirk(n, 'neg', h.locked)).join('')}</ul>
       <dl class="mini">${STATS.map(([k, en, ko]) => `<div><dt>${en} <small>${ko}</small></dt><dd>${esc(h.stats[k])}</dd></div>`).join('')}</dl>
       <dl class="mini res">${RES.map(([k, en, ko]) => `<div><dt>${en} <small>${ko}</small></dt><dd>${esc(h.res[k])}%</dd></div>`).join('')}</dl>
+      ${h.diseases && h.diseases.length ? `<ul class="hq">${h.diseases.map((n) => quirk(n, 'neg')).join('')}</ul>` : ''}
       ${h.skills ? `<p class="skills">${h.skills.map((x) => `<span>${esc(x.en)} <small>${esc(x.ko)}</small></span>`).join('')}</p>` : ''}
       ${h.img ? `<a href="${esc(run.base + h.img)}" target="_blank" rel="noopener"><img src="${esc(run.base + h.img)}" alt="${esc(h.name)} character sheet" loading="lazy"></a>` : ''}
     </div>`;
