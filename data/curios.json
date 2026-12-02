@@ -1008,12 +1008,13 @@
      "outcomes": [
       {
        "chance": 100,
-       "label": "Debuff 20 DODGE"
+       "label": "Debuff -20 DODGE until camp"
       }
      ]
     }
    ],
    "sources": [
+    "In-game check, 2026-12-02 playthrough: Holy Water gave the user -20 DODGE (Until Camp), a harmful debuff",
     "https://darkestdungeon.wiki.gg/wiki/Curios",
     "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
    ]

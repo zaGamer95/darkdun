@@ -1268,6 +1268,25 @@
       tags: ['weald', 'cleanse', 'quirks', 'curios', 'dlc'],
     },
     {
+      id: 'e09-warrens-cleanse',
+      date: '2026-12-02',
+      week: 9,
+      kind: 'expedition',
+      title: { en: 'Expedition 9: Warrens medium cleanse (in progress)', ko: '원정 9: 사육장 중간 정화 (진행 중)' },
+      notes: [
+        { en: 'Occult Scrawlings + Holy Water, tested in game: Vaubadon got "-20 DODGE (Until Camp)". It is a debuff, not a reward. The site\'s curio data now marks this outcome as confirmed in game.',
+          ko: '오컬트 낙서 + 성수를 실제로 테스트: 보바동이 "회피 -20 (캠프까지)" 디버프를 받음. 보상이 아니라 손해. 사이트 큐리오 데이터에 실측 확인으로 표시함.' },
+      ],
+      lessons: [
+        { en: 'Do not use Holy Water on Occult Scrawlings. Bare hands are a gamble (33% positive quirk, 25% +25 stress, 17% negative quirk), so skip it unless you want that roll.',
+          ko: '오컬트 낙서에 성수는 쓰지 말 것. 맨손은 도박(33% 긍정 기벽, 25% 스트레스 +25, 17% 부정 기벽)이라 굳이 원하지 않으면 건너뛰기.' },
+      ],
+      images: [
+        { src: 'img/e09-occult-scrawlings.webp', en: 'Occult Scrawlings + Holy Water: -20 DODGE until camp on Vaubadon', ko: '오컬트 낙서 + 성수: 보바동 회피 -20 (캠프까지)' },
+      ],
+      tags: ['warrens', 'cleanse', 'curios'],
+    },
+    {
       id: 'ref-map-legend',
       date: '2026-12-01',
       week: 1,
