@@ -1324,6 +1324,7 @@
       ],
       stats: [
         { en: 'Town event', ko: '마을 이벤트', value: 'Cornerstones: 1 Blueprint' },
+        { en: 'Stagecoach (all skipped)', ko: '역마차 (모두 거름)', value: 'Cheney PD 15 · Darell PD 12 · Tourlaville Antiquarian 42' },
       ],
       notes: [
         { en: 'Town event "Cornerstones": artisans and merchants move into the empty lots around the square, and 1 Blueprint is awarded. A Blueprint builds one District (DLC hamlet buildings); later ones come from Veteran+ bosses.',
