@@ -33,9 +33,9 @@
   <section id="tab-quirks" class="panel" hidden>
     <div class="controls">
       <input id="q-search" type="search" placeholder="검색: 이름·효과 (예: Kleptomaniac, 도벽, SPD, 횃불)" autocomplete="off">
-      <div class="chips" id="q-type"></div>
-      <div class="chips" id="q-group"></div>
-      <div class="chips small" id="q-flags"></div>
+      <div class="frow"><span class="flabel">종류<small>Type</small></span><div class="chips rail" id="q-type"></div></div>
+      <div class="frow"><span class="flabel">분류<small>Group</small></span><div class="chips rail" id="q-group"></div></div>
+      <div class="frow"><span class="flabel">추천<small>Advice</small></span><div class="chips small rail" id="q-flags"></div></div>
     </div>
     <details class="primer">
       <summary>기벽 관리 기본 규칙 · Quirk basics</summary>
@@ -54,7 +54,7 @@
 
   <!-- CLASS PICKS -->
   <section id="tab-jobs" class="panel" hidden>
-    <div class="controls"><div class="chips" id="j-cls"></div></div>
+    <div class="controls"><div class="frow"><span class="flabel">직업<small>Class</small></span><div class="chips rail" id="j-cls"></div></div></div>
     <p class="legend">직업별로 잠글 기벽(★)과 피하거나 지울 기벽(✚). 대괄호는 출처: H, G, O, S = 커뮤니티 가이드, GP = gamepressure, J = 스킬 구성 기반 이 페이지의 판단. 이름을 누르면 기벽 탭으로 이동.</p>
     <div id="j-body"></div>
   </section>
@@ -64,7 +64,7 @@
     <p class="legend">역마차 신병의 직업, 기벽, 스킬을 넣으면 점수와 이유를 보여줘요. 기벽 등급(✚◆○)과 직업별 추천(직업별 기벽 탭)을 그대로 씁니다. 점수는 <b>같은 직업 0레벨 신병 중 백분위</b>(0~100)라서, 지금 역마차에 뜨는 애들 기준이에요. 레벨·로스터 상황은 따로 더해요. <b>65점 이상 영입 · 35~64 보류 · 35 미만 거르기.</b></p>
     <div class="controls">
       <div class="chips small"><span class="count">예시 (2~3주차 역마차):</span><span id="r-examples" class="chips small"></span></div>
-      <div class="chips" id="r-cls"></div>
+      <div class="frow"><span class="flabel">직업<small>Class</small></span><div class="chips rail" id="r-cls"></div></div>
       <div class="r-add">
         <input id="r-qin" type="search" list="r-qlist" placeholder="기벽 추가: 영문 또는 한국어 이름, 쉼표로 여러 개 (예: Nervous, Shocker)" autocomplete="off">
         <datalist id="r-qlist"></datalist>
@@ -89,8 +89,8 @@
   <section id="tab-curios" class="panel" hidden>
     <div class="controls">
       <input id="c-search" type="search" placeholder="검색: 큐리오 이름 (예: Sconce, 가보 상자)" autocomplete="off">
-      <div class="chips" id="c-region"></div>
-      <div class="chips small" id="c-item"></div>
+      <div class="frow"><span class="flabel">지역<small>Region</small></span><div class="chips rail" id="c-region"></div></div>
+      <div class="frow"><span class="flabel">아이템<small>Item</small></span><div class="chips small rail" id="c-item"></div></div>
     </div>
     <p class="legend"><span class="t1">▲ 좋음</span> <span class="t-1">▼ 나쁨</span> <span class="t0">● 중립</span> · <b>★ 추천</b> = 맨손보다 확실히 나은 아이템 (확률 기반 자동 판단)</p>
     <p class="count" id="c-count"></p>
@@ -100,9 +100,9 @@
   <!-- PROVISIONS -->
   <section id="tab-provisions" class="panel" hidden>
     <div class="controls">
-      <div class="chips" id="p-region"></div>
-      <div class="chips" id="p-length"></div>
-      <div class="chips small" id="p-sheet"></div>
+      <div class="frow"><span class="flabel">지역<small>Region</small></span><div class="chips rail" id="p-region"></div></div>
+      <div class="frow"><span class="flabel">길이<small>Length</small></span><div class="chips rail" id="p-length"></div></div>
+      <div class="frow"><span class="flabel">기준<small>Sheet</small></span><div class="chips small rail" id="p-sheet"></div></div>
     </div>
     <div class="prov-layout">
       <div>
@@ -422,5 +422,6 @@
 <script src="data.js"></script>
 <script src="app.js"></script>
 <script src="tabs.js"></script>
+<script src="ui.js"></script>
 </body>
 </html>

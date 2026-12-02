@@ -35,18 +35,21 @@
     </div>`;
   }
 
-  function entry(run, e) {
+  function entry(run, e, open) {
     const k = KIND[e.kind] || [e.kind, ''];
-    return `<article class="pt-entry" id="${esc(e.id)}">
-      <header>
+    return `<details class="pt-entry kind-${esc(e.kind)}" id="${esc(e.id)}"${open ? ' open' : ''}>
+      <summary>
+        <span class="pt-when"><b>W${esc(e.week)}</b><small>${esc(k[1])}</small></span>
+        <span class="pt-title"><span class="pt-ko">${esc(e.title.ko)}</span><span class="pt-en">${esc(e.title.en)}</span></span>
+      </summary>
+      <div class="pt-body">
         <div class="meta">
           <span class="tag">Week ${esc(e.week)} · ${esc(e.week)}주차</span>
           <span class="tag">${esc(k[0])} · ${esc(k[1])}</span>
           <span class="tag">${esc(e.date)}</span>
           ${(e.tags || []).map((t) => `<span class="tag">#${esc(t)}</span>`).join('')}
+          <a class="permalink" href="#${esc(e.id)}" title="이 기록 링크">#</a>
         </div>
-        <h3><a href="#${esc(e.id)}">${esc(e.title.en)}</a> <span class="ko">${esc(e.title.ko)}</span></h3>
-      </header>
       ${e.party && e.party.length ? `<ul class="party">${e.party.map((h) =>
         `<li><b>${esc(h.name)}</b> ${esc(h.cls)} <small>${esc(h.cls_ko || '')}${h.lvl != null ? ` · Lv ${esc(h.lvl)}` : ''}</small></li>`).join('')}</ul>` : ''}
       ${e.newQuirks && e.newQuirks.length ? `<div class="heroes">${e.newQuirks.map((h) => `<div class="hero"><h4>${esc(h.hero)} <small>${esc(h.note || '')}</small></h4>
@@ -61,18 +64,32 @@
         return `<figure><a href="${esc(src)}" target="_blank" rel="noopener"><img src="${esc(src)}" alt="${esc(im.en)}" loading="lazy"></a>
           <figcaption>${esc(im.en)} <small>${esc(im.ko)}</small></figcaption></figure>`;
       }).join('')}</div>` : ''}
-    </article>`;
+      </div>
+    </details>`;
+  }
+
+  function weeks(entries) {
+    const m = new Map();
+    entries.forEach((e) => { if (!m.has(e.week)) m.set(e.week, []); m.get(e.week).push(e); });
+    return [...m.entries()];
   }
 
   function render(run) {
+    const latest = run.entries.filter((e) => e.kind !== 'reference').slice(-3);
     return `<section class="pt-run" id="run-${esc(run.id)}">
       <h2 class="section-h">${esc(run.title.en)} <small>${esc(run.title.ko)} · started ${esc(run.started)}</small></h2>
       <dl class="stats settings">${run.settings.map(stat).join('')}</dl>
-      <nav class="pt-toc">${run.entries.map((e) => `<a href="#${esc(e.id)}">W${esc(e.week)} · ${esc(e.title.ko)}</a>`).join('')}</nav>
-      ${run.entries.map((e) => entry(run, e)).join('')}
+      <details class="pt-toc" id="toc-${esc(run.id)}">
+        <summary>목차 <small>Contents · ${run.entries.length}개 기록</small></summary>
+        <div class="pt-weeks">${weeks(run.entries).map(([w, es]) => `<div class="pt-week"><b>${esc(w)}주차</b><ol>${es.map((e) =>
+          `<li><a href="#${esc(e.id)}">${esc(e.title.ko)}</a></li>`).join('')}</ol></div>`).join('')}</div>
+      </details>
+      <div class="pt-tools"><span>기록 <small>최근 3개만 펼쳐 둠</small></span>
+        <button type="button" class="toc-tool" data-toggle-all="open">모두 펼치기</button>
+        <button type="button" class="toc-tool" data-toggle-all="close">모두 접기</button></div>
+      ${run.entries.map((e) => entry(run, e, latest.includes(e))).join('')}
     </section>`;
   }
 
   root.innerHTML = runs.length ? runs.slice().reverse().map(render).join('') : '<p class="empty">No playthroughs yet · 아직 기록 없음</p>';
-  if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
 })();
