@@ -1386,6 +1386,47 @@
       tags: ['courtyard', 'dlc', 'boss', 'crimson-curse', 'quirks', 'disease'],
     },
     {
+      id: 'e11-warrens-shrines',
+      date: '2026-12-02',
+      week: 11,
+      kind: 'expedition',
+      title: { en: 'Expedition 11: Warrens, Knock Down the Shrines (Victory, Tourlaville died)', ko: '원정 11: 사육장, Knock Down the Shrines (승리, 투를라빌 사망)' },
+      party: [
+        { name: 'Tourneville', cls: '—', cls_ko: '', lvl: 1 },
+        { name: 'Grancourt', cls: 'Runaway', cls_ko: '도망자', lvl: 1 },
+        { name: 'Sigman', cls: 'Arbalest', cls_ko: '석궁수', lvl: 1 },
+        { name: 'Tourlaville', cls: 'Occultist', cls_ko: '오컬티스트', lvl: 1 },
+      ],
+      newQuirks: [
+        { hero: 'Tourneville', note: 'reached Resolve 1; affliction Paranoid · 결의 1, 붕괴: 편집증', neg: ['Tone Deaf'] },
+      ],
+      stats: [
+        { en: 'Result', ko: '결과', value: 'Victory · 승리' },
+        { en: 'Quest', ko: '퀘스트', value: 'Warrens · Medium · Knock Down the Shrines' },
+        { en: 'Quest reward', ko: '퀘스트 보상', value: '4,500 gold + 5 deeds + trinket' },
+        { en: 'Collected treasure', ko: '획득 재화', value: '13,440' },
+        { en: 'Heirlooms (busts / portraits / deeds / crests)', ko: '가보 (흉상/초상화/증서/문장)', value: '0 / 3 / 2 / 4' },
+        { en: 'Death', ko: '사망', value: 'Tourlaville (Occultist, Resolve 1)' },
+      ],
+      notes: [
+        { en: 'First death of the run: Tourlaville died mid-expedition. The party kept going after a Bone Altar and finished the quest with three heroes.',
+          ko: '이번 플레이 첫 사망: 투를라빌이 원정 도중 사망. 뼈 제단 이후에도 계속 진행해서 3명으로 퀘스트 완료.' },
+        { en: 'Found a secret room. The Ancient Artifact there was opened with a key at 0 light and gave gems; 0 light raises curio loot.',
+          ko: '비밀 방 발견. 그 안의 고대 유물(Ancient Artifact)을 빛 0에서 열쇠로 열어 보석 획득. 빛 0이면 큐리오 전리품이 늘어남.' },
+        { en: 'Biggest treasure haul so far (13,440). Tourneville came back Paranoid with the negative quirk Tone Deaf (-20% stress heal from Inspiring Tune).',
+          ko: '지금까지 가장 많은 재화(13,440). 투르느빌은 편집증(Paranoid) 붕괴와 부정 기벽 음치(Tone Deaf, Inspiring Tune 스트레스 회복 -20%)를 얻고 귀환.' },
+      ],
+      lessons: [
+        { en: 'Pushing on with three heroes can pay off on a medium run, but a second death would have been likely. Decide at each room whether the remaining party can still win fights.',
+          ko: '중간 던전에서 3명으로 밀어붙이면 보상은 크지만 추가 사망 위험도 큼. 방마다 남은 파티로 전투를 이길 수 있는지 판단할 것.' },
+      ],
+      images: [
+        { src: 'img/e11-victory.webp', en: 'Victory: 4,500 gold + 5 deeds + trinket, 13,440 treasure, heirlooms 0 / 3 / 2 / 4', ko: '승리: 금화 4,500 + 증서 5 + 장신구, 재화 13,440, 가보 0/3/2/4' },
+        { src: 'img/e11-results.webp', en: 'Tourneville Paranoid + Tone Deaf; Tourlaville dead (skull)', ko: '투르느빌 편집증 + 음치, 투를라빌 사망(해골)' },
+      ],
+      tags: ['warrens', 'death', 'affliction', 'secret-room', 'curios'],
+    },
+    {
       id: 'ref-map-legend',
       date: '2026-12-01',
       week: 1,
