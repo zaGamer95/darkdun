@@ -555,9 +555,14 @@
   $('#q-search').addEventListener('input', (e) => { state.q.s = e.target.value; update(); });
   $('#c-search').addEventListener('input', (e) => { state.c.s = e.target.value; update(); });
 
-  readHash();
-  if (!['quirks', 'jobs', 'recruit', 'curios', 'provisions', 'hamlet', 'map'].includes(state.tab)) state.tab = 'quirks';
-  $('#q-search').value = state.q.s;
-  $('#c-search').value = state.c.s;
-  update();
+  function load() {
+    readHash();
+    if (!['quirks', 'jobs', 'recruit', 'curios', 'provisions', 'hamlet', 'map'].includes(state.tab)) state.tab = 'quirks';
+    $('#q-search').value = state.q.s;
+    $('#c-search').value = state.c.s;
+    update();
+  }
+  // A tab link opened on an already-open page (address bar, bookmark) only changes the hash.
+  window.addEventListener('hashchange', load);
+  load();
 })();
