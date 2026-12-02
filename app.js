@@ -60,6 +60,11 @@
     el.innerHTML = options
       .map(([id, en, ko]) => `<button class="chip${id === current ? ' on' : ''}" data-id="${esc(id)}">${esc(en)}${ko ? `<small>${esc(ko)}</small>` : ''}</button>`)
       .join('');
+    const on = el.querySelector('.on');
+    if (on && el.classList.contains('rail') && el.scrollWidth > el.clientWidth) {
+      const l = on.offsetLeft - el.offsetLeft;
+      if (l < el.scrollLeft || l + on.offsetWidth > el.scrollLeft + el.clientWidth) el.scrollLeft = Math.max(0, l - 24);
+    }
     el.onclick = (e) => {
       const b = e.target.closest('.chip');
       if (b) onPick(b.dataset.id);
@@ -133,8 +138,10 @@
       <p class="eff kor">${esc(q.effects_ko)}</p>
       ${why ? `<p class="why">${esc(why[0])}<small>${esc(why[1])}</small></p>` : ''}
       ${extra ? `<p class="note-line">${esc(extra)}</p>` : ''}
+      ${cls.length || q.pair ? '<div class="card-foot">' : ''}
       ${cls.length ? `<p class="pair">잠그면 좋은 직업 Good on: ${cls.map((id) => `<button data-cls="${id}">${esc(CLS[id].en)} <small>${esc(CLS[id].ko)}</small></button>`).join(', ')}</p>` : ''}
       ${q.pair ? `<p class="pair">반대 기벽 Opposite: <button data-pair="${esc(q.pair)}">${esc(q.pair)}</button></p>` : ''}
+      ${cls.length || q.pair ? '</div>' : ''}
     </article>`;
   }
   $('#q-list').addEventListener('click', (e) => {
@@ -495,7 +502,7 @@
     const load = D.loadouts[st.region];
     const quests = D.dlcLoadouts.filter((q) => q.region === st.region);
     const tips = TIPS[st.region];
-    $('#p-sheet').style.display = load ? '' : 'none';
+    $('#p-sheet').closest('.frow').style.display = load ? '' : 'none';
 
     if (load) {
       if (!LENGTHS.some(([id]) => id === st.length)) st.length = 'short';
