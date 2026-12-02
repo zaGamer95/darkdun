@@ -586,7 +586,7 @@
 
   function load() {
     readHash();
-    if (!['quirks', 'jobs', 'recruit', 'curios', 'provisions', 'hamlet', 'events', 'map'].includes(state.tab)) state.tab = 'quirks';
+    if (!['quirks', 'jobs', 'recruit', 'curios', 'provisions', 'hamlet', 'events', 'quests', 'map'].includes(state.tab)) state.tab = 'quirks';
     $('#q-search').value = state.q.s;
     $('#c-search').value = state.c.s;
     update();

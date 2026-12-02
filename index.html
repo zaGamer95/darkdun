@@ -21,6 +21,7 @@
     <button role="tab" data-tab="provisions">Provisions <span>보급품</span></button>
     <button role="tab" data-tab="hamlet">Hamlet <span>마을 업그레이드</span></button>
     <button role="tab" data-tab="events">Town events <span>마을 이벤트</span></button>
+    <button role="tab" data-tab="quests">Quests <span>고정 퀘스트·보상</span></button>
     <button role="tab" data-tab="map">Map <span>지도 범례</span></button>
     <a href="playthrough.html">Playthrough <span>플레이 기록</span></a>
   </nav>
@@ -256,6 +257,114 @@
       <tr><td>+ <b>Crystaline Focii</b> <span class="ko">(Color of Madness)</span></td><td>파편 30개: 전원 스트레스 50 회복</td><td>무작위</td></tr>
       <tr><td>+ <b>They Made a Tonic</b> <span class="ko">(Color of Madness)</span></td><td>파편 30개: 영웅마다 질병 1개 치료 (진홍의 저주 포함)</td><td>무작위</td></tr>
     </tbody></table></div>
+  </section>
+  <section id="tab-quests" class="panel" hidden>
+    <p class="legend">지역마다 고정으로 나오는 퀘스트(보스, 정원, 농장, 가장 어두운 던전, 이벤트 퀘스트)와 그 보상. 모든 내용은 darkestdungeon.wiki.gg 문서로 확인했고, 위키에 문장으로 없는 부분은 <b>(추론)</b>이라고 표시했어요. 한국어 이름은 비공식 번역. <small>Fixed / recurring DD1 quests and their rewards. Source: darkestdungeon.wiki.gg (Expeditions, Choosing a quest, Bosses, Trinkets, Courtyard, Farmstead, Darkest Dungeon, Wolves at the Door, The Shrieker, Blueprint, Game Modes), checked 2026-12-02.</small></p>
+
+    <details class="primer" open>
+      <summary>퀘스트 판 기본 규칙 · Quest board basics</summary>
+      <ul>
+        <li><b>보상은 매주 바뀜.</b> 퀘스트 목록과 보상(골드·가보·장신구)은 매주 새로 무작위로 정해져요. 게임을 껐다 켜도 안 바뀌어요. 끝없는 수확(Endless Harvest)은 주가 안 지나지만 퀘스트 목록·보상은 다시 굴려져요. <small>"The quests are generated every week with a random reward." "Quitting the game and reopening it does not reroll the item rewards." (Choosing a quest, Farmstead)</small></li>
+        <li><b>보스 퀘스트는 잡을 때까지 남아 있음 (추론).</b> 지역 진행 막대를 채우면 보스가 해금되고, 그 보스를 잡아야 다음 등급이 열려요. 위키가 "보스 퀘스트는 좋은 장신구가 뜰 때까지 기다릴 만하다"고 권하는 걸 보면 해금된 보스 퀘스트는 주가 지나도 사라지지 않아요. 보상만 매주 바뀌어요. <small>Wiki doesn't say "persists" literally; inferred from "worth to wait for good items".</small></li>
+        <li><b>보스 퀘스트 공통:</b> 항상 중간 길이(장작 1개), 결의 경험치는 긴 원정과 같음, 장신구 보상은 항상 매우 희귀(Very Rare). 보스 원정은 다음 보스 해금 진행에 포함되지 않음.</li>
+        <li><b>설계도(Blueprint):</b> 견습 보스는 안 줌. 숙련·투사 보스가 떨어뜨림 (살덩이 Flesh 제외). 10주차 <i>Cornerstone</i> 이벤트로 1개 공짜. 정원의 수호자(Garden Guardian)는 항상 1개.</li>
+        <li><b>트로피(Trophy):</b> 투사(Champion) 보스를 잡으면 그 보스 전용 트로피 장신구. 단점이 거의 없고, 잃어버려도 다음 주에 인벤토리로 돌아옴. 팔 수 없음.</li>
+        <li><b>Radiant 난이도:</b> 레벨 4까지 견습 던전 입장 가능, 숙련·투사 던전은 누구나 입장 가능. 그래서 견습 보스를 놓칠 걱정이 적어요.</li>
+      </ul>
+      <div class="table-wrap"><table class="unlocks"><thead><tr><th>보스 해금 진행 <small class="en">Boss unlock progress per successful run</small></th><th>Short 짧은</th><th>Medium 중간</th><th>Long 긴</th></tr></thead><tbody>
+        <tr><td>Apprentice 견습 보스</td><td>50%</td><td>75%</td><td>100%</td></tr>
+        <tr><td>Veteran 숙련 보스</td><td>33%</td><td>50%</td><td>67%</td></tr>
+        <tr><td>Champion 투사 보스</td><td>25%</td><td>30%</td><td>40%</td></tr>
+      </tbody></table></div>
+      <p class="note-line">넘친 진행도는 다음 보스로 이월돼요. 투사 수치는 Bosses 문서 기준(Expeditions 문서는 20/30/40%로 적혀 있어 문서끼리 조금 다름).</p>
+    </details>
+
+    <h3 class="section-h">Region bosses 지역 보스 <small>(Ruins, Weald, Warrens, Cove)</small></h3>
+    <p class="legend">지역마다 보스 2명, 등급마다 이름이 달라요. 보상 골드·가보·매우 희귀 장신구는 매주 무작위. 투사 등급 보상에 트로피가 붙어요.</p>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th>Region 지역</th><th>Apprentice 견습</th><th>Veteran 숙련</th><th>Champion 투사</th><th>Champion trophy 투사 트로피</th></tr></thead><tbody>
+      <tr><td><b>Ruins</b> 폐허</td><td>Necromancer Apprentice</td><td>Necromancer</td><td>Necromancer Lord</td><td><b>Necromancer's Collar</b> · 불경(Unholy) 상대 피해 +20%, 치명 +8%</td></tr>
+      <tr><td><b>Ruins</b> 폐허</td><td>Sonorous Prophet</td><td>Fulminating Prophet</td><td>Gibbering Prophet</td><td><b>Prophet's Eye</b> · 4번 자리일 때 명중 +15, 속도 +3, 스트레스 -15%</td></tr>
+      <tr><td><b>Weald</b> 숲</td><td>Wizened Hag</td><td>Hag</td><td>Hag Witch</td><td><b>Hag's Ladle</b> · 역병 부여 +30%, 역병 저항 +40%, 질병 저항 +40%</td></tr>
+      <tr><td><b>Weald</b> 숲</td><td>Brigand 8 Pounder</td><td>Brigand 12 Pounder</td><td>Brigand 16 Pounder</td><td><b>Fuseman's Matchstick</b> · 속도 +2, 원거리 피해 +10%, 원거리 치명 +6%</td></tr>
+      <tr><td><b>Warrens</b> 사육장</td><td>Swine Prince</td><td>Swine King</td><td>Swine God</td><td><b>Wilbur's Flag</b> · 기절 저항 +50%, 회피 +10</td></tr>
+      <tr><td><b>Warrens</b> 사육장</td><td>Inchoate Flesh</td><td>Unstable Flesh</td><td>Formless Flesh</td><td><b>Flesh's Heart</b> · 출혈 저항 +50%, 최대 HP +15%</td></tr>
+      <tr><td><b>Cove</b> 만</td><td>Captivating Siren</td><td>Alluring Siren</td><td>Beguiling Siren</td><td><b>Siren's Conch</b> · 약화 저항 +50%, 스트레스 -20%</td></tr>
+      <tr><td><b>Cove</b> 만</td><td>Sodden Crew</td><td>Sunken Crew</td><td>Drowned Crew</td><td><b>Crew's Bell</b> · 이동 저항 +50%, 받는 치유 +20%</td></tr>
+    </tbody></table></div>
+    <p class="note-line">돼지 왕자(Swine Prince)는 윌버(Wilbur)를 안 잡고 왕자만 잡아도 퀘스트 완료. 위키 팁: 해당 지역 피해 +15% 마을 이벤트(예: 사육장 <i>Fresh Air in the Tunnels</i>)가 뜬 주에 보스를 가면 쉬워요.</p>
+
+    <h3 class="section-h">Courtyard 정원 <small>(The Crimson Court)</small></h3>
+    <p class="legend">정원 퀘스트는 순서대로 열려요. 3~5번은 <b>대서사(Epic)</b> 길이: 도중에 나가도 스트레스 페널티 없이 다음에 그 자리부터 이어서 가능(한 주는 지나감), 시작·재개마다 <b>초대장(Invitation)</b> 1장 소모(앞 퀘스트를 깨면 1장, 다른 던전의 문지기 Gatekeeper가 추가로 떨어뜨림), 장작은 안 주고 와인 상자(Wine Crate)에 삽을 써서 얻음.</p>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th>Quest 퀘스트</th><th>Level·length 등급·길이</th><th>Boss 보스</th><th>Rewards 보상</th></tr></thead><tbody>
+      <tr><td>1. <b>Burn the Hives</b><br><small class="en">불타는 벌집</small></td><td>견습(LVL 1), 짧은 · 캠핑 불가</td><td>Crocodilian (미니 보스)</td><td>골드·문장(Crest)·세트 장신구 1개. <b>세트 장신구는 시작 전까지 매주 바뀜</b>(마을 이벤트 탭 참고). 깰 때까지 <i>The Town is Abuzz!</i>가 매주 떠서 다른 마을 이벤트를 막음. 위키는 결의 2 영웅으로 가라고 권함. <small>2026 Dec 플레이 10주차 예: 5,000 골드 + 문장 12 + Bloodied Neckerchief.</small></td></tr>
+      <tr><td><b>Gather the Blood</b><br><small class="en">피 모으기</small></td><td>1번 이후 열림</td><td>없음</td><td>보통 퀘스트에 가깝고 <b>피(The Blood)</b>를 더 모으는 용도.</td></tr>
+      <tr><td>2. <b>Morbid Entertainment</b></td><td>숙련, 대서사</td><td>Baron 남작</td><td><b>세트 장신구 6개 보장</b>(악어 2마리 각 1, 상자 2, 남작 1, 퀘스트 보상 1) + 트로피 <b>Baron's Lash</b>(진홍의 저주 시 약화 저항 +75%, 속도 +4, 기절 저항 -10%). 남작은 설계도도 떨어뜨림. 불 피울 와인 상자가 마지막 구역에만 있음.</td></tr>
+      <tr><td>3. <b>Served Cold</b></td><td>LVL 5, 대서사</td><td>Viscount 자작</td><td>트로피 <b>Viscount's Spices</b>(저주 시 치명 +5%, 식사 회복 +100%, 식량 소모 +100%). 선택 전투 악어가 정원 장신구 1개.</td></tr>
+      <tr><td>4. <b>A Bewitching Predator</b></td><td>LVL 6, 대서사</td><td>Countess 백작부인</td><td>트로피 <b>Countess' Fan</b>(저주 시 받는 치유 +50%, 출혈 저항 -25%). 맵 상자·악어에서 정원 장신구 여러 개. 깨면 <i>Veil Lifted</i> 이벤트로 <b>모든 영웅의 진홍의 저주 치료</b>, 이후 요양원에서 저주 치료 가능, 감염도·광신도 사라짐.</td></tr>
+      <tr><td>5. <b>Defeat the Fallen Guardian</b><br><small class="en">Garden Guardian</small></td><td>중간, <b>반복 가능</b>, 맵 무작위</td><td>Garden Guardian 정원의 수호자</td><td>세트 장신구 최대 2개(퀘스트 보상 1 + 보스 처치 1). 다 모으면 무작위 매우 희귀 장신구로 바뀜. <b>설계도 항상 1개</b>. 방패(Stone Shield)를 부수면 수호자가 매 라운드 강해지니 부수지 말 것.</td></tr>
+    </tbody></table></div>
+
+    <h4 class="section-h">정원 세트 장신구 전체 목록 <small>Courtyard set trinkets (one set of 2 per class)</small></h4>
+    <p class="legend">직업마다 2개짜리 세트. 한 영웅이 둘 다 끼면 세트 효과 추가. 각 장신구는 하나씩만 가질 수 있고 대부분 정원에서만 나와요 (정원 퀘스트 보상, 정원 상자, 악어·보스·정원 몬스터 드롭). 방패파괴자(Shieldbreaker) 세트만 정원이 아니라 악몽(Nightmare) 보상. 표의 효과는 wiki.gg Trinkets 문서 <i>Trinket Sets</i> 표 그대로. <small>Rarity "Crimson Court", sells for 7,500.</small></p>
+    <div class="table-wrap"><table class="unlocks settable"><thead><tr><th>Class 직업</th><th>Trinket 1</th><th>Trinket 2</th><th>Set bonus 세트 효과</th></tr></thead><tbody>
+<tr><td><b>Abomination</b> 혐오체</td><td><b>Shameful Shroud</b><br>스트레스 -15%, 회피 +10</td><td><b>Osmond Chain</b><br>원거리 피해 +20%, 원거리 치명 +8%</td><td>1번 자리일 때 피해 +20%</td></tr>
+<tr><td><b>Antiquarian</b> 골동품 수집가</td><td><b>The Master's Essence</b><br>치유 +50%, 역병 부여 +35%, 약화 부여 +35%</td><td><b>Two of Three</b><br>역병 걸린 적 상대 피해 +50%, 치명 +8%</td><td>속도 +4, 회피 +10</td></tr>
+<tr><td><b>Arbalest</b> 석궁병</td><td><b>Childhood Treasure</b><br>치유 +30%, 캠핑 치유 +20%, 스트레스 -15%</td><td><b>Bedtime Story</b><br>표식 대상 명중 +15·치명 +8%, 약화·이동 부여 +35%</td><td>방어 +25%</td></tr>
+<tr><td><b>Bounty Hunter</b> 현상금 사냥꾼</td><td><b>Crime Lords' Molars</b><br>표식·기절·출혈 대상 피해 +20%, 회피 -10</td><td><b>Vengeful Kill List</b><br>이동 부여 +50%, 출혈 부여 +35%, 원거리 명중 +15</td><td>표식·기절·출혈 대상 치명 +5%</td></tr>
+<tr><td><b>Crusader</b> 성전사</td><td><b>Glittering Spaulders</b><br>방어 +15%, 이동 저항 +35%, 스트레스 -15%, 속도 -2</td><td><b>Signed Conscription</b><br>치유 +20%, 스트레스 회복 스킬 +20%</td><td>최대 HP +20%</td></tr>
+<tr><td><b>Duelist</b> 결투가 <span class="ko">(Fire's Edge)</span></td><td><b>Lover's Glove</b><br>공격 태세(Aggressive)에서 명중 +10, 빗나가면 스트레스 +7, 처치 시 아군 명중 +7·속도 +3</td><td><b>Académie Ring</b><br>약화 부여 +35%, 반격 치명 +8%, 아군 스킬 시 자기 명중 +10, 빗나가면 자기 회피 -10</td><td>1번 자리 적 상대 피해 +33%</td></tr>
+<tr><td><b>Flagellant</b> 고행자</td><td><b>Chipped Tooth</b><br>최대 HP +20%, 이동 저항 +35%</td><td><b>Shard of Glass</b><br>출혈 부여 +35%, 출혈 저항 -20%</td><td>죽음의 일격 저항 +10%</td></tr>
+<tr><td><b>Grave Robber</b> 도굴꾼</td><td><b>Absinthe</b><br>질병·역병 저항 +35%, 역병 부여 +35%, 최대 HP -10%</td><td><b>Sharpened Letter Opener</b><br>근접 피해 +25%, 근접 명중 +10, 회피 +5</td><td>치명 +5%</td></tr>
+<tr><td><b>Hellion</b> 야만용사</td><td><b>Lioness Warpaint</b><br>HP 75%/50%/25% 미만마다 피해 +20%씩, 스트레스 +10%</td><td><b>Mark of the Outcast</b><br>속도 +2, 출혈 부여 +35%, 죽음의 일격 저항 +15%, 받는 치유 -15%</td><td>명중 +7, 회피 +7</td></tr>
+<tr><td><b>Highwayman</b> 노상강도</td><td><b>Bloodied Neckerchief</b><br>속도 +2, 회피 +10</td><td><b>Shameful Locket</b><br>명중 +10, 치명 +5%, 스트레스 +15%</td><td>미덕 확률 +45%</td></tr>
+<tr><td><b>Houndmaster</b> 사냥개 조련사</td><td><b>Evidence of Corruption</b><br>정찰 +25%, 파티 기습당할 확률 -15%, 스트레스 +10%</td><td><b>Battered Lawman's Badge</b><br>원거리 명중 +15, 캠핑 스트레스 스킬 +50%, 치유 +25%, 기절·약화 저항 -20%</td><td>출혈 대상 피해 +25%, 치명 +5%</td></tr>
+<tr><td><b>Jester</b> 광대</td><td><b>Tyrant's Tasting Cup</b><br>스트레스 회복 스킬 +33%, 스트레스 +25%</td><td><b>Tyrant's Fingerbone</b><br>1번 자리일 때 속도 +3, 회피 +20</td><td>캠핑 스트레스 스킬 +33%</td></tr>
+<tr><td><b>Leper</b> 나병환자</td><td><b>Last Will and Testament</b><br>방어 +15%, 최대 HP +15%, 죽음의 일격 저항 -10%</td><td><b>Tin Flute</b><br>스트레스 -20%, 캠핑 스트레스 스킬 +33%</td><td>HP 60% 초과 시 명중 +15</td></tr>
+<tr><td><b>Man-at-Arms</b> 병사</td><td><b>Old Unit Standard</b><br>기절 부여 +15%, 약화 부여 +20%, 죽음의 일격 저항 +15%, 스트레스 +10%</td><td><b>Toy Soldier</b><br>방어 +10%, 치명 +5%</td><td>반격 피해 +25%, 반격 명중 +10</td></tr>
+<tr><td><b>Musketeer</b> 머스킷총병</td><td><b>Second Place Trophy</b><br>치유 +30%, 캠핑 치유 +20%, 스트레스 -15%</td><td><b>Silver Musket Ball</b><br>표식 대상 명중 +15·치명 +8%, 약화·이동 부여 +35%</td><td>방어 +25%</td></tr>
+<tr><td><b>Occultist</b> 오컬티스트</td><td><b>Blood Pact</b><br>횃불 60 미만일 때 속도 +4·피해 +25%, 출혈 부여 -25%, 최대 HP -10%</td><td><b>Vial of Sand</b><br>약화·기절·이동 부여 +20%, 기절 저항 +20%</td><td>회피 +15</td></tr>
+<tr><td><b>Plague Doctor</b> 역병 의사</td><td><b>Subject #40 Notes</b><br>최대 HP +25%, 질병 저항 +35%</td><td><b>Dissection Kit</b><br>출혈 부여 +35%, 피해 +25%</td><td>역병·기절 부여 +15%</td></tr>
+<tr><td><b>Runaway</b> 도망자 <span class="ko">(Fire's Edge)</span></td><td><b>Carved Toy</b><br>원거리 명중 +15, 화상 대상 치명 +12%, 기절·출혈 저항 -15%</td><td><b>Knitted Blanket</b><br>방어 +33%, 은신 중 받는 치유 +33%, 맞았을 때 자기에게 효과 1 (위키 아이콘 표기라 종류 미확인)</td><td>화상 부여량 +50%</td></tr>
+<tr><td><b>Vestal</b> 성녀</td><td><b>Atonement Beads</b><br>근접 피해 +15%, 근접 치명 +8%, 미덕 확률 -15%</td><td><b>Salacious Diary</b><br>캠핑 스트레스 스킬 +33%, 치유 +25%</td><td>약화·기절 부여 +35%</td></tr>
+<tr class="muted-row"><td><b>Shieldbreaker</b> 방패파괴자</td><td><b>Obsidian Dagger</b><br>약화·역병 부여 +40% · 6번째 악몽 처치 보상</td><td><b>Severed Hand</b><br>역병 저항 +50%, 스트레스 -10% · 7번째(마지막) 악몽 보상</td><td>최대 HP +15%, 방어 +10%, 방어(Guard) 무시. 정원에서 안 나옴, 팔 수 없고 버려도 돌아옴.</td></tr>
+    </tbody></table></div>
+
+    <h3 class="section-h">Farmstead 농장 <small>(The Color of Madness)</small></h3>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th>Quest 퀘스트</th><th>Content 내용</th><th>Rewards 보상</th></tr></thead><tbody>
+      <tr><td><b>견습 농장 원정</b></td><td>파도(wave) 1개, 20마리 처치, 보스 없음. 영웅 사망은 진짜 죽음.</td><td>일반 퀘스트 보상 + 방마다 큐리오(회복, 혜성 파편 등)</td></tr>
+      <tr><td><b>숙련 농장 원정</b></td><td>파도 그룹 1개 + 방앗간 주인(Miller) 보스. 영웅 사망은 진짜 죽음.</td><td>일반 퀘스트 보상. 밀드레드(Mildred)를 찾으면 <b>Mildred's Locket</b>(Miller 상대 피해 +40%, Reaping 피해 무효, 역병 저항 +40%, 속도 +3)</td></tr>
+      <tr><td><b>Endless Harvest</b> 끝없는 수확</td><td>투사, <b>반복 가능</b>. 2·3번째 그룹 보스는 Miller, Fracture/Sleeper, 이후는 무작위 보스. 200킬 이후 난이도 상승(Reflection). 죽은 영웅은 1~2주 실종 후 복귀. 다녀와도 <b>주가 지나지 않음</b>(요양원·수도원 치료 진행 안 됨).</td><td><b>혜성 파편(Comet Shard)</b>: 큐리오·보스 처치. 파편으로 보석상에서 수정(Crystalline) 장신구, 파편 가루, 일부 구역(District) 구입. 가보 교환(흉상 3:1, 초상화 6:1, 증서 3:1, 문장 3:2). 100라운드 이후 조상(Ancestral) 장신구.</td></tr>
+    </tbody></table></div>
+    <p class="note-line">첫 농장 원정을 깬 뒤부터 별에서 온 것(Thing from the Stars)이 매주 50% 확률로 다른 지역 원정 하나에 나타나요 (지도에 특별 아이콘). 장작은 안 주고, Miller's Hearth 큐리오에서만 캠핑.</p>
+
+    <h3 class="section-h">Darkest Dungeon 가장 어두운 던전</h3>
+    <p class="legend">4개를 순서대로 깨면 엔딩. 난이도는 "Darkest"(결의 6 상당). 퇴각하면 무작위 영웅 1명 사망(혼자 남으면 생존), 마지막 퀘스트는 퇴각 불가. 성공하면 마을의 모든 영웅 스트레스 0. 실패·포기 시 결의 5~6 영웅이 있었다면 다음 퀘스트 결의 경험치 2배. <b>Radiant</b>: 깬 영웅도 다시 들어갈 수 있지만 입장 시 스트레스 +80, 미덕 확률 -25%.</p>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th>Quest 퀘스트</th><th>Size 길이</th><th>Goal 목표</th><th>Rewards·notes 보상·메모</th></tr></thead><tbody>
+      <tr><td>1. <b>We Are The Flame</b></td><td>중간</td><td>Shuffling Horror 처치</td><td><b>Talisman of the Flame</b> 3개 (2번 퀘스트 템플러의 Revelation 피해 무효·스트레스 감소). 비밀 상자에 조상 장신구 보장. 출혈·스트레스 대비, 해독제 불필요.</td></tr>
+      <tr><td>2. <b>Lighting the Way</b></td><td>긴</td><td>철관(Iron Crown) 3개 작동</td><td>상자에 조상 장신구 보장. 템플러 임페일러·워로드 미니 보스. 탈리스만 3개 + 방어(Guard) 영웅 추천. 제단 작동 잊지 말 것(버그).</td></tr>
+      <tr><td>3. <b>Belly of the Beast</b></td><td>매우 긴(장작 4)</td><td>Locus Beacon 1개 작동</td><td>상자에 조상 장신구 보장. Mammoth Cyst와 순간이동시키는 White Cell Stalk.</td></tr>
+      <tr><td>4. <b>Hell is in the Heart</b></td><td>짧은</td><td>Heart of Darkness 처치</td><td>엔딩. 식량·횃불 불필요, 퇴각 불가. 보스가 두 번 영웅 1명씩 즉사 선택을 강요함.</td></tr>
+    </tbody></table></div>
+
+    <h3 class="section-h">Event quests 이벤트 퀘스트 <small>(조건이 맞으면 나타남)</small></h3>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th>Quest 퀘스트</th><th>Appears when 등장 조건</th><th>Stays? 유지</th><th>Rewards 보상</th></tr></thead><tbody>
+      <tr><td><b>Wolves at the Door</b><br><small class="en">Brigand Incursion 이벤트</small></td><td>40주차 이후, 레벨 5 영웅 4명 이상, 마을 이벤트 중 약 12%(이벤트마다 +3%)</td><td>그 주만. 무시하면 <b>건물 업그레이드 3개 파괴</b>. 퇴각 시 영웅 1명 사망.</td><td>트로피 <b>Vvulf's Tassle</b>(표식 대상 피해 +20%·명중 +10, 크기 2 이상 치명 +5%). 보물 방에 조상 장신구가 자주 나옴, 비밀 방 있음. 깨면 다시 안 나옴.</td></tr>
+      <tr><td><b>Shrieker's Prize</b><br><small class="en">숲, 슈리커</small></td><td>15주차 이후 마을 이벤트</td><td><b>그 주에 안 하면 사라짐</b> (다시 뜰 수 있음)</td><td>슈리커 장신구 1개(Callous Talon, Distended Crowseye, Molted Tailfeather, Molted Wingfeather). 4라운드 버티면 성공. 둥지를 부수면 트라페조헤드론. 까마귀(Corvid) 기벽.</td></tr>
+      <tr><td><b>Shrieker's Perch</b></td><td>장신구를 8개 이상 잃었을 때 (전멸, 마을 활동)</td><td>잃은 장신구가 8개 이상 남아 있는 동안 유지</td><td>잃은 장신구 8개 회수</td></tr>
+      <tr><td><b>A Thief in the Night</b> 후속</td><td>42주차 이후, 슈리커가 인벤토리 장신구 8개를 훔침 (캠페인당 최대 1번)</td><td>깰 때까지 유지</td><td>훔친 장신구 8개 회수</td></tr>
+    </tbody></table></div>
+
+    <h3 class="section-h">Wandering bosses 떠돌이 보스 <small>(퀘스트 아님, 일반 지역 복도 전투로 등장)</small></h3>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th>Boss 보스</th><th>Appears when 등장 조건</th><th>Drops 보상</th></tr></thead><tbody>
+      <tr><td><b>Shambler</b> 섐블러</td><td>횃불 0일 때, 또는 Shambler's Altar 큐리오</td><td>섐블러 전용 조상 장신구 5종(Ancestor's Bottle, Candle, Map, Scroll, Tentacle Idol) 중 하나. 조상 장신구 14종 업적에 필요.</td></tr>
+      <tr><td><b>The Collector</b> 수집가</td><td>인벤토리 13칸 이상 찼을 때</td><td>가끔 머리 장신구(Barristan's / Dismas' / Junia's Head, 비밀 방에서도 나옴)</td></tr>
+      <tr><td><b>The Fanatic</b> 광신도</td><td>진홍의 저주 걸린 영웅 2명 이상 (정원·보스 원정에선 안 나옴)</td><td>Crimson Court 매우 희귀 장신구(Sculptor's Tools 제외)</td></tr>
+      <tr><td><b>Thing from the Stars</b> 별에서 온 것</td><td>첫 농장 원정 이후, 매주 50%로 원정 하나에 표시</td><td>혜성 파편, 가끔 Thing 장신구 4종(Mesmerizing Eye, Crystalline Fang, Phase Shifting Hide, Prismatic Heart Crystal)</td></tr>
+    </tbody></table></div>
+
+    <h3 class="section-h">The Fire's Edge <small>(2026-08 DLC)</small></h3>
+    <p class="legend">wiki.gg 기준으로 새 지역이나 고정 퀘스트는 없어요. 추가된 건 영웅 2명(결투가 Duelist, 도망자 Runaway), 화상(Burn), 마을 구역 3개(Académie Duello, Craftworks, Archaeological Base Camp), 사용 횟수·발동 제한이 있는 새 장신구. 두 영웅의 세트 장신구는 위 정원 세트 표에 들어 있어요(위키 표에 정원 제외 표시 없음). <small>wiki.gg "The Fire's Edge", "Districts", "Trinkets".</small></p>
+    <p class="note-line">출처: <a href="https://darkestdungeon.wiki.gg/wiki/Expeditions" rel="noopener" target="_blank">Expeditions</a> · <a href="https://darkestdungeon.wiki.gg/wiki/Choosing_a_quest" rel="noopener" target="_blank">Choosing a quest</a> · <a href="https://darkestdungeon.wiki.gg/wiki/Bosses_(Darkest_Dungeon)" rel="noopener" target="_blank">Bosses</a> · <a href="https://darkestdungeon.wiki.gg/wiki/Trinkets_(Darkest_Dungeon)" rel="noopener" target="_blank">Trinkets</a> · <a href="https://darkestdungeon.wiki.gg/wiki/Courtyard" rel="noopener" target="_blank">Courtyard</a> · <a href="https://darkestdungeon.wiki.gg/wiki/Farmstead" rel="noopener" target="_blank">Farmstead</a> · <a href="https://darkestdungeon.wiki.gg/wiki/Darkest_Dungeon_(location)" rel="noopener" target="_blank">Darkest Dungeon</a> · <a href="https://darkestdungeon.wiki.gg/wiki/Wolves_at_the_Door" rel="noopener" target="_blank">Wolves at the Door</a> · <a href="https://darkestdungeon.wiki.gg/wiki/The_Shrieker" rel="noopener" target="_blank">The Shrieker</a> · <a href="https://darkestdungeon.wiki.gg/wiki/Blueprint" rel="noopener" target="_blank">Blueprint</a> · <a href="https://darkestdungeon.wiki.gg/wiki/Game_Modes" rel="noopener" target="_blank">Game Modes</a></p>
   </section>
   <section id="tab-map" class="panel" hidden>
     <p class="legend">던전 화면 오른쪽 아래 미니맵의 아이콘 뜻. 위키(darkestdungeon.wiki.gg <i>Dungeon Map</i>) 설명을 기준으로, 실제 플레이에서 본 모습과 대조해 정리. <small>DD1 in-game dungeon map legend, checked against the wiki.</small></p>
