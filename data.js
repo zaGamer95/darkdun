@@ -8501,8 +8501,6 @@ window.DD_DATA = {
 "torches": 8,
 "shovels": 3,
 "bandages": 3,
-"antivenoms": 1,
-"herbs": 1,
 "holyWaters": 2,
 "theBlood": 6
 },
@@ -8531,6 +8529,10 @@ window.DD_DATA = {
 {
 "en": "No skeleton keys. One stack of The Blood in case of Crimson Curse.",
 "ko": "만능 열쇠 없음. 진홍의 저주 대비 피 1묶음."
+},
+{
+"en": "No antivenom or herbs: the wiki says almost no Courtyard curio needs antivenom, herbs only add food at Forgotten Delicacies, and Supplicant blight is light. A 2026-12 run used neither.",
+"ko": "해독제·약초 뺌: 위키상 해독제가 필요한 안뜰 큐리오는 사실상 없고, 약초는 잊힌 진미에서 식량만 더 줌. Supplicant 중독도 약함. 2026-12 실제 플레이에서 둘 다 안 씀."
 }
 ]
 },

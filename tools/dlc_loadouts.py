@@ -16,13 +16,14 @@ def W(en, ko):
 
 DLC_LOADOUTS = [
   dict(region='courtyard', id='burn-the-hives', en='Burn the Hives (Short)', ko='벌집을 태워라 (짧음)', basis='estimate',
-       items=dict(food=12, torches=8, shovels=3, bandages=3, antivenoms=1, herbs=1, holyWaters=2, theBlood=6),
+       items=dict(food=12, torches=8, shovels=3, bandages=3, holyWaters=2, theBlood=6),
        sources=[LUDO, W_CY, W_PROV],
        why=[W('Short quest (ludo.guide): base short food, no firewood.', '짧은 퀘스트 (ludo.guide): 짧은 원정 기준 식량, 장작 없음.'),
             W("Torches don't light the Courtyard; one stack for +3 ACC, hives, cocoons and mist.", '안뜰에선 횃불이 빛을 올리지 않음. 명중 +3, 벌집·고치·안개용으로 1묶음.'),
             W('3 shovels: Pillars, Bloodflowers, Disturbing Diversion, Wine Crate.', '삽 3개: 기둥, 피꽃, 불온한 오락거리, 와인 상자.'),
             W('Extra bandages: Bloodsuckers bleed. Holy water for Damned Fountains.', '흡혈귀가 출혈을 걸어 붕대 추가. 저주받은 분수용 성수.'),
-            W('No skeleton keys. One stack of The Blood in case of Crimson Curse.', '만능 열쇠 없음. 진홍의 저주 대비 피 1묶음.')]),
+            W('No skeleton keys. One stack of The Blood in case of Crimson Curse.', '만능 열쇠 없음. 진홍의 저주 대비 피 1묶음.'),
+            W('No antivenom or herbs: the wiki says almost no Courtyard curio needs antivenom, herbs only add food at Forgotten Delicacies, and Supplicant blight is light. A 2026-12 run used neither.', '해독제·약초 뺌: 위키상 해독제가 필요한 안뜰 큐리오는 사실상 없고, 약초는 잊힌 진미에서 식량만 더 줌. Supplicant 중독도 약함. 2026-12 실제 플레이에서 둘 다 안 씀.')]),
   dict(region='courtyard', id='gather-the-blood', en='Gather the Blood (Short)', ko='피를 모아라 (짧음)', basis='estimate',
        items=dict(food=12, torches=8, shovels=3, bandages=3, antivenoms=1, herbs=2, holyWaters=2, theBlood=6),
        sources=[LUDO, W_CY, W_PROV],
