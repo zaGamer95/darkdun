@@ -1037,7 +1037,7 @@
       stats: [
         { en: 'Result', ko: '결과', value: 'Victory · 승리' },
         { en: 'Quest', ko: '퀘스트', value: 'Weald · Short · Skirmish (Apprentice)' },
-        { en: 'Quest reward', ko: '퀘스트 보상', value: '3,000 gold + 3 crests + 1 more item' },
+        { en: 'Quest reward', ko: '퀘스트 보상', value: '3,000 gold + 3 crests + Defender\'s Seal' },
         { en: 'Collected treasure', ko: '획득 재화', value: '6,360' },
         { en: 'Heirlooms (busts / portraits / deeds / crests)', ko: '가보 (흉상/초상화/증서/문장)', value: '2 / 2 / 2 / 20' },
       ],
@@ -1055,6 +1055,7 @@
       ],
       images: [
         { src: 'img/e06-victory.webp', en: 'Victory: 3,000 gold + 3 crests, 6,360 treasure, heirlooms 2 / 2 / 2 / 20', ko: '승리: 금화 3,000 + 문장 3, 재화 6,360, 가보 2/2/2/20' },
+        { src: 'img/e06-defenders-seal.webp', en: 'Quest trinket: Defender\'s Seal (Crusader only, Common, +5% PROT, -3% CRT)', ko: '퀘스트 장신구: Defender\'s Seal (성전사 전용, 일반, 방어 +5%, 치명 -3%)' },
         { src: 'img/e06-results.webp', en: 'New quirks; Dismas reaches Resolve 3', ko: '새 기벽, 디스마스 결의 3' },
       ],
       tags: ['weald', 'skirmish', 'quirks', 'curios'],
