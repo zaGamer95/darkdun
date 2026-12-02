@@ -4722,7 +4722,7 @@ window.DD_DATA = {
 "Exsanguinate",
 "Redeem",
 "Suffer",
-"Reproach",
+"Reclaim",
 "Endure"
 ],
 "core": [

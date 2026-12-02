@@ -331,7 +331,7 @@ RECRUIT = {
  'musketeer': dict(kind='ranged', healer=True),
  'occultist': dict(kind='ranged', healer=True, skills=['Sacrificial Stab', 'Abyssal Artillery', 'Weakening Curse', 'Wyrd Reconstruction', 'Vulnerability Hex', 'Hands from the Abyss', "Daemon's Pull"],
                    core=['Wyrd Reconstruction', 'Weakening Curse', 'Vulnerability Hex']),
- 'flagellant': dict(kind='melee', skills=['Punish', 'Rain of Sorrows', 'Exsanguinate', 'Redeem', 'Suffer', 'Reproach', 'Endure'],
+ 'flagellant': dict(kind='melee', skills=['Punish', 'Rain of Sorrows', 'Exsanguinate', 'Redeem', 'Suffer', 'Reclaim', 'Endure'],
                     core=['Punish', 'Rain of Sorrows', 'Exsanguinate']),
  'shieldbreaker': dict(rec=['Pierce', 'Puncture', "Adder's Kiss", 'Impale'], rec_en="Front line, rank 1-2. Pierce and Puncture step her forward, Adder's Kiss and Impale step her back, so she shuttles between rank 1 and 2. Serpent Sway (2 blocks) is the usual swap; Captivate is rarely used (Steam threads, 2017-18).", rec_ko="전열 1~2열. Pierce·Puncture는 앞으로 1칸, Adder's Kiss·Impale은 뒤로 1칸 이동해서 1열과 2열을 오가며 싸움. 흔한 교체 스킬은 Serpent Sway(공격 2회 막기). Captivate는 잘 안 씀 (Steam 토론, 2017~18).", kind='melee', skills=['Pierce', 'Puncture', "Adder's Kiss", 'Impale', 'Expose', 'Captivate', 'Serpent Sway'],
                        core=['Pierce', 'Puncture', 'Impale']),
