@@ -42,3 +42,7 @@
 
 ## Quests tab (2026-12-02)
 Fixed/recurring quests and rewards (`#tab=quests`): darkestdungeon.wiki.gg pages Expeditions, Choosing a quest, Bosses (Darkest Dungeon), Trinkets (Darkest Dungeon) (Trophies, Trinket Sets), Courtyard and its quest pages, Farmstead, Comet Shard, Darkest Dungeon (location), Wolves at the Door, The Shrieker, Blueprint, Game Modes, The Fire's Edge, Districts. Read through the wiki API on 2026-12-02. "Boss quest stays until killed" is an inference, marked in the page.
+
+## Trinkets (2026-12-03)
+- `data/trinkets.json`: all 323 DD1 trinkets (generic, hero, Crimson Court, sets, Color of Madness, Fire's Edge, ancestral, trophies, enemy, Shrieker, special) copied from the rendered tables of https://darkestdungeon.wiki.gg/wiki/Trinkets_(Darkest_Dungeon) (CC BY-SA). Effects kept in English as in game.
+- `data/my-trinkets.json`: the 2026 Dec playthrough trinket inventory (from the playthrough state record). `tools/build.py` fails if a name there isn't in trinkets.json.

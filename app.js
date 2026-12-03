@@ -14,6 +14,7 @@
     p: { region: 'ruins', length: 'short', quest: '', sheet: 'v1' },
     j: { cls: 'crusader' },
     r: { cls: 'vestal', q: '', sk: '', lvl: '0', ctx: '' },
+    t: { s: '', own: 'all', sec: 'all' },
     h: {},
     m: {},
     e: {},
@@ -567,6 +568,35 @@
     window.scrollTo(0, 0);
   });
 
+
+  // ---------- trinkets ----------
+  const MY = {};
+  for (const i of (D.myTrinkets && D.myTrinkets.items) || []) MY[i.name] = i;
+  const T_SEC = ['Generic Trinkets', 'Hero Trinkets', 'Crimson Court Trinkets', 'Trinket Sets', 'Color of Madness Trinkets', "Fire's Edge Trinkets", 'Ancestral', 'Trophies', 'Enemy Trinkets', 'Shrieker Trinkets', 'Special'];
+  const T_SEC_KO = { 'Generic Trinkets': '공용', 'Hero Trinkets': '직업 전용', 'Crimson Court Trinkets': '크림슨 코트', 'Trinket Sets': '세트', 'Color of Madness Trinkets': '광기의 색', "Fire's Edge Trinkets": "Fire's Edge", Ancestral: '선조', Trophies: '보스 트로피', 'Enemy Trinkets': '적 드롭', 'Shrieker Trinkets': '슈리커', Special: '특수' };
+  for (const t of D.trinkets) t._t = norm([t.name, t.class, t.rarity, t.dungeon, t.effect, t.set_effect, t.section].join(' '));
+  function renderTrinkets() {
+    const st = state.t;
+    chips($('#t-own'), [['all', 'All', '전체'], ['mine', 'Owned', '내 장신구']], st.own, (v) => { st.own = v; update(); });
+    chips($('#t-sec'), [['all', 'All', '전체'], ...T_SEC.map((x) => [x, x.replace(' Trinkets', ''), T_SEC_KO[x]])], st.sec, (v) => { st.sec = v; update(); });
+    const terms = norm(st.s).split(/\s+/).filter(Boolean);
+    const list = D.trinkets.filter((t) => (st.own !== 'mine' || MY[t.name]) && (st.sec === 'all' || t.section === st.sec) && terms.every((w) => t._t.includes(w)));
+    $('#t-count').textContent = `${list.length}개 장신구` + (st.own === 'mine' && D.myTrinkets ? ` (기록 갱신 ${D.myTrinkets.updated})` : '');
+    $('#t-list').innerHTML = list.length ? list.map((t) => {
+      const my = MY[t.name];
+      const fx = (s) => s.split('; ').map((x) => `<li>${esc(x)}</li>`).join('');
+      return `<article class="card">
+        <h3>${esc(t.name)}${my ? ` <span class="tag">✔ 보유${my.count > 1 ? ' ×' + my.count : ''}</span>` : ''}</h3>
+        <div class="meta">${t.rarity ? `<span class="tag">${esc(t.rarity)}</span>` : ''}${t.class ? `<span class="tag">${esc(t.class)} 전용</span>` : ''}${t.dungeon ? `<span class="tag">${esc(t.dungeon)}</span>` : ''}<span class="tag">${esc(T_SEC_KO[t.section] || t.section)}</span></div>
+        <ul>${fx(t.effect || '')}</ul>
+        ${t.set_effect ? `<p class="where">세트 효과 Set: ${esc(t.set_effect)}</p>` : ''}
+        ${t.shard_cost ? `<p class="where">${esc(t.shard_cost)}</p>` : ''}
+        ${my && my.note ? `<p class="where">✔ ${esc(my.note)}</p>` : ''}
+        ${t.notes ? `<p class="where">${esc(t.notes)}</p>` : ''}
+      </article>`;
+    }).join('') : '<p class="empty">결과가 없습니다. No matches.</p>';
+  }
+
   // ---------- wiring ----------
   function update() {
     document.querySelectorAll('.tabs button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === state.tab)));
@@ -576,6 +606,7 @@
     else if (state.tab === 'jobs') renderJobs();
     else if (state.tab === 'recruit') renderRecruit();
     else if (state.tab === 'provisions') renderProvisions();
+    else if (state.tab === 'trinkets') renderTrinkets();
     writeHash();
   }
   document.querySelector('.tabs').addEventListener('click', (e) => {
@@ -591,12 +622,14 @@
   });
   $('#q-search').addEventListener('input', (e) => { state.q.s = e.target.value; update(); });
   $('#c-search').addEventListener('input', (e) => { state.c.s = e.target.value; update(); });
+  $('#t-search').addEventListener('input', (e) => { state.t.s = e.target.value; update(); });
 
   function load() {
     readHash();
-    if (!['quirks', 'jobs', 'recruit', 'curios', 'provisions', 'hamlet', 'events', 'quests', 'map'].includes(state.tab)) state.tab = 'quirks';
+    if (!['quirks', 'jobs', 'recruit', 'curios', 'trinkets', 'provisions', 'hamlet', 'events', 'quests', 'map'].includes(state.tab)) state.tab = 'quirks';
     $('#q-search').value = state.q.s;
     $('#c-search').value = state.c.s;
+    $('#t-search').value = state.t.s;
     update();
   }
   // A tab link opened on an already-open page (address bar, bookmark) only changes the hash.
