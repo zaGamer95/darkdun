@@ -1,0 +1,2257 @@
+{
+ "source": "https://darkestdungeon.wiki.gg/wiki/Trinkets_(Darkest_Dungeon)",
+ "retrieved": "2026-12-03",
+ "note": "DD1 only. Effects copied from the wiki's rendered tables (English, as shown in game). Korean names are not included on purpose: use English in-game names.",
+ "trinkets": [
+  {
+   "name": "Accuracy Stone",
+   "section": "Generic Trinkets",
+   "rarity": "(Very) Common",
+   "dungeon": "Warrens",
+   "effect": "+4 ACC; -1 SPD"
+  },
+  {
+   "name": "Bleed Charm",
+   "section": "Generic Trinkets",
+   "rarity": "(Very) Common",
+   "dungeon": "Weald",
+   "effect": "+20% Bleed Resist; -2 DODGE"
+  },
+  {
+   "name": "Bleed Stone",
+   "section": "Generic Trinkets",
+   "rarity": "(Very) Common",
+   "effect": "+15% Bleed Skill Chance; -1 SPD"
+  },
+  {
+   "name": "Blight Charm",
+   "section": "Generic Trinkets",
+   "rarity": "(Very) Common",
+   "effect": "+20% Blight Resist; -2 DODGE"
+  },
+  {
+   "name": "Blight Stone",
+   "section": "Generic Trinkets",
+   "rarity": "(Very) Common",
+   "effect": "+15% Blight Skill Chance; -1 SPD"
+  },
+  {
+   "name": "Critical Stone",
+   "section": "Generic Trinkets",
+   "rarity": "(Very) Common",
+   "dungeon": "Warrens",
+   "effect": "+3% CRIT; -1 SPD"
+  },
+  {
+   "name": "Debuff Charm",
+   "section": "Generic Trinkets",
+   "rarity": "(Very) Common",
+   "effect": "+20% Debuff Resist; -2 DODGE"
+  },
+  {
+   "name": "Debuff Stone",
+   "section": "Generic Trinkets",
+   "rarity": "(Very) Common",
+   "dungeon": "Ruins",
+   "effect": "+15% Debuff Skill Chance; -1 SPD"
+  },
+  {
+   "name": "Disease Charm",
+   "section": "Generic Trinkets",
+   "rarity": "(Very) Common",
+   "effect": "+20% Disease Resist; -2 DODGE"
+  },
+  {
+   "name": "Dodge Stone",
+   "section": "Generic Trinkets",
+   "rarity": "(Very) Common",
+   "dungeon": "Ruins",
+   "effect": "+4 DODGE; -1 SPD"
+  },
+  {
+   "name": "Health Stone",
+   "section": "Generic Trinkets",
+   "rarity": "(Very) Common",
+   "effect": "+10% MAX HP; -1 SPD"
+  },
+  {
+   "name": "Move Charm",
+   "section": "Generic Trinkets",
+   "rarity": "(Very) Common",
+   "dungeon": "Weald",
+   "effect": "+20% Move Resist; -1 SPD"
+  },
+  {
+   "name": "Move Stone",
+   "section": "Generic Trinkets",
+   "rarity": "(Very) Common",
+   "effect": "+15% Move Skill Chance; -1 SPD"
+  },
+  {
+   "name": "Protection Stone",
+   "section": "Generic Trinkets",
+   "rarity": "(Very) Common",
+   "effect": "+5% PROT; -1 SPD"
+  },
+  {
+   "name": "Stun Charm",
+   "section": "Generic Trinkets",
+   "rarity": "(Very) Common",
+   "dungeon": "Ruins",
+   "effect": "+20% Stun Resist; -2 DODGE"
+  },
+  {
+   "name": "Stun Stone",
+   "section": "Generic Trinkets",
+   "rarity": "(Very) Common",
+   "effect": "+10% Stun Skill Chance; -1 SPD"
+  },
+  {
+   "name": "Archer's Ring",
+   "section": "Generic Trinkets",
+   "rarity": "Common",
+   "effect": "+5 ACC Ranged Skills; -1 SPD"
+  },
+  {
+   "name": "Bloodied Fetish",
+   "section": "Generic Trinkets",
+   "rarity": "Common",
+   "effect": "+20% Blight Resist; +20% Bleed Resist; -20% Disease Resist"
+  },
+  {
+   "name": "Book of Intuition",
+   "section": "Generic Trinkets",
+   "rarity": "Common",
+   "effect": "-20% Chance Party Surprised; -1 SPD"
+  },
+  {
+   "name": "Caution Cloak",
+   "section": "Generic Trinkets",
+   "rarity": "Common",
+   "dungeon": "Weald",
+   "effect": "+10% Scouting Chance; -10 SPD on First Round"
+  },
+  {
+   "name": "Damage Stone",
+   "section": "Generic Trinkets",
+   "rarity": "Common",
+   "effect": "+10% DMG; -4 DODGE"
+  },
+  {
+   "name": "Dazzling Charm",
+   "section": "Generic Trinkets",
+   "rarity": "Common",
+   "effect": "+10% Stun Skill Chance"
+  },
+  {
+   "name": "Deteriorating Bracer",
+   "section": "Generic Trinkets",
+   "rarity": "Common",
+   "dungeon": "Weald",
+   "effect": "+10 DODGE if HP above 75%; -6 DODGE if HP below 50%"
+  },
+  {
+   "name": "Reckless Charm",
+   "section": "Generic Trinkets",
+   "rarity": "Common",
+   "dungeon": "Weald",
+   "effect": "+5 ACC; -2 DODGE"
+  },
+  {
+   "name": "Slippery Boots",
+   "section": "Generic Trinkets",
+   "rarity": "Common",
+   "effect": "+4 DODGE; -20% Move Resist"
+  },
+  {
+   "name": "Snake Oil",
+   "section": "Generic Trinkets",
+   "rarity": "Common",
+   "dungeon": "Ruins",
+   "effect": "-10% Stress"
+  },
+  {
+   "name": "Speed Stone",
+   "section": "Generic Trinkets",
+   "rarity": "Common",
+   "effect": "+1 SPD"
+  },
+  {
+   "name": "Survival Guide",
+   "section": "Generic Trinkets",
+   "rarity": "Common",
+   "effect": "+10% Scouting Chance; +10% Trap Disarm Chance; -1 SPD"
+  },
+  {
+   "name": "Warrior's Bracer",
+   "section": "Generic Trinkets",
+   "rarity": "Common",
+   "effect": "+10% DMG Melee Skills; -4 DODGE"
+  },
+  {
+   "name": "Warrior's Cap",
+   "section": "Generic Trinkets",
+   "rarity": "Common",
+   "effect": "+5 ACC Melee Skills"
+  },
+  {
+   "name": "Bleed Amulet",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "effect": "+20% Bleed Skill Chance; +20% Bleed Resist; -20% Blight Resist"
+  },
+  {
+   "name": "Blight Amulet",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "effect": "+20% Blight Skill Chance; +20% Blight Resist; -20% Bleed Resist"
+  },
+  {
+   "name": "Blood Charm",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "effect": "+30% Bleed Resist"
+  },
+  {
+   "name": "Bloodthirst Ring",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "effect": "-100% Food Consumed; +10% MAX HP; -25% Healing Received"
+  },
+  {
+   "name": "Book of Constitution",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "effect": "+30% Blight Resist; +30% Disease Resist; -1 SPD"
+  },
+  {
+   "name": "Book of Holiness",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "effect": "-20% Stress; -10% Death Blow Resist"
+  },
+  {
+   "name": "Book of Rage",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "dungeon": "Weald",
+   "effect": "+20% DMG if HP below 33%; +8% CRIT if HP below 33%; -10% Bleed Resist; -10% Blight Resist"
+  },
+  {
+   "name": "Book of Relaxation",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "effect": "-10% Stress; +4 ACC; -4 DODGE"
+  },
+  {
+   "name": "Camouflage Cloak",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "effect": "+15 DODGE if Torch above 75; -20% Stun Resist"
+  },
+  {
+   "name": "Calming Crystal",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "dungeon": "Ruins",
+   "effect": "-15% Stress; -1 SPD"
+  },
+  {
+   "name": "Chirurgeon's Charm",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "effect": "+15% Healing Skills"
+  },
+  {
+   "name": "Dark Bracer",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "effect": "+8% CRIT if Torch below 26; +5 DODGE if Torch below 51; -10% DMG if Torch above 51"
+  },
+  {
+   "name": "Debuff Amulet",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "effect": "+30% Debuff Skill Chance; +30% Debuff Resist; -4 DODGE"
+  },
+  {
+   "name": "Gambler's Charm",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "effect": "+15% MAX HP; -10% Death Blow Resist"
+  },
+  {
+   "name": "Heavy Boots",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "effect": "+40% Move Resist; +20% PROT; -2 SPD"
+  },
+  {
+   "name": "Life Crystal",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "effect": "+20% MAX HP; -1 SPD"
+  },
+  {
+   "name": "Move Amulet",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "effect": "+20% Move Skill Chance; +30% Move Resist; -10% Debuff Resist"
+  },
+  {
+   "name": "Seer Stone",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "dungeon": "Ruins",
+   "effect": "+15% Scouting Chance; -1 SPD"
+  },
+  {
+   "name": "Shimmering Cloak",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "dungeon": "Ruins",
+   "effect": "+8 DODGE; -33% Healing Received"
+  },
+  {
+   "name": "Solar Bracer",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "dungeon": "Warrens",
+   "effect": "+4% CRIT if Torch above 75; +5 DODGE if Torch above 75; -5% CRIT if Torch below 50; -6 DODGE if Torch below 51"
+  },
+  {
+   "name": "Steady Bracer",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "effect": "+10 ACC Ranged Skills; -2 DODGE"
+  },
+  {
+   "name": "Stun Amulet",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "effect": "+10% Stun Skill Chance; +20% Stun Resist; -4 DODGE"
+  },
+  {
+   "name": "Surgical Gloves",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "dungeon": "Warrens",
+   "effect": "+8% CRIT Melee Skills; +5 ACC Melee Skills; -20% Move Resist; -10% Debuff Resist"
+  },
+  {
+   "name": "Swift Cloak",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "effect": "+2 SPD; -20% Move Resist"
+  },
+  {
+   "name": "Tenacity Ring",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "dungeon": "Ruins",
+   "effect": "+10% Death Blow Resist; +5 DODGE; -5% CRIT"
+  },
+  {
+   "name": "Worrystone",
+   "section": "Generic Trinkets",
+   "rarity": "Uncommon",
+   "effect": "+10% Virtue Chance; -10% Stress; -1 SPD"
+  },
+  {
+   "name": "Beast Slayer's Ring",
+   "section": "Generic Trinkets",
+   "rarity": "Rare",
+   "effect": "+25% DMG vs Beast; -8 DODGE"
+  },
+  {
+   "name": "Berserk Charm",
+   "section": "Generic Trinkets",
+   "rarity": "Rare",
+   "dungeon": "Warrens",
+   "effect": "+3 SPD; +15% DMG; +15% Stress; -5 ACC; -10% Virtue Chance"
+  },
+  {
+   "name": "Brawler's Gloves",
+   "section": "Generic Trinkets",
+   "rarity": "Rare",
+   "effect": "+25% DMG if in position 1; -5% CRIT; -1 SPD"
+  },
+  {
+   "name": "Dark Crown",
+   "section": "Generic Trinkets",
+   "rarity": "Rare",
+   "dungeon": "Weald",
+   "effect": "-25% Stress if Torch below 26; +15% Virtue Chance if Torch below 26"
+  },
+  {
+   "name": "Eldritch Slayer's Ring",
+   "section": "Generic Trinkets",
+   "rarity": "Rare",
+   "effect": "+25% DMG vs Eldritch; -8 DODGE"
+  },
+  {
+   "name": "Fasting Seal",
+   "section": "Generic Trinkets",
+   "rarity": "Rare",
+   "dungeon": "Warrens",
+   "effect": "-100% Food Consumed; -100% DMG Inflicted When Starving; +5 DODGE"
+  },
+  {
+   "name": "Feather Crystal",
+   "section": "Generic Trinkets",
+   "rarity": "Rare",
+   "effect": "+2 SPD; +8 DODGE; -20% Stun Resist; -20% Move Resist"
+  },
+  {
+   "name": "Man Slayer's Ring",
+   "section": "Generic Trinkets",
+   "rarity": "Rare",
+   "effect": "+25% DMG vs Human; -8 DODGE"
+  },
+  {
+   "name": "Moon Cloak",
+   "section": "Generic Trinkets",
+   "rarity": "Rare",
+   "effect": "+15% PROT if Torch below 26; +10 DODGE if Torch below 26; +10% Stress"
+  },
+  {
+   "name": "Moon Ring",
+   "section": "Generic Trinkets",
+   "rarity": "Rare",
+   "effect": "+15% DMG if Torch below 26; +10 ACC if Torch below 26; +10% Stress"
+  },
+  {
+   "name": "Quick Draw Charm",
+   "section": "Generic Trinkets",
+   "rarity": "Rare",
+   "effect": "+8 SPD on First Round; +12% CRIT on First Round; -3 SPD after First Round"
+  },
+  {
+   "name": "Recovery Charm",
+   "section": "Generic Trinkets",
+   "rarity": "Rare",
+   "effect": "+40% Healing Received"
+  },
+  {
+   "name": "Sniper's Ring",
+   "section": "Generic Trinkets",
+   "rarity": "Rare",
+   "effect": "+15 ACC if in position 4; +4% CRIT if in position 4; -2 SPD"
+  },
+  {
+   "name": "Solar Crown",
+   "section": "Generic Trinkets",
+   "rarity": "Rare",
+   "effect": "-20% Stress if Torch above 75"
+  },
+  {
+   "name": "Sun Cloak",
+   "section": "Generic Trinkets",
+   "rarity": "Rare",
+   "effect": "+5% PROT if Torch above 75; +10 DODGE if Torch above 75; +10% Stress"
+  },
+  {
+   "name": "Sun Ring",
+   "section": "Generic Trinkets",
+   "rarity": "Rare",
+   "effect": "+10% DMG if Torch above 75; +5 ACC if Torch above 75; +10% Stress"
+  },
+  {
+   "name": "Unholy Slayer's Ring",
+   "section": "Generic Trinkets",
+   "rarity": "Rare",
+   "effect": "+25% DMG vs Unholy; -8 DODGE"
+  },
+  {
+   "name": "Book of Sanity",
+   "section": "Generic Trinkets",
+   "rarity": "Very Rare",
+   "effect": "-20% Stress"
+  },
+  {
+   "name": "Cleansing Crystal",
+   "section": "Generic Trinkets",
+   "rarity": "Very Rare",
+   "dungeon": "Warrens",
+   "effect": "+40% Blight Resist; +40% Bleed Resist; +40% Debuff Resist; -15% Blight Skill Chance; -15% Bleed Skill Chance; -15% Debuff Skill Chance"
+  },
+  {
+   "name": "Ethereal Crucifix",
+   "section": "Generic Trinkets",
+   "rarity": "Very Rare",
+   "effect": "+25% DMG vs Eldritch; +30% Bleed Resist; -20% MAX HP",
+   "notes": "The player can only have one of this trinket in their inventory."
+  },
+  {
+   "name": "Focus Ring",
+   "section": "Generic Trinkets",
+   "rarity": "Very Rare",
+   "effect": "+10 ACC; +5% CRIT; -8 DODGE"
+  },
+  {
+   "name": "Fortifying Garlic",
+   "section": "Generic Trinkets",
+   "rarity": "Very Rare",
+   "effect": "+33% Blight Resist; +33% Bleed Resist; +33% Disease Resist",
+   "notes": "The player can only have one of this trinket in their inventory."
+  },
+  {
+   "name": "Hero's Ring",
+   "section": "Generic Trinkets",
+   "rarity": "Very Rare",
+   "effect": "+25% Virtue Chance"
+  },
+  {
+   "name": "Legendary Bracer",
+   "section": "Generic Trinkets",
+   "rarity": "Very Rare",
+   "effect": "+20% DMG; -1 SPD; +10% Stress"
+  },
+  {
+   "name": "Martyr's Seal",
+   "section": "Generic Trinkets",
+   "rarity": "Very Rare",
+   "effect": "+60% DMG at Death's Door; +14% CRIT at Death's Door; +12% Death Blow Resist; +15% MAX HP"
+  },
+  {
+   "name": "Tough Ring",
+   "section": "Generic Trinkets",
+   "rarity": "Very Rare",
+   "effect": "+10% PROT; +15% MAX HP; -15% DMG; +10% Stress"
+  },
+  {
+   "name": "Lock of Patience",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Abomination",
+   "effect": "+10% Virtue Chance"
+  },
+  {
+   "name": "Padlock of Transference",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Abomination",
+   "effect": "+20% Stun Skill Chance; +20% Blight Skill Chance"
+  },
+  {
+   "name": "Protective Padlock",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Abomination",
+   "effect": "+15% PROT; -1 SPD"
+  },
+  {
+   "name": "Lock of Fury",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Abomination",
+   "effect": "+10% DMG; +3 SPD; -10% MAX HP"
+  },
+  {
+   "name": "Restraining Padlock",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Abomination",
+   "effect": "Transform: -40% Stress Inflicted on Party; -40% Transformation Stress"
+  },
+  {
+   "name": "Bag of Marbles",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Antiquarian",
+   "effect": "+10 DODGE"
+  },
+  {
+   "name": "Bloodcourse Medallion",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Antiquarian",
+   "effect": "+33% Healing Received"
+  },
+  {
+   "name": "Carapace Idol",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Antiquarian",
+   "effect": "+25% PROT"
+  },
+  {
+   "name": "Fleet Florin",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Antiquarian",
+   "effect": "+4 SPD; +20% Debuff Skill Chance"
+  },
+  {
+   "name": "Candle of Life",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Antiquarian",
+   "effect": "+50% Healing Skills; +15% MAX HP"
+  },
+  {
+   "name": "Sturdy Greaves",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Arbalest",
+   "effect": "+30% Move Resist; +30% Move Skill Chance; -1 SPD"
+  },
+  {
+   "name": "Vengeful Greaves",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Arbalest",
+   "effect": "+3% CRIT"
+  },
+  {
+   "name": "Medic's Greaves",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Arbalest",
+   "effect": "+33% Healing Skills"
+  },
+  {
+   "name": "Bull's Eye Bandana",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Arbalest",
+   "effect": "+8 ACC; +5% CRIT; -4 DODGE"
+  },
+  {
+   "name": "Wrathful Bandana",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Arbalest",
+   "dungeon": "Warrens",
+   "effect": "+25% DMG if in position 4; +30% Debuff Skill Chance; -50% Healing Skills"
+  },
+  {
+   "name": "Agility Talon",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Bounty Hunter",
+   "effect": "+1 SPD; +4 DODGE"
+  },
+  {
+   "name": "Unmovable Helmet",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Bounty Hunter",
+   "effect": "+30% Move Resist; +20% Move Skill Chance"
+  },
+  {
+   "name": "Camper's Helmet",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Bounty Hunter",
+   "effect": "+20% Stress Heal Received while Camping; +10% Scouting Chance"
+  },
+  {
+   "name": "Hunter's Talons",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Bounty Hunter",
+   "dungeon": "Warrens",
+   "effect": "+6% CRIT; +10 ACC; +50% Food Consumed",
+   "notes": "Increases maximum food eaten at camp by 1, as compared to 2 with +100% Food Consumed."
+  },
+  {
+   "name": "Wounding Helmet",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Bounty Hunter",
+   "effect": "+25% DMG Melee Skills; -25% Move Skill Chance; -20% Stun Skill Chance"
+  },
+  {
+   "name": "Defender's Seal",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Crusader",
+   "effect": "+5% PROT; -3% CRIT"
+  },
+  {
+   "name": "Knight's Crest",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Crusader",
+   "effect": "+10% MAX HP"
+  },
+  {
+   "name": "Swordsman's Crest",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Crusader",
+   "effect": "+10% DMG Melee Skills; -50% Healing Skills"
+  },
+  {
+   "name": "Paralyzer's Crest",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Crusader",
+   "effect": "+20% Stun Skill Chance; -2 DODGE"
+  },
+  {
+   "name": "Commander's Orders",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Crusader",
+   "effect": "+15% Stress Heal Received; +33% Healing Skills; -10% DMG"
+  },
+  {
+   "name": "Holy Orders",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Crusader",
+   "effect": "+15% Virtue Chance; -20% Stress; +12% Death Blow Resist; -20% Blight Resist; -20% Bleed Resist"
+  },
+  {
+   "name": "Steel-tip Boots",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Duelist",
+   "effect": "+10% Stun Skill Chance; +4% CRIT if in mode Aggressive"
+  },
+  {
+   "name": "Gilded Mantle",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Duelist",
+   "effect": "Crits Received Chance: -6%; Crits Received Chance: -6% while Marked; +10 DODGE while Marked"
+  },
+  {
+   "name": "Blade Oil",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Duelist",
+   "effect": "+4% CRT Melee Skills; On Monster Kill: Buff Self: Next Riposte: +100% CRT"
+  },
+  {
+   "name": "Razor Hilt",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Duelist",
+   "effect": "Armor Piercing: +100% vs Bleeding; -20% Bleed Resist; On Riposte Hit: Bleed (130% base) 2 pts/rd for 2 rds; On Riposte Hit: Debuff Target: Crits Received Chance: +7% (130% base)"
+  },
+  {
+   "name": "Champion's Mantle",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Duelist",
+   "effect": "+20% DMG if in position 2; +20% DMG if in position 4; -10 DODGE if in position 1; -10 DODGE if in position 3; On Attack Hit: Self: Activates Riposte"
+  },
+  {
+   "name": "Heartburst Hood",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Flagellant",
+   "effect": "+4 SPD if HP below 40%"
+  },
+  {
+   "name": "Resurrection's Collar",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Flagellant",
+   "effect": "+33% Healing Skills; -15% Bleed Skill Chance"
+  },
+  {
+   "name": "Punishment's Hood",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Flagellant",
+   "effect": "+20% Bleed Skill Chance; -20% Healing Skills; +15% DMG if HP below 40%"
+  },
+  {
+   "name": "Suffering's Collar",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Flagellant",
+   "effect": "+20% Bleed Resist if HP below 40%; +20% Blight Resist if HP below 40%; +10% MAX HP"
+  },
+  {
+   "name": "Eternity's Collar",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Flagellant",
+   "effect": "+10% Death Blow Resist; +20 DODGE at Death's Door; +20% DMG if Stress above 85"
+  },
+  {
+   "name": "Quickening Satchel",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Grave Robber",
+   "effect": "+2 SPD"
+  },
+  {
+   "name": "Sickening Satchel",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Grave Robber",
+   "effect": "+20% DMG vs Blighted"
+  },
+  {
+   "name": "Blighting Satchel",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Grave Robber",
+   "effect": "+25% Blight Skill Chance; +1 SPD; -4 DODGE"
+  },
+  {
+   "name": "Lucky Talisman",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Grave Robber",
+   "effect": "+12 DODGE; +10 ACC Ranged Skills; +10% Stress"
+  },
+  {
+   "name": "Raider's Talisman",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Grave Robber",
+   "dungeon": "Warrens",
+   "effect": "+5% CRIT; +30% Trap Disarm Chance; +2 SPD; +15% Scouting Chance; -10% MAX HP"
+  },
+  {
+   "name": "Bleeding Pendant",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Hellion",
+   "effect": "+15% Bleed Skill Chance"
+  },
+  {
+   "name": "Selfish Pendant",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Hellion",
+   "dungeon": "Weald",
+   "effect": "-15% Stress"
+  },
+  {
+   "name": "Double-Edged Pendant",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Hellion",
+   "effect": "+15% MAX HP; -20% Stun Resist"
+  },
+  {
+   "name": "Heaven's Hairpin",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Hellion",
+   "effect": "-25% Stress if Torch above 75; +10 ACC if Torch above 75"
+  },
+  {
+   "name": "Hell's Hairpin",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Hellion",
+   "effect": "+10% CRIT if Torch below 25; +15 ACC if Torch below 25; -10% Debuff Resist; -10% Bleed Resist"
+  },
+  {
+   "name": "Drifter's Buckle",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Highwayman",
+   "effect": "+10% Trap Disarm Chance; +4 DODGE; -5% Stress Heal Received"
+  },
+  {
+   "name": "Flashfire Gunpowder",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Highwayman",
+   "effect": "+10% DMG Ranged Skills; -20% Stun Resist"
+  },
+  {
+   "name": "Stalwart Buckle",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Highwayman",
+   "effect": "+5% CRIT; +5% Stress; -3% Virtue Chance"
+  },
+  {
+   "name": "Dodgy Sheath",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Highwayman",
+   "effect": "+8 DODGE; +1 SPD; -10 ACC Ranged Skills"
+  },
+  {
+   "name": "Sharpening Sheath",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Highwayman",
+   "effect": "+7% CRIT Melee Skills; +40% Bleed Skill Chance; -1 SPD"
+  },
+  {
+   "name": "Gunslinger's Buckle",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Highwayman",
+   "dungeon": "Ruins",
+   "effect": "+20% DMG Ranged Skills; +15 ACC Ranged Skills; -10% DMG Melee Skills; -5% CRIT Melee Skills"
+  },
+  {
+   "name": "Agility Whistle",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Houndmaster",
+   "effect": "+4 DODGE; +1 SPD; -20% Debuff Resist"
+  },
+  {
+   "name": "Scouting Whistle",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Houndmaster",
+   "effect": "+20% Scouting Chance if Torch below 51; +20% Trap Disarm Chance",
+   "notes": "With above 75 light, the Scouting bonus is +15%, while below 51 has no bonus (thus the scouting bonus is a net +5% compared to high light)."
+  },
+  {
+   "name": "Cudgel Weight",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Houndmaster",
+   "effect": "+25% Stun Skill Chance; -1 SPD"
+  },
+  {
+   "name": "Protective Collar",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Houndmaster",
+   "effect": "+12 DODGE; -15% DMG"
+  },
+  {
+   "name": "Spiked Collar",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Houndmaster",
+   "dungeon": "Warrens",
+   "effect": "+20% DMG; +30% Bleed Skill Chance; -50% Healing Skills; -20% Healing Received"
+  },
+  {
+   "name": "Bloody Dice",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Jester",
+   "effect": "+30% Bleed Skill Chance; -10% Bleed Resist"
+  },
+  {
+   "name": "Lucky Dice",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Jester",
+   "effect": "+4 ACC; +4 DODGE"
+  },
+  {
+   "name": "Critical Dice",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Jester",
+   "effect": "+7% CRIT"
+  },
+  {
+   "name": "Bright Tambourine",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Jester",
+   "effect": "+20% Stress Skills; -25% Stress if Torch above 75; +15% Stress if Torch below 51"
+  },
+  {
+   "name": "Dark Tambourine",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Jester",
+   "effect": "+12% Death Blow Resist; -25% Stress if Torch below 26; +10% Virtue Chance if Torch below 26"
+  },
+  {
+   "name": "Healing Armlet",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Leper",
+   "effect": "+20% Healing Received"
+  },
+  {
+   "name": "Redemption Armlet",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Leper",
+   "effect": "+15% DMG if in position 1; -3% Virtue Chance"
+  },
+  {
+   "name": "Fortunate Armlet",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Leper",
+   "effect": "+8 ACC; +3% CRIT; +10% Stress"
+  },
+  {
+   "name": "Immunity Mask",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Leper",
+   "effect": "+40% Stun Resist; +30% Blight Resist; +30% Bleed Resist; -10% MAX HP"
+  },
+  {
+   "name": "Berserk Mask",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Leper",
+   "effect": "+8% CRIT; +3 SPD; -10% Virtue Chance; -33% Healing Received"
+  },
+  {
+   "name": "Cleansing Eyepatch",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Man-at-Arms",
+   "dungeon": "Weald",
+   "effect": "+30% Blight Resist; +20% Disease Resist; -2 DODGE"
+  },
+  {
+   "name": "Sly Eyepatch",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Man-at-Arms",
+   "effect": "+4 DODGE; -10% Stun Resist; -10% Move Resist"
+  },
+  {
+   "name": "Longevity Eyepatch",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Man-at-Arms",
+   "effect": "+15% MAX HP; -2 SPD"
+  },
+  {
+   "name": "Rampart Shield",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Man-at-Arms",
+   "effect": "+40% Move Skill Chance; +30% Stun Skill Chance; -15% DMG"
+  },
+  {
+   "name": "Guardian's Shield",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Man-at-Arms",
+   "effect": "+10% PROT if in position 4; +50% Healing Received if in position 4; +10 DODGE if in position 4"
+  },
+  {
+   "name": "Sturdy Boots",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Musketeer",
+   "effect": "+30% Move Resist; +30% Move Skill Chance; -1 SPD"
+  },
+  {
+   "name": "Vengeful Boots",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Musketeer",
+   "effect": "+3% CRIT"
+  },
+  {
+   "name": "Medic's Boots",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Musketeer",
+   "effect": "+33% Healing Skills"
+  },
+  {
+   "name": "Bull's Eye Hat",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Musketeer",
+   "effect": "+8 ACC; +5% CRIT; -4 DODGE"
+  },
+  {
+   "name": "Wrathful Hat",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Musketeer",
+   "dungeon": "Warrens",
+   "effect": "+25% DMG if in position 4; +30% Debuff Skill Chance; -50% Healing Skills"
+  },
+  {
+   "name": "Eldritch Killing Incense",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Occultist",
+   "effect": "+6% CRIT vs Eldritch; +15% DMG vs Eldritch"
+  },
+  {
+   "name": "Evasion Incense",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Occultist",
+   "effect": "+8 DODGE; -1 SPD"
+  },
+  {
+   "name": "Cursed Incense",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Occultist",
+   "effect": "+40% Debuff Skill Chance; +20% Move Skill Chance; -10% MAX HP"
+  },
+  {
+   "name": "Sacrifical Cauldron",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Occultist",
+   "effect": "+20% DMG; +10% Stress"
+  },
+  {
+   "name": "Demon's Cauldron",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Occultist",
+   "effect": "+30% Stun Skill Chance; +40% Debuff Skill Chance; +3% CRIT; -10% Virtue Chance; +15% Stress"
+  },
+  {
+   "name": "Diseased Herb",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Plague Doctor",
+   "effect": "+40% Disease Resist"
+  },
+  {
+   "name": "Rotgut Censer",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Plague Doctor",
+   "effect": "+8 ACC; -5% MAX HP"
+  },
+  {
+   "name": "Witch's Vial",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Plague Doctor",
+   "effect": "+15% Stun Skill Chance"
+  },
+  {
+   "name": "Poisoned Herb",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Plague Doctor",
+   "effect": "+40% Blight Skill Chance; -15% MAX HP"
+  },
+  {
+   "name": "Bloody Herb",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Plague Doctor",
+   "effect": "+10 ACC Melee Skills; +30% Bleed Skill Chance; +20% DMG Melee Skills"
+  },
+  {
+   "name": "Blasphemous Vial",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Plague Doctor",
+   "effect": "+10 ACC Ranged Skills; +20% Stun Skill Chance; +20% Blight Skill Chance; +25% Stress"
+  },
+  {
+   "name": "Warm Scarf",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Runaway",
+   "effect": "Trigger Limit: 8; +10 DODGE; On Dodge: Shuffle Attacker; When Trigger Limit Exhausted: Transform into Pile of Ash",
+   "notes": "The icon for this trinket changes depending on how many uses it has left.; Trigger Limit; 8-76-43-0"
+  },
+  {
+   "name": "Pyro Accelerant",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Runaway",
+   "effect": "Trigger Limit: 12; On Attack:; Self: 2; Debuff enemies: -6% CRT and +6% Crits Recevied Chance while Burning (120% base)",
+   "notes": "The icon for this trinket changes when it has no remaining uses.; Trigger Limit; 1+ Uses0 Uses"
+  },
+  {
+   "name": "Charcoal Effigy",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Runaway",
+   "effect": "Trigger Limit: 12; On Being Hit: Self: Heal 3 HP; When Trigger Limited Exhausted: Transform into Pile of Ash",
+   "notes": "The icon for this trinket changes depending on how many uses it has left.; Trigger Limit; 12-98-54-0"
+  },
+  {
+   "name": "Rescuer's Rucksack",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Runaway",
+   "effect": "+20% MAX HP; -10% CRIT; -50% Restoration Duration Received; Friendly Skill: Other Heroes: Heal 5 pts/rd for 1 rds",
+   "notes": "The Runaway's only friendly skill is Run and Hide."
+  },
+  {
+   "name": "Infernal Coalstone",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Runaway",
+   "effect": "+3 SPD while Any Character is Burning; Wildfire applies to both adjacent targets; On Attack Hit:; Target Position 1: Knockback 1 (130% base); Target Position 4: Pull 1 (130% base)"
+  },
+  {
+   "name": "Venomous Vial",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Shieldbreaker",
+   "effect": "+30% Blight Skill Chance; -10% Blight Resist",
+   "notes": "Found after defeating the first nightmare.; Cannot be sold.; Will re-appear in the inventory in the Hamlet if discarded."
+  },
+  {
+   "name": "Shimmering Scale",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Shieldbreaker",
+   "effect": "+10% PROT; +5% Stress",
+   "notes": "Found after defeating the second nightmare.; Cannot be sold.; Will re-appear in the inventory in the Hamlet if discarded."
+  },
+  {
+   "name": "Dancer's Footwraps",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Shieldbreaker",
+   "effect": "+40% Move Resist; +2 SPD",
+   "notes": "Found after defeating the third nightmare.; Cannot be sold.; Will re-appear in the inventory in the Hamlet if discarded."
+  },
+  {
+   "name": "Fanged Spear Tip",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Shieldbreaker",
+   "effect": "+35% DMG vs Marked; -10% DMG",
+   "notes": "Found after defeating the fourth nightmare.; Cannot be sold.; Will re-appear in the inventory in the Hamlet if discarded."
+  },
+  {
+   "name": "Cuirboilli",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Shieldbreaker",
+   "effect": "+33% MAX HP; -2 SPD",
+   "notes": "Found after defeating the fifth nightmare.; Cannot be sold.; Will re-appear in the inventory in the Hamlet if discarded."
+  },
+  {
+   "name": "Virtuous Chalice",
+   "section": "Hero Trinkets",
+   "rarity": "Common",
+   "class": "Vestal",
+   "effect": "+10% Virtue Chance; -5% MAX HP"
+  },
+  {
+   "name": "Haste Chalice",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Vestal",
+   "effect": "+8 SPD on First Round; +2 SPD after First Round; -25% Stun Skill Chance"
+  },
+  {
+   "name": "Youth Chalice",
+   "section": "Hero Trinkets",
+   "rarity": "Uncommon",
+   "class": "Vestal",
+   "dungeon": "Ruins",
+   "effect": "+20% MAX HP; -10% DMG"
+  },
+  {
+   "name": "Profane Scroll",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Vestal",
+   "dungeon": "Ruins",
+   "effect": "+15% DMG; +10% PROT if in position 2; +33% Healing Skills if in position 2; +15% Stress"
+  },
+  {
+   "name": "Tome of Holy Healing",
+   "section": "Hero Trinkets",
+   "rarity": "Rare",
+   "class": "Vestal",
+   "effect": "+25% Healing Skills; -15% MAX HP"
+  },
+  {
+   "name": "Sacred Scroll",
+   "section": "Hero Trinkets",
+   "rarity": "Very Rare",
+   "class": "Vestal",
+   "effect": "-10% Stress; +33% Healing Skills; -10% Stun Skill Chance; -33% DMG"
+  },
+  {
+   "name": "Barristan's Head",
+   "section": "Enemy Trinkets",
+   "rarity": "Very Rare",
+   "effect": "+25% PROT; +20% Stress",
+   "notes": "Sometimes dropped by The Collector or found in a Secret Room."
+  },
+  {
+   "name": "Dismas' Head",
+   "section": "Enemy Trinkets",
+   "rarity": "Very Rare",
+   "effect": "+25% DMG; -10% MAX HP; +20% Stress",
+   "notes": "Sometimes dropped by The Collector or found in a Secret Room."
+  },
+  {
+   "name": "Junia's Head",
+   "section": "Enemy Trinkets",
+   "rarity": "Very Rare",
+   "effect": "+30% Healing Skills; +20% Stress",
+   "notes": "Sometimes dropped by The Collector or found in a Secret Room."
+  },
+  {
+   "name": "Aria Box",
+   "section": "Enemy Trinkets",
+   "rarity": "Very Rare",
+   "effect": "-25% Stress",
+   "notes": "Very rarely dropped by Madman (about 4% chance)."
+  },
+  {
+   "name": "Crescendo Box",
+   "section": "Enemy Trinkets",
+   "rarity": "Very Rare",
+   "effect": "+2 SPD; +15% DMG; +10% Stress",
+   "notes": "Very rarely dropped by Madman (about 4% chance)."
+  },
+  {
+   "name": "Overture Box",
+   "section": "Enemy Trinkets",
+   "rarity": "Very Rare",
+   "effect": "+15% MAX HP; +8 DODGE; -2 ACC",
+   "notes": "Very rarely dropped by Madman (about 4% chance)."
+  },
+  {
+   "name": "Tempting Goblet",
+   "section": "Enemy Trinkets",
+   "rarity": "Very Rare",
+   "effect": "+20% MAX HP; +3 SPD; +8 DODGE; +25% Stress; -10% Virtue Chance",
+   "notes": "Very rarely dropped by Bone Royalty."
+  },
+  {
+   "name": "Ancestor's Coat",
+   "section": "Ancestral",
+   "rarity": "Ancestral",
+   "effect": "+15 DODGE; +10% Stress"
+  },
+  {
+   "name": "Ancestor's Handkerchief",
+   "section": "Ancestral",
+   "rarity": "Ancestral",
+   "effect": "+50% Disease Resist; +50% Bleed Resist; +10% Stress"
+  },
+  {
+   "name": "Ancestor's Lantern",
+   "section": "Ancestral",
+   "rarity": "Ancestral",
+   "effect": "-20% Chance Party Surprised; +20% Chance Monsters Surprised; +10% Stress"
+  },
+  {
+   "name": "Ancestor's Mustache Cream",
+   "section": "Ancestral",
+   "rarity": "Ancestral",
+   "effect": "+50% Debuff Resist; +50% Blight Resist; +10% Stress"
+  },
+  {
+   "name": "Ancestor's Musket Ball",
+   "section": "Ancestral",
+   "rarity": "Ancestral",
+   "dungeon": "Weald",
+   "effect": "+10% DMG Ranged Skills; +8% CRIT Ranged Skills; +10% Stress"
+  },
+  {
+   "name": "Ancestor's Pen",
+   "section": "Ancestral",
+   "rarity": "Ancestral",
+   "effect": "+10% DMG Melee Skills; +8% CRIT Melee Skills; +10% Stress"
+  },
+  {
+   "name": "Ancestor's Pistol",
+   "section": "Ancestral",
+   "rarity": "Ancestral",
+   "effect": "+15 ACC Ranged Skills; +3 SPD; +10% Stress"
+  },
+  {
+   "name": "Ancestor's Portrait",
+   "section": "Ancestral",
+   "rarity": "Ancestral",
+   "effect": "+50% Resolve XP; +10% Stress"
+  },
+  {
+   "name": "Ancestor's Signet Ring",
+   "section": "Ancestral",
+   "rarity": "Ancestral",
+   "effect": "+10 ACC; +10% PROT; +10% Stress"
+  },
+  {
+   "name": "Ancestor's Bottle",
+   "section": "Ancestral",
+   "rarity": "Ancestral",
+   "effect": "+25% MAX HP; +50% Food Consumed; +10% Stress",
+   "notes": "Can only be dropped by a Shambler or Shuffling Horror."
+  },
+  {
+   "name": "Ancestor's Candle",
+   "section": "Ancestral",
+   "rarity": "Ancestral",
+   "effect": "+15% DMG if Torch above 50; +2 SPD if Torch above 50; +5 DODGE if Torch above 50; +10% Stress",
+   "notes": "Can only be dropped by a Shambler or Shuffling Horror."
+  },
+  {
+   "name": "Ancestor's Map",
+   "section": "Ancestral",
+   "rarity": "Ancestral",
+   "effect": "+25% Trap Disarm Chance; +25% Scouting Chance; +10% Stress",
+   "notes": "Can only be dropped by a Shambler or Shuffling Horror."
+  },
+  {
+   "name": "Ancestor's Scroll",
+   "section": "Ancestral",
+   "rarity": "Ancestral",
+   "effect": "+25% Healing Skills; +25% Stress Skills; +10% Stress",
+   "notes": "Can only be dropped by a Shambler or Shuffling Horror."
+  },
+  {
+   "name": "Ancestor's Tentacle Idol",
+   "section": "Ancestral",
+   "rarity": "Ancestral",
+   "effect": "+20% Virtue Chance; +8% Death Blow Resist",
+   "notes": "Can only be dropped by a Shambler or Shuffling Horror."
+  },
+  {
+   "name": "Necromancer's Collar",
+   "section": "Trophies",
+   "rarity": "Trophy",
+   "dungeon": "Ruins",
+   "effect": "+20% DMG vs Unholy; +8% CRIT vs Unholy",
+   "notes": "Quest reward for \"Kill the Necromancer Lord.\""
+  },
+  {
+   "name": "Prophet's Eye",
+   "section": "Trophies",
+   "rarity": "Trophy",
+   "dungeon": "Ruins",
+   "effect": "+15 ACC if in position 4; +3 SPD if in position 4; -15% Stress if in position 4",
+   "notes": "Quest reward for \"Kill the Gibbering Prophet.\""
+  },
+  {
+   "name": "Hag's Ladle",
+   "section": "Trophies",
+   "rarity": "Trophy",
+   "dungeon": "Weald",
+   "effect": "+30% Blight Skill Chance; +40% Blight Resist; +40% Disease Resist",
+   "notes": "Quest reward for \"Kill the Hag Witch.\""
+  },
+  {
+   "name": "Fuseman's Matchstick",
+   "section": "Trophies",
+   "rarity": "Trophy",
+   "dungeon": "Weald",
+   "effect": "+2 SPD; +10% DMG Ranged Skills; +6% CRIT Ranged Skills",
+   "notes": "Quest reward for \"Destroy the Brigand 16 Pounder.\""
+  },
+  {
+   "name": "Wilbur's Flag",
+   "section": "Trophies",
+   "rarity": "Trophy",
+   "dungeon": "Warrens",
+   "effect": "+50% Stun Resist; +10 DODGE",
+   "notes": "Quest reward for \"Kill the Swine God.\""
+  },
+  {
+   "name": "Flesh's Heart",
+   "section": "Trophies",
+   "rarity": "Trophy",
+   "dungeon": "Warrens",
+   "effect": "+50% Bleed Resist; +15% MAX HP",
+   "notes": "Quest reward for \"Kill the Formless Flesh.\""
+  },
+  {
+   "name": "Siren's Conch",
+   "section": "Trophies",
+   "rarity": "Trophy",
+   "dungeon": "Cove",
+   "effect": "+50% Debuff Resist; -20% Stress",
+   "notes": "Quest reward for \"Kill the Beguiling Siren.\""
+  },
+  {
+   "name": "Crew's Bell",
+   "section": "Trophies",
+   "rarity": "Trophy",
+   "dungeon": "Cove",
+   "effect": "+50% Move Resist; +20% Healing Received",
+   "notes": "Quest reward for \"Kill the Drowned Crew.\""
+  },
+  {
+   "name": "Vvulf's Tassle",
+   "section": "Trophies",
+   "rarity": "Trophy",
+   "dungeon": "Hamlet",
+   "effect": "+20% DMG vs Marked; +10 ACC vs Marked; +5% CRIT vs size 2",
+   "notes": "Quest reward for \"Wolves at the Door.\"; The CRIT buff applies for any enemy that is size 2 and above."
+  },
+  {
+   "name": "Baron's Lash",
+   "section": "Trophies",
+   "rarity": "Trophy",
+   "dungeon": "Courtyard",
+   "effect": "+75% Debuff Resist if has Crimson Curse; +4 SPD if has Crimson Curse; -10% Stun Resist if has Crimson Curse",
+   "notes": "Quest Reward for \"Morbid Entertainment\""
+  },
+  {
+   "name": "Viscount's Spices",
+   "section": "Trophies",
+   "rarity": "Trophy",
+   "dungeon": "Courtyard",
+   "effect": "+5% CRIT if has Crimson Curse; +100% Healing when Eating if has Crimson Curse; +100% Food Consumed if has Crimson Curse",
+   "notes": "Quest Reward for \"Served Cold\""
+  },
+  {
+   "name": "Countess' Fan",
+   "section": "Trophies",
+   "rarity": "Trophy",
+   "dungeon": "Courtyard",
+   "effect": "+50% Healing Received if has Crimson Curse; -25% Bleed Resist if has Crimson Curse",
+   "notes": "Quest Reward for \"A Bewitching Predator\""
+  },
+  {
+   "name": "Callous Talon",
+   "section": "Shrieker Trinkets",
+   "rarity": "Shrieker",
+   "dungeon": "Weald",
+   "effect": "+7% CRIT; +33% Disease Resist if Torch below 75; +33% Bleed Skill Chance if Torch below 50; +15% Stress",
+   "notes": "Possible quest reward for Shrieker's Prize."
+  },
+  {
+   "name": "Distended Crowseye",
+   "section": "Shrieker Trinkets",
+   "rarity": "Shrieker",
+   "dungeon": "Weald",
+   "effect": "+10 ACC; +33% Disease Resist if Torch below 75; +15% Scouting Chance if Torch below 50; +15% Stress",
+   "notes": "Possible quest reward for Shrieker's Prize."
+  },
+  {
+   "name": "Molted Tailfeather",
+   "section": "Shrieker Trinkets",
+   "rarity": "Shrieker",
+   "dungeon": "Weald",
+   "effect": "+4 SPD; +33% Disease Resist if Torch below 75; +33% Stun Resist if Torch below 50; +15% Stress",
+   "notes": "Possible quest reward for Shrieker's Prize."
+  },
+  {
+   "name": "Molted Wingfeather",
+   "section": "Shrieker Trinkets",
+   "rarity": "Shrieker",
+   "dungeon": "Weald",
+   "effect": "+10 DODGE; +33% Disease Resist if Torch below 75; +33% Move Resist if Torch below 50; +15% Stress",
+   "notes": "Possible quest reward for Shrieker's Prize."
+  },
+  {
+   "name": "Ancestor's Vintage",
+   "section": "Crimson Court Trinkets",
+   "rarity": "Very Rare",
+   "effect": "Delayed Curse craving",
+   "notes": "Increases the duration of craving by 69 turns, to 100-115. Does not affect any other state."
+  },
+  {
+   "name": "Coven Signet",
+   "section": "Crimson Court Trinkets",
+   "rarity": "Very Rare",
+   "effect": "-25% Stress if has Crimson Curse"
+  },
+  {
+   "name": "Dazzling Mirror",
+   "section": "Crimson Court Trinkets",
+   "rarity": "Very Rare",
+   "effect": "+4 SPD vs Bloodsuckers; +20% Stun Skill Chance vs Bloodsucker",
+   "notes": "The +4 SPD applies if any enemy is a Bloodsucker."
+  },
+  {
+   "name": "Mantra of Fasting",
+   "section": "Crimson Court Trinkets",
+   "rarity": "Very Rare",
+   "effect": "+40% MAX HP if Crimson Curse - Wasting; +7 SPD if Crimson Curse - Wasting",
+   "notes": "The wasting stage of the curse reduces MAX HP by -20% and SPD by -4, thus this trinket gives a net of +20% MAX HP and +3 SPD."
+  },
+  {
+   "name": "Mercurial Salve",
+   "section": "Crimson Court Trinkets",
+   "rarity": "Very Rare",
+   "effect": "+25% DMG vs Bloodsucker"
+  },
+  {
+   "name": "Pagan Talisman",
+   "section": "Crimson Court Trinkets",
+   "rarity": "Very Rare",
+   "effect": "+25% DMG vs Fanatic; -10% Stress"
+  },
+  {
+   "name": "Rat Carcass",
+   "section": "Crimson Court Trinkets",
+   "rarity": "Very Rare",
+   "effect": "Immune to death by Crimson Curse",
+   "notes": "At most two copies of this trinket can exist in the inventory."
+  },
+  {
+   "name": "Sanguine Snuff",
+   "section": "Crimson Court Trinkets",
+   "rarity": "Very Rare",
+   "effect": "+8% CRIT if Crimson Curse - Bloodlust; +15 DODGE if Crimson Curse - Bloodlust"
+  },
+  {
+   "name": "Sculptor's Tools",
+   "section": "Crimson Court Trinkets",
+   "rarity": "Very Rare",
+   "effect": "+40% DMG vs Stonework",
+   "notes": "The only Stonework enemies are the Garden Guardian boss and Gargoyles."
+  },
+  {
+   "name": "Shameful Shroud",
+   "section": "Trinket Sets",
+   "class": "Abomination",
+   "effect": "-15% Stress; +10 DODGE",
+   "set_effect": "+20% DMG if in position 1"
+  },
+  {
+   "name": "Osmond Chain",
+   "section": "Trinket Sets",
+   "class": "Abomination",
+   "effect": "+20% DMG Ranged Skills; +8% CRIT Ranged Skills",
+   "set_effect": "+20% DMG if in position 1"
+  },
+  {
+   "name": "The Master's Essence",
+   "section": "Trinket Sets",
+   "class": "Antiquarian",
+   "effect": "+50% Healing Skills; +35% Blight Skill Chance; +35% Debuff Skill Chance",
+   "set_effect": "+4 SPD; +10 DODGE"
+  },
+  {
+   "name": "Two of Three",
+   "section": "Trinket Sets",
+   "class": "Antiquarian",
+   "effect": "+50% DMG vs Blighted; +8% CRIT vs Blighted",
+   "set_effect": "+4 SPD; +10 DODGE"
+  },
+  {
+   "name": "Childhood Treasure",
+   "section": "Trinket Sets",
+   "class": "Arbalest",
+   "effect": "+30% Healing Skills; +20% Healing Skills while Camping; -15% Stress",
+   "set_effect": "+25% PROT"
+  },
+  {
+   "name": "Bedtime Story",
+   "section": "Trinket Sets",
+   "class": "Arbalest",
+   "effect": "+15 ACC vs Marked; +8% CRIT vs Marked; +35% Debuff Skill Chance; +35% Move Skill Chance",
+   "set_effect": "+25% PROT"
+  },
+  {
+   "name": "Crime Lords' Molars",
+   "section": "Trinket Sets",
+   "class": "Bounty Hunter",
+   "effect": "+20% DMG vs Marked; +20% DMG vs Stunned; +20% DMG vs Bleeding; -10 DODGE",
+   "set_effect": "+5% CRIT vs Marked; +5% CRIT vs Stunned; +5% CRIT vs Bleeding"
+  },
+  {
+   "name": "Vengeful Kill List",
+   "section": "Trinket Sets",
+   "class": "Bounty Hunter",
+   "effect": "+50% Move Skill Chance; +35% Bleed Skill Chance; +15 ACC Ranged Skills",
+   "set_effect": "+5% CRIT vs Marked; +5% CRIT vs Stunned; +5% CRIT vs Bleeding"
+  },
+  {
+   "name": "Glittering Spaulders",
+   "section": "Trinket Sets",
+   "class": "Crusader",
+   "effect": "+15% PROT; +35% Move Resist; -15% Stress; -2 SPD",
+   "set_effect": "+20% MAX HP"
+  },
+  {
+   "name": "Signed Conscription",
+   "section": "Trinket Sets",
+   "class": "Crusader",
+   "effect": "+20% Healing Skills; +20% Stress Skills",
+   "set_effect": "+20% MAX HP"
+  },
+  {
+   "name": "Lover's Glove",
+   "section": "Trinket Sets",
+   "class": "Duelist",
+   "effect": "+10 ACC if in mode Aggressive; On Attack Miss: Self: Stress +7; On Monster Kill: Buff Others: +7 ACC; On Monster Kill: Buff Others: +3 SPD",
+   "set_effect": "+33% DMG vs position 1",
+   "notes": "The Duelist's only friendly skill is Anticipation."
+  },
+  {
+   "name": "Académie Ring",
+   "section": "Trinket Sets",
+   "class": "Duelist",
+   "effect": "+35% Debuff Skill Chance; Riposte: +8% CRIT; Friendly Skill: Buff Self: +10 ACC; On Attack Miss: Debuff Self: -10 DODGE",
+   "set_effect": "+33% DMG vs position 1",
+   "notes": "The Duelist's only friendly skill is Anticipation."
+  },
+  {
+   "name": "Chipped Tooth",
+   "section": "Trinket Sets",
+   "class": "Flagellant",
+   "effect": "+20% MAX HP; +35% Move Resist",
+   "set_effect": "+10% Death Blow Resist"
+  },
+  {
+   "name": "Shard of Glass",
+   "section": "Trinket Sets",
+   "class": "Flagellant",
+   "effect": "+35% Bleed Skill Chance; -20% Bleed Resist",
+   "set_effect": "+10% Death Blow Resist"
+  },
+  {
+   "name": "Absinthe",
+   "section": "Trinket Sets",
+   "class": "Grave Robber",
+   "effect": "+35% Disease Resist; +35% Blight Resist; +35% Blight Skill Chance; -10% MAX HP",
+   "set_effect": "+5% CRIT"
+  },
+  {
+   "name": "Sharpened Letter Opener",
+   "section": "Trinket Sets",
+   "class": "Grave Robber",
+   "effect": "+25% DMG Melee Skills; +10 ACC Melee Skills; +5 DODGE",
+   "set_effect": "+5% CRIT"
+  },
+  {
+   "name": "Lioness Warpaint",
+   "section": "Trinket Sets",
+   "class": "Hellion",
+   "effect": "+20% DMG if HP below 75%; +20% DMG if HP below 50%; +20% DMG if HP below 25%; +10% Stress",
+   "set_effect": "+7 ACC; +7 DODGE"
+  },
+  {
+   "name": "Mark of the Outcast",
+   "section": "Trinket Sets",
+   "class": "Hellion",
+   "effect": "+2 SPD; +35% Bleed Skill Chance; +15% Death Blow Resist; -15% Healing Received",
+   "set_effect": "+7 ACC; +7 DODGE"
+  },
+  {
+   "name": "Bloodied Neckerchief",
+   "section": "Trinket Sets",
+   "class": "Highwayman",
+   "effect": "+2 SPD; +10 DODGE",
+   "set_effect": "+45% Virtue Chance"
+  },
+  {
+   "name": "Shameful Locket",
+   "section": "Trinket Sets",
+   "class": "Highwayman",
+   "effect": "+10 ACC; +5% CRIT; +15% Stress",
+   "set_effect": "+45% Virtue Chance"
+  },
+  {
+   "name": "Evidence of Corruption",
+   "section": "Trinket Sets",
+   "class": "Houndmaster",
+   "effect": "+25% Scouting Chance; -15% Chance Party Surprised; +10% Stress",
+   "set_effect": "+25% DMG vs Bleeding; +5% CRIT vs Bleeding"
+  },
+  {
+   "name": "Battered Lawman's Badge",
+   "section": "Trinket Sets",
+   "class": "Houndmaster",
+   "effect": "+15 ACC Ranged Skills; +50% Stress Skills while Camping; +25% Healing Skills; -20% Stun Resist; -20% Debuff Resist",
+   "set_effect": "+25% DMG vs Bleeding; +5% CRIT vs Bleeding"
+  },
+  {
+   "name": "Tyrant's Tasting Cup",
+   "section": "Trinket Sets",
+   "class": "Jester",
+   "effect": "+33% Stress Skills; +25% Stress",
+   "set_effect": "+33% Stress Skills while Camping"
+  },
+  {
+   "name": "Tyrant's Fingerbone",
+   "section": "Trinket Sets",
+   "class": "Jester",
+   "effect": "+3 SPD if in position 1; +20 DODGE if in position 1",
+   "set_effect": "+33% Stress Skills while Camping"
+  },
+  {
+   "name": "Last Will and Testament",
+   "section": "Trinket Sets",
+   "class": "Leper",
+   "effect": "+15% PROT; +15% MAX HP; -10% Death Blow Resist",
+   "set_effect": "+15 ACC if HP above 60%"
+  },
+  {
+   "name": "Tin Flute",
+   "section": "Trinket Sets",
+   "class": "Leper",
+   "effect": "-20% Stress; +33% Stress Skills while Camping",
+   "set_effect": "+15 ACC if HP above 60%"
+  },
+  {
+   "name": "Old Unit Standard",
+   "section": "Trinket Sets",
+   "class": "Man-at-Arms",
+   "effect": "+15% Stun Skill Chance; +20% Debuff Skill Chance; +15% Death Blow Resist; +10% Stress",
+   "set_effect": "Riposte: +25% DMG; Riposte: +10 ACC"
+  },
+  {
+   "name": "Toy Soldier",
+   "section": "Trinket Sets",
+   "class": "Man-at-Arms",
+   "effect": "+10% PROT; +5% CRIT",
+   "set_effect": "Riposte: +25% DMG; Riposte: +10 ACC"
+  },
+  {
+   "name": "Second Place Trophy",
+   "section": "Trinket Sets",
+   "class": "Musketeer",
+   "effect": "+30% Healing Skills; +20% Healing Skills while Camping; -15% Stress",
+   "set_effect": "+25% PROT"
+  },
+  {
+   "name": "Silver Musket Ball",
+   "section": "Trinket Sets",
+   "class": "Musketeer",
+   "effect": "+15 ACC vs Marked; +8% CRIT vs Marked; +35% Debuff Skill Chance; +35% Move Skill Chance",
+   "set_effect": "+25% PROT"
+  },
+  {
+   "name": "Blood Pact",
+   "section": "Trinket Sets",
+   "class": "Occultist",
+   "effect": "+4 SPD if Torch below 60; +25% DMG if Torch below 60; -25% Bleed Skill Chance; -10% MAX HP",
+   "set_effect": "+15 DODGE"
+  },
+  {
+   "name": "Vial of Sand",
+   "section": "Trinket Sets",
+   "class": "Occultist",
+   "effect": "+20% Debuff Skill Chance; +20% Stun Skill Chance; +20% Move Skill Chance; +20% Stun Resist",
+   "set_effect": "+15 DODGE"
+  },
+  {
+   "name": "Subject #40 Notes",
+   "section": "Trinket Sets",
+   "class": "Plague Doctor",
+   "effect": "+25% MAX HP; +35% Disease Resist",
+   "set_effect": "+15% Blight Skill Chance; +15% Stun Skill Chance"
+  },
+  {
+   "name": "Dissection Kit",
+   "section": "Trinket Sets",
+   "class": "Plague Doctor",
+   "effect": "+35% Bleed Skill Chance; +25% DMG",
+   "set_effect": "+15% Blight Skill Chance; +15% Stun Skill Chance"
+  },
+  {
+   "name": "Carved Toy",
+   "section": "Trinket Sets",
+   "class": "Runaway",
+   "effect": "+15 ACC Ranged Skills; +12% CRIT when Target Burning; -15% Stun Resist; -15% Bleed Resist",
+   "set_effect": "+50% Burn Skill Amount"
+  },
+  {
+   "name": "Knitted Blanket",
+   "section": "Trinket Sets",
+   "class": "Runaway",
+   "effect": "+33% PROT; +33% Healing Received while Stealthed; On Being Hit: Self: 1",
+   "set_effect": "+50% Burn Skill Amount"
+  },
+  {
+   "name": "Obsidian Dagger",
+   "section": "Trinket Sets",
+   "class": "Shieldbreaker",
+   "effect": "+40% Debuff Skill Chance; +40% Blight Skill Chance",
+   "set_effect": "+15% MAX HP; +10% PROT; Can't be Guarded",
+   "notes": "The Shieldbreaker's set trinkets are the only set trinkets that cannot be acquired in the Courtyard. They are also the only set trinkets that do not require The Crimson Court DLC.; The Obsidian Dagger is rewarded after defeating the sixth nightmare, and the Severed Hand after defeating the seventh and final nightmare.; Cannot be sold.; When discarded, these trinkets will re-appear in the inventory in Hamlet."
+  },
+  {
+   "name": "Severed Hand",
+   "section": "Trinket Sets",
+   "class": "Shieldbreaker",
+   "effect": "+50% Blight Resist; -10% Stress",
+   "set_effect": "+15% MAX HP; +10% PROT; Can't be Guarded",
+   "notes": "The Shieldbreaker's set trinkets are the only set trinkets that cannot be acquired in the Courtyard. They are also the only set trinkets that do not require The Crimson Court DLC.; The Obsidian Dagger is rewarded after defeating the sixth nightmare, and the Severed Hand after defeating the seventh and final nightmare.; Cannot be sold.; When discarded, these trinkets will re-appear in the inventory in Hamlet."
+  },
+  {
+   "name": "Atonement Beads",
+   "section": "Trinket Sets",
+   "class": "Vestal",
+   "effect": "+15% DMG Melee Skills; +8% CRIT Melee Skills; -15% Virtue Chance",
+   "set_effect": "+35% Debuff Skill Chance; +35% Stun Skill Chance"
+  },
+  {
+   "name": "Salacious Diary",
+   "section": "Trinket Sets",
+   "class": "Vestal",
+   "effect": "+33% Stress Skills while Camping; +25% Healing Skills",
+   "set_effect": "+35% Debuff Skill Chance; +35% Stun Skill Chance"
+  },
+  {
+   "name": "Lens of the Comet",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "effect": "Ignores Stealth; -20% Virtue Chance; +5% CRIT if Shard Dust in inventory",
+   "shard_cost": "25 Shards"
+  },
+  {
+   "name": "Crystal Pendant",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "effect": "+15% Shards Given; +15% Stress",
+   "shard_cost": "65 Shards"
+  },
+  {
+   "name": "Cluster Pendant",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "effect": "+25% Shards Given; +15% Stress",
+   "shard_cost": "100 Shards"
+  },
+  {
+   "name": "Coat Of Many Colors",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "effect": "On Monster Kill: Buff Self: -2% Stress (2 Battles); On Monster Kill: Buff Self: +2 ACC (2 Battles); Hero Killed: Party: Stun (120% base); Hero Killed: Party: Stress +25",
+   "shard_cost": "180 Shards",
+   "notes": "This trinket's name is a reference to the biblical coat of many colors worn by Joseph."
+  },
+  {
+   "name": "Miller's Pipe",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "effect": "On Monster Kill: Stress -2; On Monster Kill: All Monsters: Blight (120% base) 2 pts/rd for 3 rds; Hero Killed: Party: Stress +45; Hero Killed: Party: Debuff Target: -20% PROT (100% base) (Quest); Hero Killed: Party: Debuff Target: -2 SPD (100% base) (Quest)",
+   "shard_cost": "180 Shards",
+   "notes": "Enemies killed by damage-over-time effects applied by the equipped hero will trigger On Monster Kill effects. This also applies to the Blight the Pipe itself inflicts after an enemy is killed."
+  },
+  {
+   "name": "Broken Key",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Abomination",
+   "effect": "+15 ACC; +35% Stun Skill Chance; +10% Stress",
+   "shard_cost": "30 Shards"
+  },
+  {
+   "name": "Smoking Skull",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Antiquarian",
+   "effect": "+35 DODGE if Shard Dust in inventory; -15 ACC; -15% Blight Resist",
+   "shard_cost": "45 Shards"
+  },
+  {
+   "name": "Keening Bolts",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Arbalest",
+   "effect": "+20% DMG; +7% CRIT Ranged Skills; On Attack: Self: Stress +3 (25% chance)",
+   "shard_cost": "170 Shards"
+  },
+  {
+   "name": "Mask Of The Timeless",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Bounty Hunter",
+   "effect": "+2 SPD; +15 DODGE; +5% Stress",
+   "shard_cost": "75 Shards"
+  },
+  {
+   "name": "Non-Euclidean Hilt",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Crusader",
+   "effect": "+15% MAX HP; +5% Random Target Chance; +25% Stun Skill Chance if Holy Water in inventory; On Attack Hit: Blight (120% base) 2 pts/rd for 2 rds",
+   "shard_cost": "200 Shards"
+  },
+  {
+   "name": "Phantom Wit",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Duelist",
+   "effect": "+50% DMG if HP above 99%; +25% Bleed Resist; +25% Blight Resist; -33% MAX HP; On Riposte Kill: Heal 25% max HP; On Riposte Crit: Heal 10% max HP",
+   "shard_cost": "200 Shards"
+  },
+  {
+   "name": "Acidic Husk Ichor",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Flagellant",
+   "effect": "-25% MAX HP; +30% DMG; +30% Bleed Skill Chance vs Husk; +25% Healing Received if HP below 20%",
+   "shard_cost": "65 Shards"
+  },
+  {
+   "name": "Topshelf Tonic",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Grave Robber",
+   "effect": "+15 DODGE if Medicinal Herbs in inventory; +3 SPD; -20% Blight Resist; +50% Blight Duration",
+   "shard_cost": "80 Shards"
+  },
+  {
+   "name": "Thirsting Blade",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Hellion",
+   "effect": "+15 ACC; -20% Bleed Resist; +2 SPD; +8% CRIT vs Bleeding; On Attack Miss: Self: Lose 5 HP",
+   "shard_cost": "120 Shards"
+  },
+  {
+   "name": "Crystalline Gunpowder",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Highwayman",
+   "effect": "+20% DMG; +3 SPD; -15% Stun Resist",
+   "shard_cost": "90 Shards"
+  },
+  {
+   "name": "Huskfang Whistle",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Houndmaster",
+   "effect": "+50% Bleed Skill Chance if Dog Treats in inventory; +40% Stress Skills while Guarding; -10 DODGE; +66% Guard Duration",
+   "shard_cost": "70 Shards"
+  },
+  {
+   "name": "Dirge For The Devoured",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Jester",
+   "effect": "+25% Stress Skills; +25% DMG if Laudanum in inventory; +10% Stress",
+   "shard_cost": "60 Shards"
+  },
+  {
+   "name": "Petrified Amulet",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Leper",
+   "effect": "+10 ACC if Bandage in inventory; +15% MAX HP; -15% Bleed Resist",
+   "shard_cost": "80 Shards"
+  },
+  {
+   "name": "Mirror Shield",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Man-at-Arms",
+   "effect": "+10 DODGE; 30% Damage Reflection; +20% Stun Resist",
+   "shard_cost": "75 Shards",
+   "notes": "When attacked, will deal damage to the attacking enemy equal to 30% of the damage taken by the trinket holder. Reflected damage only occurs after the attack.; This damage does not count as an attack from the equipped hero and is not affected by hero buffs nor enemy PROT and DODGE.; Kills from this damage do not count for kill effects such as from the Miller's Pipe or Coat of Many Colors."
+  },
+  {
+   "name": "Icosahedric Musket Balls",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Musketeer",
+   "effect": "+20% DMG; +20% Random Target Chance",
+   "shard_cost": "150 Shards"
+  },
+  {
+   "name": "Petrified Skull",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Occultist",
+   "effect": "+40% PROT When Attacked By Husk; -20% Healing Received; +30% PROT When Attacked By Eldritch; +15% MAX HP",
+   "shard_cost": "25 Shards"
+  },
+  {
+   "name": "Ashen Distillation",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Plague Doctor",
+   "effect": "+20 DODGE; +25% Blight Skill Chance; +20% Healing Received if Medicinal Herbs in inventory",
+   "shard_cost": "45 Shards"
+  },
+  {
+   "name": "Inert Sunstone",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Runaway",
+   "effect": "-2 SPD; On Quest Complete:; Transform into Heated Sunstone",
+   "shard_cost": "25 Shards"
+  },
+  {
+   "name": "Heated Sunstone",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Runaway",
+   "effect": "+1 SPD; On Quest Complete:; Transform into Scorching Sunstone (50% chance); When Killed: Revert to Inert Sunstone"
+  },
+  {
+   "name": "Scorching Sunstone",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Runaway",
+   "effect": "+2 SPD; +33% Burn Skill Amount; On Quest Complete:; Transform into Searing Sunstone (20% chance); When Killed: Revert to Inert Sunstone"
+  },
+  {
+   "name": "Searing Sunstone",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Runaway",
+   "effect": "+4 SPD; +50% Burn Skill Amount; On Attack: Self: 2; When Killed: Revert to Inert Sunstone"
+  },
+  {
+   "name": "Spectral Speartip",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Shieldbreaker",
+   "effect": "+15% DMG; +20% Blight Skill Chance; +15% MAX HP; +5% Random Target Chance",
+   "shard_cost": "65 Shards"
+  },
+  {
+   "name": "Heretical Passage",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Crystalline",
+   "class": "Vestal",
+   "effect": "+20% Healing Skills if Holy Water in inventory; +25% DMG vs Husk; +25% DMG vs Eldritch; +10% Stress",
+   "shard_cost": "70 Shards"
+  },
+  {
+   "name": "Mildred's Locket",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Keepsake",
+   "dungeon": "Farmstead",
+   "effect": "Miller: The Reaping: -100% DMG Taken; +40% Blight Resist; +3 SPD; +40% DMG vs Miller",
+   "notes": "This trinket can only be acquired by finding Mildred within the Farmstead. Having this equipped when fighting the Miller will cause him to use Immortal Beloved."
+  },
+  {
+   "name": "Thing's Mesmerizing Eye",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Thing",
+   "effect": "+4% CRIT if HP above 41%; +8% CRIT if HP below 40%",
+   "notes": "Sometimes dropped after killing the Thing from the Stars."
+  },
+  {
+   "name": "Crystalline Fang",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Thing",
+   "effect": "+10% Stun Skill Chance if HP above 40%; +40% Stun Skill Chance if HP below 41%",
+   "notes": "Sometimes dropped after killing the Thing from the Stars."
+  },
+  {
+   "name": "Phase Shifting Hide",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Thing",
+   "effect": "-15% Stress if HP above 41%; -50% Stress if HP below 40%",
+   "notes": "Sometimes dropped after killing the Thing from the Stars."
+  },
+  {
+   "name": "Prismatic Heart Crystal",
+   "section": "Color of Madness Trinkets",
+   "rarity": "Thing",
+   "effect": "+35% Blight Skill Chance vs Thing; +35% Bleed Skill Chance vs Thing; +12% CRIT vs Thing",
+   "notes": "Sometimes dropped after killing the Thing from the Stars."
+  },
+  {
+   "name": "Pile of Ash",
+   "section": "Fire's Edge Trinkets",
+   "rarity": "(Very) Common",
+   "effect": "-4 DODGE; Trigger Limit: 6; On Attack Hit: 2; On Round End: If in Inventory: Random Monster: 2; When Trigger Limit Exhausted: Destroy Item",
+   "notes": "Cannot appear as a random drop or in the Nomad Wagon.; Has a sell price of 1g, not 750g like the other Very Common trinkets.; The icon for this trinket changes depending on how many uses it has left:; Trigger Limit; 8-76-43-0"
+  },
+  {
+   "name": "Focus Talisman",
+   "section": "Fire's Edge Trinkets",
+   "rarity": "Common",
+   "effect": "Quest Uses: 5; +5 ACC; +5 ACC after First Round; -6 DODGE"
+  },
+  {
+   "name": "Offering Pendant",
+   "section": "Fire's Edge Trinkets",
+   "rarity": "Common",
+   "effect": "Quest Uses: 5; +10% Stress Skills; +10% Healing Skills"
+  },
+  {
+   "name": "Crier's Bell",
+   "section": "Fire's Edge Trinkets",
+   "rarity": "Uncommon",
+   "effect": "Quest Uses: 1; +15% Scouting Chance; +20% Chance Party Surprised; On Quest Complete: Self: Guaranteed Town Event",
+   "notes": "\"Forced\" town events will override the Crier's Bell, causing it to have no effect.; Notable forced town events include Brigand Incursion and The Town is Abuzz!."
+  },
+  {
+   "name": "Lifestyle Guide",
+   "section": "Fire's Edge Trinkets",
+   "rarity": "Uncommon",
+   "effect": "Quest Uses: 3; +33% Healing Received if HP above 40%; -20% Stress if Stress below 40; On Quest Complete: Self: Gain a random Quirk"
+  },
+  {
+   "name": "Nullifying Contract",
+   "section": "Fire's Edge Trinkets",
+   "rarity": "Uncommon",
+   "effect": "Quest Uses: 3; +33% Debuff Resist; +33% Blight Resist; +33% Bleed Resist; -100% Resolve XP",
+   "notes": "This trinket effectively prevents a hero from gaining experience without additional bonuses to XP (from Town Events, for example)."
+  },
+  {
+   "name": "Jar of Ash",
+   "section": "Fire's Edge Trinkets",
+   "rarity": "Rare",
+   "effect": "-12 DODGE; +100% Burn Skill Amount vs Corpses; Trigger Limit: 16; On Attack Hit: 3; On Combat End: Gain a Pile of Ash",
+   "notes": "The icon for this trinket changes when it has no remaining uses.; Trigger Limit; 1+ Uses0 Uses"
+  },
+  {
+   "name": "Slumber Pendant",
+   "section": "Fire's Edge Trinkets",
+   "rarity": "Rare",
+   "effect": "-20% Stress; -4 SPD on First Round; On Quest Complete: Transform into Waking Pendant"
+  },
+  {
+   "name": "Sunset Ring",
+   "section": "Fire's Edge Trinkets",
+   "rarity": "Rare",
+   "effect": "Quest Uses: 3; +10 ACC if Torch above 75; +20% Stress; +5% DMG per Quest Use remaining."
+  },
+  {
+   "name": "Vice Crown",
+   "section": "Fire's Edge Trinkets",
+   "rarity": "Rare",
+   "effect": "+5% DMG per Negative Quirk; +6% CRIT; -25% Virtue Chance; On Quest Complete: Self: Gain a negative Quirk"
+  },
+  {
+   "name": "Waking Pendant",
+   "section": "Fire's Edge Trinkets",
+   "rarity": "Rare",
+   "effect": "+15% DMG; +4 SPD; +20% Stress; On Quest Complete: Transform into Slumber Pendant"
+  },
+  {
+   "name": "Crumbling Timekeeper",
+   "section": "Fire's Edge Trinkets",
+   "rarity": "Very Rare",
+   "effect": "Quest Uses: 12; +10 ACC; -10% MAX HP; On Quest Complete: This Trinket: +3% DMG; On Quest Complete: This Trinket: -3% MAX HP; On Hero Killed: Destroy this Trinket"
+  },
+  {
+   "name": "Dark Catalyst",
+   "section": "Fire's Edge Trinkets",
+   "rarity": "Very Rare",
+   "effect": "Other Trinket does not expend Trigger Limits; Other Trinket does not expend Quest Uses; +20% Stress",
+   "notes": "Does not work with Pile of Ash in your inventory"
+  },
+  {
+   "name": "Flickering Lamplight",
+   "section": "Fire's Edge Trinkets",
+   "rarity": "Very Rare",
+   "effect": "Trigger Limit: 6; On Combat End: This Trinket: Trigger Limit +1-6; On Turn End: Self: Heal 6 HP"
+  },
+  {
+   "name": "Tinker Box",
+   "section": "Fire's Edge Trinkets",
+   "rarity": "Very Rare",
+   "effect": "Quest Uses: 5; On Quest Complete: Gain a random Trinket; +5 ACC; +5% PROT",
+   "notes": "Rarity; Chance; Common; 40%; Uncommon; 30%; Rare; 20%; Very Rare; 10%"
+  },
+  {
+   "name": "Stone of Patience",
+   "section": "Special",
+   "rarity": "Uncommon",
+   "dungeon": "In inventory at start",
+   "effect": "-10% Stress; +5% Virtue Chance",
+   "notes": "Exclusive to the Playstation 4 and Vita versions."
+  },
+  {
+   "name": "Stone of Endurance",
+   "section": "Special",
+   "rarity": "Rare",
+   "dungeon": "In inventory at start",
+   "effect": "+8% Death Blow Resist",
+   "notes": "Exclusive to the Playstation 4 and Vita versions."
+  },
+  {
+   "name": "Talisman of the Flame",
+   "section": "Special",
+   "rarity": "Darkest Dungeon",
+   "dungeon": "The Darkest Dungeon",
+   "effect": "Revelation: -100% Stress; Revelation: -100% DMG Taken",
+   "notes": "Quest reward for the first Darkest Dungeon quest, \"We Are The Flame.\"; Despite claiming to be -100% Stress, the trinket will only reduce the stress received by 80%, since that is the cap of stress-reducing buffs."
+  }
+ ]
+}

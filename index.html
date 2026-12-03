@@ -18,6 +18,7 @@
     <button role="tab" data-tab="jobs"><span class="ko">직업별 기벽</span><span class="en">Class picks</span></button>
     <button role="tab" data-tab="recruit"><span class="ko">영입 점수</span><span class="en">Recruit score</span></button>
     <button role="tab" data-tab="curios"><span class="ko">큐리오</span><span class="en">Curios</span></button>
+    <button role="tab" data-tab="trinkets"><span class="ko">장신구</span><span class="en">Trinkets</span></button>
     <button role="tab" data-tab="provisions"><span class="ko">보급품</span><span class="en">Provisions</span></button>
     <button role="tab" data-tab="hamlet"><span class="ko">마을 시설</span><span class="en">Hamlet</span></button>
     <button role="tab" data-tab="events"><span class="ko">마을 이벤트</span><span class="en">Town events</span></button>
@@ -98,6 +99,17 @@
   </section>
 
   <!-- PROVISIONS -->
+  <section id="tab-trinkets" class="panel" hidden>
+    <div class="controls">
+      <input id="t-search" type="search" placeholder="검색: 장신구 이름·효과·직업 (예: Book of Sanity, Stress, Crusader)" autocomplete="off">
+      <div class="frow"><span class="flabel">보기<small>Show</small></span><div class="chips rail" id="t-own"></div></div>
+      <div class="frow"><span class="flabel">분류<small>Group</small></span><div class="chips small rail" id="t-sec"></div></div>
+    </div>
+    <p class="legend">효과는 wiki.gg 표 그대로(영문, 게임 표기). <b>✔ 보유</b> = 2026 Dec 플레이 장신구 창고 기록 기준.</p>
+    <p class="count" id="t-count"></p>
+    <div id="t-list" class="grid"></div>
+  </section>
+
   <section id="tab-provisions" class="panel" hidden>
     <div class="controls">
       <div class="frow"><span class="flabel">지역<small>Region</small></span><div class="chips rail" id="p-region"></div></div>
