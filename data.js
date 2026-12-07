@@ -11026,12 +11026,12 @@ window.DD_DATA = {
 {
 "name": "Health Stone",
 "count": 1,
-"note": "Week 21 tooltip (건강의 돌), probably expedition 20 loot"
+"note": "week 21 tooltip (건강의 돌), probably expedition 20 loot"
 },
 {
 "name": "Bloody Herb",
 "count": 1,
-"note": "Bought week 21 at the Nomad Wagon, 80% off event (핏빛 약초)"
+"note": "bought week 21 at the Nomad Wagon, 80% off event (핏빛 약초)"
 },
 {
 "name": "Infernal Coalstone",
