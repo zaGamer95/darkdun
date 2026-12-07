@@ -11503,7 +11503,6 @@ window.DD_DATA = {
 "ko": "견습",
 "basis": "estimate",
 "items": {
-"food": 4,
 "bandages": 2,
 "antivenoms": 2,
 "herbs": 2,
@@ -11520,8 +11519,8 @@ window.DD_DATA = {
 "ko": "웨이브 1회, 보스 없음, 20처치 (위키). 복도가 없어 횃불·삽 불필요."
 },
 {
-"en": "No firewood given; a little food for camping at Miller's Hearth.",
-"ko": "장작 미지급. 방앗간 화로 캠핑용 식량 약간."
+"en": "The Farmstead provisioner sells no food or torches (seen in-game 2026-12-08). Food comes from the Stockpile curio (key) for a Miller's Hearth camp.",
+"ko": "농장 상점은 식량·횃불을 안 팜 (2026-12-08 게임 화면 확인). 방앗간 화로 캠핑 식량은 비축물 큐리오(열쇠)에서 얻음."
 },
 {
 "en": "One key for the Stockpile curio. A few healing and cure items.",
@@ -11540,7 +11539,6 @@ window.DD_DATA = {
 "ko": "베테랑",
 "basis": "estimate",
 "items": {
-"food": 8,
 "bandages": 4,
 "antivenoms": 4,
 "herbs": 4,
@@ -11558,8 +11556,8 @@ window.DD_DATA = {
 "ko": "웨이브 몇 번 뒤 방앗간 주인 보스 (위키). 사망은 영구."
 },
 {
-"en": "Food for one camp at Miller's Hearth. No torches, shovels or firewood.",
-"ko": "방앗간 화로 캠핑 1회분 식량. 횃불·삽·장작 없음."
+"en": "The provisioner sells no food or torches here (seen in-game). No shovels or firewood.",
+"ko": "농장 상점은 식량·횃불을 안 팜 (게임 화면 확인). 삽·장작 없음."
 },
 {
 "en": "Holy water helps in the boss fight (gamepressure). Keys for the Stockpile.",
