@@ -2,40 +2,190 @@
  "about": "2026 Dec playthrough: trinkets W owns. Source (names W showed via tooltips or reward screens): /mnt/project-files/playthrough/state.md (trinket screen 2026-12-02 20:51 + rewards noted after). Names are exactly as W showed them; effects come from data/trinkets.json (wiki.gg).",
  "updated": "2026-12-07",
  "items": [
-  {"name": "Eldritch Slayer's Ring", "count": 1, "tooltip_checked": "2026-12-07"},
-  {"name": "Defender's Seal", "count": 2},
-  {"name": "Healing Armlet", "count": 1, "tooltip_checked": "2026-12-07"},
-  {"name": "Knight's Crest", "count": 2, "tooltip_checked": "2026-12-07"},
-  {"name": "Lucky Dice", "count": 1},
-  {"name": "Vengeful Boots", "count": 1, "tooltip_checked": "2026-12-07"},
-  {"name": "Blight Stone", "count": 1},
-  {"name": "Protection Stone", "count": 2, "tooltip_checked": "2026-12-07"},
-  {"name": "Stun Stone", "count": 1, "tooltip_checked": "2026-12-07"},
-  {"name": "Book of Constitution", "count": 1},
-  {"name": "Book of Holiness", "count": 1},
-  {"name": "Pagan Talisman", "count": 1},
-  {"name": "Blight Charm", "count": 1, "tooltip_checked": "2026-12-07"},
-  {"name": "Sniper's Ring", "count": 1},
-  {"name": "Stun Charm", "count": 1, "tooltip_checked": "2026-12-07"},
-  {"name": "Book of Rage", "count": 1},
-  {"name": "Life Crystal", "count": 1},
-  {"name": "Sharpened Letter Opener", "count": 1, "note": "expedition 10 Crocodilian"},
-  {"name": "Speed Stone", "count": 1, "note": "expedition 10 Hooded Shrew"},
-  {"name": "Swordsman's Crest", "count": 1, "note": "expedition 10 battle"},
-  {"name": "Bloodied Neckerchief", "count": 1, "note": "Burn the Hives reward"},
-  {"name": "Bloodcourse Medallion", "count": 1, "note": "Knock Down the Shrines reward"},
-  {"name": "Ethereal Crucifix", "count": 1, "note": "Kill the Swine Prince reward"},
-  {"name": "Junia's Head", "count": 1, "note": "expedition 12 secret room", "tooltip_checked": "2026-12-07"},
-  {"name": "Dismas' Head", "count": 1, "note": "expedition 12 secret room", "tooltip_checked": "2026-12-07"},
-  {"name": "Barristan's Head", "count": 1, "note": "expedition 13 secret room", "tooltip_checked": "2026-12-07"},
-  {"name": "Paralyzer's Crest", "count": 1, "note": "Purify the Altars reward (expedition 14)", "tooltip_checked": "2026-12-07"},
-  {"name": "Book of Sanity", "count": 1, "note": "Kill the Inchoate Flesh reward (expedition 13)"},
-  {"name": "Archer's Ring", "count": 1, "note": "tooltip 2026-12-07 (not in earlier records)"},
-  {"name": "Offering Pendant", "count": 1, "note": "tooltip 2026-12-07 (not in earlier records)"},
-  {"name": "Sly Eyepatch", "count": 1, "note": "tooltip 2026-12-07 (not in earlier records)"},
-  {"name": "Venomous Vial", "count": 1, "note": "tooltip 2026-12-07 (not in earlier records)"},
-  {"name": "Warm Scarf", "count": 1, "note": "tooltip 2026-12-07 (not in earlier records)"},
-  {"name": "Eldritch Killing Incense", "count": 1, "note": "expedition 15 loot"},
-  {"name": "Dark Tambourine", "count": 1, "note": "Kill the Sonorous Prophet reward (expedition 16)"}
+  {
+   "name": "Eldritch Slayer's Ring",
+   "count": 1,
+   "tooltip_checked": "2026-12-07"
+  },
+  {
+   "name": "Defender's Seal",
+   "count": 2
+  },
+  {
+   "name": "Healing Armlet",
+   "count": 1,
+   "tooltip_checked": "2026-12-07"
+  },
+  {
+   "name": "Knight's Crest",
+   "count": 2,
+   "tooltip_checked": "2026-12-07"
+  },
+  {
+   "name": "Lucky Dice",
+   "count": 1
+  },
+  {
+   "name": "Vengeful Boots",
+   "count": 1,
+   "tooltip_checked": "2026-12-07"
+  },
+  {
+   "name": "Blight Stone",
+   "count": 1
+  },
+  {
+   "name": "Protection Stone",
+   "count": 2,
+   "tooltip_checked": "2026-12-07"
+  },
+  {
+   "name": "Stun Stone",
+   "count": 1,
+   "tooltip_checked": "2026-12-07"
+  },
+  {
+   "name": "Book of Constitution",
+   "count": 1
+  },
+  {
+   "name": "Book of Holiness",
+   "count": 1
+  },
+  {
+   "name": "Pagan Talisman",
+   "count": 1
+  },
+  {
+   "name": "Blight Charm",
+   "count": 1,
+   "tooltip_checked": "2026-12-07"
+  },
+  {
+   "name": "Sniper's Ring",
+   "count": 1
+  },
+  {
+   "name": "Stun Charm",
+   "count": 1,
+   "tooltip_checked": "2026-12-07"
+  },
+  {
+   "name": "Book of Rage",
+   "count": 1
+  },
+  {
+   "name": "Life Crystal",
+   "count": 1
+  },
+  {
+   "name": "Sharpened Letter Opener",
+   "count": 1,
+   "note": "expedition 10 Crocodilian"
+  },
+  {
+   "name": "Speed Stone",
+   "count": 1,
+   "note": "expedition 10 Hooded Shrew"
+  },
+  {
+   "name": "Swordsman's Crest",
+   "count": 1,
+   "note": "expedition 10 battle"
+  },
+  {
+   "name": "Bloodied Neckerchief",
+   "count": 1,
+   "note": "Burn the Hives reward"
+  },
+  {
+   "name": "Bloodcourse Medallion",
+   "count": 1,
+   "note": "Knock Down the Shrines reward"
+  },
+  {
+   "name": "Ethereal Crucifix",
+   "count": 1,
+   "note": "Kill the Swine Prince reward"
+  },
+  {
+   "name": "Junia's Head",
+   "count": 1,
+   "note": "expedition 12 secret room",
+   "tooltip_checked": "2026-12-07"
+  },
+  {
+   "name": "Dismas' Head",
+   "count": 1,
+   "note": "expedition 12 secret room",
+   "tooltip_checked": "2026-12-07"
+  },
+  {
+   "name": "Barristan's Head",
+   "count": 1,
+   "note": "expedition 13 secret room",
+   "tooltip_checked": "2026-12-07"
+  },
+  {
+   "name": "Paralyzer's Crest",
+   "count": 1,
+   "note": "Purify the Altars reward (expedition 14)",
+   "tooltip_checked": "2026-12-07"
+  },
+  {
+   "name": "Book of Sanity",
+   "count": 1,
+   "note": "Kill the Inchoate Flesh reward (expedition 13)"
+  },
+  {
+   "name": "Archer's Ring",
+   "count": 1,
+   "note": "tooltip 2026-12-07 (not in earlier records)"
+  },
+  {
+   "name": "Offering Pendant",
+   "count": 1,
+   "note": "tooltip 2026-12-07 (not in earlier records)"
+  },
+  {
+   "name": "Sly Eyepatch",
+   "count": 1,
+   "note": "tooltip 2026-12-07 (not in earlier records)"
+  },
+  {
+   "name": "Venomous Vial",
+   "count": 1,
+   "note": "tooltip 2026-12-07 (not in earlier records)"
+  },
+  {
+   "name": "Warm Scarf",
+   "count": 1,
+   "note": "tooltip 2026-12-07 (not in earlier records)"
+  },
+  {
+   "name": "Eldritch Killing Incense",
+   "count": 1,
+   "note": "expedition 15 loot"
+  },
+  {
+   "name": "Dark Tambourine",
+   "count": 1,
+   "note": "Kill the Sonorous Prophet reward (expedition 16)"
+  },
+  {
+   "name": "Health Stone",
+   "count": 1,
+   "note": "Week 21 tooltip (건강의 돌), probably expedition 20 loot"
+  },
+  {
+   "name": "Bloody Herb",
+   "count": 1,
+   "note": "Bought week 21 at the Nomad Wagon, 80% off event (핏빛 약초)"
+  },
+  {
+   "name": "Infernal Coalstone",
+   "count": 1,
+   "note": "Kill the Wizened Hag reward, expedition 20 (지옥불 석탄)"
+  }
  ]
 }

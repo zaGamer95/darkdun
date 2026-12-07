@@ -63,7 +63,7 @@
   {
    "id": "crate",
    "name": "Crate",
-   "ko": "상자",
+   "ko": "나무 상자",
    "region": "shared",
    "checked": "2026-12-02",
    "options": [
@@ -88,7 +88,7 @@
   {
    "id": "discarded-pack",
    "name": "Discarded Pack",
-   "ko": "버려진 배낭",
+   "ko": "버려진 가방",
    "region": "shared",
    "checked": "2026-12-02",
    "options": [
@@ -117,7 +117,7 @@
   {
    "id": "eldritch-altar",
    "name": "Eldritch Altar",
-   "ko": "섬뜩한 제단",
+   "ko": "괴이한 제단",
    "region": "shared",
    "checked": "2026-12-02",
    "description": "A weird and unnatural statuette that appears to be an item of unholy worship.",
@@ -156,7 +156,7 @@
   {
    "id": "heirloom-chest",
    "name": "Heirloom Chest (heirloom)",
-   "ko": "Heirloom Chest (heirloom)",
+   "ko": "가보 상자 (가보형)",
    "region": "shared",
    "checked": "2026-12-02",
    "unsure": "The wiki lists the trap as 25% Bleed and 25% Blight next to 75% heirlooms; read here as a 25% trap split evenly.",
@@ -209,7 +209,7 @@
   {
    "id": "heirloom-chest-loot",
    "name": "Heirloom Chest (loot)",
-   "ko": "Heirloom Chest (loot)",
+   "ko": "가보 상자 (전리품형)",
    "region": "shared",
    "checked": "2026-12-02",
    "description": "A chest with your family's sigil.",
@@ -289,7 +289,7 @@
   {
    "id": "sconce",
    "name": "Sconce",
-   "ko": "벽 촛대",
+   "ko": "횃대",
    "region": "shared",
    "checked": "2026-12-02",
    "options": [
@@ -310,7 +310,7 @@
   {
    "id": "shamblers-altar",
    "name": "Shambler's Altar",
-   "ko": "섐블러의 제단",
+   "ko": "기는 혼돈의 제단",
    "region": "shared",
    "checked": "2026-12-02",
    "description": "It says: \"The sacrifice of fire is the gate to ruin! Place a torch if you crave the void!\"",
@@ -341,7 +341,7 @@
   {
    "id": "unlocked-strongbox",
    "name": "Unlocked Strongbox",
-   "ko": "열린 금고",
+   "ko": "잠기지 않은 금고",
    "region": "shared",
    "checked": "2026-12-02",
    "description": "A long-forgotten strongbox sits on the cold stone floor, its contents unknown.",
@@ -368,7 +368,7 @@
   {
    "id": "ruins-alchemy-table",
    "name": "Alchemy Table",
-   "ko": "연금술 탁자",
+   "ko": "연금술 실험대",
    "region": "ruins",
    "checked": "2026-12-02",
    "description": "A partially intact set of experimental equipment.",
@@ -417,7 +417,7 @@
   {
    "id": "ruins-altar-of-light",
    "name": "Altar of Light",
-   "ko": "빛의 제단",
+   "ko": "빛의 성소",
    "region": "ruins",
    "checked": "2026-12-02",
    "description": "A small holy altar seems out of place against the backdrop of corruption.",
@@ -529,7 +529,7 @@
   {
    "id": "ruins-decorative-urn",
    "name": "Decorative Urn",
-   "ko": "장식 항아리",
+   "ko": "장식용 항아리",
    "region": "ruins",
    "checked": "2026-12-02",
    "description": "An urn holds ashes of the departed.",
@@ -585,7 +585,7 @@
   {
    "id": "ruins-holy-fountain",
    "name": "Holy Fountain",
-   "ko": "성스러운 샘",
+   "ko": "성스러운 분수대",
    "region": "ruins",
    "checked": "2026-12-02",
    "description": "An ornate fountain of holy purport.",
@@ -620,7 +620,7 @@
   {
    "id": "ruins-iron-maiden",
    "name": "Iron Maiden",
-   "ko": "철의 처녀",
+   "ko": "아이언 메이든",
    "region": "ruins",
    "checked": "2026-12-02",
    "description": "A rusty iron maiden stands against the wall, clasped shut.",
@@ -788,7 +788,7 @@
   {
    "id": "ruins-suit-of-armor",
    "name": "Suit of Armor",
-   "ko": "갑옷",
+   "ko": "갑옷 한 벌",
    "region": "ruins",
    "checked": "2026-12-02",
    "description": "An antique suit of armor stands amidst the ruins.",
@@ -818,7 +818,7 @@
   {
    "id": "warrens-bone-altar",
    "name": "Bone Altar",
-   "ko": "뼈 제단",
+   "ko": "해골 제단",
    "region": "warrens",
    "checked": "2026-12-02",
    "description": "A dark altar with skulls prominently on display. A strange power can be felt in its presence.",
@@ -840,7 +840,7 @@
   {
    "id": "warrens-dinner-cart",
    "name": "Dinner Cart",
-   "ko": "음식 수레",
+   "ko": "식량 수레",
    "region": "warrens",
    "checked": "2026-12-02",
    "unsure": "Gamepressure lists the 12.5% disease as random; the wiki (checked Nov 2026) says The Black Plague. Herbs result from Gamepressure (Companion had gold, food or trinket x2).",
@@ -886,7 +886,7 @@
   {
    "id": "warrens-makeshift-dining-table",
    "name": "Makeshift Dining Table",
-   "ko": "임시 식탁",
+   "ko": "급조된 식탁",
    "region": "warrens",
    "checked": "2026-12-02",
    "description": "An oddly assembled dining table. There might still be food scraps around.",
@@ -931,7 +931,7 @@
   {
    "id": "warrens-moonshine-barrel",
    "name": "Moonshine Barrel",
-   "ko": "밀주 통",
+   "ko": "밀주통",
    "region": "warrens",
    "checked": "2026-12-02",
    "description": "A barrel that reeks of powerful liquors.",
@@ -976,7 +976,7 @@
   {
    "id": "warrens-occult-scrawlings",
    "name": "Occult Scrawlings",
-   "ko": "오컬트 낙서",
+   "ko": "휘갈겨 쓴 주술",
    "region": "warrens",
    "checked": "2026-12-02",
    "description": "Scrawlings written on what looks like stretched and tanned human flesh...",
@@ -1067,7 +1067,7 @@
   {
    "id": "warrens-pile-of-scrolls",
    "name": "Pile of Scrolls",
-   "ko": "두루마리 더미",
+   "ko": "두루마리 무더기",
    "region": "warrens",
    "checked": "2026-12-02",
    "description": "A bunch of scrolls. The cursive is sloppy and difficult to read.",
@@ -1119,7 +1119,7 @@
   {
    "id": "warrens-rack-of-blades",
    "name": "Rack of Blades",
-   "ko": "칼날 진열대",
+   "ko": "칼 보관대",
    "region": "warrens",
    "checked": "2026-12-02",
    "description": "A rack of dulled, rusty knives. They are covered in fresh blood.",
@@ -1158,7 +1158,7 @@
   {
    "id": "warrens-sacrificial-stone",
    "name": "Sacrificial Stone",
-   "ko": "제물석",
+   "ko": "희생의 제단",
    "region": "warrens",
    "checked": "2026-12-02",
    "description": "A stone used for ancient, barbaric rituals.",
@@ -1193,7 +1193,7 @@
   {
    "id": "stack-of-books",
    "name": "Stack of Books",
-   "ko": "책 더미",
+   "ko": "책 무더기",
    "region": "shared",
    "checked": "2026-12-02",
    "description": "A stack of literary treasures in an unlikely location.",
@@ -1244,7 +1244,7 @@
   {
    "id": "weald-ancient-coffin",
    "name": "Ancient Coffin",
-   "ko": "고대 관",
+   "ko": "오래된 관",
    "region": "weald",
    "checked": "2026-12-02",
    "description": "An old coffin. It is slightly ajar.",
@@ -1280,7 +1280,7 @@
   {
    "id": "weald-beast-carcass",
    "name": "Beast Carcass",
-   "ko": "짐승 사체",
+   "ko": "야수 시체",
    "region": "weald",
    "checked": "2026-12-02",
    "description": "Something has recently mutilated this creature...",
@@ -1372,7 +1372,7 @@
   {
    "id": "weald-left-luggage",
    "name": "Left Luggage",
-   "ko": "버려진 짐",
+   "ko": "남겨진 짐",
    "region": "weald",
    "checked": "2026-12-02",
    "unsure": "Bare hands 50% = any loot x4 per Gamepressure (Darkest Companion had x1). Wiki not checked.",
@@ -1420,7 +1420,7 @@
   {
    "id": "weald-mummified-remains",
    "name": "Mummified Remains",
-   "ko": "미라화된 유해",
+   "ko": "미라화된 유체",
    "region": "weald",
    "checked": "2026-12-02",
    "description": "Ancient remains. The body looks well preserved.",
@@ -1501,7 +1501,7 @@
   {
    "id": "weald-pristine-fountain",
    "name": "Pristine Fountain",
-   "ko": "깨끗한 샘",
+   "ko": "깨끗한 분수대",
    "region": "weald",
    "checked": "2026-12-02",
    "description": "A beautiful fountain. It looks unaffected by the surrounding chaos.",
@@ -1604,7 +1604,7 @@
   {
    "id": "weald-troubling-effigy",
    "name": "Troubling Effigy",
-   "ko": "불길한 인형",
+   "ko": "꺼림칙한 형상",
    "region": "weald",
    "checked": "2026-12-02",
    "description": "An unsettling effigy erected in service to a mysterious god.",
@@ -1655,7 +1655,7 @@
   {
    "id": "cove-barnacle-crusted-chest",
    "name": "Barnacle Crusted Chest",
-   "ko": "따개비 낀 상자",
+   "ko": "따개비로 덮인 상자",
    "region": "cove",
    "checked": "2026-12-02",
    "description": "A treasure chest blanketed in barnacles.",
@@ -1696,7 +1696,7 @@
   {
    "id": "cove-bas-relief",
    "name": "Bas-Relief",
-   "ko": "얕은 돋을새김",
+   "ko": "얕은 돋을새김 조각품",
    "region": "cove",
    "checked": "2026-12-02",
    "unsure": "Gamepressure: 66.7% positive / 33.3% negative quirk, no disease. Kept the wiki split (Nov 2026).",
@@ -1738,7 +1738,7 @@
   {
    "id": "cove-brackish-tidepool",
    "name": "Brackish Tide Pool",
-   "ko": "짠물 웅덩이",
+   "ko": "소금물 웅덩이",
    "region": "cove",
    "checked": "2026-12-02",
    "unsure": "Antivenom: Gamepressure gives both stress -5 and heal 5 HP. Kept the wiki 50/50 split (Nov 2026).",
@@ -1857,7 +1857,7 @@
   {
    "id": "cove-giant-fish-carcass",
    "name": "Fish Carcass",
-   "ko": "물고기 사체",
+   "ko": "물고기 시체",
    "region": "cove",
    "checked": "2026-12-02",
    "description": "A stuffed sea creature has washed ashore. Wonder that it ate...",
@@ -1955,7 +1955,7 @@
   {
    "id": "cove-ships-figurehead",
    "name": "Ship's Figurehead",
-   "ko": "선수상",
+   "ko": "배의 선수상",
    "region": "cove",
    "checked": "2026-12-02",
    "description": "The figurehead emits a marvelous aura.",
@@ -1982,7 +1982,7 @@
   {
    "id": "pile-of-strange-bones",
    "name": "Pile of Strange Bones",
-   "ko": "기묘한 뼈 무더기",
+   "ko": "이상한 뼈 무더기",
    "region": "courtyard",
    "dlc": "crimson-court",
    "checked": "2026-12-02",
@@ -2042,7 +2042,7 @@
   {
    "id": "bloodflowers",
    "name": "Bloodflowers",
-   "ko": "피꽃",
+   "ko": "혈화",
    "region": "courtyard",
    "dlc": "crimson-court",
    "checked": "2026-12-02",
@@ -2117,7 +2117,7 @@
   {
    "id": "damned-fountain",
    "name": "Damned Fountain",
-   "ko": "저주받은 분수",
+   "ko": "저주받은 분수대",
    "region": "courtyard",
    "dlc": "crimson-court",
    "checked": "2026-12-02",
@@ -2170,7 +2170,7 @@
   {
    "id": "disturbing-diversion",
    "name": "Disturbing Diversion",
-   "ko": "불온한 여흥",
+   "ko": "충격적인 오락",
    "region": "courtyard",
    "dlc": "crimson-court",
    "checked": "2026-12-02",
@@ -2223,7 +2223,7 @@
   {
    "id": "forgotten-delicacies",
    "name": "Forgotten Delicacies",
-   "ko": "잊힌 진미",
+   "ko": "잊힌 별미",
    "region": "courtyard",
    "dlc": "crimson-court",
    "checked": "2026-12-02",
@@ -2279,7 +2279,7 @@
   {
    "id": "hooded-shrew",
    "name": "Hooded Shrew",
-   "ko": "두건 쓴 뒤쥐",
+   "ko": "두건을 쓴 여인",
    "region": "courtyard",
    "dlc": "crimson-court",
    "checked": "2026-12-02",
@@ -2329,7 +2329,7 @@
   {
    "id": "throbbing-cocoons",
    "name": "Throbbing Cocoons",
-   "ko": "고동치는 고치",
+   "ko": "맥동하는 고치들",
    "region": "courtyard",
    "dlc": "crimson-court",
    "checked": "2026-12-02",
@@ -2372,7 +2372,7 @@
   {
    "id": "thronging-hive",
    "name": "Thronging Hive",
-   "ko": "우글거리는 벌집",
+   "ko": "밀집한 둥지",
    "region": "courtyard",
    "dlc": "crimson-court",
    "checked": "2026-12-02",
@@ -2412,7 +2412,7 @@
   {
    "id": "wine-crate",
    "name": "Wine Crate",
-   "ko": "와인 상자",
+   "ko": "포도주 상자",
    "region": "courtyard",
    "dlc": "crimson-court",
    "checked": "2026-12-02",
@@ -2476,7 +2476,7 @@
   {
    "id": "wizened-shrew",
    "name": "Wizened Shrew",
-   "ko": "쭈글쭈글한 뒤쥐",
+   "ko": "쭈글쭈글한 여인",
    "region": "courtyard",
    "dlc": "crimson-court",
    "checked": "2026-12-02",
@@ -2524,7 +2524,7 @@
   {
    "id": "winemakers-reserve",
    "name": "Winemaker's Reserve",
-   "ko": "양조가의 비장품",
+   "ko": "양조사의 예비품",
    "region": "courtyard",
    "dlc": "crimson-court",
    "where": "Only during 'Gather the Blood' quest",
@@ -2622,7 +2622,7 @@
   {
    "id": "corrupted-harvest",
    "name": "Corrupted Harvest",
-   "ko": "오염된 수확물",
+   "ko": "타락한 수확물",
    "region": "farmstead",
    "dlc": "color-of-madness",
    "description": "Take up the axe. Blow off some steam.",
@@ -2698,7 +2698,7 @@
   {
    "id": "millers-hearth",
    "name": "Miller's Hearth",
-   "ko": "방앗간 주인의 화로",
+   "ko": "방앗간지기의 난로",
    "region": "farmstead",
    "dlc": "color-of-madness",
    "description": "The fireplace is slowly coming apart but looks functional.",
@@ -2723,7 +2723,7 @@
   {
    "id": "plentiful-bounty",
    "name": "Plentiful Bounty",
-   "ko": "풍성한 수확",
+   "ko": "풍성한 수확물",
    "region": "farmstead",
    "dlc": "color-of-madness",
    "description": "Tantalizing provisions to renew our energies.",
@@ -2748,7 +2748,7 @@
   {
    "id": "rotted-fare",
    "name": "Rotted Fare",
-   "ko": "썩은 음식",
+   "ko": "썩은 작물",
    "region": "farmstead",
    "dlc": "color-of-madness",
    "unsure": "Wiki doesn't say single hero or party (Corrupted Harvest explicitly says party); likely single hero.",
@@ -2774,7 +2774,7 @@
   {
    "id": "stockpile",
    "name": "Stockpile",
-   "ko": "비축품",
+   "ko": "비축물",
    "region": "farmstead",
    "dlc": "color-of-madness",
    "description": "Useful supplies for this harrowing journey.",
@@ -2861,7 +2861,7 @@
   {
    "id": "bandits-trapped-chest",
    "name": "Bandit's Trapped Chest",
-   "ko": "산적의 함정 상자",
+   "ko": "도적의 함정 상자",
    "region": "special",
    "where": "Old Road",
    "description": "Something is not quite right with this one...",
@@ -2940,7 +2940,7 @@
   {
    "id": "iron-crown",
    "name": "Iron Crown",
-   "ko": "철의 왕관",
+   "ko": "아이언 크라운",
    "region": "special",
    "where": "Darkest Dungeon, quest 2 (cannot interact without Hand of Glory)",
    "description": "We can light this with a Hand of Glory.",
@@ -2963,7 +2963,7 @@
   {
    "id": "locus-beacon",
    "name": "Locus Beacon",
-   "ko": "궤적의 봉화",
+   "ko": "장소 신호대",
    "region": "special",
    "where": "Darkest Dungeon, quest 3",
    "description": "This must be it - the beginning of the end.",
@@ -2986,7 +2986,7 @@
   {
    "id": "transcendent-terror",
    "name": "Transcendent Terror",
-   "ko": "초월적 공포",
+   "ko": "의식 너머의 공포",
    "region": "special",
    "where": "Old Road (Stygian mode only)",
    "description": "Surely nothing good can come of a dialogue with the dead...?",
@@ -3009,7 +3009,7 @@
   {
    "id": "throbbing-cocoons-infestation",
    "name": "Throbbing Cocoons (Infestation)",
-   "ko": "고동치는 고치 (감염)",
+   "ko": "맥동하는 고치들 (감염)",
    "region": "special",
    "dlc": "crimson-court",
    "where": "Base dungeons (corridor) at high Crimson Court infestation",
@@ -3032,7 +3032,7 @@
   {
    "id": "reliquary",
    "name": "Reliquary",
-   "ko": "Reliquary",
+   "ko": "성해함",
    "region": "special",
    "quest": true,
    "where": "Gather quests",
@@ -3054,7 +3054,7 @@
   {
    "id": "corrupted-altar",
    "name": "Corrupted Altar",
-   "ko": "Corrupted Altar",
+   "ko": "오염된 제단",
    "region": "special",
    "quest": true,
    "where": "Activate quests",
