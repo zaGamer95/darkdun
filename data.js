@@ -10532,12 +10532,13 @@ window.DD_DATA = {
 }
 ],
 "myTrinkets": {
-"about": "2026 Dec playthrough: trinkets W owns. Source: /mnt/project-files/playthrough/state.md (trinket screen 2026-12-02 20:51 + rewards noted after). Names are exactly as W showed them; effects come from data/trinkets.json (wiki.gg).",
-"updated": "2026-12-03",
+"about": "2026 Dec playthrough: trinkets W owns. Source (names W showed via tooltips or reward screens): /mnt/project-files/playthrough/state.md (trinket screen 2026-12-02 20:51 + rewards noted after). Names are exactly as W showed them; effects come from data/trinkets.json (wiki.gg).",
+"updated": "2026-12-07",
 "items": [
 {
 "name": "Eldritch Slayer's Ring",
-"count": 1
+"count": 1,
+"tooltip_checked": "2026-12-07"
 },
 {
 "name": "Defender's Seal",
@@ -10545,11 +10546,13 @@ window.DD_DATA = {
 },
 {
 "name": "Healing Armlet",
-"count": 1
+"count": 1,
+"tooltip_checked": "2026-12-07"
 },
 {
 "name": "Knight's Crest",
-"count": 2
+"count": 2,
+"tooltip_checked": "2026-12-07"
 },
 {
 "name": "Lucky Dice",
@@ -10558,7 +10561,7 @@ window.DD_DATA = {
 {
 "name": "Vengeful Boots",
 "count": 1,
-"note": "slot 1-7 name was a guess (state.md says 추정)"
+"tooltip_checked": "2026-12-07"
 },
 {
 "name": "Blight Stone",
@@ -10566,21 +10569,21 @@ window.DD_DATA = {
 },
 {
 "name": "Protection Stone",
-"count": 2
+"count": 2,
+"tooltip_checked": "2026-12-07"
 },
 {
 "name": "Stun Stone",
-"count": 1
+"count": 1,
+"tooltip_checked": "2026-12-07"
 },
 {
 "name": "Book of Constitution",
-"count": 1,
-"note": "was equipped on Tourlaville when he died (week 11); recovered? unconfirmed"
+"count": 1
 },
 {
 "name": "Book of Holiness",
-"count": 1,
-"note": "was equipped on Tourlaville when he died (week 11); recovered? unconfirmed"
+"count": 1
 },
 {
 "name": "Pagan Talisman",
@@ -10588,7 +10591,8 @@ window.DD_DATA = {
 },
 {
 "name": "Blight Charm",
-"count": 1
+"count": 1,
+"tooltip_checked": "2026-12-07"
 },
 {
 "name": "Sniper's Ring",
@@ -10596,7 +10600,8 @@ window.DD_DATA = {
 },
 {
 "name": "Stun Charm",
-"count": 1
+"count": 1,
+"tooltip_checked": "2026-12-07"
 },
 {
 "name": "Book of Rage",
@@ -10624,7 +10629,7 @@ window.DD_DATA = {
 {
 "name": "Bloodied Neckerchief",
 "count": 1,
-"note": "Burn the Hives reward, on Dismas"
+"note": "Burn the Hives reward"
 },
 {
 "name": "Bloodcourse Medallion",
@@ -10639,12 +10644,66 @@ window.DD_DATA = {
 {
 "name": "Junia's Head",
 "count": 1,
-"note": "expedition 12 secret room"
+"note": "expedition 12 secret room",
+"tooltip_checked": "2026-12-07"
 },
 {
 "name": "Dismas' Head",
 "count": 1,
-"note": "expedition 12 secret room"
+"note": "expedition 12 secret room",
+"tooltip_checked": "2026-12-07"
+},
+{
+"name": "Barristan's Head",
+"count": 1,
+"note": "expedition 13 secret room",
+"tooltip_checked": "2026-12-07"
+},
+{
+"name": "Paralyzer's Crest",
+"count": 1,
+"note": "Purify the Altars reward (expedition 14)",
+"tooltip_checked": "2026-12-07"
+},
+{
+"name": "Book of Sanity",
+"count": 1,
+"note": "Kill the Inchoate Flesh reward (expedition 13)"
+},
+{
+"name": "Archer's Ring",
+"count": 1,
+"note": "tooltip 2026-12-07 (not in earlier records)"
+},
+{
+"name": "Offering Pendant",
+"count": 1,
+"note": "tooltip 2026-12-07 (not in earlier records)"
+},
+{
+"name": "Sly Eyepatch",
+"count": 1,
+"note": "tooltip 2026-12-07 (not in earlier records)"
+},
+{
+"name": "Venomous Vial",
+"count": 1,
+"note": "tooltip 2026-12-07 (not in earlier records)"
+},
+{
+"name": "Warm Scarf",
+"count": 1,
+"note": "tooltip 2026-12-07 (not in earlier records)"
+},
+{
+"name": "Eldritch Killing Incense",
+"count": 1,
+"note": "expedition 15 loot"
+},
+{
+"name": "Dark Tambourine",
+"count": 1,
+"note": "Kill the Sonorous Prophet reward (expedition 16)"
 }
 ]
 },
