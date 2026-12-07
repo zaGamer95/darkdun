@@ -61,9 +61,9 @@ _t(3, 'Bad Gambler', 'Only matters if you gamble.', '도박을 할 때만 영향
 _t(3, 'Antsy, Mercurial, Germophobe, Nervous Bleeder, Risktaker, Soft, Sickly, Anemic, Thin Blooded, Ashen, Shocker, Dud Hitter',
    'Small or situational effect. Fix only when nothing worse is waiting.', '효과가 작거나 상황 한정. 더 나쁜 기벽이 없을 때만 치료.')
 _t(3, 'Tone Deaf, Scientific, Ascetic', 'Only matters with a Jester / Vestal / Occultist in the party.',
-   '파티에 광대 / 성녀 / 오컬티스트가 있을 때만 영향.')
+   '파티에 광대 / 성녀 / 신비학자가 있을 때만 영향.')
 _t(3, 'Bad Healer', 'Treat first on a healer (Vestal, Occultist, Arbalest/Musketeer bandage, Houndmaster); harmless on others.',
-   '힐러(성녀, 오컬티스트, 석궁/머스킷 붕대, 사냥개 조련사)라면 우선 치료. 나머지 직업은 무해.')
+   '힐러(성녀, 신비학자, 석궁/머스킷 붕대, 조련사)라면 우선 치료. 나머지 직업은 무해.')
 
 # ---------- positive quirk lock tiers (general) ----------
 # must = lock on almost anyone, rec = lock when it fits the hero's role, ok = nice to have but
@@ -109,13 +109,13 @@ _p('no', 'Ruins Adventurer, Warrens Adventurer, Weald Adventurer, Cove Adventure
    'One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.',
    '한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음.')
 _p('no', 'Armor Tinker, Weapon Tinker, Skilled Gambler, Meditator, Nymphomania', 'Town-only effects (T: waste of a slot).', '마을에서만 효과 (T: 슬롯 낭비).')
-_p('no', 'Musical, Spiritual, Gothic', 'Only boosts one other class\'s heal (Jester / Vestal / Occultist) on this hero (T: C-D).', '특정 직업(광대/성녀/오컬티스트)의 회복을 받을 때만 효과 (T: C~D).')
+_p('no', 'Musical, Spiritual, Gothic', 'Only boosts one other class\'s heal (Jester / Vestal / Occultist) on this hero (T: C-D).', '특정 직업(광대/성녀/신비학자)의 회복을 받을 때만 효과 (T: C~D).')
 _p('no', 'Healer\'s Gift, Fast Healer, Stout', 'Camping heals only (T: low).', '캠핑 치유에만 적용 (T: 낮음).')
 _p('no', 'Natural', 'Only with no trinkets equipped, and trinkets are worth more (T).', '장신구를 하나도 안 낄 때만 효과. 장신구가 더 가치 있음 (T).')
 _p('no', 'Back Tracker', 'Backtracking stress only.', '뒤로 걸을 때 스트레스만.')
 _p('no', 'Husk Slayer, Scythemaster', 'Farmstead (Color of Madness) enemies only.', '농장(Color of Madness) 적에게만.')
 _p('ok', "Corvid's Eye, Corvid's Grace, Corvid's Resilience", 'From the Shrieker fight. Corvid\'s Eye (+8 ACC) is rated highly (T: S; ST lock it on a Musketeer).',
-   '슈리커 원정 보상. Corvid\'s Eye(명중 +8)는 평가가 높음 (T: S티어, ST: 머스킷병에 잠금).')
+   '슈리커 원정 보상. Corvid\'s Eye(명중 +8)는 평가가 높음 (T: S티어, ST: 총사에 잠금).')
 _p('auto', 'Prismatic Isolation, Prismatic Stability, Prismatic Solidity, Prismatic Coagulation, Prismatic Purity, Prismatic Calm, Prismatic Force, Prismatic Speed, Prismatic Precision, Prismatic Eye',
    'Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).',
    '자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T).')
@@ -148,13 +148,13 @@ CLASS_TIER = {
  'hellion': dict(must=['Slugger', 'Precise Striker'], add=[('Quick Reflexes', 'J', 'Speed.', '속도.')],
                  skip=[('Warrior of Light', 'T, ST', 'Torch above 75 only; Slugger does the same with no condition.', '횃불 75 초과만. Slugger가 조건 없이 같은 효과.')]),
  'houndmaster': dict(must=['Quick Reflexes', 'Beast Slayer'], add=[('Unerring', 'J', 'His attacks count as ranged.', '공격이 원거리 판정.')],
-                     skip=[('Weald Tactician', 'T', 'Weald only.', '잡목숲 전용.')]),
+                     skip=[('Weald Tactician', 'T', 'Weald only.', '삼림지대 전용.')]),
  'jester': dict(must=['Quick Reflexes', 'Luminous'], add=[('Luminous', 'T', 'T names him a best pick for speed quirks.', 'T가 속도 기벽 최적 직업으로 꼽음.'), ('Precise Striker', 'J', 'Melee crit (Dirk Stab, Harvest).', '근접 치명 (Dirk Stab, Harvest).')],
                 skip=[('Musical', 'T', 'Boosts stress heal received from a Jester; useless on the Jester himself.', '광대의 회복을 "받을 때" 효과라 광대 본인에겐 무의미.')]),
  'leper': dict(must=['Natural Swing', 'Slugger'], add=[('Slugger', 'J', 'His whole kit is heavy melee.', '전부 강한 근접 공격.'), ('Precise Striker', 'J', 'Melee crit.', '근접 치명.')],
                skip=[('Fated', 'T, ST', 'Even on a low-accuracy Leper, Natural Swing does more; Fated only converts some misses.', '명중 낮은 나병 환자라도 Natural Swing이 더 나음. Fated는 빗나감 일부만 바꿈.')]),
  'man_at_arms': dict(must=['Tough', 'Hard Skinned'], add=[('Gifted', 'ST', 'More healing received on the guard (ST).', '보호 역할이라 받는 치유 증가 (ST).'), ('Quick Reflexes', 'J', 'Guard before enemies act.', '적보다 먼저 보호.')]),
- 'musketeer': dict(must=['Eagle Eye', 'Unerring'], add=[("Corvid's Eye", 'ST', 'ST: lock it on a Musketeer.', 'ST: 머스킷병에 잠금 추천.'), ('Natural Eye', 'J', 'Ranged ACC.', '원거리 명중.')]),
+ 'musketeer': dict(must=['Eagle Eye', 'Unerring'], add=[("Corvid's Eye", 'ST', 'ST: lock it on a Musketeer.', 'ST: 총사에 잠금 추천.'), ('Natural Eye', 'J', 'Ranged ACC.', '원거리 명중.')]),
  'occultist': dict(must=['Quick Reflexes', 'Hippocratic'], add=[('Clotter', 'T', 'T names him for bleed resist (his heal can bleed).', 'T 추천: 본인 치유가 출혈을 걸 수 있음.'), ('Luminous', 'J', 'Speed.', '속도.')]),
  'flagellant': dict(must=['Last Gasp', 'Second Wind'], add=[('Slugger', 'J', 'Melee damage.', '근접 피해.'), ('Precise Striker', 'J', 'Melee crit.', '근접 치명.')],
                     skip=[('Fairweather Fighter', 'J', 'He fights at low HP by design.', '설계상 저체력으로 싸움.'), ('Tough', 'J', 'Fine, but low-HP quirks fit him better.', '나쁘진 않지만 저체력 기벽이 더 맞음.')]),
@@ -211,21 +211,21 @@ CLASSES = [
             ('Unyielding', 'O', 'Survive Death\'s Door more often.', '죽음의 문턱 생존률 증가.')],
       avoid=HEALER_AVOID + [('Slow Reflexes', 'J', 'Late heals.', '치유가 늦어짐.'), ('Shocker', 'J', 'Stuns lock out heals.', '기절 저항 감소.')],
       tip_en='Speed and stun resist keep heals flowing; damage quirks are wasted on her.', tip_ko='속도·기절 저항이 핵심. 피해 기벽은 낭비.'),
- dict(id='abomination', en='Abomination', ko='어보미네이션', role_en='Melee bruiser, transforms (party stress)', role_ko='근접 딜러, 변신 (파티 스트레스 유발)',
+ dict(id='abomination', en='Abomination', ko='괴인', role_en='Melee bruiser, transforms (party stress)', role_ko='근접 딜러, 변신 (파티 스트레스 유발)',
       lock=[('Steady', 'H, O, S', 'Transforming stresses him.', '변신하면 스트레스를 받음.'),
             ('Photomania', 'H, O', '-20% stress in bright light.', '밝을 때 스트레스 -20%.'),
             ('Hot to Trot', 'G', 'G\'s top pick for burst.', 'G의 1순위 (폭딜).'),
             ('Slugger', 'S', 'Melee damage.', '근접 피해.')],
       avoid=MELEE_AVOID + [('Nervous', 'J', 'He already gains stress.', '이미 스트레스를 받는 직업.')],
       tip_en='Sources split between stress (H, O, S) and damage (G).', tip_ko='출처 의견 갈림: 스트레스 관리 (H, O, S) vs 피해 (G).'),
- dict(id='antiquarian', en='Antiquarian', ko='골동품 수집가', role_en='Support / treasure finder', role_ko='보조 / 보물 수집',
+ dict(id='antiquarian', en='Antiquarian', ko='유물수집상', role_en='Support / treasure finder', role_ko='보조 / 보물 수집',
       lock=[('Quick Reflexes', 'G, O', 'She acts for buffs and guards: speed matters.', '버프·보호에 속도 중요.'),
             ('Evasive', 'G', 'Survives in the back row.', '후열 생존.'),
             ('Early Riser', 'O', 'Speed.', '속도.'),
             ('Unyielding', 'O', 'Low HP class.', 'HP가 낮은 직업.')],
       avoid=[('Slow Reflexes', 'J', 'Speed down.', '속도 감소.'), ('Fragile', 'J', 'Very low HP.', 'HP가 매우 낮음.')],
       tip_en='H suggests scouting/scrounger quirks if she is purely a treasure carrier.', tip_ko='보물 수집 전용이면 H는 탐색·수집 기벽 추천.'),
- dict(id='arbalest', en='Arbalest', ko='석궁 저격수', role_en='Back-line ranged damage, bandage heal', role_ko='후열 원거리 딜러, 붕대 치유',
+ dict(id='arbalest', en='Arbalest', ko='석궁사수', role_en='Back-line ranged damage, bandage heal', role_ko='후열 원거리 딜러, 붕대 치유',
       lock=[('Eagle Eye', 'H, G, O, S', 'All sources agree.', '모든 출처 일치.'), ('Unerring', 'H, G, S', 'Ranged damage.', '원거리 피해.'),
             ('Deadly', 'S', 'Crit.', '치명.'), ('Eldritch Slayer', 'O', 'Cove/Darkest Dungeon.', '해안·다키스트 던전.')],
       avoid=RANGED_AVOID + HEALER_AVOID, tip_en='', tip_ko=''),
@@ -237,28 +237,28 @@ CLASSES = [
       lock=[('Deadly', 'H, S', 'Crit build.', '치명 빌드.'), ('Evasive', 'H', 'Dodge build.', '회피 빌드.'), ('On Guard', 'H, G', 'Round-1 speed + dodge.', '1라운드 속도·회피.'),
             ('Eldritch Slayer', 'H, O', '', ''), ('Natural', 'G', 'Only if you run her without trinkets.', '장신구 없이 쓸 때만.')],
       avoid=[('Clumsy', 'J', 'Dodge build.', '회피 빌드.'), ('Slow Reflexes', 'J', 'Speed.', '속도.')], tip_en='', tip_ko=''),
- dict(id='hellion', en='Hellion', ko='헬리온', role_en='Melee damage', role_ko='근접 딜러',
+ dict(id='hellion', en='Hellion', ko='야만인', role_en='Melee damage', role_ko='근접 딜러',
       lock=[('Precise Striker', 'H, S', 'Melee crit.', '근접 치명.'), ('Slugger', 'G, S', 'Melee damage.', '근접 피해.'), ('Deadly', 'H, G', 'Crit.', '치명.'),
             ('Natural Swing', 'H', 'ACC.', '명중.')],
       avoid=MELEE_AVOID, tip_en='', tip_ko=''),
- dict(id='houndmaster', en='Houndmaster', ko='사냥개 조련사', role_en='Anti-Beast, guard, stress heal; ranged-type attacks', role_ko='짐승 특화, 보호, 스트레스 회복',
-      lock=[('Beast Slayer', 'H, O', 'Skills favour Beasts; Weald/Warrens.', '짐승 특화. 잡목숲·사육장.'), ('Beast Hater', 'H', '', ''), ('Hard Noggin', 'O', '', ''),
+ dict(id='houndmaster', en='Houndmaster', ko='조련사', role_en='Anti-Beast, guard, stress heal; ranged-type attacks', role_ko='야수 특화, 보호, 스트레스 회복',
+      lock=[('Beast Slayer', 'H, O', 'Skills favour Beasts; Weald/Warrens.', '야수 특화. 삼림지대·사육장.'), ('Beast Hater', 'H', '', ''), ('Hard Noggin', 'O', '', ''),
             ('Quick Reflexes', 'O', '', ''), ('Luminous', 'G', '', ''), ('Weald Tactician', 'G', '', '')],
-      avoid=[('Fear of Beasts', 'J', 'Fights his favourite targets.', '주력 상대가 짐승.')] + HEALER_AVOID, tip_en='', tip_ko=''),
+      avoid=[('Fear of Beasts', 'J', 'Fights his favourite targets.', '주력 상대가 야수.')] + HEALER_AVOID, tip_en='', tip_ko=''),
  dict(id='jester', en='Jester', ko='광대', role_en='Melee/stress heal (Inspiring Tune), speed buffs', role_ko='근접, 스트레스 회복 (Inspiring Tune), 속도 버프',
       lock=[('Evasive', 'H, O', '', ''), ('Quick Reflexes', 'O', '', ''), ('Night Owl', 'G', 'Dark-torch runs.', '어두운 횃불 운영 시.'), ('Lurker', 'G', 'Dark-torch runs.', '어두운 횃불 운영 시.')],
       avoid=MELEE_AVOID, tip_en='Party members with Tone Deaf get less from his stress heal.', tip_ko='파티원 중 Tone Deaf가 있으면 스트레스 회복 효과 감소.'),
- dict(id='leper', en='Leper', ko='나병 환자', role_en='Rank 1 heavy melee, low accuracy', role_ko='1열 고피해 근접, 명중 낮음',
+ dict(id='leper', en='Leper', ko='나병환자', role_en='Rank 1 heavy melee, low accuracy', role_ko='1열 고피해 근접, 명중 낮음',
       lock=[('Natural Swing', 'H, O', 'Fixes his accuracy.', '낮은 명중 보완.'), ('Hot to Trot', 'H', '', ''), ('Fated', 'G', 'Turns misses into hits.', '빗나감을 명중으로.'),
             ('Tough', 'S', '', ''), ('Hard Skinned', 'S', '', '')],
       avoid=[('The Yips', 'J', 'Accuracy is his weak point.', '명중이 약점.')] + MELEE_AVOID, tip_en='', tip_ko=''),
- dict(id='man_at_arms', en='Man-at-Arms', ko='병사 (Man-at-Arms)', role_en='Tank / guard / riposte', role_ko='탱커 / 보호 / 반격',
+ dict(id='man_at_arms', en='Man-at-Arms', ko='중보병', role_en='Tank / guard / riposte', role_ko='탱커 / 보호 / 반격',
       lock=[('Tough', 'H, G, S', '', ''), ('Hard Skinned', 'H, O, S', '', ''), ('Hard Noggin', 'H, O', '', ''), ('Evasive', 'S', '', '')],
       avoid=TANK_AVOID, tip_en='', tip_ko=''),
- dict(id='musketeer', en='Musketeer', ko='머스킷병', role_en='Back-line ranged (Arbalest variant)', role_ko='후열 원거리 (석궁 저격수 변형)',
+ dict(id='musketeer', en='Musketeer', ko='총사', role_en='Back-line ranged (Arbalest variant)', role_ko='후열 원거리 (석궁사수 변형)',
       lock=[('Eagle Eye', 'H', '', ''), ('Unerring', 'H', '', ''), ('Hippocratic', 'H', 'If used as a healer.', '힐러로 쓸 때.')],
       avoid=RANGED_AVOID, tip_en='Only H covers her.', tip_ko='H만 다룸.'),
- dict(id='occultist', en='Occultist', ko='오컬티스트', role_en='Healer (Wyrd Reconstruction) / anti-Eldritch / marks', role_ko='힐러 / 이계 특화 / 표식',
+ dict(id='occultist', en='Occultist', ko='신비학자', role_en='Healer (Wyrd Reconstruction) / anti-Eldritch / marks', role_ko='힐러 / 이계 특화 / 표식',
       lock=[('Hippocratic', 'H, G', '', ''), ('Eldritch Slayer', 'H, G, O, S', '', ''), ('Quick Reflexes', 'O', '', ''), ('Unyielding', 'O', '', '')],
       avoid=HEALER_AVOID, tip_en='Party members with Ascetic get less from his heal.', tip_ko='파티원 중 Ascetic이 있으면 치유 효과 감소.'),
  dict(id='flagellant', en='Flagellant', ko='고행자', role_en='Low-HP melee damage (Crimson Court)', role_ko='저체력 근접 딜러 (Crimson Court)',
@@ -266,7 +266,7 @@ CLASSES = [
             ('Clotter', 'H', 'Bleed resist.', '출혈 저항.'), ('Stress Faster', 'G', '', '')],
       avoid=[('Tuckered Out', 'J', 'Hits exactly his low-HP playstyle.', '저체력 운영을 정면으로 방해.'), ('Winded', 'J', '', ''), ('Dud Hitter', 'J', '', '')],
       tip_en='Prefer "below 50% HP" quirks; "above X HP" ones are wasted.', tip_ko='"HP 50% 미만" 기벽 우선, "HP 높을 때" 기벽은 낭비.'),
- dict(id='shieldbreaker', en='Shieldbreaker', ko='방패파괴자', role_en='Armor-piercing melee (Shieldbreaker DLC)', role_ko='방어 관통 근접 (Shieldbreaker DLC)',
+ dict(id='shieldbreaker', en='Shieldbreaker', ko='방패 파괴자', role_en='Armor-piercing melee (Shieldbreaker DLC)', role_ko='방어 관통 근접 (Shieldbreaker DLC)',
       lock=[('Tough', 'H', '', ''), ('Hard Skinned', 'H', '', ''), ('Clotter', 'H', '', ''), ('Thick Blooded', 'H', '', ''), ('Photomania', 'G', '', '')],
       avoid=MELEE_AVOID, tip_en='', tip_ko=''),
  dict(id='duelist', en='Duelist', ko='결투가', role_en="Fast riposte fighter with two stances (The Fire's Edge DLC, 2026). All 7 skills are available; stance decides which are usable.",
@@ -289,7 +289,7 @@ CLASSES = [
       avoid=[('Slow Reflexes', 'W', 'Wiki strategy: remove speed-down quirks early.', '위키 공략: 속도 감소 기벽은 일찍 치료.'),
              ('Off Guard', 'J', 'Round-1 speed down.', '1라운드 속도 감소.'), ('Nocturnal', 'J', '-2 SPD above 75 torch, and her skills raise the torch.', '횃불 75 초과 시 속도 -2인데 본인 스킬이 횃불을 올림.'), ('Fragile', 'J', '', '')],
       tip_en="Stun and enemy-moving partners (Occultist, Plague Doctor, Bounty Hunter) fit her; two Runaways stack Burn for Backdraft (wiki strategy).",
-      tip_ko="기절·적 이동 스킬을 가진 동료(오컬티스트, 역병 의사, 현상금 사냥꾼)와 궁합이 좋음. 도망자 2명이면 화상이 더 쌓여 Backdraft가 강해짐 (위키 공략)."),
+      tip_ko="기절·적 이동 스킬을 가진 동료(신비학자, 역병 의사, 현상금 사냥꾼)와 궁합이 좋음. 도망자 2명이면 화상이 더 쌓여 Backdraft가 강해짐 (위키 공략)."),
 ]
 
 # ---------- recruit scoring inputs ----------

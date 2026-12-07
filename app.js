@@ -440,7 +440,7 @@
       danger: [T('Bone Spearman at low ranks', '뒷열의 해골 창병'), T('Stress dealers: Bone Courtier, Cultist Acolyte, Madman', '스트레스 딜러: 해골 궁정인, 광신도 수습생, 광인'), T('Books and bookshelves: high risk of bad outcome', '책·책장: 나쁜 결과 확률 높음')],
     },
     warrens: {
-      good: [T('Bleed: low resist', '출혈 잘 먹힘'), T('Houndmaster: extra DMG vs Beast', '사냥개 조련사: 짐승 상대 추가 피해'), T('Scouting: specific map layouts', '정찰: 독특한 맵 구조')],
+      good: [T('Bleed: low resist', '출혈 잘 먹힘'), T('Houndmaster: extra DMG vs Beast', '조련사: 야수 상대 추가 피해'), T('Scouting: specific map layouts', '정찰: 독특한 맵 구조')],
       bad: [T('Blight: high resist', '중독: 저항 높음')],
       danger: [T('Swinetaur, especially in the back rows', '돼지 거인(Swinetaur), 특히 뒷열'), T('Swine Chopper: high bleed, hard to kill', '돼지 도살꾼: 강한 출혈, 잘 안 죽음')],
     },
@@ -450,7 +450,7 @@
       danger: [T('Crone in the front rows', '앞열의 노파(Crone)'), T('Ectoplasm can summon others', '엑토플라즘: 동료 소환'), T('Rabid Gnasher: fast, bleeds and diseases', '광포한 물어뜯개: 빠르고 출혈·질병')],
     },
     cove: {
-      good: [T('Medicinal herbs: curios, traps, debuffs', '약초: 큐리오, 함정, 디버프 해제'), T('Shovels: curio interactions', '삽: 큐리오 상호작용'), T('Bandages: many bleed enemies', '붕대: 출혈 적이 많음'), T('Blight: low resist + high PROT', '중독: 저항 낮고 방어 높은 적'), T('PROT debuff vs high-PROT enemies', '방어 감소 디버프'), T('Occultist: mostly Eldritch enemies', '오컬티스트: 적 대부분이 이계')],
+      good: [T('Medicinal herbs: curios, traps, debuffs', '약초: 큐리오, 함정, 디버프 해제'), T('Shovels: curio interactions', '삽: 큐리오 상호작용'), T('Bandages: many bleed enemies', '붕대: 출혈 적이 많음'), T('Blight: low resist + high PROT', '중독: 저항 낮고 방어 높은 적'), T('PROT debuff vs high-PROT enemies', '방어 감소 디버프'), T('Occultist: mostly Eldritch enemies', '신비학자: 적 대부분이 이계')],
       bad: [T('Bleed: high resist', '출혈: 저항 높음')],
       danger: [T('Pelagic Grouper: big damage', '바다 농어(Pelagic Grouper): 큰 피해'), T('Thrall: explodes if left alive', '노예(Thrall): 오래 두면 폭발')],
     },
@@ -461,7 +461,7 @@
       prov: [T('One stack of torches should be enough.', '횃불은 1묶음이면 충분.'), T('Bring a reserve of The Blood.', '피를 여유 있게.'), T('Holy water, bandages, shovels and herbs are useful; antivenom less so.', '성수·붕대·삽·약초 유용, 해독제는 덜 필요.'), T('No firewood on boss quests. A shovel on a Wine Crate is the only Courtyard firewood.', '보스 퀘스트엔 장작 없음. 와인 상자에 삽 = 유일한 장작.')],
     },
     farmstead: {
-      good: [T('Bleed/Blight and crits: leave no corpses (they become Crystalline Aberrations)', '출혈·중독·치명타로 시체를 남기지 말 것 (결정 이형체가 됨)'), T('Stun, debuff, dodge; e.g. Arbalest/Jester/Houndmaster/Occultist', '기절·디버프·회피 위주. 예: 석궁병/광대/사냥개 조련사/오컬티스트'), T("Miller's Hearth is the only camp; keys open the Stockpile", '방앗간 화로가 유일한 캠프, 열쇠로 비축품 개방')],
+      good: [T('Bleed/Blight and crits: leave no corpses (they become Crystalline Aberrations)', '출혈·중독·치명타로 시체를 남기지 말 것 (결정 이형체가 됨)'), T('Stun, debuff, dodge; e.g. Arbalest/Jester/Houndmaster/Occultist', '기절·디버프·회피 위주. 예: 석궁병/광대/조련사/신비학자'), T("Miller's Hearth is the only camp; keys open the Stockpile", '방앗간 화로가 유일한 캠프, 열쇠로 비축품 개방')],
       bad: [T('Torches & shovels: not needed', '횃불·삽: 필요 없음'), T('Limited-use skills on long runs', '긴 진행에서 사용 횟수 제한 스킬')],
       danger: [],
       prov: [T("No firewood is given: you camp at the Miller's Hearth.", '장작 없음: 방앗간 화로에서 캠핑.'), T('Food (for camping) and skeleton keys (Stockpile) are the most useful.', '식량(캠핑용)과 만능 열쇠(비축품)가 가장 유용.'), T('No need for torches or shovels.', '횃불·삽 불필요.')],
@@ -517,7 +517,7 @@
       $('#p-note').innerHTML = (st.sheet === 'now'
         ? '<b>최신 시트 수량</b>: @damp 스프레드시트의 현재 값 (기존 대비 바뀐 칸은 강조). '
         : '수량은 커뮤니티 권장치(@damp 스프레드시트, Darkest Companion 경유)입니다. ')
-        + '가격은 기본 상점가이며 마을 이벤트에 따라 달라질 수 있습니다. 장작은 원정 길이에 따라 자동 지급. Class extras: 사냥개 조련사 개 간식 2, 역병 의사 해독제 +1, 도굴꾼 삽 +1, 석궁병 붕대 +1, 성전사 성수 +1, 문둥이·광대 약초 +1.';
+        + '가격은 기본 상점가이며 마을 이벤트에 따라 달라질 수 있습니다. 장작은 원정 길이에 따라 자동 지급. Class extras: 조련사 개 간식 2, 역병 의사 해독제 +1, 도굴꾼 삽 +1, 석궁병 붕대 +1, 성전사 성수 +1, 문둥이·광대 약초 +1.';
     } else {
       if (!quests.some((q) => q.id === st.quest)) st.quest = quests[0].id;
       chips($('#p-length'), quests.map((q) => [q.id, q.en, q.ko]), st.quest, (v) => { st.quest = v; update(); });
@@ -574,7 +574,7 @@
   for (const i of (D.myTrinkets && D.myTrinkets.items) || []) MY[i.name] = i;
   const T_SEC = ['Generic Trinkets', 'Hero Trinkets', 'Crimson Court Trinkets', 'Trinket Sets', 'Color of Madness Trinkets', "Fire's Edge Trinkets", 'Ancestral', 'Trophies', 'Enemy Trinkets', 'Shrieker Trinkets', 'Special'];
   const T_SEC_KO = { 'Generic Trinkets': '공용', 'Hero Trinkets': '직업 전용', 'Crimson Court Trinkets': '크림슨 코트', 'Trinket Sets': '세트', 'Color of Madness Trinkets': '광기의 색', "Fire's Edge Trinkets": "Fire's Edge", Ancestral: '선조', Trophies: '보스 트로피', 'Enemy Trinkets': '적 드롭', 'Shrieker Trinkets': '슈리커', Special: '특수' };
-  for (const t of D.trinkets) t._t = norm([t.name, t.class, t.rarity, t.dungeon, t.effect, t.set_effect, t.section].join(' '));
+  for (const t of D.trinkets) t._t = norm([t.name, t.ko, t.class, t.rarity, t.dungeon, t.effect, t.set_effect, t.section].join(' '));
   function renderTrinkets() {
     const st = state.t;
     chips($('#t-own'), [['all', 'All', '전체'], ['mine', 'Owned', '내 장신구']], st.own, (v) => { st.own = v; update(); });
@@ -586,7 +586,7 @@
       const my = MY[t.name];
       const fx = (s) => s.split('; ').map((x) => `<li>${esc(x)}</li>`).join('');
       return `<article class="card">
-        <h3>${esc(t.name)}${my ? ` <span class="tag">✔ 보유${my.count > 1 ? ' ×' + my.count : ''}</span>` : ''}</h3>
+        <h3>${esc(t.name)}${t.ko ? ` <small>${esc(t.ko)}</small>` : ''}${my ? ` <span class="tag">✔ 보유${my.count > 1 ? ' ×' + my.count : ''}</span>` : ''}</h3>
         <div class="meta">${t.rarity ? `<span class="tag">${esc(t.rarity)}</span>` : ''}${t.class ? `<span class="tag">${esc(t.class)} 전용</span>` : ''}${t.dungeon ? `<span class="tag">${esc(t.dungeon)}</span>` : ''}<span class="tag">${esc(T_SEC_KO[t.section] || t.section)}</span></div>
         <ul>${fx(t.effect || '')}</ul>
         ${t.set_effect ? `<p class="where">세트 효과 Set: ${esc(t.set_effect)}</p>` : ''}

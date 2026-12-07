@@ -5,9 +5,9 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Beast Hater",
-"ko": "짐승 혐오",
+"ko": "야수 혐오",
 "effects_en": "+15% DMG and -15% Stress vs Beast",
-"effects_ko": "짐승 상대 피해 +15%, 스트레스 -15%",
+"effects_ko": "야수 상대 피해 +15%, 스트레스 -15%",
 "pair": "Fear of Beasts",
 "ptier": "rec",
 "pwhy_en": "Strong vs one enemy type. Lock when it matches the class's specialty or your main region (H, O, S).",
@@ -22,9 +22,9 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Beast Slayer",
-"ko": "짐승 학살자",
+"ko": "야수 학살자",
 "effects_en": "+10 ACC and +5% CRIT vs Beast",
-"effects_ko": "짐승 상대 명중 +10, 치명 +5%",
+"effects_ko": "야수 상대 명중 +10, 치명 +5%",
 "pair": "Zoophobia",
 "ptier": "rec",
 "pwhy_en": "Strong vs one enemy type. Lock when it matches the class's specialty or your main region (H, O, S).",
@@ -39,7 +39,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Clotter",
-"ko": "응고 체질",
+"ko": "혈전",
 "effects_en": "+15% Bleed Resist",
 "effects_ko": "출혈 저항 +15%",
 "pair": "Anemic",
@@ -58,7 +58,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Clutch Hitter",
-"ko": "위기의 강타자",
+"ko": "회심의 일격",
 "effects_en": "+5% CRIT if HP below 50%",
 "effects_ko": "HP 50% 미만 시 치명 +5%",
 "pair": "Dud Hitter",
@@ -73,9 +73,9 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Cove Adventurer",
-"ko": "해안 동굴 모험가",
+"ko": "해안 만 모험가",
 "effects_en": "-20% Stress in Cove",
-"effects_ko": "해안 동굴에서 스트레스 -20%",
+"effects_ko": "해안 만에서 스트레스 -20%",
 "pair": "Cove Phobe",
 "ptier": "no",
 "pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
@@ -144,7 +144,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Eldritch Hater",
-"ko": "이계 혐오",
+"ko": "이물 혐오",
 "effects_en": "+15% DMG and -15% Stress vs Eldritch",
 "effects_ko": "이계 상대 피해 +15%, 스트레스 -15%",
 "pair": "Fear of Eldritch",
@@ -158,7 +158,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Eldritch Slayer",
-"ko": "이계 학살자",
+"ko": "이물 학살자",
 "effects_en": "+10 ACC and +5% CRIT vs Eldritch",
 "effects_ko": "이계 상대 명중 +10, 치명 +5%",
 "ptier": "rec",
@@ -176,7 +176,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Evasive",
-"ko": "회피 능숙",
+"ko": "날랜 몸놀림",
 "effects_en": "+5 DODGE",
 "effects_ko": "회피 +5",
 "pair": "Clumsy",
@@ -197,7 +197,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Gifted",
-"ko": "재능 있음",
+"ko": "축복받은 회복력",
 "effects_en": "+20% Healing Received",
 "effects_ko": "받는 치유 +20%",
 "pair": "Infirm",
@@ -213,20 +213,20 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Gothic",
-"ko": "고딕",
+"ko": "음침함",
 "effects_en": "Wyrd Reconstruction: +25% Healing Received",
-"effects_ko": "기괴한 재구성(오컬티스트)으로 받는 치유 +25%",
+"effects_ko": "기괴한 재구성(신비학자)으로 받는 치유 +25%",
 "pair": "Ascetic",
 "dlc": "CoM",
 "ptier": "no",
 "pwhy_en": "Only boosts one other class's heal (Jester / Vestal / Occultist) on this hero (T: C-D).",
-"pwhy_ko": "특정 직업(광대/성녀/오컬티스트)의 회복을 받을 때만 효과 (T: C~D)."
+"pwhy_ko": "특정 직업(광대/성녀/신비학자)의 회복을 받을 때만 효과 (T: C~D)."
 },
 {
 "type": "positive",
 "group": "pair",
 "name": "Hard Noggin",
-"ko": "단단한 머리",
+"ko": "돌머리",
 "effects_en": "+15% Stun Resist",
 "effects_ko": "기절 저항 +15%",
 "pair": "Shocker",
@@ -246,7 +246,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Hippocratic",
-"ko": "히포크라테스",
+"ko": "명의",
 "effects_en": "+20% Healing Skills",
 "effects_ko": "치유 스킬 효과 +20%",
 "pair": "Bad Healer",
@@ -267,7 +267,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Irrepressible",
-"ko": "불굴",
+"ko": "생의 의지",
 "effects_en": "+5% Virtue Chance",
 "effects_ko": "미덕 확률 +5%",
 "pair": "Mercurial",
@@ -279,7 +279,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Last Gasp",
-"ko": "마지막 숨결",
+"ko": "최후의 발악",
 "effects_en": "+1 SPD if HP below 50%",
 "effects_ko": "HP 50% 미만 시 속도 +1",
 "pair": "Winded",
@@ -294,7 +294,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Lurker",
-"ko": "잠복자",
+"ko": "매복가",
 "effects_en": "+10% DMG if Torch below 26",
 "effects_ko": "횃불 26 미만 시 피해 +10%",
 "pair": "Night Blindness",
@@ -309,7 +309,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Luminous",
-"ko": "빛나는",
+"ko": "선명함",
 "effects_en": "+2 SPD, +5 DODGE",
 "effects_ko": "속도 +2, 회피 +5",
 "pair": "Fading",
@@ -377,13 +377,13 @@ window.DD_DATA = {
 "dlc": "CoM",
 "ptier": "no",
 "pwhy_en": "Only boosts one other class's heal (Jester / Vestal / Occultist) on this hero (T: C-D).",
-"pwhy_ko": "특정 직업(광대/성녀/오컬티스트)의 회복을 받을 때만 효과 (T: C~D)."
+"pwhy_ko": "특정 직업(광대/성녀/신비학자)의 회복을 받을 때만 효과 (T: C~D)."
 },
 {
 "type": "positive",
 "group": "pair",
 "name": "Natural Eye",
-"ko": "타고난 눈",
+"ko": "타고난 시력",
 "effects_en": "+5 ACC Ranged Skills",
 "effects_ko": "원거리 스킬 명중 +5",
 "pair": "Lazy Eye",
@@ -400,7 +400,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Natural Swing",
-"ko": "타고난 스윙",
+"ko": "타고난 검술가",
 "effects_en": "+5 ACC",
 "effects_ko": "명중 +5",
 "pair": "The Yips",
@@ -438,7 +438,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "On Guard",
-"ko": "경계 태세",
+"ko": "상시 경계",
 "effects_en": "+4 SPD and +5 DODGE on First Round",
 "effects_ko": "첫 라운드 속도 +4, 회피 +5",
 "pair": "Off Guard",
@@ -455,7 +455,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Photomania",
-"ko": "빛 애호",
+"ko": "빛 집착",
 "effects_en": "-20% Stress if Torch above 75",
 "effects_ko": "횃불 75 초과 시 스트레스 -20%",
 "pair": "Phengophobia",
@@ -472,7 +472,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Precise Striker",
-"ko": "정밀 타격",
+"ko": "정밀한 타격",
 "effects_en": "+5% CRIT Melee Skills",
 "effects_ko": "근접 스킬 치명 +5%",
 "pair": "Weak Grip",
@@ -497,7 +497,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Quickdraw",
-"ko": "속사",
+"ko": "날랜 손놀림",
 "effects_en": "+4 SPD on First Round",
 "effects_ko": "첫 라운드 속도 +4",
 "pair": "Slowdraw",
@@ -511,7 +511,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Quick Reflexes",
-"ko": "빠른 반사 신경",
+"ko": "재빠른 반사신경",
 "effects_en": "+2 SPD",
 "effects_ko": "속도 +2",
 "pair": "Slow Reflexes",
@@ -541,7 +541,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Resilient",
-"ko": "회복력",
+"ko": "높은 회복력",
 "effects_en": "+10% Stress Heal Received",
 "effects_ko": "받는 스트레스 회복 +10%",
 "pair": "Ruminator",
@@ -555,7 +555,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Robust",
-"ko": "건장함",
+"ko": "혈기왕성",
 "effects_en": "+15% Disease Resist",
 "effects_ko": "질병 저항 +15%",
 "pair": "Sickly",
@@ -579,7 +579,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Second Wind",
-"ko": "재기",
+"ko": "두 번째 기회",
 "effects_en": "+10% DMG if HP below 50%",
 "effects_ko": "HP 50% 미만 시 피해 +10%",
 "pair": "Tuckered Out",
@@ -629,20 +629,20 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Spiritual",
-"ko": "영적",
+"ko": "심령주의자",
 "effects_en": "Divine Grace, Divine Comfort: +25% Healing Received",
 "effects_ko": "신성한 은총·위안(성녀)으로 받는 치유 +25%",
 "pair": "Scientific",
 "dlc": "CoM",
 "ptier": "no",
 "pwhy_en": "Only boosts one other class's heal (Jester / Vestal / Occultist) on this hero (T: C-D).",
-"pwhy_ko": "특정 직업(광대/성녀/오컬티스트)의 회복을 받을 때만 효과 (T: C~D)."
+"pwhy_ko": "특정 직업(광대/성녀/신비학자)의 회복을 받을 때만 효과 (T: C~D)."
 },
 {
 "type": "positive",
 "group": "pair",
 "name": "Steady",
-"ko": "침착함",
+"ko": "안정적",
 "effects_en": "-10% Stress",
 "effects_ko": "스트레스 -10%",
 "pair": "Nervous",
@@ -661,7 +661,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Stress Faster",
-"ko": "스트레스 단식",
+"ko": "거식증",
 "effects_en": "-100% Food Consumed if Stress above 50",
 "effects_ko": "스트레스 50 초과 시 식량 소모 -100%",
 "pair": "Stress Eater",
@@ -676,7 +676,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Thick Blooded",
-"ko": "짙은 피",
+"ko": "진한 혈액",
 "effects_en": "+10% Blight Resist",
 "effects_ko": "중독 저항 +10%",
 "pair": "Thin Blooded",
@@ -736,7 +736,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Unholy Hater",
-"ko": "부정한 것 혐오",
+"ko": "불경 혐오",
 "effects_en": "+15% DMG and -15% Stress vs Unholy",
 "effects_ko": "불경 상대 피해 +15%, 스트레스 -15%",
 "pair": "Fear of Unholy",
@@ -750,7 +750,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Unholy Slayer",
-"ko": "부정한 것 학살자",
+"ko": "불경 학살자",
 "effects_en": "+10 ACC and +5% CRIT vs Unholy",
 "effects_ko": "불경 상대 명중 +10, 치명 +5%",
 "pair": "Satanophobia",
@@ -767,7 +767,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Unerring",
-"ko": "백발백중",
+"ko": "정확한 조준",
 "effects_en": "+10% DMG Ranged Skills",
 "effects_ko": "원거리 스킬 피해 +10%",
 "pair": "Scattering",
@@ -787,7 +787,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Unyielding",
-"ko": "굴하지 않음",
+"ko": "불굴의 의지",
 "effects_en": "+10% Death Blow Resist",
 "effects_ko": "죽음의 일격 저항 +10%",
 "pair": "Weak Grip on Life",
@@ -831,9 +831,9 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Weald Adventurer",
-"ko": "잡목숲 모험가",
+"ko": "삼림지대 모험가",
 "effects_en": "-20% Stress in Weald",
-"effects_ko": "잡목숲에서 스트레스 -20%",
+"effects_ko": "삼림지대에서 스트레스 -20%",
 "pair": "Weald Phobe",
 "ptier": "no",
 "pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
@@ -843,7 +843,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Armor Tinker",
-"ko": "갑옷 손재주",
+"ko": "갑옷 장인",
 "effects_en": "-20% Armor Upgrade Cost at the Blacksmith",
 "effects_ko": "대장간 방어구 강화 비용 -20%",
 "ptier": "no",
@@ -854,7 +854,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Back Tracker",
-"ko": "뒷걸음 추적자",
+"ko": "후방 감시자",
 "effects_en": "No Stress penalty when walking backwards",
 "effects_ko": "뒤로 걸어도 스트레스 없음",
 "ptier": "no",
@@ -865,7 +865,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Balanced",
-"ko": "균형 감각",
+"ko": "균형의 달인",
 "effects_en": "+15% Move Resist",
 "effects_ko": "이동 저항 +15%",
 "ptier": "ok",
@@ -876,9 +876,9 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Cove Explorer",
-"ko": "해안 동굴 탐험가",
+"ko": "해안 만 탐험가",
 "effects_en": "+10% Scouting Chance in Cove",
-"effects_ko": "해안 동굴 정찰 확률 +10%",
+"effects_ko": "해안 만 정찰 확률 +10%",
 "ptier": "no",
 "pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
 "pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
@@ -887,9 +887,9 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Cove Scrounger",
-"ko": "해안 동굴 수집가",
+"ko": "해안 만 약탈자",
 "effects_en": "+5% Scouting Chance in Cove",
-"effects_ko": "해안 동굴 정찰 확률 +5%",
+"effects_ko": "해안 만 정찰 확률 +5%",
 "ptier": "no",
 "pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
 "pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
@@ -898,9 +898,9 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Cove Tactician",
-"ko": "해안 동굴 전술가",
+"ko": "해안 만 전술가",
 "effects_en": "+15% DMG in Cove",
-"effects_ko": "해안 동굴에서 피해 +15%",
+"effects_ko": "해안 만에서 피해 +15%",
 "ptier": "no",
 "pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
 "pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
@@ -909,7 +909,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Daredevil",
-"ko": "무모한 자",
+"ko": "목숨 거는 곡예가",
 "effects_en": "+15 DODGE if HP below 25%",
 "effects_ko": "HP 25% 미만 시 회피 +15",
 "dlc": "CoM",
@@ -921,7 +921,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Fairweather Fighter",
-"ko": "순풍의 전사",
+"ko": "근성 없는 싸움꾼",
 "effects_en": "+20% DMG if HP above 99%",
 "effects_ko": "HP 99% 초과 시 피해 +20%",
 "dlc": "CoM",
@@ -933,7 +933,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Fast Healer",
-"ko": "빠른 치유자",
+"ko": "타고난 치유사",
 "effects_en": "+10% Healing Skills while Camping",
 "effects_ko": "캠핑 중 치유 스킬 +10%",
 "ptier": "no",
@@ -944,7 +944,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Fated",
-"ko": "운명적",
+"ko": "운명의 인도",
 "effects_en": "10% chance to turn any MISS into a HIT",
 "effects_ko": "빗나감을 10% 확률로 명중으로 전환",
 "ptier": "no",
@@ -958,7 +958,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Healer's Gift",
-"ko": "치유자의 재능",
+"ko": "치료사의 재능",
 "effects_en": "+20% Healing Skills while Camping",
 "effects_ko": "캠핑 중 치유 스킬 +20%",
 "ptier": "no",
@@ -969,7 +969,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Hot to Trot",
-"ko": "의욕 충만",
+"ko": "열정적인 초심",
 "effects_en": "+25% DMG, +20 ACC, +5% CRIT on First Round",
 "effects_ko": "첫 라운드 피해 +25%, 명중 +20, 치명 +5%",
 "dlc": "CoM",
@@ -999,7 +999,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Natural",
-"ko": "자연인",
+"ko": "자연주의자",
 "effects_en": "+20% MAX HP, +20% Healing Received, +3 SPD while wearing no trinkets",
 "effects_ko": "장신구 미착용 시 최대 HP +20%, 받는 치유 +20%, 속도 +3",
 "dlc": "CoM",
@@ -1036,7 +1036,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Ruins Scrounger",
-"ko": "폐허 수집가",
+"ko": "폐허 약탈자",
 "effects_en": "+5% Scouting Chance in Ruins",
 "effects_ko": "폐허 정찰 확률 +5%",
 "ptier": "no",
@@ -1058,7 +1058,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Stout",
-"ko": "튼튼함",
+"ko": "억셈",
 "effects_en": "+15% Healing Skills while Camping",
 "effects_ko": "캠핑 중 치유 스킬 +15%",
 "ptier": "no",
@@ -1093,7 +1093,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Warrens Scrounger",
-"ko": "사육장 수집가",
+"ko": "사육장 약탈자",
 "effects_en": "+5% Scouting Chance in Warrens",
 "effects_ko": "사육장 정찰 확률 +5%",
 "ptier": "no",
@@ -1115,9 +1115,9 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Weald Explorer",
-"ko": "잡목숲 탐험가",
+"ko": "삼림지대 탐험가",
 "effects_en": "+10% Scouting Chance in Weald",
-"effects_ko": "잡목숲 정찰 확률 +10%",
+"effects_ko": "삼림지대 정찰 확률 +10%",
 "ptier": "no",
 "pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
 "pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
@@ -1126,9 +1126,9 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Weald Scrounger",
-"ko": "잡목숲 수집가",
+"ko": "삼림지대 약탈자",
 "effects_en": "+5% Scouting Chance in Weald",
-"effects_ko": "잡목숲 정찰 확률 +5%",
+"effects_ko": "삼림지대 정찰 확률 +5%",
 "ptier": "no",
 "pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
 "pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음."
@@ -1137,9 +1137,9 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Weald Tactician",
-"ko": "잡목숲 전술가",
+"ko": "삼림지대 전술가",
 "effects_en": "+15% DMG in Weald",
-"effects_ko": "잡목숲에서 피해 +15%",
+"effects_ko": "삼림지대에서 피해 +15%",
 "ptier": "no",
 "pwhy_en": "One region only (T: D-E). Fine to keep, but a lock slot is better spent on an always-on quirk.",
 "pwhy_ko": "한 지역에서만 작동 (T: D~E티어). 유지는 괜찮지만 잠금은 항상 작동하는 기벽에 쓰는 게 나음.",
@@ -1151,7 +1151,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "independent",
 "name": "Weapon Tinker",
-"ko": "무기 손재주",
+"ko": "무기 장인",
 "effects_en": "-20% Weapon Upgrade Cost at the Blacksmith",
 "effects_ko": "대장간 무기 강화 비용 -20%",
 "ptier": "no",
@@ -1162,9 +1162,9 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Fear of Beasts",
-"ko": "짐승 공포",
+"ko": "야수 공포증",
 "effects_en": "+15% Stress and -10 ACC vs Beast",
-"effects_ko": "짐승 상대 스트레스 +15%, 명중 -10",
+"effects_ko": "야수 상대 스트레스 +15%, 명중 -10",
 "pair": "Beast Hater",
 "tier": 2,
 "why_en": "Extra stress (and -ACC for \"Fear of\") vs one enemy type. Treat if your region is full of that type.",
@@ -1174,9 +1174,9 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Zoophobia",
-"ko": "동물 공포증",
+"ko": "동물공포증",
 "effects_en": "+20% Stress vs Beast",
-"effects_ko": "짐승 상대 스트레스 +20%",
+"effects_ko": "야수 상대 스트레스 +20%",
 "pair": "Beast Slayer",
 "tier": 2,
 "why_en": "Extra stress (and -ACC for \"Fear of\") vs one enemy type. Treat if your region is full of that type.",
@@ -1198,7 +1198,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Dud Hitter",
-"ko": "헛방 타자",
+"ko": "불발 타자",
 "effects_en": "-5% CRIT if HP below 50%",
 "effects_ko": "HP 50% 미만 시 치명 -5%",
 "pair": "Clutch Hitter",
@@ -1210,9 +1210,9 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Cove Phobe",
-"ko": "해안 동굴 공포증",
+"ko": "해안 만 공포증",
 "effects_en": "+20% Stress in Cove",
-"effects_ko": "해안 동굴에서 스트레스 +20%",
+"effects_ko": "해안 만에서 스트레스 +20%",
 "pair": "Cove Adventurer",
 "tier": 2,
 "why_en": "+20% stress in that region. Only matters if the hero goes there.",
@@ -1222,7 +1222,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Misses the Spot",
-"ko": "급소 빗나감",
+"ko": "빗맞힘",
 "effects_en": "-2% CRIT",
 "effects_ko": "치명 -2%",
 "pair": "Deadly",
@@ -1234,7 +1234,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Flawed Release",
-"ko": "서툰 사격",
+"ko": "떨리는 방아쇠",
 "effects_en": "-5% CRIT Ranged Skills",
 "effects_ko": "원거리 스킬 치명 -5%",
 "pair": "Eagle Eye",
@@ -1258,7 +1258,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Fear of Eldritch",
-"ko": "이계 공포",
+"ko": "이물 공포증",
 "effects_en": "+15% Stress and -10 ACC vs Eldritch",
 "effects_ko": "이계 상대 스트레스 +15%, 명중 -10",
 "pair": "Eldritch Hater",
@@ -1270,7 +1270,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Clumsy",
-"ko": "서투름",
+"ko": "서툰 몸놀림",
 "effects_en": "-5 DODGE",
 "effects_ko": "회피 -5",
 "pair": "Evasive",
@@ -1282,7 +1282,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Infirm",
-"ko": "허약",
+"ko": "나약한 회복력",
 "effects_en": "-20% Healing Received",
 "effects_ko": "받는 치유 -20%",
 "pair": "Gifted",
@@ -1295,20 +1295,20 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Ascetic",
-"ko": "금욕주의",
+"ko": "금욕적",
 "effects_en": "Wyrd Reconstruction: -20% Healing Received",
-"effects_ko": "기괴한 재구성(오컬티스트)으로 받는 치유 -20%",
+"effects_ko": "기괴한 재구성(신비학자)으로 받는 치유 -20%",
 "pair": "Gothic",
 "dlc": "CoM",
 "tier": 3,
 "why_en": "Only matters with a Jester / Vestal / Occultist in the party.",
-"why_ko": "파티에 광대 / 성녀 / 오컬티스트가 있을 때만 영향."
+"why_ko": "파티에 광대 / 성녀 / 신비학자가 있을 때만 영향."
 },
 {
 "type": "negative",
 "group": "pair",
 "name": "Shocker",
-"ko": "충격에 약함",
+"ko": "새가슴",
 "effects_en": "-10% Stun Resist",
 "effects_ko": "기절 저항 -10%",
 "pair": "Hard Noggin",
@@ -1320,7 +1320,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Bad Healer",
-"ko": "서툰 치유사",
+"ko": "돌팔이 의사",
 "effects_en": "-20% Healing Skills",
 "effects_ko": "치유 스킬 효과 -20%",
 "pair": "Hippocratic",
@@ -1328,7 +1328,7 @@ window.DD_DATA = {
 "note_ko": "치유 영웅이면 우선 치료",
 "tier": 3,
 "why_en": "Treat first on a healer (Vestal, Occultist, Arbalest/Musketeer bandage, Houndmaster); harmless on others.",
-"why_ko": "힐러(성녀, 오컬티스트, 석궁/머스킷 붕대, 사냥개 조련사)라면 우선 치료. 나머지 직업은 무해."
+"why_ko": "힐러(성녀, 신비학자, 석궁/머스킷 붕대, 조련사)라면 우선 치료. 나머지 직업은 무해."
 },
 {
 "type": "negative",
@@ -1346,7 +1346,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Winded",
-"ko": "숨참",
+"ko": "가쁜 숨",
 "effects_en": "-1 SPD if HP below 50%",
 "effects_ko": "HP 50% 미만 시 속도 -1",
 "pair": "Last Gasp",
@@ -1370,7 +1370,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Fading",
-"ko": "희미해짐",
+"ko": "흐릿함",
 "effects_en": "-2 SPD, -5 DODGE",
 "effects_ko": "속도 -2, 회피 -5",
 "pair": "Luminous",
@@ -1383,7 +1383,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Fear of Mankind",
-"ko": "인간 공포",
+"ko": "인간 공포증",
 "effects_en": "+15% Stress and -10 ACC vs Human",
 "effects_ko": "인간 상대 스트레스 +15%, 명중 -10",
 "pair": "Mankind Hater",
@@ -1414,13 +1414,13 @@ window.DD_DATA = {
 "dlc": "CoM",
 "tier": 3,
 "why_en": "Only matters with a Jester / Vestal / Occultist in the party.",
-"why_ko": "파티에 광대 / 성녀 / 오컬티스트가 있을 때만 영향."
+"why_ko": "파티에 광대 / 성녀 / 신비학자가 있을 때만 영향."
 },
 {
 "type": "negative",
 "group": "pair",
 "name": "Lazy Eye",
-"ko": "게으른 눈",
+"ko": "약시",
 "effects_en": "-5 ACC Ranged Skills",
 "effects_ko": "원거리 스킬 명중 -5",
 "pair": "Natural Eye",
@@ -1432,7 +1432,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "The Yips",
-"ko": "입스",
+"ko": "수전증",
 "effects_en": "-5 ACC",
 "effects_ko": "명중 -5",
 "pair": "Natural Swing",
@@ -1468,7 +1468,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Phengophobia",
-"ko": "햇빛 공포증",
+"ko": "빛 공포증",
 "effects_en": "+20% Stress if Torch above 75",
 "effects_ko": "횃불 75 초과 시 스트레스 +20%",
 "pair": "Photomania",
@@ -1480,7 +1480,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Weak Grip",
-"ko": "약한 악력",
+"ko": "약한 손아귀",
 "effects_en": "-5% CRIT Melee Skills",
 "effects_ko": "근접 스킬 치명 -5%",
 "pair": "Precise Striker",
@@ -1492,7 +1492,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Slowdraw",
-"ko": "느린 손",
+"ko": "더딘 손놀림",
 "effects_en": "-4 SPD on First Round",
 "effects_ko": "첫 라운드 속도 -4",
 "pair": "Quickdraw",
@@ -1504,7 +1504,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Slow Reflexes",
-"ko": "느린 반사 신경",
+"ko": "느린 반사신경",
 "effects_en": "-1 SPD",
 "effects_ko": "속도 -1",
 "pair": "Quick Reflexes",
@@ -1516,7 +1516,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Ruminator",
-"ko": "곱씹는 자",
+"ko": "사색가",
 "effects_en": "-10% Stress Heal Received",
 "effects_ko": "받는 스트레스 회복 -10%",
 "pair": "Resilient",
@@ -1528,7 +1528,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Sickly",
-"ko": "병약",
+"ko": "면역력 저하",
 "effects_en": "-10% Disease Resist",
 "effects_ko": "질병 저항 -10%",
 "pair": "Robust",
@@ -1552,7 +1552,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Tuckered Out",
-"ko": "녹초",
+"ko": "의지 박약",
 "effects_en": "-10% DMG if HP below 50%",
 "effects_ko": "HP 50% 미만 시 피해 -10%",
 "pair": "Second Wind",
@@ -1564,7 +1564,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Bad Gambler",
-"ko": "형편없는 도박꾼",
+"ko": "서툰 노름꾼",
 "effects_en": "+11.4% chance of losing money and +13.3% chance of losing trinkets while Gambling",
 "effects_ko": "도박 시 금화 손실 +11.4%, 장신구 손실 +13.3%",
 "pair": "Skilled Gambler",
@@ -1576,7 +1576,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Torn Rotator",
-"ko": "회전근 파열",
+"ko": "인대 파열",
 "effects_en": "-5% DMG Melee Skills",
 "effects_ko": "근접 스킬 피해 -5%",
 "pair": "Slugger",
@@ -1588,20 +1588,20 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Scientific",
-"ko": "과학적",
+"ko": "과학주의자",
 "effects_en": "Divine Grace, Divine Comfort: -20% Healing Received",
 "effects_ko": "신성한 은총·위안(성녀)으로 받는 치유 -20%",
 "pair": "Spiritual",
 "dlc": "CoM",
 "tier": 3,
 "why_en": "Only matters with a Jester / Vestal / Occultist in the party.",
-"why_ko": "파티에 광대 / 성녀 / 오컬티스트가 있을 때만 영향."
+"why_ko": "파티에 광대 / 성녀 / 신비학자가 있을 때만 영향."
 },
 {
 "type": "negative",
 "group": "pair",
 "name": "Nervous",
-"ko": "신경과민",
+"ko": "신경쇠약",
 "effects_en": "+10% Stress",
 "effects_ko": "스트레스 +10%",
 "pair": "Steady",
@@ -1625,7 +1625,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Thin Blooded",
-"ko": "묽은 피",
+"ko": "묽은 혈액",
 "effects_en": "-10% Blight Resist",
 "effects_ko": "중독 저항 -10%",
 "pair": "Thick Blooded",
@@ -1637,7 +1637,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Fragile",
-"ko": "연약함",
+"ko": "약골",
 "effects_en": "-10% MAX HP",
 "effects_ko": "최대 HP -10%",
 "pair": "Tough",
@@ -1649,7 +1649,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Soft",
-"ko": "물렁함",
+"ko": "연약함",
 "effects_en": "-5% MAX HP",
 "effects_ko": "최대 HP -5%",
 "pair": "Hard Skinned",
@@ -1661,7 +1661,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Fear of Unholy",
-"ko": "부정한 것 공포",
+"ko": "불경 공포증",
 "effects_en": "+15% Stress and -10 ACC vs Unholy",
 "effects_ko": "불경 상대 스트레스 +15%, 명중 -10",
 "pair": "Unholy Hater",
@@ -1673,7 +1673,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Satanophobia",
-"ko": "악마 공포증",
+"ko": "악마공포증",
 "effects_en": "+20% Stress vs Unholy",
 "effects_ko": "불경 상대 스트레스 +20%",
 "pair": "Unholy Slayer",
@@ -1685,7 +1685,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Scattering",
-"ko": "산탄",
+"ko": "흐트러진 조준",
 "effects_en": "-5% DMG Ranged Skills",
 "effects_ko": "원거리 스킬 피해 -5%",
 "pair": "Unerring",
@@ -1697,7 +1697,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Weak Grip on Life",
-"ko": "삶에 대한 약한 집착",
+"ko": "자살 충동",
 "effects_en": "-10% Death Blow Resist",
 "effects_ko": "죽음의 일격 저항 -10%",
 "pair": "Unyielding",
@@ -1733,9 +1733,9 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Weald Phobe",
-"ko": "잡목숲 공포증",
+"ko": "삼림지대 공포증",
 "effects_en": "+20% Stress in Weald",
-"effects_ko": "잡목숲에서 스트레스 +20%",
+"effects_ko": "삼림지대에서 스트레스 +20%",
 "pair": "Weald Adventurer",
 "tier": 2,
 "why_en": "+20% stress in that region. Only matters if the hero goes there.",
@@ -1757,7 +1757,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "independent",
 "name": "Ashen",
-"ko": "잿빛",
+"ko": "핏기없음",
 "effects_en": "-10% Bleed Resist; -10% Blight Resist",
 "effects_ko": "출혈 저항 -10%, 중독 저항 -10%",
 "dlc": "CoM",
@@ -1769,7 +1769,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "independent",
 "name": "Calm",
-"ko": "느긋함",
+"ko": "침착함",
 "effects_en": "-15% DMG on First Round",
 "effects_ko": "첫 라운드 피해 -15%",
 "tier": 2,
@@ -1780,7 +1780,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "independent",
 "name": "Claustrophobia",
-"ko": "폐소 공포증",
+"ko": "폐소공포증",
 "effects_en": "+20% Stress in Hallways",
 "effects_ko": "복도에서 스트레스 +20%",
 "note_ko": "복도 이동이 대부분",
@@ -1792,7 +1792,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "independent",
 "name": "Germophobe",
-"ko": "결벽증",
+"ko": "세균 공포증",
 "effects_en": "-10 ACC vs Blighted",
 "effects_ko": "중독된 적 상대 명중 -10",
 "dlc": "CoM",
@@ -1804,7 +1804,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "independent",
 "name": "Imposter Syndrome",
-"ko": "가면 증후군",
+"ko": "가면증후군",
 "effects_en": "4% chance to pass turn",
 "effects_ko": "4% 확률로 턴 넘김",
 "dlc": "CoM",
@@ -1816,7 +1816,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "independent",
 "name": "Lygophobia",
-"ko": "어둠 공포증",
+"ko": "암흑공포증",
 "effects_en": "+20% Stress if Torch below 26",
 "effects_ko": "횃불 26 미만 시 스트레스 +20%",
 "tier": 2,
@@ -1827,7 +1827,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "independent",
 "name": "Nervous Bleeder",
-"ko": "긴장성 출혈",
+"ko": "출혈 긴장증",
 "effects_en": "-10 ACC while Bleeding",
 "effects_ko": "출혈 중 명중 -10",
 "dlc": "CoM",
@@ -1851,7 +1851,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "independent",
 "name": "Risktaker",
-"ko": "모험가 기질",
+"ko": "승부사",
 "effects_en": "+10% DMG; -10 DODGE",
 "effects_ko": "피해 +10%, 회피 -10",
 "dlc": "CoM",
@@ -1863,7 +1863,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "independent",
 "name": "Thanatophobia",
-"ko": "죽음 공포증",
+"ko": "사망공포증",
 "effects_en": "+20% Stress if HP below 50%",
 "effects_ko": "HP 50% 미만 시 스트레스 +20%",
 "tier": 2,
@@ -1874,7 +1874,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "independent",
 "name": "Shard Mercenary",
-"ko": "파편 용병",
+"ko": "파편의 용병",
 "effects_en": "10% Shard loot taken; only undertakes Endless Harvest in Farmstead",
 "effects_ko": "파편 전리품 10% 가져감, 농장 무한 수확만 참여",
 "dlc": "CoM",
@@ -1884,7 +1884,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "forced",
 "name": "Ablutomania",
-"ko": "청결 강박",
+"ko": "결벽증",
 "effects_en": "Forced interaction: Fountains (40%)",
 "effects_ko": "샘/분수 큐리오와 강제 상호작용 (40%)",
 "tier": 2,
@@ -1906,7 +1906,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "forced",
 "name": "Compulsive",
-"ko": "강박",
+"ko": "강박증",
 "effects_en": "Forced interaction: All curios (20%)",
 "effects_ko": "모든 큐리오와 강제 상호작용 (20%)",
 "tier": 1,
@@ -1928,7 +1928,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "forced",
 "name": "Dacnomania",
-"ko": "살인 강박",
+"ko": "살육광",
 "effects_en": "Forced interaction: Torture curios (40%)",
 "effects_ko": "고문 큐리오와 강제 상호작용 (40%)",
 "tier": 2,
@@ -1939,7 +1939,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "forced",
 "name": "Dark Temptation",
-"ko": "어둠의 유혹",
+"ko": "어두운 유혹",
 "effects_en": "Forced interaction: Unholy curios (40%)",
 "effects_ko": "불경 큐리오와 강제 상호작용 (40%)",
 "tier": 1,
@@ -1950,7 +1950,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "forced",
 "name": "Demonomania",
-"ko": "악마 빙의망상",
+"ko": "악마광",
 "effects_en": "Forced interaction: Unholy curios (40%)",
 "effects_ko": "불경 큐리오와 강제 상호작용 (40%)",
 "tier": 1,
@@ -1961,7 +1961,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "forced",
 "name": "Dipsomania",
-"ko": "음주 갈망",
+"ko": "알콜 중독",
 "effects_en": "Forced interaction: Drink curios (40%)",
 "effects_ko": "술 큐리오와 강제 상호작용 (40%)",
 "tier": 2,
@@ -1972,7 +1972,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "forced",
 "name": "Egomania",
-"ko": "자기 숭배",
+"ko": "자의식 과잉",
 "effects_en": "Forced interaction: Reflective curios (40%), steals loot",
 "effects_ko": "반사(거울) 큐리오와 강제 상호작용 (40%), 전리품 훔침",
 "tier": 1,
@@ -1994,7 +1994,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "forced",
 "name": "Hagiomania",
-"ko": "성인 강박",
+"ko": "성령 집착",
 "effects_en": "Forced interaction: Worship curios (40%)",
 "effects_ko": "숭배 큐리오와 강제 상호작용 (40%)",
 "tier": 2,
@@ -2005,7 +2005,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "forced",
 "name": "Hieromania",
-"ko": "종교 망상",
+"ko": "신성광",
 "effects_en": "Forced interaction: Worship curios (35%)",
 "effects_ko": "숭배 큐리오와 강제 상호작용 (35%)",
 "tier": 2,
@@ -2016,7 +2016,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "forced",
 "name": "Hylomania",
-"ko": "물욕",
+"ko": "재물 집착",
 "effects_en": "Forced interaction: Treasure curios (40%)",
 "effects_ko": "보물 큐리오와 강제 상호작용 (40%)",
 "tier": 2,
@@ -2038,7 +2038,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "forced",
 "name": "Necromania",
-"ko": "시체 애호",
+"ko": "시체광",
 "effects_en": "Forced interaction: Body curios (40%)",
 "effects_ko": "시체 큐리오와 강제 상호작용 (40%)",
 "tier": 2,
@@ -2049,7 +2049,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "forced",
 "name": "Paranormania",
-"ko": "초자연 강박",
+"ko": "초자연현상광",
 "effects_en": "Forced interaction: Haunted curios (40%)",
 "effects_ko": "유령 들린 큐리오와 강제 상호작용 (40%)",
 "tier": 2,
@@ -2060,7 +2060,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "forced",
 "name": "Plutomania",
-"ko": "배금주의",
+"ko": "황금 숭배",
 "effects_en": "Forced interaction: Treasure curios (40%)",
 "effects_ko": "보물 큐리오와 강제 상호작용 (40%)",
 "tier": 2,
@@ -2082,7 +2082,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "treatment",
 "name": "Enlightened",
-"ko": "깨달음",
+"ko": "계몽됨",
 "effects_en": "In town, will only Meditate for stress relief",
 "effects_ko": "마을에서 명상(수도원 회랑)만 이용",
 "pair": "Unquiet Mind",
@@ -2094,7 +2094,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "treatment",
 "name": "God Fearing",
-"ko": "신을 두려워함",
+"ko": "신에 대한 외경",
 "effects_en": "In town, will only Pray for stress relief",
 "effects_ko": "마을에서 기도(수도원 익랑)만 이용",
 "pair": "Witness",
@@ -2130,7 +2130,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "treatment",
 "name": "Gambler",
-"ko": "도박꾼",
+"ko": "노름꾼",
 "effects_en": "In town, will only Gamble for stress relief",
 "effects_ko": "마을에서 도박장만 이용",
 "pair": "Known Cheat",
@@ -2142,7 +2142,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "treatment",
 "name": "Love Interest",
-"ko": "연인",
+"ko": "애정결핍",
 "effects_en": "In town, will only visit the Brothel for stress relief",
 "effects_ko": "마을에서 사창가만 이용",
 "pair": "Deviant Tastes",
@@ -2154,7 +2154,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "treatment",
 "name": "Unquiet Mind",
-"ko": "불안한 마음",
+"ko": "정서 불안",
 "effects_en": "Will not Meditate in the Cloister",
 "effects_ko": "회랑 명상 불가",
 "pair": "Enlightened",
@@ -2178,7 +2178,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "treatment",
 "name": "Faithless",
-"ko": "신앙 없음",
+"ko": "무신앙",
 "effects_en": "Will not Pray or Flagellate",
 "effects_ko": "기도·채찍질 고행 불가",
 "pair": "Flagellant",
@@ -2190,7 +2190,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "treatment",
 "name": "Resolution",
-"ko": "금주 결심",
+"ko": "결심",
 "effects_en": "In town, will never Drink",
 "effects_ko": "술집 이용 불가",
 "pair": "Tippler",
@@ -2202,7 +2202,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "treatment",
 "name": "Known Cheat",
-"ko": "악명 높은 사기꾼",
+"ko": "소문난 사기꾼",
 "effects_en": "Is not allowed to visit the Gambling Hall",
 "effects_ko": "도박장 이용 불가",
 "pair": "Gambler",
@@ -2214,7 +2214,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "treatment",
 "name": "Deviant Tastes",
-"ko": "이상 성욕",
+"ko": "변태",
 "effects_en": "Is not allowed to visit the Brothel",
 "effects_ko": "사창가 이용 불가",
 "pair": "Love Interest",
@@ -2232,7 +2232,7 @@ window.DD_DATA = {
 "note_ko": "슈리커 원정 전용",
 "ptier": "ok",
 "pwhy_en": "From the Shrieker fight. Corvid's Eye (+8 ACC) is rated highly (T: S; ST lock it on a Musketeer).",
-"pwhy_ko": "슈리커 원정 보상. Corvid's Eye(명중 +8)는 평가가 높음 (T: S티어, ST: 머스킷병에 잠금).",
+"pwhy_ko": "슈리커 원정 보상. Corvid's Eye(명중 +8)는 평가가 높음 (T: S티어, ST: 총사에 잠금).",
 "classes": [
 "musketeer"
 ]
@@ -2241,25 +2241,25 @@ window.DD_DATA = {
 "type": "positive",
 "group": "corvid",
 "name": "Corvid's Grace",
-"ko": "까마귀의 우아함",
+"ko": "까마귀의 가호",
 "effects_en": "+6 DODGE; +25% Move Resist",
 "effects_ko": "회피 +6, 이동 저항 +25%",
 "note_ko": "슈리커 원정 전용",
 "ptier": "ok",
 "pwhy_en": "From the Shrieker fight. Corvid's Eye (+8 ACC) is rated highly (T: S; ST lock it on a Musketeer).",
-"pwhy_ko": "슈리커 원정 보상. Corvid's Eye(명중 +8)는 평가가 높음 (T: S티어, ST: 머스킷병에 잠금)."
+"pwhy_ko": "슈리커 원정 보상. Corvid's Eye(명중 +8)는 평가가 높음 (T: S티어, ST: 총사에 잠금)."
 },
 {
 "type": "positive",
 "group": "corvid",
 "name": "Corvid's Resilience",
-"ko": "까마귀의 회복력",
+"ko": "까마귀의 치유력",
 "effects_en": "+33% Disease Resist",
 "effects_ko": "질병 저항 +33%",
 "note_ko": "슈리커 원정 전용",
 "ptier": "ok",
 "pwhy_en": "From the Shrieker fight. Corvid's Eye (+8 ACC) is rated highly (T: S; ST lock it on a Musketeer).",
-"pwhy_ko": "슈리커 원정 보상. Corvid's Eye(명중 +8)는 평가가 높음 (T: S티어, ST: 머스킷병에 잠금)."
+"pwhy_ko": "슈리커 원정 보상. Corvid's Eye(명중 +8)는 평가가 높음 (T: S티어, ST: 총사에 잠금)."
 },
 {
 "type": "negative",
@@ -2292,7 +2292,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "prismatic",
 "name": "Prismatic Isolation",
-"ko": "프리즘 격리",
+"ko": "분광체의 고립",
 "effects_en": "+25% Debuff Resist",
 "effects_ko": "약화 저항 +25%",
 "dlc": "CoM",
@@ -2305,7 +2305,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "prismatic",
 "name": "Prismatic Stability",
-"ko": "프리즘 안정",
+"ko": "분광체의 안정",
 "effects_en": "+25% Move Resist",
 "effects_ko": "이동 저항 +25%",
 "dlc": "CoM",
@@ -2318,7 +2318,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "prismatic",
 "name": "Prismatic Solidity",
-"ko": "프리즘 견고",
+"ko": "분광체의 형상",
 "effects_en": "+25% Stun Resist",
 "effects_ko": "기절 저항 +25%",
 "dlc": "CoM",
@@ -2331,7 +2331,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "prismatic",
 "name": "Prismatic Coagulation",
-"ko": "프리즘 응고",
+"ko": "분광체의 응고",
 "effects_en": "+25% Bleed Resist",
 "effects_ko": "출혈 저항 +25%",
 "dlc": "CoM",
@@ -2344,7 +2344,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "prismatic",
 "name": "Prismatic Purity",
-"ko": "프리즘 정화",
+"ko": "분광체의 순수",
 "effects_en": "+25% Blight Resist",
 "effects_ko": "중독 저항 +25%",
 "dlc": "CoM",
@@ -2357,7 +2357,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "prismatic",
 "name": "Prismatic Calm",
-"ko": "프리즘 평온",
+"ko": "분광체의 침착",
 "effects_en": "-30% Stress",
 "effects_ko": "스트레스 -30%",
 "dlc": "CoM",
@@ -2370,7 +2370,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "prismatic",
 "name": "Prismatic Force",
-"ko": "프리즘 위력",
+"ko": "분광체의 힘",
 "effects_en": "+15% DMG",
 "effects_ko": "피해 +15%",
 "dlc": "CoM",
@@ -2383,7 +2383,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "prismatic",
 "name": "Prismatic Speed",
-"ko": "프리즘 속도",
+"ko": "분광체의 속도",
 "effects_en": "+3 SPD",
 "effects_ko": "속도 +3",
 "dlc": "CoM",
@@ -2396,7 +2396,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "prismatic",
 "name": "Prismatic Precision",
-"ko": "프리즘 정밀",
+"ko": "분광체의 겨냥",
 "effects_en": "+4% CRIT",
 "effects_ko": "치명 +4%",
 "dlc": "CoM",
@@ -2409,7 +2409,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "prismatic",
 "name": "Prismatic Eye",
-"ko": "프리즘 눈",
+"ko": "분광체의 시력",
 "effects_en": "+8 ACC",
 "effects_ko": "명중 +8",
 "dlc": "CoM",
@@ -2422,7 +2422,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "prismatic",
 "name": "Husk Slayer",
-"ko": "허물 학살자",
+"ko": "허물 살해자",
 "effects_en": "+10 ACC and +5% CRIT vs Husk",
 "effects_ko": "허물 상대 명중 +10, 치명 +5%",
 "dlc": "CoM",
@@ -2435,7 +2435,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "prismatic",
 "name": "Scythemaster",
-"ko": "낫의 달인",
+"ko": "낫질의 달인",
 "effects_en": "+15% DMG vs Husk",
 "effects_ko": "허물 상대 피해 +15%",
 "dlc": "CoM",
@@ -2448,7 +2448,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "disease",
 "name": "Bad Humors",
-"ko": "체액 불균형",
+"ko": "과민증",
 "effects_en": "-20% MAX HP",
 "effects_ko": "최대 HP -20%"
 },
@@ -2472,7 +2472,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "disease",
 "name": "Creeping Cough",
-"ko": "지독한 기침",
+"ko": "멈추지 않는 기침",
 "effects_en": "-20% DMG",
 "effects_ko": "피해 -20%"
 },
@@ -2480,7 +2480,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "disease",
 "name": "Ennui",
-"ko": "권태",
+"ko": "권태감",
 "effects_en": "-25% Virtue Chance",
 "effects_ko": "미덕 확률 -25%"
 },
@@ -2488,7 +2488,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "disease",
 "name": "Grey Rot",
-"ko": "회색 부패",
+"ko": "잿빛 부패",
 "effects_en": "+20% MAX HP; -10 ACC; -10% DMG",
 "effects_ko": "최대 HP +20%, 명중 -10, 피해 -10%",
 "dlc": "CoM"
@@ -2505,7 +2505,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "disease",
 "name": "Hysterical Blindness",
-"ko": "히스테리성 실명",
+"ko": "히스테리성 시각상실",
 "effects_en": "-20 ACC if Stress above 70",
 "effects_ko": "스트레스 70 초과 시 명중 -20"
 },
@@ -2538,7 +2538,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "disease",
 "name": "Sky Taint",
-"ko": "하늘의 오염",
+"ko": "하늘의 부패",
 "effects_en": "+20% Stress; -20% Bleed Resist; -20% Blight Resist",
 "effects_ko": "스트레스 +20%, 출혈 저항 -20%, 중독 저항 -20%",
 "dlc": "CoM"
@@ -2547,7 +2547,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "disease",
 "name": "Spasm of the Entrails",
-"ko": "내장 경련",
+"ko": "위경련",
 "effects_en": "-20% Healing Skills while Camping",
 "effects_ko": "캠핑 중 치유 스킬 -20%",
 "note_ko": "구 명칭 Griping in the Guts"
@@ -2556,7 +2556,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "disease",
 "name": "Spotted Fever",
-"ko": "발진열",
+"ko": "홍반열",
 "effects_en": "-50% Blight Resist",
 "effects_ko": "중독 저항 -50%"
 },
@@ -2605,7 +2605,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "disease",
 "name": "The Red Plague",
-"ko": "적사병",
+"ko": "천연두",
 "effects_en": "-75% Bleed Resist; -10% MAX HP; -5% CRIT",
 "effects_ko": "출혈 저항 -75%, 최대 HP -10%, 치명 -5%"
 },
@@ -2613,7 +2613,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "disease",
 "name": "The Runs",
-"ko": "설사병",
+"ko": "설사",
 "effects_en": "-20 DODGE; -10% MAX HP",
 "effects_ko": "회피 -20, 최대 HP -10%"
 },
@@ -2621,7 +2621,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "disease",
 "name": "The Worries",
-"ko": "걱정병",
+"ko": "불안장애",
 "effects_en": "+30% Stress",
 "effects_ko": "스트레스 +30%"
 },
@@ -2637,7 +2637,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "disease",
 "name": "Vampiric Spirits",
-"ko": "흡혈 기운",
+"ko": "흡혈 충동",
 "effects_en": "-50% Debuff Resist",
 "effects_ko": "약화 저항 -50%"
 },
@@ -2645,7 +2645,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "disease",
 "name": "Wasting Sickness",
-"ko": "소모병",
+"ko": "소모성 질환",
 "effects_en": "-50% Disease Resist",
 "effects_ko": "질병 저항 -50%"
 },
@@ -2653,7 +2653,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "curse",
 "name": "Crimson Curse: Passive",
-"ko": "진홍의 저주: 잠복",
+"ko": "핏빛 저주: 약한 갈증",
 "effects_en": "-5% Stun/Blight/Bleed Resist; -10% MAX HP; +1 SPD (31–75 rounds). The Blood: +7 DODGE, +4 SPD for 3 rounds",
 "effects_ko": "기절·중독·출혈 저항 -5%, 최대 HP -10%, 속도 +1 (31–75라운드). 피 사용 시 3라운드간 회피 +7, 속도 +4",
 "dlc": "CC",
@@ -2663,7 +2663,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "curse",
 "name": "Crimson Curse: Craving",
-"ko": "진홍의 저주: 갈망",
+"ko": "핏빛 저주: 갈망",
 "effects_en": "-10% Stun/Blight/Bleed Resist; -10% MAX HP; -10% Virtue Chance; +2 SPD (31–46 rounds); 10% forced interaction with some Courtyard curios",
 "effects_ko": "기절·중독·출혈 저항 -10%, 최대 HP -10%, 미덕 -10%, 속도 +2 (31–46라운드). 일부 안뜰 큐리오 강제 상호작용 10%",
 "dlc": "CC",
@@ -2673,7 +2673,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "curse",
 "name": "Crimson Curse: Wasting",
-"ko": "진홍의 저주: 쇠약",
+"ko": "핏빛 저주: 쇠약",
 "effects_en": "-10% Stun/Blight/Bleed Resist; -20% MAX HP; -4 SPD; -10% Death Blow Resist (61 rounds); 25% forced interaction with some Courtyard curios",
 "effects_ko": "기절·중독·출혈 저항 -10%, 최대 HP -20%, 속도 -4, 죽음의 일격 저항 -10% (61라운드). 일부 안뜰 큐리오 강제 상호작용 25%",
 "dlc": "CC",
@@ -2683,7 +2683,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "curse",
 "name": "Crimson Curse: Bloodlust",
-"ko": "진홍의 저주: 혈욕",
+"ko": "핏빛 저주: 피의 열망",
 "effects_en": "+25% DMG; +4 SPD; +25% Stun Resist; +15% Blight Resist; -10% Bleed Resist (22–30 rounds)",
 "effects_ko": "피해 +25%, 속도 +4, 기절 저항 +25%, 중독 저항 +15%, 출혈 저항 -10% (22–30라운드)",
 "dlc": "CC",
@@ -3249,7 +3249,7 @@ window.DD_DATA = {
 {
 "id": "abomination",
 "en": "Abomination",
-"ko": "어보미네이션",
+"ko": "괴인",
 "role_en": "Melee bruiser, transforms (party stress)",
 "role_ko": "근접 딜러, 변신 (파티 스트레스 유발)",
 "lock": [
@@ -3362,7 +3362,7 @@ window.DD_DATA = {
 {
 "id": "antiquarian",
 "en": "Antiquarian",
-"ko": "골동품 수집가",
+"ko": "유물수집상",
 "role_en": "Support / treasure finder",
 "role_ko": "보조 / 보물 수집",
 "lock": [
@@ -3457,7 +3457,7 @@ window.DD_DATA = {
 {
 "id": "arbalest",
 "en": "Arbalest",
-"ko": "석궁 저격수",
+"ko": "석궁사수",
 "role_en": "Back-line ranged damage, bandage heal",
 "role_ko": "후열 원거리 딜러, 붕대 치유",
 "lock": [
@@ -3801,7 +3801,7 @@ window.DD_DATA = {
 {
 "id": "hellion",
 "en": "Hellion",
-"ko": "헬리온",
+"ko": "야만인",
 "role_en": "Melee damage",
 "role_ko": "근접 딜러",
 "lock": [
@@ -3914,9 +3914,9 @@ window.DD_DATA = {
 {
 "id": "houndmaster",
 "en": "Houndmaster",
-"ko": "사냥개 조련사",
+"ko": "조련사",
 "role_en": "Anti-Beast, guard, stress heal; ranged-type attacks",
-"role_ko": "짐승 특화, 보호, 스트레스 회복",
+"role_ko": "야수 특화, 보호, 스트레스 회복",
 "lock": [
 {
 "q": "Quick Reflexes",
@@ -3929,7 +3929,7 @@ window.DD_DATA = {
 "q": "Beast Slayer",
 "src": "H, O",
 "en": "Skills favour Beasts; Weald/Warrens.",
-"ko": "짐승 특화. 잡목숲·사육장.",
+"ko": "야수 특화. 삼림지대·사육장.",
 "must": true
 },
 {
@@ -3973,7 +3973,7 @@ window.DD_DATA = {
 "q": "Fear of Beasts",
 "src": "J",
 "en": "Fights his favourite targets.",
-"ko": "주력 상대가 짐승."
+"ko": "주력 상대가 야수."
 },
 {
 "q": "Bad Healer",
@@ -4158,7 +4158,7 @@ window.DD_DATA = {
 {
 "id": "leper",
 "en": "Leper",
-"ko": "나병 환자",
+"ko": "나병환자",
 "role_en": "Rank 1 heavy melee, low accuracy",
 "role_ko": "1열 고피해 근접, 명중 낮음",
 "lock": [
@@ -4285,7 +4285,7 @@ window.DD_DATA = {
 {
 "id": "man_at_arms",
 "en": "Man-at-Arms",
-"ko": "병사 (Man-at-Arms)",
+"ko": "중보병",
 "role_en": "Tank / guard / riposte",
 "role_ko": "탱커 / 보호 / 반격",
 "lock": [
@@ -4399,9 +4399,9 @@ window.DD_DATA = {
 {
 "id": "musketeer",
 "en": "Musketeer",
-"ko": "머스킷병",
+"ko": "총사",
 "role_en": "Back-line ranged (Arbalest variant)",
-"role_ko": "후열 원거리 (석궁 저격수 변형)",
+"role_ko": "후열 원거리 (석궁사수 변형)",
 "lock": [
 {
 "q": "Eagle Eye",
@@ -4428,7 +4428,7 @@ window.DD_DATA = {
 "q": "Corvid's Eye",
 "src": "ST",
 "en": "ST: lock it on a Musketeer.",
-"ko": "ST: 머스킷병에 잠금 추천.",
+"ko": "ST: 총사에 잠금 추천.",
 "must": false
 },
 {
@@ -4493,7 +4493,7 @@ window.DD_DATA = {
 {
 "id": "occultist",
 "en": "Occultist",
-"ko": "오컬티스트",
+"ko": "신비학자",
 "role_en": "Healer (Wyrd Reconstruction) / anti-Eldritch / marks",
 "role_ko": "힐러 / 이계 특화 / 표식",
 "lock": [
@@ -4735,7 +4735,7 @@ window.DD_DATA = {
 {
 "id": "shieldbreaker",
 "en": "Shieldbreaker",
-"ko": "방패파괴자",
+"ko": "방패 파괴자",
 "role_en": "Armor-piercing melee (Shieldbreaker DLC)",
 "role_ko": "방어 관통 근접 (Shieldbreaker DLC)",
 "lock": [
@@ -5055,7 +5055,7 @@ window.DD_DATA = {
 }
 ],
 "tip_en": "Stun and enemy-moving partners (Occultist, Plague Doctor, Bounty Hunter) fit her; two Runaways stack Burn for Backdraft (wiki strategy).",
-"tip_ko": "기절·적 이동 스킬을 가진 동료(오컬티스트, 역병 의사, 현상금 사냥꾼)와 궁합이 좋음. 도망자 2명이면 화상이 더 쌓여 Backdraft가 강해짐 (위키 공략).",
+"tip_ko": "기절·적 이동 스킬을 가진 동료(신비학자, 역병 의사, 현상금 사냥꾼)와 궁합이 좋음. 도망자 2명이면 화상이 더 쌓여 Backdraft가 강해짐 (위키 공략).",
 "must": [
 "Quick Reflexes",
 "Luminous"
@@ -5131,7 +5131,7 @@ window.DD_DATA = {
 {
 "id": "crate",
 "name": "Crate",
-"ko": "상자",
+"ko": "나무 상자",
 "region": "shared",
 "options": [
 {
@@ -5156,7 +5156,7 @@ window.DD_DATA = {
 {
 "id": "discarded-pack",
 "name": "Discarded Pack",
-"ko": "버려진 배낭",
+"ko": "버려진 가방",
 "region": "shared",
 "options": [
 {
@@ -5187,7 +5187,7 @@ window.DD_DATA = {
 {
 "id": "eldritch-altar",
 "name": "Eldritch Altar",
-"ko": "섬뜩한 제단",
+"ko": "괴이한 제단",
 "region": "shared",
 "options": [
 {
@@ -5229,7 +5229,7 @@ window.DD_DATA = {
 {
 "id": "heirloom-chest",
 "name": "Heirloom Chest (heirloom)",
-"ko": "Heirloom Chest (heirloom)",
+"ko": "가보 상자 (가보형)",
 "region": "shared",
 "unsure": "The wiki lists the trap as 25% Bleed and 25% Blight next to 75% heirlooms; read here as a 25% trap split evenly.",
 "unsure_ko": "위키에는 가보 75% 옆에 출혈 25%·중독 25%로 적혀 있음. 여기선 함정 25%를 반반으로 해석.",
@@ -5287,7 +5287,7 @@ window.DD_DATA = {
 {
 "id": "heirloom-chest-loot",
 "name": "Heirloom Chest (loot)",
-"ko": "Heirloom Chest (loot)",
+"ko": "가보 상자 (전리품형)",
 "region": "shared",
 "options": [
 {
@@ -5374,7 +5374,7 @@ window.DD_DATA = {
 {
 "id": "sconce",
 "name": "Sconce",
-"ko": "벽 촛대",
+"ko": "횃대",
 "region": "shared",
 "options": [
 {
@@ -5393,7 +5393,7 @@ window.DD_DATA = {
 {
 "id": "shamblers-altar",
 "name": "Shambler's Altar",
-"ko": "섐블러의 제단",
+"ko": "기는 혼돈의 제단",
 "region": "shared",
 "options": [
 {
@@ -5423,7 +5423,7 @@ window.DD_DATA = {
 {
 "id": "unlocked-strongbox",
 "name": "Unlocked Strongbox",
-"ko": "열린 금고",
+"ko": "잠기지 않은 금고",
 "region": "shared",
 "options": [
 {
@@ -5449,7 +5449,7 @@ window.DD_DATA = {
 {
 "id": "ruins-alchemy-table",
 "name": "Alchemy Table",
-"ko": "연금술 탁자",
+"ko": "연금술 실험대",
 "region": "ruins",
 "options": [
 {
@@ -5503,7 +5503,7 @@ window.DD_DATA = {
 {
 "id": "ruins-altar-of-light",
 "name": "Altar of Light",
-"ko": "빛의 제단",
+"ko": "빛의 성소",
 "region": "ruins",
 "options": [
 {
@@ -5624,7 +5624,7 @@ window.DD_DATA = {
 {
 "id": "ruins-decorative-urn",
 "name": "Decorative Urn",
-"ko": "장식 항아리",
+"ko": "장식용 항아리",
 "region": "ruins",
 "options": [
 {
@@ -5667,7 +5667,7 @@ window.DD_DATA = {
 {
 "chance": 7.4,
 "label": "Creeping Cough disease",
-"ko": "질병: 지독한 기침",
+"ko": "질병: 멈추지 않는 기침",
 "tone": -1
 },
 {
@@ -5689,7 +5689,7 @@ window.DD_DATA = {
 {
 "id": "ruins-holy-fountain",
 "name": "Holy Fountain",
-"ko": "성스러운 샘",
+"ko": "성스러운 분수대",
 "region": "ruins",
 "options": [
 {
@@ -5725,7 +5725,7 @@ window.DD_DATA = {
 {
 "id": "ruins-iron-maiden",
 "name": "Iron Maiden",
-"ko": "철의 처녀",
+"ko": "아이언 메이든",
 "region": "ruins",
 "options": [
 {
@@ -5753,7 +5753,7 @@ window.DD_DATA = {
 {
 "chance": 20,
 "label": "Gain Claustrophobia negative quirk",
-"ko": "부정 기벽 획득: 폐소 공포증",
+"ko": "부정 기벽 획득: 폐소공포증",
 "tone": -1
 },
 {
@@ -5891,7 +5891,7 @@ window.DD_DATA = {
 {
 "chance": 20,
 "label": "Gain Thanatophobia negative quirk",
-"ko": "부정 기벽 획득: 죽음 공포증",
+"ko": "부정 기벽 획득: 사망공포증",
 "tone": -1
 },
 {
@@ -5907,7 +5907,7 @@ window.DD_DATA = {
 {
 "id": "ruins-suit-of-armor",
 "name": "Suit of Armor",
-"ko": "갑옷",
+"ko": "갑옷 한 벌",
 "region": "ruins",
 "options": [
 {
@@ -5938,7 +5938,7 @@ window.DD_DATA = {
 {
 "id": "warrens-bone-altar",
 "name": "Bone Altar",
-"ko": "뼈 제단",
+"ko": "해골 제단",
 "region": "warrens",
 "options": [
 {
@@ -5957,7 +5957,7 @@ window.DD_DATA = {
 {
 "id": "warrens-dinner-cart",
 "name": "Dinner Cart",
-"ko": "음식 수레",
+"ko": "식량 수레",
 "region": "warrens",
 "unsure": "Gamepressure lists the 12.5% disease as random; the wiki (checked Nov 2026) says The Black Plague. Herbs result from Gamepressure (Companion had gold, food or trinket x2).",
 "unsure_ko": "12.5% 질병: 고게임프레셔는 무작위 질병, 위키(11월 확인)는 흑사병. 약초 결과는 고게임프레셔 기준 (이전 데이터: 금화/식량/장신구 ×2).",
@@ -6007,7 +6007,7 @@ window.DD_DATA = {
 {
 "id": "warrens-makeshift-dining-table",
 "name": "Makeshift Dining Table",
-"ko": "임시 식탁",
+"ko": "급조된 식탁",
 "region": "warrens",
 "options": [
 {
@@ -6056,7 +6056,7 @@ window.DD_DATA = {
 {
 "id": "warrens-moonshine-barrel",
 "name": "Moonshine Barrel",
-"ko": "밀주 통",
+"ko": "밀주통",
 "region": "warrens",
 "options": [
 {
@@ -6104,7 +6104,7 @@ window.DD_DATA = {
 {
 "id": "warrens-occult-scrawlings",
 "name": "Occult Scrawlings",
-"ko": "오컬트 낙서",
+"ko": "휘갈겨 쓴 주술",
 "region": "warrens",
 "options": [
 {
@@ -6203,7 +6203,7 @@ window.DD_DATA = {
 {
 "id": "warrens-pile-of-scrolls",
 "name": "Pile of Scrolls",
-"ko": "두루마리 더미",
+"ko": "두루마리 무더기",
 "region": "warrens",
 "options": [
 {
@@ -6263,7 +6263,7 @@ window.DD_DATA = {
 {
 "id": "warrens-rack-of-blades",
 "name": "Rack of Blades",
-"ko": "칼날 진열대",
+"ko": "칼 보관대",
 "region": "warrens",
 "options": [
 {
@@ -6305,7 +6305,7 @@ window.DD_DATA = {
 {
 "id": "warrens-sacrificial-stone",
 "name": "Sacrificial Stone",
-"ko": "제물석",
+"ko": "희생의 제단",
 "region": "warrens",
 "options": [
 {
@@ -6332,7 +6332,7 @@ window.DD_DATA = {
 {
 "chance": 12.5,
 "label": "Gain Warrens Scrounger positive quirk",
-"ko": "긍정 기벽 획득: 사육장 수집가",
+"ko": "긍정 기벽 획득: 사육장 약탈자",
 "tone": 1
 }
 ]
@@ -6342,7 +6342,7 @@ window.DD_DATA = {
 {
 "id": "stack-of-books",
 "name": "Stack of Books",
-"ko": "책 더미",
+"ko": "책 무더기",
 "region": "shared",
 "options": [
 {
@@ -6402,7 +6402,7 @@ window.DD_DATA = {
 {
 "id": "weald-ancient-coffin",
 "name": "Ancient Coffin",
-"ko": "고대 관",
+"ko": "오래된 관",
 "region": "weald",
 "options": [
 {
@@ -6418,13 +6418,13 @@ window.DD_DATA = {
 {
 "chance": 8.3,
 "label": "Gain Weald Adventurer positive quirk",
-"ko": "긍정 기벽 획득: 잡목숲 모험가",
+"ko": "긍정 기벽 획득: 삼림지대 모험가",
 "tone": 1
 },
 {
 "chance": 8.3,
 "label": "Gain Weald Explorer positive quirk",
-"ko": "긍정 기벽 획득: 잡목숲 탐험가",
+"ko": "긍정 기벽 획득: 삼림지대 탐험가",
 "tone": 1
 },
 {
@@ -6440,7 +6440,7 @@ window.DD_DATA = {
 {
 "id": "weald-beast-carcass",
 "name": "Beast Carcass",
-"ko": "짐승 사체",
+"ko": "야수 시체",
 "region": "weald",
 "options": [
 {
@@ -6479,7 +6479,7 @@ window.DD_DATA = {
 {
 "chance": 14.3,
 "label": "Gain Zoophobia negative quirk",
-"ko": "부정 기벽 획득: 동물 공포증",
+"ko": "부정 기벽 획득: 동물공포증",
 "tone": -1
 },
 {
@@ -6521,13 +6521,13 @@ window.DD_DATA = {
 {
 "chance": 10,
 "label": "Gain Slow Reflexes negative quirk",
-"ko": "부정 기벽 획득: 느린 반사 신경",
+"ko": "부정 기벽 획득: 느린 반사신경",
 "tone": -1
 },
 {
 "chance": 10,
 "label": "Gain Slowdraw negative quirk",
-"ko": "부정 기벽 획득: 느린 손",
+"ko": "부정 기벽 획득: 더딘 손놀림",
 "tone": -1
 },
 {
@@ -6543,7 +6543,7 @@ window.DD_DATA = {
 {
 "id": "weald-left-luggage",
 "name": "Left Luggage",
-"ko": "버려진 짐",
+"ko": "남겨진 짐",
 "region": "weald",
 "unsure": "Bare hands 50% = any loot x4 per Gamepressure (Darkest Companion had x1). Wiki not checked.",
 "unsure_ko": "맨손 50% 전리품 ×4는 고게임프레셔 기준 (이전 데이터는 ×1). 위키 미확인.",
@@ -6594,7 +6594,7 @@ window.DD_DATA = {
 {
 "id": "weald-mummified-remains",
 "name": "Mummified Remains",
-"ko": "미라화된 유해",
+"ko": "미라화된 유체",
 "region": "weald",
 "options": [
 {
@@ -6681,7 +6681,7 @@ window.DD_DATA = {
 {
 "id": "weald-pristine-fountain",
 "name": "Pristine Fountain",
-"ko": "깨끗한 샘",
+"ko": "깨끗한 분수대",
 "region": "weald",
 "options": [
 {
@@ -6787,7 +6787,7 @@ window.DD_DATA = {
 {
 "id": "weald-troubling-effigy",
 "name": "Troubling Effigy",
-"ko": "불길한 인형",
+"ko": "꺼림칙한 형상",
 "region": "weald",
 "options": [
 {
@@ -6847,7 +6847,7 @@ window.DD_DATA = {
 {
 "id": "cove-barnacle-crusted-chest",
 "name": "Barnacle Crusted Chest",
-"ko": "따개비 낀 상자",
+"ko": "따개비로 덮인 상자",
 "region": "cove",
 "options": [
 {
@@ -6891,7 +6891,7 @@ window.DD_DATA = {
 {
 "id": "cove-bas-relief",
 "name": "Bas-Relief",
-"ko": "얕은 돋을새김",
+"ko": "얕은 돋을새김 조각품",
 "region": "cove",
 "unsure": "Gamepressure: 66.7% positive / 33.3% negative quirk, no disease. Kept the wiki split (Nov 2026).",
 "unsure_ko": "고게임프레셔는 긍정 66.7%/부정 33.3%(질병 없음). 위키(11월 확인) 기준 유지.",
@@ -6935,7 +6935,7 @@ window.DD_DATA = {
 {
 "id": "cove-brackish-tidepool",
 "name": "Brackish Tide Pool",
-"ko": "짠물 웅덩이",
+"ko": "소금물 웅덩이",
 "region": "cove",
 "unsure": "Antivenom: Gamepressure gives both stress -5 and heal 5 HP. Kept the wiki 50/50 split (Nov 2026).",
 "unsure_ko": "해독제: 고게임프레셔는 스트레스 -5와 HP 5 회복을 둘 다 줌. 위키(11월 확인)의 50/50 유지.",
@@ -7059,7 +7059,7 @@ window.DD_DATA = {
 {
 "id": "cove-giant-fish-carcass",
 "name": "Fish Carcass",
-"ko": "물고기 사체",
+"ko": "물고기 시체",
 "region": "cove",
 "options": [
 {
@@ -7085,7 +7085,7 @@ window.DD_DATA = {
 {
 "chance": 16.7,
 "label": "The Red Plague disease",
-"ko": "질병: 적사병",
+"ko": "질병: 천연두",
 "tone": -1
 },
 {
@@ -7168,7 +7168,7 @@ window.DD_DATA = {
 {
 "id": "cove-ships-figurehead",
 "name": "Ship's Figurehead",
-"ko": "선수상",
+"ko": "배의 선수상",
 "region": "cove",
 "options": [
 {
@@ -7193,7 +7193,7 @@ window.DD_DATA = {
 {
 "id": "pile-of-strange-bones",
 "name": "Pile of Strange Bones",
-"ko": "기묘한 뼈 무더기",
+"ko": "이상한 뼈 무더기",
 "region": "courtyard",
 "dlc": "crimson-court",
 "options": [
@@ -7260,7 +7260,7 @@ window.DD_DATA = {
 {
 "id": "bloodflowers",
 "name": "Bloodflowers",
-"ko": "피꽃",
+"ko": "혈화",
 "region": "courtyard",
 "dlc": "crimson-court",
 "unsure": "Shovel: Gamepressure says 66.7% gems/heirlooms x2, 33.3% any loot x1; Companion says heirlooms x2 + any loot x1. Not settled.",
@@ -7346,7 +7346,7 @@ window.DD_DATA = {
 {
 "id": "damned-fountain",
 "name": "Damned Fountain",
-"ko": "저주받은 분수",
+"ko": "저주받은 분수대",
 "region": "courtyard",
 "dlc": "crimson-court",
 "unsure": "Wiki loot row says 'Any Loot x2 + 16.7% Bleed'; may be a typo for The Blood (other Courtyard curios use '+16.7% The Blood'). Kept as written.",
@@ -7403,7 +7403,7 @@ window.DD_DATA = {
 {
 "id": "disturbing-diversion",
 "name": "Disturbing Diversion",
-"ko": "불온한 여흥",
+"ko": "충격적인 오락",
 "region": "courtyard",
 "dlc": "crimson-court",
 "unsure": "Stress: Companion/wiki +25, Gamepressure +15.",
@@ -7461,7 +7461,7 @@ window.DD_DATA = {
 {
 "id": "forgotten-delicacies",
 "name": "Forgotten Delicacies",
-"ko": "잊힌 진미",
+"ko": "잊힌 별미",
 "region": "courtyard",
 "dlc": "crimson-court",
 "unsure": "20% loot: Companion/wiki gold/supplies x4, Gamepressure x2.",
@@ -7524,7 +7524,7 @@ window.DD_DATA = {
 {
 "id": "hooded-shrew",
 "name": "Hooded Shrew",
-"ko": "두건 쓴 뒤쥐",
+"ko": "두건을 쓴 여인",
 "region": "courtyard",
 "dlc": "crimson-court",
 "unsure": "Wiki by-hand odds sum to 93.1%; an outcome (~6.9%) is likely missing on the wiki.",
@@ -7578,7 +7578,7 @@ window.DD_DATA = {
 {
 "id": "throbbing-cocoons",
 "name": "Throbbing Cocoons",
-"ko": "고동치는 고치",
+"ko": "맥동하는 고치들",
 "region": "courtyard",
 "dlc": "crimson-court",
 "options": [
@@ -7622,7 +7622,7 @@ window.DD_DATA = {
 {
 "id": "thronging-hive",
 "name": "Thronging Hive",
-"ko": "우글거리는 벌집",
+"ko": "밀집한 둥지",
 "region": "courtyard",
 "dlc": "crimson-court",
 "options": [
@@ -7661,7 +7661,7 @@ window.DD_DATA = {
 {
 "id": "wine-crate",
 "name": "Wine Crate",
-"ko": "와인 상자",
+"ko": "포도주 상자",
 "region": "courtyard",
 "dlc": "crimson-court",
 "options": [
@@ -7733,7 +7733,7 @@ window.DD_DATA = {
 {
 "id": "wizened-shrew",
 "name": "Wizened Shrew",
-"ko": "쭈글쭈글한 뒤쥐",
+"ko": "쭈글쭈글한 여인",
 "region": "courtyard",
 "dlc": "crimson-court",
 "unsure": "Wiki lists two separate 'Nothing' rows (33.3% + 16.7%); first one's flavor implies a positive effect but none is given.",
@@ -7785,7 +7785,7 @@ window.DD_DATA = {
 {
 "id": "winemakers-reserve",
 "name": "Winemaker's Reserve",
-"ko": "양조가의 비장품",
+"ko": "양조사의 예비품",
 "region": "courtyard",
 "dlc": "crimson-court",
 "where": "Only during 'Gather the Blood' quest",
@@ -7873,7 +7873,7 @@ window.DD_DATA = {
 {
 "id": "corrupted-harvest",
 "name": "Corrupted Harvest",
-"ko": "오염된 수확물",
+"ko": "타락한 수확물",
 "region": "farmstead",
 "dlc": "color-of-madness",
 "options": [
@@ -7935,7 +7935,7 @@ window.DD_DATA = {
 {
 "id": "millers-hearth",
 "name": "Miller's Hearth",
-"ko": "방앗간 주인의 화로",
+"ko": "방앗간지기의 난로",
 "region": "farmstead",
 "dlc": "color-of-madness",
 "options": [
@@ -7955,7 +7955,7 @@ window.DD_DATA = {
 {
 "id": "plentiful-bounty",
 "name": "Plentiful Bounty",
-"ko": "풍성한 수확",
+"ko": "풍성한 수확물",
 "region": "farmstead",
 "dlc": "color-of-madness",
 "options": [
@@ -7975,7 +7975,7 @@ window.DD_DATA = {
 {
 "id": "rotted-fare",
 "name": "Rotted Fare",
-"ko": "썩은 음식",
+"ko": "썩은 작물",
 "region": "farmstead",
 "dlc": "color-of-madness",
 "unsure": "Wiki doesn't say single hero or party (Corrupted Harvest explicitly says party); likely single hero.",
@@ -7997,7 +7997,7 @@ window.DD_DATA = {
 {
 "id": "stockpile",
 "name": "Stockpile",
-"ko": "비축품",
+"ko": "비축물",
 "region": "farmstead",
 "dlc": "color-of-madness",
 "options": [
@@ -8076,7 +8076,7 @@ window.DD_DATA = {
 {
 "id": "bandits-trapped-chest",
 "name": "Bandit's Trapped Chest",
-"ko": "산적의 함정 상자",
+"ko": "도적의 함정 상자",
 "region": "special",
 "where": "Old Road",
 "options": [
@@ -8152,7 +8152,7 @@ window.DD_DATA = {
 {
 "id": "iron-crown",
 "name": "Iron Crown",
-"ko": "철의 왕관",
+"ko": "아이언 크라운",
 "region": "special",
 "where": "Darkest Dungeon, quest 2 (cannot interact without Hand of Glory)",
 "options": [
@@ -8173,7 +8173,7 @@ window.DD_DATA = {
 {
 "id": "locus-beacon",
 "name": "Locus Beacon",
-"ko": "궤적의 봉화",
+"ko": "장소 신호대",
 "region": "special",
 "where": "Darkest Dungeon, quest 3",
 "options": [
@@ -8194,7 +8194,7 @@ window.DD_DATA = {
 {
 "id": "transcendent-terror",
 "name": "Transcendent Terror",
-"ko": "초월적 공포",
+"ko": "의식 너머의 공포",
 "region": "special",
 "where": "Old Road (Stygian mode only)",
 "options": [
@@ -8215,7 +8215,7 @@ window.DD_DATA = {
 {
 "id": "throbbing-cocoons-infestation",
 "name": "Throbbing Cocoons (Infestation)",
-"ko": "고동치는 고치 (감염)",
+"ko": "맥동하는 고치들 (감염)",
 "region": "special",
 "dlc": "crimson-court",
 "where": "Base dungeons (corridor) at high Crimson Court infestation",
@@ -8237,7 +8237,7 @@ window.DD_DATA = {
 {
 "id": "reliquary",
 "name": "Reliquary",
-"ko": "Reliquary",
+"ko": "성해함",
 "region": "special",
 "quest": true,
 "where": "Gather quests",
@@ -8259,7 +8259,7 @@ window.DD_DATA = {
 {
 "id": "corrupted-altar",
 "name": "Corrupted Altar",
-"ko": "Corrupted Altar",
+"ko": "오염된 제단",
 "region": "special",
 "quest": true,
 "where": "Activate quests",
@@ -8285,614 +8285,710 @@ window.DD_DATA = {
 "section": "Generic Trinkets",
 "rarity": "(Very) Common",
 "dungeon": "Warrens",
-"effect": "+4 ACC; -1 SPD"
+"effect": "+4 ACC; -1 SPD",
+"ko": "명중의 돌"
 },
 {
 "name": "Bleed Charm",
 "section": "Generic Trinkets",
 "rarity": "(Very) Common",
 "dungeon": "Weald",
-"effect": "+20% Bleed Resist; -2 DODGE"
+"effect": "+20% Bleed Resist; -2 DODGE",
+"ko": "출혈의 부적"
 },
 {
 "name": "Bleed Stone",
 "section": "Generic Trinkets",
 "rarity": "(Very) Common",
-"effect": "+15% Bleed Skill Chance; -1 SPD"
+"effect": "+15% Bleed Skill Chance; -1 SPD",
+"ko": "출혈의 돌"
 },
 {
 "name": "Blight Charm",
 "section": "Generic Trinkets",
 "rarity": "(Very) Common",
-"effect": "+20% Blight Resist; -2 DODGE"
+"effect": "+20% Blight Resist; -2 DODGE",
+"ko": "중독의 부적"
 },
 {
 "name": "Blight Stone",
 "section": "Generic Trinkets",
 "rarity": "(Very) Common",
-"effect": "+15% Blight Skill Chance; -1 SPD"
+"effect": "+15% Blight Skill Chance; -1 SPD",
+"ko": "중독의 돌"
 },
 {
 "name": "Critical Stone",
 "section": "Generic Trinkets",
 "rarity": "(Very) Common",
 "dungeon": "Warrens",
-"effect": "+3% CRIT; -1 SPD"
+"effect": "+3% CRIT; -1 SPD",
+"ko": "치명타의 돌"
 },
 {
 "name": "Debuff Charm",
 "section": "Generic Trinkets",
 "rarity": "(Very) Common",
-"effect": "+20% Debuff Resist; -2 DODGE"
+"effect": "+20% Debuff Resist; -2 DODGE",
+"ko": "약화의 부적"
 },
 {
 "name": "Debuff Stone",
 "section": "Generic Trinkets",
 "rarity": "(Very) Common",
 "dungeon": "Ruins",
-"effect": "+15% Debuff Skill Chance; -1 SPD"
+"effect": "+15% Debuff Skill Chance; -1 SPD",
+"ko": "약화의 돌"
 },
 {
 "name": "Disease Charm",
 "section": "Generic Trinkets",
 "rarity": "(Very) Common",
-"effect": "+20% Disease Resist; -2 DODGE"
+"effect": "+20% Disease Resist; -2 DODGE",
+"ko": "질병의 부적"
 },
 {
 "name": "Dodge Stone",
 "section": "Generic Trinkets",
 "rarity": "(Very) Common",
 "dungeon": "Ruins",
-"effect": "+4 DODGE; -1 SPD"
+"effect": "+4 DODGE; -1 SPD",
+"ko": "회피의 돌"
 },
 {
 "name": "Health Stone",
 "section": "Generic Trinkets",
 "rarity": "(Very) Common",
-"effect": "+10% MAX HP; -1 SPD"
+"effect": "+10% MAX HP; -1 SPD",
+"ko": "건강의 돌"
 },
 {
 "name": "Move Charm",
 "section": "Generic Trinkets",
 "rarity": "(Very) Common",
 "dungeon": "Weald",
-"effect": "+20% Move Resist; -1 SPD"
+"effect": "+20% Move Resist; -1 SPD",
+"ko": "완력의 부적"
 },
 {
 "name": "Move Stone",
 "section": "Generic Trinkets",
 "rarity": "(Very) Common",
-"effect": "+15% Move Skill Chance; -1 SPD"
+"effect": "+15% Move Skill Chance; -1 SPD",
+"ko": "완력의 돌"
 },
 {
 "name": "Protection Stone",
 "section": "Generic Trinkets",
 "rarity": "(Very) Common",
-"effect": "+5% PROT; -1 SPD"
+"effect": "+5% PROT; -1 SPD",
+"ko": "방어의 돌"
 },
 {
 "name": "Stun Charm",
 "section": "Generic Trinkets",
 "rarity": "(Very) Common",
 "dungeon": "Ruins",
-"effect": "+20% Stun Resist; -2 DODGE"
+"effect": "+20% Stun Resist; -2 DODGE",
+"ko": "기절의 부적"
 },
 {
 "name": "Stun Stone",
 "section": "Generic Trinkets",
 "rarity": "(Very) Common",
-"effect": "+10% Stun Skill Chance; -1 SPD"
+"effect": "+10% Stun Skill Chance; -1 SPD",
+"ko": "기절의 돌"
 },
 {
 "name": "Archer's Ring",
 "section": "Generic Trinkets",
 "rarity": "Common",
-"effect": "+5 ACC Ranged Skills; -1 SPD"
+"effect": "+5 ACC Ranged Skills; -1 SPD",
+"ko": "궁수의 반지"
 },
 {
 "name": "Bloodied Fetish",
 "section": "Generic Trinkets",
 "rarity": "Common",
-"effect": "+20% Blight Resist; +20% Bleed Resist; -20% Disease Resist"
+"effect": "+20% Blight Resist; +20% Bleed Resist; -20% Disease Resist",
+"ko": "핏빛 우상"
 },
 {
 "name": "Book of Intuition",
 "section": "Generic Trinkets",
 "rarity": "Common",
-"effect": "-20% Chance Party Surprised; -1 SPD"
+"effect": "-20% Chance Party Surprised; -1 SPD",
+"ko": "직관의 서"
 },
 {
 "name": "Caution Cloak",
 "section": "Generic Trinkets",
 "rarity": "Common",
 "dungeon": "Weald",
-"effect": "+10% Scouting Chance; -10 SPD on First Round"
+"effect": "+10% Scouting Chance; -10 SPD on First Round",
+"ko": "주의의 망토"
 },
 {
 "name": "Damage Stone",
 "section": "Generic Trinkets",
 "rarity": "Common",
-"effect": "+10% DMG; -4 DODGE"
+"effect": "+10% DMG; -4 DODGE",
+"ko": "피해의 돌"
 },
 {
 "name": "Dazzling Charm",
 "section": "Generic Trinkets",
 "rarity": "Common",
-"effect": "+10% Stun Skill Chance"
+"effect": "+10% Stun Skill Chance",
+"ko": "반짝이는 부적"
 },
 {
 "name": "Deteriorating Bracer",
 "section": "Generic Trinkets",
 "rarity": "Common",
 "dungeon": "Weald",
-"effect": "+10 DODGE if HP above 75%; -6 DODGE if HP below 50%"
+"effect": "+10 DODGE if HP above 75%; -6 DODGE if HP below 50%",
+"ko": "악화의 토시"
 },
 {
 "name": "Reckless Charm",
 "section": "Generic Trinkets",
 "rarity": "Common",
 "dungeon": "Weald",
-"effect": "+5 ACC; -2 DODGE"
+"effect": "+5 ACC; -2 DODGE",
+"ko": "부주의한 자의 부적"
 },
 {
 "name": "Slippery Boots",
 "section": "Generic Trinkets",
 "rarity": "Common",
-"effect": "+4 DODGE; -20% Move Resist"
+"effect": "+4 DODGE; -20% Move Resist",
+"ko": "미끄러운 신발"
 },
 {
 "name": "Snake Oil",
 "section": "Generic Trinkets",
 "rarity": "Common",
 "dungeon": "Ruins",
-"effect": "-10% Stress"
+"effect": "-10% Stress",
+"ko": "뱀기름"
 },
 {
 "name": "Speed Stone",
 "section": "Generic Trinkets",
 "rarity": "Common",
-"effect": "+1 SPD"
+"effect": "+1 SPD",
+"ko": "가속의 돌"
 },
 {
 "name": "Survival Guide",
 "section": "Generic Trinkets",
 "rarity": "Common",
-"effect": "+10% Scouting Chance; +10% Trap Disarm Chance; -1 SPD"
+"effect": "+10% Scouting Chance; +10% Trap Disarm Chance; -1 SPD",
+"ko": "생존 가이드"
 },
 {
 "name": "Warrior's Bracer",
 "section": "Generic Trinkets",
 "rarity": "Common",
-"effect": "+10% DMG Melee Skills; -4 DODGE"
+"effect": "+10% DMG Melee Skills; -4 DODGE",
+"ko": "전사의 토시"
 },
 {
 "name": "Warrior's Cap",
 "section": "Generic Trinkets",
 "rarity": "Common",
-"effect": "+5 ACC Melee Skills"
+"effect": "+5 ACC Melee Skills",
+"ko": "전사의 모자"
 },
 {
 "name": "Bleed Amulet",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
-"effect": "+20% Bleed Skill Chance; +20% Bleed Resist; -20% Blight Resist"
+"effect": "+20% Bleed Skill Chance; +20% Bleed Resist; -20% Blight Resist",
+"ko": "출혈의 목걸이"
 },
 {
 "name": "Blight Amulet",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
-"effect": "+20% Blight Skill Chance; +20% Blight Resist; -20% Bleed Resist"
+"effect": "+20% Blight Skill Chance; +20% Blight Resist; -20% Bleed Resist",
+"ko": "중독의 목걸이"
 },
 {
 "name": "Blood Charm",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
-"effect": "+30% Bleed Resist"
+"effect": "+30% Bleed Resist",
+"ko": "핏빛 부적"
 },
 {
 "name": "Bloodthirst Ring",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
-"effect": "-100% Food Consumed; +10% MAX HP; -25% Healing Received"
+"effect": "-100% Food Consumed; +10% MAX HP; -25% Healing Received",
+"ko": "유혈에 굶주린 반지"
 },
 {
 "name": "Book of Constitution",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
-"effect": "+30% Blight Resist; +30% Disease Resist; -1 SPD"
+"effect": "+30% Blight Resist; +30% Disease Resist; -1 SPD",
+"ko": "법전"
 },
 {
 "name": "Book of Holiness",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
-"effect": "-20% Stress; -10% Death Blow Resist"
+"effect": "-20% Stress; -10% Death Blow Resist",
+"ko": "성서"
 },
 {
 "name": "Book of Rage",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
 "dungeon": "Weald",
-"effect": "+20% DMG if HP below 33%; +8% CRIT if HP below 33%; -10% Bleed Resist; -10% Blight Resist"
+"effect": "+20% DMG if HP below 33%; +8% CRIT if HP below 33%; -10% Bleed Resist; -10% Blight Resist",
+"ko": "분노의 서"
 },
 {
 "name": "Book of Relaxation",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
-"effect": "-10% Stress; +4 ACC; -4 DODGE"
+"effect": "-10% Stress; +4 ACC; -4 DODGE",
+"ko": "안락의 서"
 },
 {
 "name": "Camouflage Cloak",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
-"effect": "+15 DODGE if Torch above 75; -20% Stun Resist"
+"effect": "+15 DODGE if Torch above 75; -20% Stun Resist",
+"ko": "은신의 망토"
 },
 {
 "name": "Calming Crystal",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
 "dungeon": "Ruins",
-"effect": "-15% Stress; -1 SPD"
+"effect": "-15% Stress; -1 SPD",
+"ko": "안정의 수정"
 },
 {
 "name": "Chirurgeon's Charm",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
-"effect": "+15% Healing Skills"
+"effect": "+15% Healing Skills",
+"ko": "외과의의 부적"
 },
 {
 "name": "Dark Bracer",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
-"effect": "+8% CRIT if Torch below 26; +5 DODGE if Torch below 51; -10% DMG if Torch above 51"
+"effect": "+8% CRIT if Torch below 26; +5 DODGE if Torch below 51; -10% DMG if Torch above 51",
+"ko": "어둠의 팔찌"
 },
 {
 "name": "Debuff Amulet",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
-"effect": "+30% Debuff Skill Chance; +30% Debuff Resist; -4 DODGE"
+"effect": "+30% Debuff Skill Chance; +30% Debuff Resist; -4 DODGE",
+"ko": "약화의 목걸이"
 },
 {
 "name": "Gambler's Charm",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
-"effect": "+15% MAX HP; -10% Death Blow Resist"
+"effect": "+15% MAX HP; -10% Death Blow Resist",
+"ko": "도박사의 부적"
 },
 {
 "name": "Heavy Boots",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
-"effect": "+40% Move Resist; +20% PROT; -2 SPD"
+"effect": "+40% Move Resist; +20% PROT; -2 SPD",
+"ko": "무거운 장화"
 },
 {
 "name": "Life Crystal",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
-"effect": "+20% MAX HP; -1 SPD"
+"effect": "+20% MAX HP; -1 SPD",
+"ko": "생명의 수정"
 },
 {
 "name": "Move Amulet",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
-"effect": "+20% Move Skill Chance; +30% Move Resist; -10% Debuff Resist"
+"effect": "+20% Move Skill Chance; +30% Move Resist; -10% Debuff Resist",
+"ko": "완력의 목걸이"
 },
 {
 "name": "Seer Stone",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
 "dungeon": "Ruins",
-"effect": "+15% Scouting Chance; -1 SPD"
+"effect": "+15% Scouting Chance; -1 SPD",
+"ko": "감시자의 돌"
 },
 {
 "name": "Shimmering Cloak",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
 "dungeon": "Ruins",
-"effect": "+8 DODGE; -33% Healing Received"
+"effect": "+8 DODGE; -33% Healing Received",
+"ko": "희미하게 빛나는 망토"
 },
 {
 "name": "Solar Bracer",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
 "dungeon": "Warrens",
-"effect": "+4% CRIT if Torch above 75; +5 DODGE if Torch above 75; -5% CRIT if Torch below 50; -6 DODGE if Torch below 51"
+"effect": "+4% CRIT if Torch above 75; +5 DODGE if Torch above 75; -5% CRIT if Torch below 50; -6 DODGE if Torch below 51",
+"ko": "태양 팔찌"
 },
 {
 "name": "Steady Bracer",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
-"effect": "+10 ACC Ranged Skills; -2 DODGE"
+"effect": "+10 ACC Ranged Skills; -2 DODGE",
+"ko": "확고함의 토시"
 },
 {
 "name": "Stun Amulet",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
-"effect": "+10% Stun Skill Chance; +20% Stun Resist; -4 DODGE"
+"effect": "+10% Stun Skill Chance; +20% Stun Resist; -4 DODGE",
+"ko": "기절의 목걸이"
 },
 {
 "name": "Surgical Gloves",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
 "dungeon": "Warrens",
-"effect": "+8% CRIT Melee Skills; +5 ACC Melee Skills; -20% Move Resist; -10% Debuff Resist"
+"effect": "+8% CRIT Melee Skills; +5 ACC Melee Skills; -20% Move Resist; -10% Debuff Resist",
+"ko": "수술 장갑"
 },
 {
 "name": "Swift Cloak",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
-"effect": "+2 SPD; -20% Move Resist"
+"effect": "+2 SPD; -20% Move Resist",
+"ko": "신속의 망토"
 },
 {
 "name": "Tenacity Ring",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
 "dungeon": "Ruins",
-"effect": "+10% Death Blow Resist; +5 DODGE; -5% CRIT"
+"effect": "+10% Death Blow Resist; +5 DODGE; -5% CRIT",
+"ko": "끈기의 반지"
 },
 {
 "name": "Worrystone",
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
-"effect": "+10% Virtue Chance; -10% Stress; -1 SPD"
+"effect": "+10% Virtue Chance; -10% Stress; -1 SPD",
+"ko": "신경의 돌"
 },
 {
 "name": "Beast Slayer's Ring",
 "section": "Generic Trinkets",
 "rarity": "Rare",
-"effect": "+25% DMG vs Beast; -8 DODGE"
+"effect": "+25% DMG vs Beast; -8 DODGE",
+"ko": "야수 사냥꾼의 반지"
 },
 {
 "name": "Berserk Charm",
 "section": "Generic Trinkets",
 "rarity": "Rare",
 "dungeon": "Warrens",
-"effect": "+3 SPD; +15% DMG; +15% Stress; -5 ACC; -10% Virtue Chance"
+"effect": "+3 SPD; +15% DMG; +15% Stress; -5 ACC; -10% Virtue Chance",
+"ko": "광전사의 부적"
 },
 {
 "name": "Brawler's Gloves",
 "section": "Generic Trinkets",
 "rarity": "Rare",
-"effect": "+25% DMG if in position 1; -5% CRIT; -1 SPD"
+"effect": "+25% DMG if in position 1; -5% CRIT; -1 SPD",
+"ko": "싸움꾼의 장갑"
 },
 {
 "name": "Dark Crown",
 "section": "Generic Trinkets",
 "rarity": "Rare",
 "dungeon": "Weald",
-"effect": "-25% Stress if Torch below 26; +15% Virtue Chance if Torch below 26"
+"effect": "-25% Stress if Torch below 26; +15% Virtue Chance if Torch below 26",
+"ko": "어둠의 왕관"
 },
 {
 "name": "Eldritch Slayer's Ring",
 "section": "Generic Trinkets",
 "rarity": "Rare",
-"effect": "+25% DMG vs Eldritch; -8 DODGE"
+"effect": "+25% DMG vs Eldritch; -8 DODGE",
+"ko": "이물잡이의 반지"
 },
 {
 "name": "Fasting Seal",
 "section": "Generic Trinkets",
 "rarity": "Rare",
 "dungeon": "Warrens",
-"effect": "-100% Food Consumed; -100% DMG Inflicted When Starving; +5 DODGE"
+"effect": "-100% Food Consumed; -100% DMG Inflicted When Starving; +5 DODGE",
+"ko": "허기의 봉인"
 },
 {
 "name": "Feather Crystal",
 "section": "Generic Trinkets",
 "rarity": "Rare",
-"effect": "+2 SPD; +8 DODGE; -20% Stun Resist; -20% Move Resist"
+"effect": "+2 SPD; +8 DODGE; -20% Stun Resist; -20% Move Resist",
+"ko": "크리스탈 깃털"
 },
 {
 "name": "Man Slayer's Ring",
 "section": "Generic Trinkets",
 "rarity": "Rare",
-"effect": "+25% DMG vs Human; -8 DODGE"
+"effect": "+25% DMG vs Human; -8 DODGE",
+"ko": "인간 사냥꾼의 반지"
 },
 {
 "name": "Moon Cloak",
 "section": "Generic Trinkets",
 "rarity": "Rare",
-"effect": "+15% PROT if Torch below 26; +10 DODGE if Torch below 26; +10% Stress"
+"effect": "+15% PROT if Torch below 26; +10 DODGE if Torch below 26; +10% Stress",
+"ko": "달빛 망토"
 },
 {
 "name": "Moon Ring",
 "section": "Generic Trinkets",
 "rarity": "Rare",
-"effect": "+15% DMG if Torch below 26; +10 ACC if Torch below 26; +10% Stress"
+"effect": "+15% DMG if Torch below 26; +10 ACC if Torch below 26; +10% Stress",
+"ko": "달의 반지"
 },
 {
 "name": "Quick Draw Charm",
 "section": "Generic Trinkets",
 "rarity": "Rare",
-"effect": "+8 SPD on First Round; +12% CRIT on First Round; -3 SPD after First Round"
+"effect": "+8 SPD on First Round; +12% CRIT on First Round; -3 SPD after First Round",
+"ko": "신속한 손놀림의 부적"
 },
 {
 "name": "Recovery Charm",
 "section": "Generic Trinkets",
 "rarity": "Rare",
-"effect": "+40% Healing Received"
+"effect": "+40% Healing Received",
+"ko": "회복의 부적"
 },
 {
 "name": "Sniper's Ring",
 "section": "Generic Trinkets",
 "rarity": "Rare",
-"effect": "+15 ACC if in position 4; +4% CRIT if in position 4; -2 SPD"
+"effect": "+15 ACC if in position 4; +4% CRIT if in position 4; -2 SPD",
+"ko": "저격수의 반지"
 },
 {
 "name": "Solar Crown",
 "section": "Generic Trinkets",
 "rarity": "Rare",
-"effect": "-20% Stress if Torch above 75"
+"effect": "-20% Stress if Torch above 75",
+"ko": "태양 왕관"
 },
 {
 "name": "Sun Cloak",
 "section": "Generic Trinkets",
 "rarity": "Rare",
-"effect": "+5% PROT if Torch above 75; +10 DODGE if Torch above 75; +10% Stress"
+"effect": "+5% PROT if Torch above 75; +10 DODGE if Torch above 75; +10% Stress",
+"ko": "태양 망토"
 },
 {
 "name": "Sun Ring",
 "section": "Generic Trinkets",
 "rarity": "Rare",
-"effect": "+10% DMG if Torch above 75; +5 ACC if Torch above 75; +10% Stress"
+"effect": "+10% DMG if Torch above 75; +5 ACC if Torch above 75; +10% Stress",
+"ko": "태양 반지"
 },
 {
 "name": "Unholy Slayer's Ring",
 "section": "Generic Trinkets",
 "rarity": "Rare",
-"effect": "+25% DMG vs Unholy; -8 DODGE"
+"effect": "+25% DMG vs Unholy; -8 DODGE",
+"ko": "불경 사냥꾼의 반지"
 },
 {
 "name": "Book of Sanity",
 "section": "Generic Trinkets",
 "rarity": "Very Rare",
-"effect": "-20% Stress"
+"effect": "-20% Stress",
+"ko": "인성의 서"
 },
 {
 "name": "Cleansing Crystal",
 "section": "Generic Trinkets",
 "rarity": "Very Rare",
 "dungeon": "Warrens",
-"effect": "+40% Blight Resist; +40% Bleed Resist; +40% Debuff Resist; -15% Blight Skill Chance; -15% Bleed Skill Chance; -15% Debuff Skill Chance"
+"effect": "+40% Blight Resist; +40% Bleed Resist; +40% Debuff Resist; -15% Blight Skill Chance; -15% Bleed Skill Chance; -15% Debuff Skill Chance",
+"ko": "정화의 수정"
 },
 {
 "name": "Ethereal Crucifix",
 "section": "Generic Trinkets",
 "rarity": "Very Rare",
 "effect": "+25% DMG vs Eldritch; +30% Bleed Resist; -20% MAX HP",
-"notes": "The player can only have one of this trinket in their inventory."
+"notes": "The player can only have one of this trinket in their inventory.",
+"ko": "천상의 십자가상"
 },
 {
 "name": "Focus Ring",
 "section": "Generic Trinkets",
 "rarity": "Very Rare",
-"effect": "+10 ACC; +5% CRIT; -8 DODGE"
+"effect": "+10 ACC; +5% CRIT; -8 DODGE",
+"ko": "집중의 반지"
 },
 {
 "name": "Fortifying Garlic",
 "section": "Generic Trinkets",
 "rarity": "Very Rare",
 "effect": "+33% Blight Resist; +33% Bleed Resist; +33% Disease Resist",
-"notes": "The player can only have one of this trinket in their inventory."
+"notes": "The player can only have one of this trinket in their inventory.",
+"ko": "독한 마늘"
 },
 {
 "name": "Hero's Ring",
 "section": "Generic Trinkets",
 "rarity": "Very Rare",
-"effect": "+25% Virtue Chance"
+"effect": "+25% Virtue Chance",
+"ko": "영웅의 반지"
 },
 {
 "name": "Legendary Bracer",
 "section": "Generic Trinkets",
 "rarity": "Very Rare",
-"effect": "+20% DMG; -1 SPD; +10% Stress"
+"effect": "+20% DMG; -1 SPD; +10% Stress",
+"ko": "전설의 팔찌"
 },
 {
 "name": "Martyr's Seal",
 "section": "Generic Trinkets",
 "rarity": "Very Rare",
-"effect": "+60% DMG at Death's Door; +14% CRIT at Death's Door; +12% Death Blow Resist; +15% MAX HP"
+"effect": "+60% DMG at Death's Door; +14% CRIT at Death's Door; +12% Death Blow Resist; +15% MAX HP",
+"ko": "순교자의 봉인"
 },
 {
 "name": "Tough Ring",
 "section": "Generic Trinkets",
 "rarity": "Very Rare",
-"effect": "+10% PROT; +15% MAX HP; -15% DMG; +10% Stress"
+"effect": "+10% PROT; +15% MAX HP; -15% DMG; +10% Stress",
+"ko": "강인함의 반지"
 },
 {
 "name": "Lock of Patience",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Abomination",
-"effect": "+10% Virtue Chance"
+"effect": "+10% Virtue Chance",
+"ko": "인내의 자물쇠"
 },
 {
 "name": "Padlock of Transference",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Abomination",
-"effect": "+20% Stun Skill Chance; +20% Blight Skill Chance"
+"effect": "+20% Stun Skill Chance; +20% Blight Skill Chance",
+"ko": "전환의 자물쇠"
 },
 {
 "name": "Protective Padlock",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Abomination",
-"effect": "+15% PROT; -1 SPD"
+"effect": "+15% PROT; -1 SPD",
+"ko": "보호의 자물쇠"
 },
 {
 "name": "Lock of Fury",
 "section": "Hero Trinkets",
 "rarity": "Rare",
 "class": "Abomination",
-"effect": "+10% DMG; +3 SPD; -10% MAX HP"
+"effect": "+10% DMG; +3 SPD; -10% MAX HP",
+"ko": "분노의 자물쇠"
 },
 {
 "name": "Restraining Padlock",
 "section": "Hero Trinkets",
 "rarity": "Very Rare",
 "class": "Abomination",
-"effect": "Transform: -40% Stress Inflicted on Party; -40% Transformation Stress"
+"effect": "Transform: -40% Stress Inflicted on Party; -40% Transformation Stress",
+"ko": "억제의 자물쇠"
 },
 {
 "name": "Bag of Marbles",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Antiquarian",
-"effect": "+10 DODGE"
+"effect": "+10 DODGE",
+"ko": "구슬주머니"
 },
 {
 "name": "Bloodcourse Medallion",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Antiquarian",
-"effect": "+33% Healing Received"
+"effect": "+33% Healing Received",
+"ko": "혈관 메달"
 },
 {
 "name": "Carapace Idol",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Antiquarian",
-"effect": "+25% PROT"
+"effect": "+25% PROT",
+"ko": "등딱지 우상"
 },
 {
 "name": "Fleet Florin",
 "section": "Hero Trinkets",
 "rarity": "Rare",
 "class": "Antiquarian",
-"effect": "+4 SPD; +20% Debuff Skill Chance"
+"effect": "+4 SPD; +20% Debuff Skill Chance",
+"ko": "민첩의 주화"
 },
 {
 "name": "Candle of Life",
 "section": "Hero Trinkets",
 "rarity": "Very Rare",
 "class": "Antiquarian",
-"effect": "+50% Healing Skills; +15% MAX HP"
+"effect": "+50% Healing Skills; +15% MAX HP",
+"ko": "생명의 촛대"
 },
 {
 "name": "Sturdy Greaves",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Arbalest",
-"effect": "+30% Move Resist; +30% Move Skill Chance; -1 SPD"
+"effect": "+30% Move Resist; +30% Move Skill Chance; -1 SPD",
+"ko": "튼튼한 각반"
 },
 {
 "name": "Vengeful Greaves",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Arbalest",
-"effect": "+3% CRIT"
+"effect": "+3% CRIT",
+"ko": "복수의 각반"
 },
 {
 "name": "Medic's Greaves",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Arbalest",
-"effect": "+33% Healing Skills"
+"effect": "+33% Healing Skills",
+"ko": "위생병의 각반"
 },
 {
 "name": "Bull's Eye Bandana",
 "section": "Hero Trinkets",
 "rarity": "Rare",
 "class": "Arbalest",
-"effect": "+8 ACC; +5% CRIT; -4 DODGE"
+"effect": "+8 ACC; +5% CRIT; -4 DODGE",
+"ko": "백발백중의 두건"
 },
 {
 "name": "Wrathful Bandana",
@@ -8900,28 +8996,32 @@ window.DD_DATA = {
 "rarity": "Very Rare",
 "class": "Arbalest",
 "dungeon": "Warrens",
-"effect": "+25% DMG if in position 4; +30% Debuff Skill Chance; -50% Healing Skills"
+"effect": "+25% DMG if in position 4; +30% Debuff Skill Chance; -50% Healing Skills",
+"ko": "분노의 두건"
 },
 {
 "name": "Agility Talon",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Bounty Hunter",
-"effect": "+1 SPD; +4 DODGE"
+"effect": "+1 SPD; +4 DODGE",
+"ko": "민첩의 갈퀴"
 },
 {
 "name": "Unmovable Helmet",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Bounty Hunter",
-"effect": "+30% Move Resist; +20% Move Skill Chance"
+"effect": "+30% Move Resist; +20% Move Skill Chance",
+"ko": "부동의 투구"
 },
 {
 "name": "Camper's Helmet",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Bounty Hunter",
-"effect": "+20% Stress Heal Received while Camping; +10% Scouting Chance"
+"effect": "+20% Stress Heal Received while Camping; +10% Scouting Chance",
+"ko": "야영자의 투구"
 },
 {
 "name": "Hunter's Talons",
@@ -8930,133 +9030,152 @@ window.DD_DATA = {
 "class": "Bounty Hunter",
 "dungeon": "Warrens",
 "effect": "+6% CRIT; +10 ACC; +50% Food Consumed",
-"notes": "Increases maximum food eaten at camp by 1, as compared to 2 with +100% Food Consumed."
+"notes": "Increases maximum food eaten at camp by 1, as compared to 2 with +100% Food Consumed.",
+"ko": "사냥꾼의 갈퀴"
 },
 {
 "name": "Wounding Helmet",
 "section": "Hero Trinkets",
 "rarity": "Very Rare",
 "class": "Bounty Hunter",
-"effect": "+25% DMG Melee Skills; -25% Move Skill Chance; -20% Stun Skill Chance"
+"effect": "+25% DMG Melee Skills; -25% Move Skill Chance; -20% Stun Skill Chance",
+"ko": "부상의 투구"
 },
 {
 "name": "Defender's Seal",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Crusader",
-"effect": "+5% PROT; -3% CRIT"
+"effect": "+5% PROT; -3% CRIT",
+"ko": "방어자의 봉인"
 },
 {
 "name": "Knight's Crest",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Crusader",
-"effect": "+10% MAX HP"
+"effect": "+10% MAX HP",
+"ko": "기사의 문장"
 },
 {
 "name": "Swordsman's Crest",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Crusader",
-"effect": "+10% DMG Melee Skills; -50% Healing Skills"
+"effect": "+10% DMG Melee Skills; -50% Healing Skills",
+"ko": "검사의 문장"
 },
 {
 "name": "Paralyzer's Crest",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Crusader",
-"effect": "+20% Stun Skill Chance; -2 DODGE"
+"effect": "+20% Stun Skill Chance; -2 DODGE",
+"ko": "마비사의 문장"
 },
 {
 "name": "Commander's Orders",
 "section": "Hero Trinkets",
 "rarity": "Rare",
 "class": "Crusader",
-"effect": "+15% Stress Heal Received; +33% Healing Skills; -10% DMG"
+"effect": "+15% Stress Heal Received; +33% Healing Skills; -10% DMG",
+"ko": "지휘명령서"
 },
 {
 "name": "Holy Orders",
 "section": "Hero Trinkets",
 "rarity": "Very Rare",
 "class": "Crusader",
-"effect": "+15% Virtue Chance; -20% Stress; +12% Death Blow Resist; -20% Blight Resist; -20% Bleed Resist"
+"effect": "+15% Virtue Chance; -20% Stress; +12% Death Blow Resist; -20% Blight Resist; -20% Bleed Resist",
+"ko": "거룩한 사명"
 },
 {
 "name": "Steel-tip Boots",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Duelist",
-"effect": "+10% Stun Skill Chance; +4% CRIT if in mode Aggressive"
+"effect": "+10% Stun Skill Chance; +4% CRIT if in mode Aggressive",
+"ko": "철테 두른 장화"
 },
 {
 "name": "Gilded Mantle",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Duelist",
-"effect": "Crits Received Chance: -6%; Crits Received Chance: -6% while Marked; +10 DODGE while Marked"
+"effect": "Crits Received Chance: -6%; Crits Received Chance: -6% while Marked; +10 DODGE while Marked",
+"ko": "금박 망토"
 },
 {
 "name": "Blade Oil",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Duelist",
-"effect": "+4% CRT Melee Skills; On Monster Kill: Buff Self: Next Riposte: +100% CRT"
+"effect": "+4% CRT Melee Skills; On Monster Kill: Buff Self: Next Riposte: +100% CRT",
+"ko": "동백 기름"
 },
 {
 "name": "Razor Hilt",
 "section": "Hero Trinkets",
 "rarity": "Rare",
 "class": "Duelist",
-"effect": "Armor Piercing: +100% vs Bleeding; -20% Bleed Resist; On Riposte Hit: Bleed (130% base) 2 pts/rd for 2 rds; On Riposte Hit: Debuff Target: Crits Received Chance: +7% (130% base)"
+"effect": "Armor Piercing: +100% vs Bleeding; -20% Bleed Resist; On Riposte Hit: Bleed (130% base) 2 pts/rd for 2 rds; On Riposte Hit: Debuff Target: Crits Received Chance: +7% (130% base)",
+"ko": "면도날 힐트"
 },
 {
 "name": "Champion's Mantle",
 "section": "Hero Trinkets",
 "rarity": "Very Rare",
 "class": "Duelist",
-"effect": "+20% DMG if in position 2; +20% DMG if in position 4; -10 DODGE if in position 1; -10 DODGE if in position 3; On Attack Hit: Self: Activates Riposte"
+"effect": "+20% DMG if in position 2; +20% DMG if in position 4; -10 DODGE if in position 1; -10 DODGE if in position 3; On Attack Hit: Self: Activates Riposte",
+"ko": "챔피언의 망토"
 },
 {
 "name": "Heartburst Hood",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Flagellant",
-"effect": "+4 SPD if HP below 40%"
+"effect": "+4 SPD if HP below 40%",
+"ko": "심장파열 두건"
 },
 {
 "name": "Resurrection's Collar",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Flagellant",
-"effect": "+33% Healing Skills; -15% Bleed Skill Chance"
+"effect": "+33% Healing Skills; -15% Bleed Skill Chance",
+"ko": "부활의 목줄"
 },
 {
 "name": "Punishment's Hood",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Flagellant",
-"effect": "+20% Bleed Skill Chance; -20% Healing Skills; +15% DMG if HP below 40%"
+"effect": "+20% Bleed Skill Chance; -20% Healing Skills; +15% DMG if HP below 40%",
+"ko": "형벌의 두건"
 },
 {
 "name": "Suffering's Collar",
 "section": "Hero Trinkets",
 "rarity": "Rare",
 "class": "Flagellant",
-"effect": "+20% Bleed Resist if HP below 40%; +20% Blight Resist if HP below 40%; +10% MAX HP"
+"effect": "+20% Bleed Resist if HP below 40%; +20% Blight Resist if HP below 40%; +10% MAX HP",
+"ko": "고통의 목걸이"
 },
 {
 "name": "Eternity's Collar",
 "section": "Hero Trinkets",
 "rarity": "Very Rare",
 "class": "Flagellant",
-"effect": "+10% Death Blow Resist; +20 DODGE at Death's Door; +20% DMG if Stress above 85"
+"effect": "+10% Death Blow Resist; +20 DODGE at Death's Door; +20% DMG if Stress above 85",
+"ko": "영겁의 목걸이"
 },
 {
 "name": "Quickening Satchel",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Grave Robber",
-"effect": "+2 SPD"
+"effect": "+2 SPD",
+"ko": "신속의 가방"
 },
 {
 "name": "Sickening Satchel",
@@ -9070,14 +9189,16 @@ window.DD_DATA = {
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Grave Robber",
-"effect": "+25% Blight Skill Chance; +1 SPD; -4 DODGE"
+"effect": "+25% Blight Skill Chance; +1 SPD; -4 DODGE",
+"ko": "중독의 가방"
 },
 {
 "name": "Lucky Talisman",
 "section": "Hero Trinkets",
 "rarity": "Rare",
 "class": "Grave Robber",
-"effect": "+12 DODGE; +10 ACC Ranged Skills; +10% Stress"
+"effect": "+12 DODGE; +10 ACC Ranged Skills; +10% Stress",
+"ko": "행운의 부적"
 },
 {
 "name": "Raider's Talisman",
@@ -9085,14 +9206,16 @@ window.DD_DATA = {
 "rarity": "Very Rare",
 "class": "Grave Robber",
 "dungeon": "Warrens",
-"effect": "+5% CRIT; +30% Trap Disarm Chance; +2 SPD; +15% Scouting Chance; -10% MAX HP"
+"effect": "+5% CRIT; +30% Trap Disarm Chance; +2 SPD; +15% Scouting Chance; -10% MAX HP",
+"ko": "약탈자의 부적"
 },
 {
 "name": "Bleeding Pendant",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Hellion",
-"effect": "+15% Bleed Skill Chance"
+"effect": "+15% Bleed Skill Chance",
+"ko": "출혈의 펜던트"
 },
 {
 "name": "Selfish Pendant",
@@ -9100,63 +9223,72 @@ window.DD_DATA = {
 "rarity": "Common",
 "class": "Hellion",
 "dungeon": "Weald",
-"effect": "-15% Stress"
+"effect": "-15% Stress",
+"ko": "이기심의 목걸이"
 },
 {
 "name": "Double-Edged Pendant",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Hellion",
-"effect": "+15% MAX HP; -20% Stun Resist"
+"effect": "+15% MAX HP; -20% Stun Resist",
+"ko": "양날의 목걸이"
 },
 {
 "name": "Heaven's Hairpin",
 "section": "Hero Trinkets",
 "rarity": "Rare",
 "class": "Hellion",
-"effect": "-25% Stress if Torch above 75; +10 ACC if Torch above 75"
+"effect": "-25% Stress if Torch above 75; +10 ACC if Torch above 75",
+"ko": "천국의 머리핀"
 },
 {
 "name": "Hell's Hairpin",
 "section": "Hero Trinkets",
 "rarity": "Very Rare",
 "class": "Hellion",
-"effect": "+10% CRIT if Torch below 25; +15 ACC if Torch below 25; -10% Debuff Resist; -10% Bleed Resist"
+"effect": "+10% CRIT if Torch below 25; +15 ACC if Torch below 25; -10% Debuff Resist; -10% Bleed Resist",
+"ko": "지옥의 머리핀"
 },
 {
 "name": "Drifter's Buckle",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Highwayman",
-"effect": "+10% Trap Disarm Chance; +4 DODGE; -5% Stress Heal Received"
+"effect": "+10% Trap Disarm Chance; +4 DODGE; -5% Stress Heal Received",
+"ko": "방랑자의 허리띠"
 },
 {
 "name": "Flashfire Gunpowder",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Highwayman",
-"effect": "+10% DMG Ranged Skills; -20% Stun Resist"
+"effect": "+10% DMG Ranged Skills; -20% Stun Resist",
+"ko": "섬광의 화약"
 },
 {
 "name": "Stalwart Buckle",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Highwayman",
-"effect": "+5% CRIT; +5% Stress; -3% Virtue Chance"
+"effect": "+5% CRIT; +5% Stress; -3% Virtue Chance",
+"ko": "튼튼한 버클"
 },
 {
 "name": "Dodgy Sheath",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Highwayman",
-"effect": "+8 DODGE; +1 SPD; -10 ACC Ranged Skills"
+"effect": "+8 DODGE; +1 SPD; -10 ACC Ranged Skills",
+"ko": "회피의 칼집"
 },
 {
 "name": "Sharpening Sheath",
 "section": "Hero Trinkets",
 "rarity": "Rare",
 "class": "Highwayman",
-"effect": "+7% CRIT Melee Skills; +40% Bleed Skill Chance; -1 SPD"
+"effect": "+7% CRIT Melee Skills; +40% Bleed Skill Chance; -1 SPD",
+"ko": "예리함의 칼집"
 },
 {
 "name": "Gunslinger's Buckle",
@@ -9164,14 +9296,16 @@ window.DD_DATA = {
 "rarity": "Very Rare",
 "class": "Highwayman",
 "dungeon": "Ruins",
-"effect": "+20% DMG Ranged Skills; +15 ACC Ranged Skills; -10% DMG Melee Skills; -5% CRIT Melee Skills"
+"effect": "+20% DMG Ranged Skills; +15 ACC Ranged Skills; -10% DMG Melee Skills; -5% CRIT Melee Skills",
+"ko": "총잡이의 버클"
 },
 {
 "name": "Agility Whistle",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Houndmaster",
-"effect": "+4 DODGE; +1 SPD; -20% Debuff Resist"
+"effect": "+4 DODGE; +1 SPD; -20% Debuff Resist",
+"ko": "민첩의 호각"
 },
 {
 "name": "Scouting Whistle",
@@ -9179,21 +9313,24 @@ window.DD_DATA = {
 "rarity": "Common",
 "class": "Houndmaster",
 "effect": "+20% Scouting Chance if Torch below 51; +20% Trap Disarm Chance",
-"notes": "With above 75 light, the Scouting bonus is +15%, while below 51 has no bonus (thus the scouting bonus is a net +5% compared to high light)."
+"notes": "With above 75 light, the Scouting bonus is +15%, while below 51 has no bonus (thus the scouting bonus is a net +5% compared to high light).",
+"ko": "정찰 호각"
 },
 {
 "name": "Cudgel Weight",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Houndmaster",
-"effect": "+25% Stun Skill Chance; -1 SPD"
+"effect": "+25% Stun Skill Chance; -1 SPD",
+"ko": "무거운 곤봉"
 },
 {
 "name": "Protective Collar",
 "section": "Hero Trinkets",
 "rarity": "Rare",
 "class": "Houndmaster",
-"effect": "+12 DODGE; -15% DMG"
+"effect": "+12 DODGE; -15% DMG",
+"ko": "보호의 목걸이"
 },
 {
 "name": "Spiked Collar",
@@ -9201,77 +9338,88 @@ window.DD_DATA = {
 "rarity": "Very Rare",
 "class": "Houndmaster",
 "dungeon": "Warrens",
-"effect": "+20% DMG; +30% Bleed Skill Chance; -50% Healing Skills; -20% Healing Received"
+"effect": "+20% DMG; +30% Bleed Skill Chance; -50% Healing Skills; -20% Healing Received",
+"ko": "징 박힌 목걸이"
 },
 {
 "name": "Bloody Dice",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Jester",
-"effect": "+30% Bleed Skill Chance; -10% Bleed Resist"
+"effect": "+30% Bleed Skill Chance; -10% Bleed Resist",
+"ko": "핏빛 주사위"
 },
 {
 "name": "Lucky Dice",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Jester",
-"effect": "+4 ACC; +4 DODGE"
+"effect": "+4 ACC; +4 DODGE",
+"ko": "행운의 주사위"
 },
 {
 "name": "Critical Dice",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Jester",
-"effect": "+7% CRIT"
+"effect": "+7% CRIT",
+"ko": "치명타의 주사위"
 },
 {
 "name": "Bright Tambourine",
 "section": "Hero Trinkets",
 "rarity": "Rare",
 "class": "Jester",
-"effect": "+20% Stress Skills; -25% Stress if Torch above 75; +15% Stress if Torch below 51"
+"effect": "+20% Stress Skills; -25% Stress if Torch above 75; +15% Stress if Torch below 51",
+"ko": "빛의 탬버린"
 },
 {
 "name": "Dark Tambourine",
 "section": "Hero Trinkets",
 "rarity": "Very Rare",
 "class": "Jester",
-"effect": "+12% Death Blow Resist; -25% Stress if Torch below 26; +10% Virtue Chance if Torch below 26"
+"effect": "+12% Death Blow Resist; -25% Stress if Torch below 26; +10% Virtue Chance if Torch below 26",
+"ko": "어둠의 탬버린"
 },
 {
 "name": "Healing Armlet",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Leper",
-"effect": "+20% Healing Received"
+"effect": "+20% Healing Received",
+"ko": "치유의 팔 보호대"
 },
 {
 "name": "Redemption Armlet",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Leper",
-"effect": "+15% DMG if in position 1; -3% Virtue Chance"
+"effect": "+15% DMG if in position 1; -3% Virtue Chance",
+"ko": "참회의 팔찌"
 },
 {
 "name": "Fortunate Armlet",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Leper",
-"effect": "+8 ACC; +3% CRIT; +10% Stress"
+"effect": "+8 ACC; +3% CRIT; +10% Stress",
+"ko": "행운의 팔찌"
 },
 {
 "name": "Immunity Mask",
 "section": "Hero Trinkets",
 "rarity": "Rare",
 "class": "Leper",
-"effect": "+40% Stun Resist; +30% Blight Resist; +30% Bleed Resist; -10% MAX HP"
+"effect": "+40% Stun Resist; +30% Blight Resist; +30% Bleed Resist; -10% MAX HP",
+"ko": "면역의 가면"
 },
 {
 "name": "Berserk Mask",
 "section": "Hero Trinkets",
 "rarity": "Very Rare",
 "class": "Leper",
-"effect": "+8% CRIT; +3 SPD; -10% Virtue Chance; -33% Healing Received"
+"effect": "+8% CRIT; +3 SPD; -10% Virtue Chance; -33% Healing Received",
+"ko": "광전사의 가면"
 },
 {
 "name": "Cleansing Eyepatch",
@@ -9279,14 +9427,16 @@ window.DD_DATA = {
 "rarity": "Common",
 "class": "Man-at-Arms",
 "dungeon": "Weald",
-"effect": "+30% Blight Resist; +20% Disease Resist; -2 DODGE"
+"effect": "+30% Blight Resist; +20% Disease Resist; -2 DODGE",
+"ko": "정화된 안대"
 },
 {
 "name": "Sly Eyepatch",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Man-at-Arms",
-"effect": "+4 DODGE; -10% Stun Resist; -10% Move Resist"
+"effect": "+4 DODGE; -10% Stun Resist; -10% Move Resist",
+"ko": "교활한 안대"
 },
 {
 "name": "Longevity Eyepatch",
@@ -9300,42 +9450,48 @@ window.DD_DATA = {
 "section": "Hero Trinkets",
 "rarity": "Rare",
 "class": "Man-at-Arms",
-"effect": "+40% Move Skill Chance; +30% Stun Skill Chance; -15% DMG"
+"effect": "+40% Move Skill Chance; +30% Stun Skill Chance; -15% DMG",
+"ko": "성벽 방패"
 },
 {
 "name": "Guardian's Shield",
 "section": "Hero Trinkets",
 "rarity": "Very Rare",
 "class": "Man-at-Arms",
-"effect": "+10% PROT if in position 4; +50% Healing Received if in position 4; +10 DODGE if in position 4"
+"effect": "+10% PROT if in position 4; +50% Healing Received if in position 4; +10 DODGE if in position 4",
+"ko": "수호자의 방패"
 },
 {
 "name": "Sturdy Boots",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Musketeer",
-"effect": "+30% Move Resist; +30% Move Skill Chance; -1 SPD"
+"effect": "+30% Move Resist; +30% Move Skill Chance; -1 SPD",
+"ko": "튼튼한 신발"
 },
 {
 "name": "Vengeful Boots",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Musketeer",
-"effect": "+3% CRIT"
+"effect": "+3% CRIT",
+"ko": "복수의 신발"
 },
 {
 "name": "Medic's Boots",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Musketeer",
-"effect": "+33% Healing Skills"
+"effect": "+33% Healing Skills",
+"ko": "의무병의 신발"
 },
 {
 "name": "Bull's Eye Hat",
 "section": "Hero Trinkets",
 "rarity": "Rare",
 "class": "Musketeer",
-"effect": "+8 ACC; +5% CRIT; -4 DODGE"
+"effect": "+8 ACC; +5% CRIT; -4 DODGE",
+"ko": "명중의 모자"
 },
 {
 "name": "Wrathful Hat",
@@ -9343,84 +9499,96 @@ window.DD_DATA = {
 "rarity": "Very Rare",
 "class": "Musketeer",
 "dungeon": "Warrens",
-"effect": "+25% DMG if in position 4; +30% Debuff Skill Chance; -50% Healing Skills"
+"effect": "+25% DMG if in position 4; +30% Debuff Skill Chance; -50% Healing Skills",
+"ko": "분노의 모자"
 },
 {
 "name": "Eldritch Killing Incense",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Occultist",
-"effect": "+6% CRIT vs Eldritch; +15% DMG vs Eldritch"
+"effect": "+6% CRIT vs Eldritch; +15% DMG vs Eldritch",
+"ko": "이물잡이의 향료"
 },
 {
 "name": "Evasion Incense",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Occultist",
-"effect": "+8 DODGE; -1 SPD"
+"effect": "+8 DODGE; -1 SPD",
+"ko": "회피의 향료"
 },
 {
 "name": "Cursed Incense",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Occultist",
-"effect": "+40% Debuff Skill Chance; +20% Move Skill Chance; -10% MAX HP"
+"effect": "+40% Debuff Skill Chance; +20% Move Skill Chance; -10% MAX HP",
+"ko": "저주받은 향료"
 },
 {
 "name": "Sacrifical Cauldron",
 "section": "Hero Trinkets",
 "rarity": "Rare",
 "class": "Occultist",
-"effect": "+20% DMG; +10% Stress"
+"effect": "+20% DMG; +10% Stress",
+"ko": "희생의 가마솥"
 },
 {
 "name": "Demon's Cauldron",
 "section": "Hero Trinkets",
 "rarity": "Very Rare",
 "class": "Occultist",
-"effect": "+30% Stun Skill Chance; +40% Debuff Skill Chance; +3% CRIT; -10% Virtue Chance; +15% Stress"
+"effect": "+30% Stun Skill Chance; +40% Debuff Skill Chance; +3% CRIT; -10% Virtue Chance; +15% Stress",
+"ko": "악마의 가마솥"
 },
 {
 "name": "Diseased Herb",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Plague Doctor",
-"effect": "+40% Disease Resist"
+"effect": "+40% Disease Resist",
+"ko": "시든 약초"
 },
 {
 "name": "Rotgut Censer",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Plague Doctor",
-"effect": "+8 ACC; -5% MAX HP"
+"effect": "+8 ACC; -5% MAX HP",
+"ko": "저질 향로"
 },
 {
 "name": "Witch's Vial",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Plague Doctor",
-"effect": "+15% Stun Skill Chance"
+"effect": "+15% Stun Skill Chance",
+"ko": "마녀의 물약"
 },
 {
 "name": "Poisoned Herb",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Plague Doctor",
-"effect": "+40% Blight Skill Chance; -15% MAX HP"
+"effect": "+40% Blight Skill Chance; -15% MAX HP",
+"ko": "독초"
 },
 {
 "name": "Bloody Herb",
 "section": "Hero Trinkets",
 "rarity": "Rare",
 "class": "Plague Doctor",
-"effect": "+10 ACC Melee Skills; +30% Bleed Skill Chance; +20% DMG Melee Skills"
+"effect": "+10 ACC Melee Skills; +30% Bleed Skill Chance; +20% DMG Melee Skills",
+"ko": "핏빛 약초"
 },
 {
 "name": "Blasphemous Vial",
 "section": "Hero Trinkets",
 "rarity": "Very Rare",
 "class": "Plague Doctor",
-"effect": "+10 ACC Ranged Skills; +20% Stun Skill Chance; +20% Blight Skill Chance; +25% Stress"
+"effect": "+10 ACC Ranged Skills; +20% Stun Skill Chance; +20% Blight Skill Chance; +25% Stress",
+"ko": "신성모독의 물약"
 },
 {
 "name": "Warm Scarf",
@@ -9428,7 +9596,8 @@ window.DD_DATA = {
 "rarity": "Common",
 "class": "Runaway",
 "effect": "Trigger Limit: 8; +10 DODGE; On Dodge: Shuffle Attacker; When Trigger Limit Exhausted: Transform into Pile of Ash",
-"notes": "The icon for this trinket changes depending on how many uses it has left.; Trigger Limit; 8-76-43-0"
+"notes": "The icon for this trinket changes depending on how many uses it has left.; Trigger Limit; 8-76-43-0",
+"ko": "온기의 스카프"
 },
 {
 "name": "Pyro Accelerant",
@@ -9436,7 +9605,8 @@ window.DD_DATA = {
 "rarity": "Uncommon",
 "class": "Runaway",
 "effect": "Trigger Limit: 12; On Attack:; Self: 2; Debuff enemies: -6% CRT and +6% Crits Recevied Chance while Burning (120% base)",
-"notes": "The icon for this trinket changes when it has no remaining uses.; Trigger Limit; 1+ Uses0 Uses"
+"notes": "The icon for this trinket changes when it has no remaining uses.; Trigger Limit; 1+ Uses0 Uses",
+"ko": "가연성 액체"
 },
 {
 "name": "Charcoal Effigy",
@@ -9444,7 +9614,8 @@ window.DD_DATA = {
 "rarity": "Uncommon",
 "class": "Runaway",
 "effect": "Trigger Limit: 12; On Being Hit: Self: Heal 3 HP; When Trigger Limited Exhausted: Transform into Pile of Ash",
-"notes": "The icon for this trinket changes depending on how many uses it has left.; Trigger Limit; 12-98-54-0"
+"notes": "The icon for this trinket changes depending on how many uses it has left.; Trigger Limit; 12-98-54-0",
+"ko": "숯덩이 인형"
 },
 {
 "name": "Rescuer's Rucksack",
@@ -9452,14 +9623,16 @@ window.DD_DATA = {
 "rarity": "Rare",
 "class": "Runaway",
 "effect": "+20% MAX HP; -10% CRIT; -50% Restoration Duration Received; Friendly Skill: Other Heroes: Heal 5 pts/rd for 1 rds",
-"notes": "The Runaway's only friendly skill is Run and Hide."
+"notes": "The Runaway's only friendly skill is Run and Hide.",
+"ko": "구출자의 륙색"
 },
 {
 "name": "Infernal Coalstone",
 "section": "Hero Trinkets",
 "rarity": "Very Rare",
 "class": "Runaway",
-"effect": "+3 SPD while Any Character is Burning; Wildfire applies to both adjacent targets; On Attack Hit:; Target Position 1: Knockback 1 (130% base); Target Position 4: Pull 1 (130% base)"
+"effect": "+3 SPD while Any Character is Burning; Wildfire applies to both adjacent targets; On Attack Hit:; Target Position 1: Knockback 1 (130% base); Target Position 4: Pull 1 (130% base)",
+"ko": "지옥불 석탄"
 },
 {
 "name": "Venomous Vial",
@@ -9467,7 +9640,8 @@ window.DD_DATA = {
 "rarity": "Common",
 "class": "Shieldbreaker",
 "effect": "+30% Blight Skill Chance; -10% Blight Resist",
-"notes": "Found after defeating the first nightmare.; Cannot be sold.; Will re-appear in the inventory in the Hamlet if discarded."
+"notes": "Found after defeating the first nightmare.; Cannot be sold.; Will re-appear in the inventory in the Hamlet if discarded.",
+"ko": "맹독을 담은 병"
 },
 {
 "name": "Shimmering Scale",
@@ -9475,7 +9649,8 @@ window.DD_DATA = {
 "rarity": "Uncommon",
 "class": "Shieldbreaker",
 "effect": "+10% PROT; +5% Stress",
-"notes": "Found after defeating the second nightmare.; Cannot be sold.; Will re-appear in the inventory in the Hamlet if discarded."
+"notes": "Found after defeating the second nightmare.; Cannot be sold.; Will re-appear in the inventory in the Hamlet if discarded.",
+"ko": "빛나는 비늘"
 },
 {
 "name": "Dancer's Footwraps",
@@ -9483,7 +9658,8 @@ window.DD_DATA = {
 "rarity": "Uncommon",
 "class": "Shieldbreaker",
 "effect": "+40% Move Resist; +2 SPD",
-"notes": "Found after defeating the third nightmare.; Cannot be sold.; Will re-appear in the inventory in the Hamlet if discarded."
+"notes": "Found after defeating the third nightmare.; Cannot be sold.; Will re-appear in the inventory in the Hamlet if discarded.",
+"ko": "무희의 발싸개"
 },
 {
 "name": "Fanged Spear Tip",
@@ -9491,7 +9667,8 @@ window.DD_DATA = {
 "rarity": "Rare",
 "class": "Shieldbreaker",
 "effect": "+35% DMG vs Marked; -10% DMG",
-"notes": "Found after defeating the fourth nightmare.; Cannot be sold.; Will re-appear in the inventory in the Hamlet if discarded."
+"notes": "Found after defeating the fourth nightmare.; Cannot be sold.; Will re-appear in the inventory in the Hamlet if discarded.",
+"ko": "송곳니 창끝"
 },
 {
 "name": "Cuirboilli",
@@ -9499,21 +9676,24 @@ window.DD_DATA = {
 "rarity": "Very Rare",
 "class": "Shieldbreaker",
 "effect": "+33% MAX HP; -2 SPD",
-"notes": "Found after defeating the fifth nightmare.; Cannot be sold.; Will re-appear in the inventory in the Hamlet if discarded."
+"notes": "Found after defeating the fifth nightmare.; Cannot be sold.; Will re-appear in the inventory in the Hamlet if discarded.",
+"ko": "퀴어부이"
 },
 {
 "name": "Virtuous Chalice",
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Vestal",
-"effect": "+10% Virtue Chance; -5% MAX HP"
+"effect": "+10% Virtue Chance; -5% MAX HP",
+"ko": "고결한 성배"
 },
 {
 "name": "Haste Chalice",
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Vestal",
-"effect": "+8 SPD on First Round; +2 SPD after First Round; -25% Stun Skill Chance"
+"effect": "+8 SPD on First Round; +2 SPD after First Round; -25% Stun Skill Chance",
+"ko": "신속의 성배"
 },
 {
 "name": "Youth Chalice",
@@ -9521,7 +9701,8 @@ window.DD_DATA = {
 "rarity": "Uncommon",
 "class": "Vestal",
 "dungeon": "Ruins",
-"effect": "+20% MAX HP; -10% DMG"
+"effect": "+20% MAX HP; -10% DMG",
+"ko": "젊음의 성배"
 },
 {
 "name": "Profane Scroll",
@@ -9529,7 +9710,8 @@ window.DD_DATA = {
 "rarity": "Rare",
 "class": "Vestal",
 "dungeon": "Ruins",
-"effect": "+15% DMG; +10% PROT if in position 2; +33% Healing Skills if in position 2; +15% Stress"
+"effect": "+15% DMG; +10% PROT if in position 2; +33% Healing Skills if in position 2; +15% Stress",
+"ko": "불경한 두루마리"
 },
 {
 "name": "Tome of Holy Healing",
@@ -9543,146 +9725,168 @@ window.DD_DATA = {
 "section": "Hero Trinkets",
 "rarity": "Very Rare",
 "class": "Vestal",
-"effect": "-10% Stress; +33% Healing Skills; -10% Stun Skill Chance; -33% DMG"
+"effect": "-10% Stress; +33% Healing Skills; -10% Stun Skill Chance; -33% DMG",
+"ko": "신성한 두루마리"
 },
 {
 "name": "Barristan's Head",
 "section": "Enemy Trinkets",
 "rarity": "Very Rare",
 "effect": "+25% PROT; +20% Stress",
-"notes": "Sometimes dropped by The Collector or found in a Secret Room."
+"notes": "Sometimes dropped by The Collector or found in a Secret Room.",
+"ko": "바리스탄의 머리"
 },
 {
 "name": "Dismas' Head",
 "section": "Enemy Trinkets",
 "rarity": "Very Rare",
 "effect": "+25% DMG; -10% MAX HP; +20% Stress",
-"notes": "Sometimes dropped by The Collector or found in a Secret Room."
+"notes": "Sometimes dropped by The Collector or found in a Secret Room.",
+"ko": "디스마스의 머리"
 },
 {
 "name": "Junia's Head",
 "section": "Enemy Trinkets",
 "rarity": "Very Rare",
 "effect": "+30% Healing Skills; +20% Stress",
-"notes": "Sometimes dropped by The Collector or found in a Secret Room."
+"notes": "Sometimes dropped by The Collector or found in a Secret Room.",
+"ko": "주니아의 머리"
 },
 {
 "name": "Aria Box",
 "section": "Enemy Trinkets",
 "rarity": "Very Rare",
 "effect": "-25% Stress",
-"notes": "Very rarely dropped by Madman (about 4% chance)."
+"notes": "Very rarely dropped by Madman (about 4% chance).",
+"ko": "아리아 상자"
 },
 {
 "name": "Crescendo Box",
 "section": "Enemy Trinkets",
 "rarity": "Very Rare",
 "effect": "+2 SPD; +15% DMG; +10% Stress",
-"notes": "Very rarely dropped by Madman (about 4% chance)."
+"notes": "Very rarely dropped by Madman (about 4% chance).",
+"ko": "크레센도 상자"
 },
 {
 "name": "Overture Box",
 "section": "Enemy Trinkets",
 "rarity": "Very Rare",
 "effect": "+15% MAX HP; +8 DODGE; -2 ACC",
-"notes": "Very rarely dropped by Madman (about 4% chance)."
+"notes": "Very rarely dropped by Madman (about 4% chance).",
+"ko": "전주곡 상자"
 },
 {
 "name": "Tempting Goblet",
 "section": "Enemy Trinkets",
 "rarity": "Very Rare",
 "effect": "+20% MAX HP; +3 SPD; +8 DODGE; +25% Stress; -10% Virtue Chance",
-"notes": "Very rarely dropped by Bone Royalty."
+"notes": "Very rarely dropped by Bone Royalty.",
+"ko": "미혹의 술잔"
 },
 {
 "name": "Ancestor's Coat",
 "section": "Ancestral",
 "rarity": "Ancestral",
-"effect": "+15 DODGE; +10% Stress"
+"effect": "+15 DODGE; +10% Stress",
+"ko": "선조의 외투"
 },
 {
 "name": "Ancestor's Handkerchief",
 "section": "Ancestral",
 "rarity": "Ancestral",
-"effect": "+50% Disease Resist; +50% Bleed Resist; +10% Stress"
+"effect": "+50% Disease Resist; +50% Bleed Resist; +10% Stress",
+"ko": "선조의 손수건"
 },
 {
 "name": "Ancestor's Lantern",
 "section": "Ancestral",
 "rarity": "Ancestral",
-"effect": "-20% Chance Party Surprised; +20% Chance Monsters Surprised; +10% Stress"
+"effect": "-20% Chance Party Surprised; +20% Chance Monsters Surprised; +10% Stress",
+"ko": "선조의 등불"
 },
 {
 "name": "Ancestor's Mustache Cream",
 "section": "Ancestral",
 "rarity": "Ancestral",
-"effect": "+50% Debuff Resist; +50% Blight Resist; +10% Stress"
+"effect": "+50% Debuff Resist; +50% Blight Resist; +10% Stress",
+"ko": "선조의 수염크림"
 },
 {
 "name": "Ancestor's Musket Ball",
 "section": "Ancestral",
 "rarity": "Ancestral",
 "dungeon": "Weald",
-"effect": "+10% DMG Ranged Skills; +8% CRIT Ranged Skills; +10% Stress"
+"effect": "+10% DMG Ranged Skills; +8% CRIT Ranged Skills; +10% Stress",
+"ko": "선조의 화승총 탄환"
 },
 {
 "name": "Ancestor's Pen",
 "section": "Ancestral",
 "rarity": "Ancestral",
-"effect": "+10% DMG Melee Skills; +8% CRIT Melee Skills; +10% Stress"
+"effect": "+10% DMG Melee Skills; +8% CRIT Melee Skills; +10% Stress",
+"ko": "선조의 만년필"
 },
 {
 "name": "Ancestor's Pistol",
 "section": "Ancestral",
 "rarity": "Ancestral",
-"effect": "+15 ACC Ranged Skills; +3 SPD; +10% Stress"
+"effect": "+15 ACC Ranged Skills; +3 SPD; +10% Stress",
+"ko": "선조의 권총"
 },
 {
 "name": "Ancestor's Portrait",
 "section": "Ancestral",
 "rarity": "Ancestral",
-"effect": "+50% Resolve XP; +10% Stress"
+"effect": "+50% Resolve XP; +10% Stress",
+"ko": "선조의 초상화"
 },
 {
 "name": "Ancestor's Signet Ring",
 "section": "Ancestral",
 "rarity": "Ancestral",
-"effect": "+10 ACC; +10% PROT; +10% Stress"
+"effect": "+10 ACC; +10% PROT; +10% Stress",
+"ko": "선조의 인장 반지"
 },
 {
 "name": "Ancestor's Bottle",
 "section": "Ancestral",
 "rarity": "Ancestral",
 "effect": "+25% MAX HP; +50% Food Consumed; +10% Stress",
-"notes": "Can only be dropped by a Shambler or Shuffling Horror."
+"notes": "Can only be dropped by a Shambler or Shuffling Horror.",
+"ko": "선조의 유리병"
 },
 {
 "name": "Ancestor's Candle",
 "section": "Ancestral",
 "rarity": "Ancestral",
 "effect": "+15% DMG if Torch above 50; +2 SPD if Torch above 50; +5 DODGE if Torch above 50; +10% Stress",
-"notes": "Can only be dropped by a Shambler or Shuffling Horror."
+"notes": "Can only be dropped by a Shambler or Shuffling Horror.",
+"ko": "선조의 양초"
 },
 {
 "name": "Ancestor's Map",
 "section": "Ancestral",
 "rarity": "Ancestral",
 "effect": "+25% Trap Disarm Chance; +25% Scouting Chance; +10% Stress",
-"notes": "Can only be dropped by a Shambler or Shuffling Horror."
+"notes": "Can only be dropped by a Shambler or Shuffling Horror.",
+"ko": "선조의 지도"
 },
 {
 "name": "Ancestor's Scroll",
 "section": "Ancestral",
 "rarity": "Ancestral",
 "effect": "+25% Healing Skills; +25% Stress Skills; +10% Stress",
-"notes": "Can only be dropped by a Shambler or Shuffling Horror."
+"notes": "Can only be dropped by a Shambler or Shuffling Horror.",
+"ko": "선조의 두루마리"
 },
 {
 "name": "Ancestor's Tentacle Idol",
 "section": "Ancestral",
 "rarity": "Ancestral",
 "effect": "+20% Virtue Chance; +8% Death Blow Resist",
-"notes": "Can only be dropped by a Shambler or Shuffling Horror."
+"notes": "Can only be dropped by a Shambler or Shuffling Horror.",
+"ko": "선조의 촉수 우상"
 },
 {
 "name": "Necromancer's Collar",
@@ -9690,7 +9894,8 @@ window.DD_DATA = {
 "rarity": "Trophy",
 "dungeon": "Ruins",
 "effect": "+20% DMG vs Unholy; +8% CRIT vs Unholy",
-"notes": "Quest reward for \"Kill the Necromancer Lord.\""
+"notes": "Quest reward for \"Kill the Necromancer Lord.\"",
+"ko": "강령술사의 목걸이"
 },
 {
 "name": "Prophet's Eye",
@@ -9698,7 +9903,8 @@ window.DD_DATA = {
 "rarity": "Trophy",
 "dungeon": "Ruins",
 "effect": "+15 ACC if in position 4; +3 SPD if in position 4; -15% Stress if in position 4",
-"notes": "Quest reward for \"Kill the Gibbering Prophet.\""
+"notes": "Quest reward for \"Kill the Gibbering Prophet.\"",
+"ko": "예언자의 눈"
 },
 {
 "name": "Hag's Ladle",
@@ -9706,7 +9912,8 @@ window.DD_DATA = {
 "rarity": "Trophy",
 "dungeon": "Weald",
 "effect": "+30% Blight Skill Chance; +40% Blight Resist; +40% Disease Resist",
-"notes": "Quest reward for \"Kill the Hag Witch.\""
+"notes": "Quest reward for \"Kill the Hag Witch.\"",
+"ko": "마녀의 국자"
 },
 {
 "name": "Fuseman's Matchstick",
@@ -9714,7 +9921,8 @@ window.DD_DATA = {
 "rarity": "Trophy",
 "dungeon": "Weald",
 "effect": "+2 SPD; +10% DMG Ranged Skills; +6% CRIT Ranged Skills",
-"notes": "Quest reward for \"Destroy the Brigand 16 Pounder.\""
+"notes": "Quest reward for \"Destroy the Brigand 16 Pounder.\"",
+"ko": "뇌관수의 점화봉"
 },
 {
 "name": "Wilbur's Flag",
@@ -9722,7 +9930,8 @@ window.DD_DATA = {
 "rarity": "Trophy",
 "dungeon": "Warrens",
 "effect": "+50% Stun Resist; +10 DODGE",
-"notes": "Quest reward for \"Kill the Swine God.\""
+"notes": "Quest reward for \"Kill the Swine God.\"",
+"ko": "윌버의 깃발"
 },
 {
 "name": "Flesh's Heart",
@@ -9730,7 +9939,8 @@ window.DD_DATA = {
 "rarity": "Trophy",
 "dungeon": "Warrens",
 "effect": "+50% Bleed Resist; +15% MAX HP",
-"notes": "Quest reward for \"Kill the Formless Flesh.\""
+"notes": "Quest reward for \"Kill the Formless Flesh.\"",
+"ko": "살덩이의 심장"
 },
 {
 "name": "Siren's Conch",
@@ -9738,7 +9948,8 @@ window.DD_DATA = {
 "rarity": "Trophy",
 "dungeon": "Cove",
 "effect": "+50% Debuff Resist; -20% Stress",
-"notes": "Quest reward for \"Kill the Beguiling Siren.\""
+"notes": "Quest reward for \"Kill the Beguiling Siren.\"",
+"ko": "세이렌의 소라고둥"
 },
 {
 "name": "Crew's Bell",
@@ -9746,7 +9957,8 @@ window.DD_DATA = {
 "rarity": "Trophy",
 "dungeon": "Cove",
 "effect": "+50% Move Resist; +20% Healing Received",
-"notes": "Quest reward for \"Kill the Drowned Crew.\""
+"notes": "Quest reward for \"Kill the Drowned Crew.\"",
+"ko": "선원의 종"
 },
 {
 "name": "Vvulf's Tassle",
@@ -9754,7 +9966,8 @@ window.DD_DATA = {
 "rarity": "Trophy",
 "dungeon": "Hamlet",
 "effect": "+20% DMG vs Marked; +10 ACC vs Marked; +5% CRIT vs size 2",
-"notes": "Quest reward for \"Wolves at the Door.\"; The CRIT buff applies for any enemy that is size 2 and above."
+"notes": "Quest reward for \"Wolves at the Door.\"; The CRIT buff applies for any enemy that is size 2 and above.",
+"ko": "불프의 옷 장식"
 },
 {
 "name": "Baron's Lash",
@@ -9762,7 +9975,8 @@ window.DD_DATA = {
 "rarity": "Trophy",
 "dungeon": "Courtyard",
 "effect": "+75% Debuff Resist if has Crimson Curse; +4 SPD if has Crimson Curse; -10% Stun Resist if has Crimson Curse",
-"notes": "Quest Reward for \"Morbid Entertainment\""
+"notes": "Quest Reward for \"Morbid Entertainment\"",
+"ko": "남작의 채찍"
 },
 {
 "name": "Viscount's Spices",
@@ -9770,7 +9984,8 @@ window.DD_DATA = {
 "rarity": "Trophy",
 "dungeon": "Courtyard",
 "effect": "+5% CRIT if has Crimson Curse; +100% Healing when Eating if has Crimson Curse; +100% Food Consumed if has Crimson Curse",
-"notes": "Quest Reward for \"Served Cold\""
+"notes": "Quest Reward for \"Served Cold\"",
+"ko": "자작의 향신료"
 },
 {
 "name": "Countess' Fan",
@@ -9778,7 +9993,8 @@ window.DD_DATA = {
 "rarity": "Trophy",
 "dungeon": "Courtyard",
 "effect": "+50% Healing Received if has Crimson Curse; -25% Bleed Resist if has Crimson Curse",
-"notes": "Quest Reward for \"A Bewitching Predator\""
+"notes": "Quest Reward for \"A Bewitching Predator\"",
+"ko": "백작부인의 부채"
 },
 {
 "name": "Callous Talon",
@@ -9786,7 +10002,8 @@ window.DD_DATA = {
 "rarity": "Shrieker",
 "dungeon": "Weald",
 "effect": "+7% CRIT; +33% Disease Resist if Torch below 75; +33% Bleed Skill Chance if Torch below 50; +15% Stress",
-"notes": "Possible quest reward for Shrieker's Prize."
+"notes": "Possible quest reward for Shrieker's Prize.",
+"ko": "냉혹한 발톱"
 },
 {
 "name": "Distended Crowseye",
@@ -9794,7 +10011,8 @@ window.DD_DATA = {
 "rarity": "Shrieker",
 "dungeon": "Weald",
 "effect": "+10 ACC; +33% Disease Resist if Torch below 75; +15% Scouting Chance if Torch below 50; +15% Stress",
-"notes": "Possible quest reward for Shrieker's Prize."
+"notes": "Possible quest reward for Shrieker's Prize.",
+"ko": "팽창한 까마귀눈"
 },
 {
 "name": "Molted Tailfeather",
@@ -9802,7 +10020,8 @@ window.DD_DATA = {
 "rarity": "Shrieker",
 "dungeon": "Weald",
 "effect": "+4 SPD; +33% Disease Resist if Torch below 75; +33% Stun Resist if Torch below 50; +15% Stress",
-"notes": "Possible quest reward for Shrieker's Prize."
+"notes": "Possible quest reward for Shrieker's Prize.",
+"ko": "털갈이 꽁지깃"
 },
 {
 "name": "Molted Wingfeather",
@@ -9810,136 +10029,156 @@ window.DD_DATA = {
 "rarity": "Shrieker",
 "dungeon": "Weald",
 "effect": "+10 DODGE; +33% Disease Resist if Torch below 75; +33% Move Resist if Torch below 50; +15% Stress",
-"notes": "Possible quest reward for Shrieker's Prize."
+"notes": "Possible quest reward for Shrieker's Prize.",
+"ko": "털갈이 날개깃"
 },
 {
 "name": "Ancestor's Vintage",
 "section": "Crimson Court Trinkets",
 "rarity": "Very Rare",
 "effect": "Delayed Curse craving",
-"notes": "Increases the duration of craving by 69 turns, to 100-115. Does not affect any other state."
+"notes": "Increases the duration of craving by 69 turns, to 100-115. Does not affect any other state.",
+"ko": "선조의 포도주"
 },
 {
 "name": "Coven Signet",
 "section": "Crimson Court Trinkets",
 "rarity": "Very Rare",
-"effect": "-25% Stress if has Crimson Curse"
+"effect": "-25% Stress if has Crimson Curse",
+"ko": "궁정의 인장"
 },
 {
 "name": "Dazzling Mirror",
 "section": "Crimson Court Trinkets",
 "rarity": "Very Rare",
 "effect": "+4 SPD vs Bloodsuckers; +20% Stun Skill Chance vs Bloodsucker",
-"notes": "The +4 SPD applies if any enemy is a Bloodsucker."
+"notes": "The +4 SPD applies if any enemy is a Bloodsucker.",
+"ko": "휘황찬란한 거울"
 },
 {
 "name": "Mantra of Fasting",
 "section": "Crimson Court Trinkets",
 "rarity": "Very Rare",
 "effect": "+40% MAX HP if Crimson Curse - Wasting; +7 SPD if Crimson Curse - Wasting",
-"notes": "The wasting stage of the curse reduces MAX HP by -20% and SPD by -4, thus this trinket gives a net of +20% MAX HP and +3 SPD."
+"notes": "The wasting stage of the curse reduces MAX HP by -20% and SPD by -4, thus this trinket gives a net of +20% MAX HP and +3 SPD.",
+"ko": "금식 기도문"
 },
 {
 "name": "Mercurial Salve",
 "section": "Crimson Court Trinkets",
 "rarity": "Very Rare",
-"effect": "+25% DMG vs Bloodsucker"
+"effect": "+25% DMG vs Bloodsucker",
+"ko": "수은 연고"
 },
 {
 "name": "Pagan Talisman",
 "section": "Crimson Court Trinkets",
 "rarity": "Very Rare",
-"effect": "+25% DMG vs Fanatic; -10% Stress"
+"effect": "+25% DMG vs Fanatic; -10% Stress",
+"ko": "이교도 부적"
 },
 {
 "name": "Rat Carcass",
 "section": "Crimson Court Trinkets",
 "rarity": "Very Rare",
 "effect": "Immune to death by Crimson Curse",
-"notes": "At most two copies of this trinket can exist in the inventory."
+"notes": "At most two copies of this trinket can exist in the inventory.",
+"ko": "쥐 시체"
 },
 {
 "name": "Sanguine Snuff",
 "section": "Crimson Court Trinkets",
 "rarity": "Very Rare",
-"effect": "+8% CRIT if Crimson Curse - Bloodlust; +15 DODGE if Crimson Curse - Bloodlust"
+"effect": "+8% CRIT if Crimson Curse - Bloodlust; +15 DODGE if Crimson Curse - Bloodlust",
+"ko": "핏빛 코담배"
 },
 {
 "name": "Sculptor's Tools",
 "section": "Crimson Court Trinkets",
 "rarity": "Very Rare",
 "effect": "+40% DMG vs Stonework",
-"notes": "The only Stonework enemies are the Garden Guardian boss and Gargoyles."
+"notes": "The only Stonework enemies are the Garden Guardian boss and Gargoyles.",
+"ko": "조각가의 연장"
 },
 {
 "name": "Shameful Shroud",
 "section": "Trinket Sets",
 "class": "Abomination",
 "effect": "-15% Stress; +10 DODGE",
-"set_effect": "+20% DMG if in position 1"
+"set_effect": "+20% DMG if in position 1",
+"ko": "수치스러운 외투"
 },
 {
 "name": "Osmond Chain",
 "section": "Trinket Sets",
 "class": "Abomination",
 "effect": "+20% DMG Ranged Skills; +8% CRIT Ranged Skills",
-"set_effect": "+20% DMG if in position 1"
+"set_effect": "+20% DMG if in position 1",
+"ko": "오스먼드의 사슬"
 },
 {
 "name": "The Master's Essence",
 "section": "Trinket Sets",
 "class": "Antiquarian",
 "effect": "+50% Healing Skills; +35% Blight Skill Chance; +35% Debuff Skill Chance",
-"set_effect": "+4 SPD; +10 DODGE"
+"set_effect": "+4 SPD; +10 DODGE",
+"ko": "대가의 정수"
 },
 {
 "name": "Two of Three",
 "section": "Trinket Sets",
 "class": "Antiquarian",
 "effect": "+50% DMG vs Blighted; +8% CRIT vs Blighted",
-"set_effect": "+4 SPD; +10 DODGE"
+"set_effect": "+4 SPD; +10 DODGE",
+"ko": "셋 중의 둘"
 },
 {
 "name": "Childhood Treasure",
 "section": "Trinket Sets",
 "class": "Arbalest",
 "effect": "+30% Healing Skills; +20% Healing Skills while Camping; -15% Stress",
-"set_effect": "+25% PROT"
+"set_effect": "+25% PROT",
+"ko": "유년기의 보물"
 },
 {
 "name": "Bedtime Story",
 "section": "Trinket Sets",
 "class": "Arbalest",
 "effect": "+15 ACC vs Marked; +8% CRIT vs Marked; +35% Debuff Skill Chance; +35% Move Skill Chance",
-"set_effect": "+25% PROT"
+"set_effect": "+25% PROT",
+"ko": "잠잘 때 듣는 이야기"
 },
 {
 "name": "Crime Lords' Molars",
 "section": "Trinket Sets",
 "class": "Bounty Hunter",
 "effect": "+20% DMG vs Marked; +20% DMG vs Stunned; +20% DMG vs Bleeding; -10 DODGE",
-"set_effect": "+5% CRIT vs Marked; +5% CRIT vs Stunned; +5% CRIT vs Bleeding"
+"set_effect": "+5% CRIT vs Marked; +5% CRIT vs Stunned; +5% CRIT vs Bleeding",
+"ko": "범죄 거물들의 어금니"
 },
 {
 "name": "Vengeful Kill List",
 "section": "Trinket Sets",
 "class": "Bounty Hunter",
 "effect": "+50% Move Skill Chance; +35% Bleed Skill Chance; +15 ACC Ranged Skills",
-"set_effect": "+5% CRIT vs Marked; +5% CRIT vs Stunned; +5% CRIT vs Bleeding"
+"set_effect": "+5% CRIT vs Marked; +5% CRIT vs Stunned; +5% CRIT vs Bleeding",
+"ko": "복수심 서린 살생부"
 },
 {
 "name": "Glittering Spaulders",
 "section": "Trinket Sets",
 "class": "Crusader",
 "effect": "+15% PROT; +35% Move Resist; -15% Stress; -2 SPD",
-"set_effect": "+20% MAX HP"
+"set_effect": "+20% MAX HP",
+"ko": "번쩍이는 어깨 갑옷"
 },
 {
 "name": "Signed Conscription",
 "section": "Trinket Sets",
 "class": "Crusader",
 "effect": "+20% Healing Skills; +20% Stress Skills",
-"set_effect": "+20% MAX HP"
+"set_effect": "+20% MAX HP",
+"ko": "서명이 새겨진 징병서류"
 },
 {
 "name": "Lover's Glove",
@@ -9947,7 +10186,8 @@ window.DD_DATA = {
 "class": "Duelist",
 "effect": "+10 ACC if in mode Aggressive; On Attack Miss: Self: Stress +7; On Monster Kill: Buff Others: +7 ACC; On Monster Kill: Buff Others: +3 SPD",
 "set_effect": "+33% DMG vs position 1",
-"notes": "The Duelist's only friendly skill is Anticipation."
+"notes": "The Duelist's only friendly skill is Anticipation.",
+"ko": "연인의 장갑"
 },
 {
 "name": "Académie Ring",
@@ -9955,175 +10195,200 @@ window.DD_DATA = {
 "class": "Duelist",
 "effect": "+35% Debuff Skill Chance; Riposte: +8% CRIT; Friendly Skill: Buff Self: +10 ACC; On Attack Miss: Debuff Self: -10 DODGE",
 "set_effect": "+33% DMG vs position 1",
-"notes": "The Duelist's only friendly skill is Anticipation."
+"notes": "The Duelist's only friendly skill is Anticipation.",
+"ko": "아카데미 반지"
 },
 {
 "name": "Chipped Tooth",
 "section": "Trinket Sets",
 "class": "Flagellant",
 "effect": "+20% MAX HP; +35% Move Resist",
-"set_effect": "+10% Death Blow Resist"
+"set_effect": "+10% Death Blow Resist",
+"ko": "부러진 이빨"
 },
 {
 "name": "Shard of Glass",
 "section": "Trinket Sets",
 "class": "Flagellant",
 "effect": "+35% Bleed Skill Chance; -20% Bleed Resist",
-"set_effect": "+10% Death Blow Resist"
+"set_effect": "+10% Death Blow Resist",
+"ko": "유리 조각"
 },
 {
 "name": "Absinthe",
 "section": "Trinket Sets",
 "class": "Grave Robber",
 "effect": "+35% Disease Resist; +35% Blight Resist; +35% Blight Skill Chance; -10% MAX HP",
-"set_effect": "+5% CRIT"
+"set_effect": "+5% CRIT",
+"ko": "압생트"
 },
 {
 "name": "Sharpened Letter Opener",
 "section": "Trinket Sets",
 "class": "Grave Robber",
 "effect": "+25% DMG Melee Skills; +10 ACC Melee Skills; +5 DODGE",
-"set_effect": "+5% CRIT"
+"set_effect": "+5% CRIT",
+"ko": "날카로운 편지 칼"
 },
 {
 "name": "Lioness Warpaint",
 "section": "Trinket Sets",
 "class": "Hellion",
 "effect": "+20% DMG if HP below 75%; +20% DMG if HP below 50%; +20% DMG if HP below 25%; +10% Stress",
-"set_effect": "+7 ACC; +7 DODGE"
+"set_effect": "+7 ACC; +7 DODGE",
+"ko": "암사자의 출진 물감"
 },
 {
 "name": "Mark of the Outcast",
 "section": "Trinket Sets",
 "class": "Hellion",
 "effect": "+2 SPD; +35% Bleed Skill Chance; +15% Death Blow Resist; -15% Healing Received",
-"set_effect": "+7 ACC; +7 DODGE"
+"set_effect": "+7 ACC; +7 DODGE",
+"ko": "추방자의 낙인"
 },
 {
 "name": "Bloodied Neckerchief",
 "section": "Trinket Sets",
 "class": "Highwayman",
 "effect": "+2 SPD; +10 DODGE",
-"set_effect": "+45% Virtue Chance"
+"set_effect": "+45% Virtue Chance",
+"ko": "피투성이 목두건"
 },
 {
 "name": "Shameful Locket",
 "section": "Trinket Sets",
 "class": "Highwayman",
 "effect": "+10 ACC; +5% CRIT; +15% Stress",
-"set_effect": "+45% Virtue Chance"
+"set_effect": "+45% Virtue Chance",
+"ko": "수치스러운 목걸이"
 },
 {
 "name": "Evidence of Corruption",
 "section": "Trinket Sets",
 "class": "Houndmaster",
 "effect": "+25% Scouting Chance; -15% Chance Party Surprised; +10% Stress",
-"set_effect": "+25% DMG vs Bleeding; +5% CRIT vs Bleeding"
+"set_effect": "+25% DMG vs Bleeding; +5% CRIT vs Bleeding",
+"ko": "부패의 증거물"
 },
 {
 "name": "Battered Lawman's Badge",
 "section": "Trinket Sets",
 "class": "Houndmaster",
 "effect": "+15 ACC Ranged Skills; +50% Stress Skills while Camping; +25% Healing Skills; -20% Stun Resist; -20% Debuff Resist",
-"set_effect": "+25% DMG vs Bleeding; +5% CRIT vs Bleeding"
+"set_effect": "+25% DMG vs Bleeding; +5% CRIT vs Bleeding",
+"ko": "낡아빠진 보안관 뱃지"
 },
 {
 "name": "Tyrant's Tasting Cup",
 "section": "Trinket Sets",
 "class": "Jester",
 "effect": "+33% Stress Skills; +25% Stress",
-"set_effect": "+33% Stress Skills while Camping"
+"set_effect": "+33% Stress Skills while Camping",
+"ko": "폭군의 시음용 잔"
 },
 {
 "name": "Tyrant's Fingerbone",
 "section": "Trinket Sets",
 "class": "Jester",
 "effect": "+3 SPD if in position 1; +20 DODGE if in position 1",
-"set_effect": "+33% Stress Skills while Camping"
+"set_effect": "+33% Stress Skills while Camping",
+"ko": "폭군의 손가락뼈"
 },
 {
 "name": "Last Will and Testament",
 "section": "Trinket Sets",
 "class": "Leper",
 "effect": "+15% PROT; +15% MAX HP; -10% Death Blow Resist",
-"set_effect": "+15 ACC if HP above 60%"
+"set_effect": "+15 ACC if HP above 60%",
+"ko": "마지막 유언장"
 },
 {
 "name": "Tin Flute",
 "section": "Trinket Sets",
 "class": "Leper",
 "effect": "-20% Stress; +33% Stress Skills while Camping",
-"set_effect": "+15 ACC if HP above 60%"
+"set_effect": "+15 ACC if HP above 60%",
+"ko": "주석 플룻"
 },
 {
 "name": "Old Unit Standard",
 "section": "Trinket Sets",
 "class": "Man-at-Arms",
 "effect": "+15% Stun Skill Chance; +20% Debuff Skill Chance; +15% Death Blow Resist; +10% Stress",
-"set_effect": "Riposte: +25% DMG; Riposte: +10 ACC"
+"set_effect": "Riposte: +25% DMG; Riposte: +10 ACC",
+"ko": "낡은 군기"
 },
 {
 "name": "Toy Soldier",
 "section": "Trinket Sets",
 "class": "Man-at-Arms",
 "effect": "+10% PROT; +5% CRIT",
-"set_effect": "Riposte: +25% DMG; Riposte: +10 ACC"
+"set_effect": "Riposte: +25% DMG; Riposte: +10 ACC",
+"ko": "장난감 병정"
 },
 {
 "name": "Second Place Trophy",
 "section": "Trinket Sets",
 "class": "Musketeer",
 "effect": "+30% Healing Skills; +20% Healing Skills while Camping; -15% Stress",
-"set_effect": "+25% PROT"
+"set_effect": "+25% PROT",
+"ko": "준우승 트로피"
 },
 {
 "name": "Silver Musket Ball",
 "section": "Trinket Sets",
 "class": "Musketeer",
 "effect": "+15 ACC vs Marked; +8% CRIT vs Marked; +35% Debuff Skill Chance; +35% Move Skill Chance",
-"set_effect": "+25% PROT"
+"set_effect": "+25% PROT",
+"ko": "은 화승총 탄환"
 },
 {
 "name": "Blood Pact",
 "section": "Trinket Sets",
 "class": "Occultist",
 "effect": "+4 SPD if Torch below 60; +25% DMG if Torch below 60; -25% Bleed Skill Chance; -10% MAX HP",
-"set_effect": "+15 DODGE"
+"set_effect": "+15 DODGE",
+"ko": "피의 계약"
 },
 {
 "name": "Vial of Sand",
 "section": "Trinket Sets",
 "class": "Occultist",
 "effect": "+20% Debuff Skill Chance; +20% Stun Skill Chance; +20% Move Skill Chance; +20% Stun Resist",
-"set_effect": "+15 DODGE"
+"set_effect": "+15 DODGE",
+"ko": "모래가 담긴 유리병"
 },
 {
 "name": "Subject #40 Notes",
 "section": "Trinket Sets",
 "class": "Plague Doctor",
 "effect": "+25% MAX HP; +35% Disease Resist",
-"set_effect": "+15% Blight Skill Chance; +15% Stun Skill Chance"
+"set_effect": "+15% Blight Skill Chance; +15% Stun Skill Chance",
+"ko": "실험체 40번 기록"
 },
 {
 "name": "Dissection Kit",
 "section": "Trinket Sets",
 "class": "Plague Doctor",
 "effect": "+35% Bleed Skill Chance; +25% DMG",
-"set_effect": "+15% Blight Skill Chance; +15% Stun Skill Chance"
+"set_effect": "+15% Blight Skill Chance; +15% Stun Skill Chance",
+"ko": "해부용 도구"
 },
 {
 "name": "Carved Toy",
 "section": "Trinket Sets",
 "class": "Runaway",
 "effect": "+15 ACC Ranged Skills; +12% CRIT when Target Burning; -15% Stun Resist; -15% Bleed Resist",
-"set_effect": "+50% Burn Skill Amount"
+"set_effect": "+50% Burn Skill Amount",
+"ko": "깎아 만든 장난감"
 },
 {
 "name": "Knitted Blanket",
 "section": "Trinket Sets",
 "class": "Runaway",
 "effect": "+33% PROT; +33% Healing Received while Stealthed; On Being Hit: Self: 1",
-"set_effect": "+50% Burn Skill Amount"
+"set_effect": "+50% Burn Skill Amount",
+"ko": "뜨개질 담요"
 },
 {
 "name": "Obsidian Dagger",
@@ -10131,7 +10396,8 @@ window.DD_DATA = {
 "class": "Shieldbreaker",
 "effect": "+40% Debuff Skill Chance; +40% Blight Skill Chance",
 "set_effect": "+15% MAX HP; +10% PROT; Can't be Guarded",
-"notes": "The Shieldbreaker's set trinkets are the only set trinkets that cannot be acquired in the Courtyard. They are also the only set trinkets that do not require The Crimson Court DLC.; The Obsidian Dagger is rewarded after defeating the sixth nightmare, and the Severed Hand after defeating the seventh and final nightmare.; Cannot be sold.; When discarded, these trinkets will re-appear in the inventory in Hamlet."
+"notes": "The Shieldbreaker's set trinkets are the only set trinkets that cannot be acquired in the Courtyard. They are also the only set trinkets that do not require The Crimson Court DLC.; The Obsidian Dagger is rewarded after defeating the sixth nightmare, and the Severed Hand after defeating the seventh and final nightmare.; Cannot be sold.; When discarded, these trinkets will re-appear in the inventory in Hamlet.",
+"ko": "흑요석 단검"
 },
 {
 "name": "Severed Hand",
@@ -10139,42 +10405,48 @@ window.DD_DATA = {
 "class": "Shieldbreaker",
 "effect": "+50% Blight Resist; -10% Stress",
 "set_effect": "+15% MAX HP; +10% PROT; Can't be Guarded",
-"notes": "The Shieldbreaker's set trinkets are the only set trinkets that cannot be acquired in the Courtyard. They are also the only set trinkets that do not require The Crimson Court DLC.; The Obsidian Dagger is rewarded after defeating the sixth nightmare, and the Severed Hand after defeating the seventh and final nightmare.; Cannot be sold.; When discarded, these trinkets will re-appear in the inventory in Hamlet."
+"notes": "The Shieldbreaker's set trinkets are the only set trinkets that cannot be acquired in the Courtyard. They are also the only set trinkets that do not require The Crimson Court DLC.; The Obsidian Dagger is rewarded after defeating the sixth nightmare, and the Severed Hand after defeating the seventh and final nightmare.; Cannot be sold.; When discarded, these trinkets will re-appear in the inventory in Hamlet.",
+"ko": "잘린 손"
 },
 {
 "name": "Atonement Beads",
 "section": "Trinket Sets",
 "class": "Vestal",
 "effect": "+15% DMG Melee Skills; +8% CRIT Melee Skills; -15% Virtue Chance",
-"set_effect": "+35% Debuff Skill Chance; +35% Stun Skill Chance"
+"set_effect": "+35% Debuff Skill Chance; +35% Stun Skill Chance",
+"ko": "속죄의 묵주"
 },
 {
 "name": "Salacious Diary",
 "section": "Trinket Sets",
 "class": "Vestal",
 "effect": "+33% Stress Skills while Camping; +25% Healing Skills",
-"set_effect": "+35% Debuff Skill Chance; +35% Stun Skill Chance"
+"set_effect": "+35% Debuff Skill Chance; +35% Stun Skill Chance",
+"ko": "외설스러운 일기장"
 },
 {
 "name": "Lens of the Comet",
 "section": "Color of Madness Trinkets",
 "rarity": "Crystalline",
 "effect": "Ignores Stealth; -20% Virtue Chance; +5% CRIT if Shard Dust in inventory",
-"shard_cost": "25 Shards"
+"shard_cost": "25 Shards",
+"ko": "혜성의 수정체"
 },
 {
 "name": "Crystal Pendant",
 "section": "Color of Madness Trinkets",
 "rarity": "Crystalline",
 "effect": "+15% Shards Given; +15% Stress",
-"shard_cost": "65 Shards"
+"shard_cost": "65 Shards",
+"ko": "수정 목걸이"
 },
 {
 "name": "Cluster Pendant",
 "section": "Color of Madness Trinkets",
 "rarity": "Crystalline",
 "effect": "+25% Shards Given; +15% Stress",
-"shard_cost": "100 Shards"
+"shard_cost": "100 Shards",
+"ko": "다발 목걸이"
 },
 {
 "name": "Coat Of Many Colors",
@@ -10182,7 +10454,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "effect": "On Monster Kill: Buff Self: -2% Stress (2 Battles); On Monster Kill: Buff Self: +2 ACC (2 Battles); Hero Killed: Party: Stun (120% base); Hero Killed: Party: Stress +25",
 "shard_cost": "180 Shards",
-"notes": "This trinket's name is a reference to the biblical coat of many colors worn by Joseph."
+"notes": "This trinket's name is a reference to the biblical coat of many colors worn by Joseph.",
+"ko": "다색의 코트"
 },
 {
 "name": "Miller's Pipe",
@@ -10190,7 +10463,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "effect": "On Monster Kill: Stress -2; On Monster Kill: All Monsters: Blight (120% base) 2 pts/rd for 3 rds; Hero Killed: Party: Stress +45; Hero Killed: Party: Debuff Target: -20% PROT (100% base) (Quest); Hero Killed: Party: Debuff Target: -2 SPD (100% base) (Quest)",
 "shard_cost": "180 Shards",
-"notes": "Enemies killed by damage-over-time effects applied by the equipped hero will trigger On Monster Kill effects. This also applies to the Blight the Pipe itself inflicts after an enemy is killed."
+"notes": "Enemies killed by damage-over-time effects applied by the equipped hero will trigger On Monster Kill effects. This also applies to the Blight the Pipe itself inflicts after an enemy is killed.",
+"ko": "방앗간지기의 곰방대"
 },
 {
 "name": "Broken Key",
@@ -10198,7 +10472,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "class": "Abomination",
 "effect": "+15 ACC; +35% Stun Skill Chance; +10% Stress",
-"shard_cost": "30 Shards"
+"shard_cost": "30 Shards",
+"ko": "부러진 열쇠"
 },
 {
 "name": "Smoking Skull",
@@ -10206,7 +10481,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "class": "Antiquarian",
 "effect": "+35 DODGE if Shard Dust in inventory; -15 ACC; -15% Blight Resist",
-"shard_cost": "45 Shards"
+"shard_cost": "45 Shards",
+"ko": "연기나는 해골"
 },
 {
 "name": "Keening Bolts",
@@ -10214,7 +10490,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "class": "Arbalest",
 "effect": "+20% DMG; +7% CRIT Ranged Skills; On Attack: Self: Stress +3 (25% chance)",
-"shard_cost": "170 Shards"
+"shard_cost": "170 Shards",
+"ko": "애가의 화살"
 },
 {
 "name": "Mask Of The Timeless",
@@ -10222,7 +10499,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "class": "Bounty Hunter",
 "effect": "+2 SPD; +15 DODGE; +5% Stress",
-"shard_cost": "75 Shards"
+"shard_cost": "75 Shards",
+"ko": "영원의 가면"
 },
 {
 "name": "Non-Euclidean Hilt",
@@ -10230,7 +10508,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "class": "Crusader",
 "effect": "+15% MAX HP; +5% Random Target Chance; +25% Stun Skill Chance if Holy Water in inventory; On Attack Hit: Blight (120% base) 2 pts/rd for 2 rds",
-"shard_cost": "200 Shards"
+"shard_cost": "200 Shards",
+"ko": "비기하학적 칼자루"
 },
 {
 "name": "Phantom Wit",
@@ -10238,7 +10517,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "class": "Duelist",
 "effect": "+50% DMG if HP above 99%; +25% Bleed Resist; +25% Blight Resist; -33% MAX HP; On Riposte Kill: Heal 25% max HP; On Riposte Crit: Heal 10% max HP",
-"shard_cost": "200 Shards"
+"shard_cost": "200 Shards",
+"ko": "망령의 재치"
 },
 {
 "name": "Acidic Husk Ichor",
@@ -10246,7 +10526,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "class": "Flagellant",
 "effect": "-25% MAX HP; +30% DMG; +30% Bleed Skill Chance vs Husk; +25% Healing Received if HP below 20%",
-"shard_cost": "65 Shards"
+"shard_cost": "65 Shards",
+"ko": "산성 허물 정수"
 },
 {
 "name": "Topshelf Tonic",
@@ -10254,7 +10535,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "class": "Grave Robber",
 "effect": "+15 DODGE if Medicinal Herbs in inventory; +3 SPD; -20% Blight Resist; +50% Blight Duration",
-"shard_cost": "80 Shards"
+"shard_cost": "80 Shards",
+"ko": "최고급 물약"
 },
 {
 "name": "Thirsting Blade",
@@ -10262,7 +10544,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "class": "Hellion",
 "effect": "+15 ACC; -20% Bleed Resist; +2 SPD; +8% CRIT vs Bleeding; On Attack Miss: Self: Lose 5 HP",
-"shard_cost": "120 Shards"
+"shard_cost": "120 Shards",
+"ko": "목마른 칼날"
 },
 {
 "name": "Crystalline Gunpowder",
@@ -10270,7 +10553,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "class": "Highwayman",
 "effect": "+20% DMG; +3 SPD; -15% Stun Resist",
-"shard_cost": "90 Shards"
+"shard_cost": "90 Shards",
+"ko": "수정 화약"
 },
 {
 "name": "Huskfang Whistle",
@@ -10278,7 +10562,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "class": "Houndmaster",
 "effect": "+50% Bleed Skill Chance if Dog Treats in inventory; +40% Stress Skills while Guarding; -10 DODGE; +66% Guard Duration",
-"shard_cost": "70 Shards"
+"shard_cost": "70 Shards",
+"ko": "허물송곳니 호루라기"
 },
 {
 "name": "Dirge For The Devoured",
@@ -10286,7 +10571,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "class": "Jester",
 "effect": "+25% Stress Skills; +25% DMG if Laudanum in inventory; +10% Stress",
-"shard_cost": "60 Shards"
+"shard_cost": "60 Shards",
+"ko": "포식당한 자들을 위한 비가"
 },
 {
 "name": "Petrified Amulet",
@@ -10294,7 +10580,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "class": "Leper",
 "effect": "+10 ACC if Bandage in inventory; +15% MAX HP; -15% Bleed Resist",
-"shard_cost": "80 Shards"
+"shard_cost": "80 Shards",
+"ko": "결정화된 부적"
 },
 {
 "name": "Mirror Shield",
@@ -10303,7 +10590,8 @@ window.DD_DATA = {
 "class": "Man-at-Arms",
 "effect": "+10 DODGE; 30% Damage Reflection; +20% Stun Resist",
 "shard_cost": "75 Shards",
-"notes": "When attacked, will deal damage to the attacking enemy equal to 30% of the damage taken by the trinket holder. Reflected damage only occurs after the attack.; This damage does not count as an attack from the equipped hero and is not affected by hero buffs nor enemy PROT and DODGE.; Kills from this damage do not count for kill effects such as from the Miller's Pipe or Coat of Many Colors."
+"notes": "When attacked, will deal damage to the attacking enemy equal to 30% of the damage taken by the trinket holder. Reflected damage only occurs after the attack.; This damage does not count as an attack from the equipped hero and is not affected by hero buffs nor enemy PROT and DODGE.; Kills from this damage do not count for kill effects such as from the Miller's Pipe or Coat of Many Colors.",
+"ko": "거울 방패"
 },
 {
 "name": "Icosahedric Musket Balls",
@@ -10311,7 +10599,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "class": "Musketeer",
 "effect": "+20% DMG; +20% Random Target Chance",
-"shard_cost": "150 Shards"
+"shard_cost": "150 Shards",
+"ko": "이십면체 머스킷 총탄"
 },
 {
 "name": "Petrified Skull",
@@ -10319,7 +10608,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "class": "Occultist",
 "effect": "+40% PROT When Attacked By Husk; -20% Healing Received; +30% PROT When Attacked By Eldritch; +15% MAX HP",
-"shard_cost": "25 Shards"
+"shard_cost": "25 Shards",
+"ko": "결정화된 두개골"
 },
 {
 "name": "Ashen Distillation",
@@ -10327,7 +10617,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "class": "Plague Doctor",
 "effect": "+20 DODGE; +25% Blight Skill Chance; +20% Healing Received if Medicinal Herbs in inventory",
-"shard_cost": "45 Shards"
+"shard_cost": "45 Shards",
+"ko": "무색 정수"
 },
 {
 "name": "Inert Sunstone",
@@ -10335,28 +10626,32 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "class": "Runaway",
 "effect": "-2 SPD; On Quest Complete:; Transform into Heated Sunstone",
-"shard_cost": "25 Shards"
+"shard_cost": "25 Shards",
+"ko": "꺼져버린 태양돌"
 },
 {
 "name": "Heated Sunstone",
 "section": "Color of Madness Trinkets",
 "rarity": "Crystalline",
 "class": "Runaway",
-"effect": "+1 SPD; On Quest Complete:; Transform into Scorching Sunstone (50% chance); When Killed: Revert to Inert Sunstone"
+"effect": "+1 SPD; On Quest Complete:; Transform into Scorching Sunstone (50% chance); When Killed: Revert to Inert Sunstone",
+"ko": "달궈진 태양돌"
 },
 {
 "name": "Scorching Sunstone",
 "section": "Color of Madness Trinkets",
 "rarity": "Crystalline",
 "class": "Runaway",
-"effect": "+2 SPD; +33% Burn Skill Amount; On Quest Complete:; Transform into Searing Sunstone (20% chance); When Killed: Revert to Inert Sunstone"
+"effect": "+2 SPD; +33% Burn Skill Amount; On Quest Complete:; Transform into Searing Sunstone (20% chance); When Killed: Revert to Inert Sunstone",
+"ko": "이글거리는 태양돌"
 },
 {
 "name": "Searing Sunstone",
 "section": "Color of Madness Trinkets",
 "rarity": "Crystalline",
 "class": "Runaway",
-"effect": "+4 SPD; +50% Burn Skill Amount; On Attack: Self: 2; When Killed: Revert to Inert Sunstone"
+"effect": "+4 SPD; +50% Burn Skill Amount; On Attack: Self: 2; When Killed: Revert to Inert Sunstone",
+"ko": "불타는 태양돌"
 },
 {
 "name": "Spectral Speartip",
@@ -10364,7 +10659,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "class": "Shieldbreaker",
 "effect": "+15% DMG; +20% Blight Skill Chance; +15% MAX HP; +5% Random Target Chance",
-"shard_cost": "65 Shards"
+"shard_cost": "65 Shards",
+"ko": "공허한 창끝"
 },
 {
 "name": "Heretical Passage",
@@ -10372,7 +10668,8 @@ window.DD_DATA = {
 "rarity": "Crystalline",
 "class": "Vestal",
 "effect": "+20% Healing Skills if Holy Water in inventory; +25% DMG vs Husk; +25% DMG vs Eldritch; +10% Stress",
-"shard_cost": "70 Shards"
+"shard_cost": "70 Shards",
+"ko": "이단의 길"
 },
 {
 "name": "Mildred's Locket",
@@ -10380,131 +10677,151 @@ window.DD_DATA = {
 "rarity": "Keepsake",
 "dungeon": "Farmstead",
 "effect": "Miller: The Reaping: -100% DMG Taken; +40% Blight Resist; +3 SPD; +40% DMG vs Miller",
-"notes": "This trinket can only be acquired by finding Mildred within the Farmstead. Having this equipped when fighting the Miller will cause him to use Immortal Beloved."
+"notes": "This trinket can only be acquired by finding Mildred within the Farmstead. Having this equipped when fighting the Miller will cause him to use Immortal Beloved.",
+"ko": "밀드레드의 로켓"
 },
 {
 "name": "Thing's Mesmerizing Eye",
 "section": "Color of Madness Trinkets",
 "rarity": "Thing",
 "effect": "+4% CRIT if HP above 41%; +8% CRIT if HP below 40%",
-"notes": "Sometimes dropped after killing the Thing from the Stars."
+"notes": "Sometimes dropped after killing the Thing from the Stars.",
+"ko": "존재의 최면안"
 },
 {
 "name": "Crystalline Fang",
 "section": "Color of Madness Trinkets",
 "rarity": "Thing",
 "effect": "+10% Stun Skill Chance if HP above 40%; +40% Stun Skill Chance if HP below 41%",
-"notes": "Sometimes dropped after killing the Thing from the Stars."
+"notes": "Sometimes dropped after killing the Thing from the Stars.",
+"ko": "수정체 송곳니"
 },
 {
 "name": "Phase Shifting Hide",
 "section": "Color of Madness Trinkets",
 "rarity": "Thing",
 "effect": "-15% Stress if HP above 41%; -50% Stress if HP below 40%",
-"notes": "Sometimes dropped after killing the Thing from the Stars."
+"notes": "Sometimes dropped after killing the Thing from the Stars.",
+"ko": "위상변화 거죽"
 },
 {
 "name": "Prismatic Heart Crystal",
 "section": "Color of Madness Trinkets",
 "rarity": "Thing",
 "effect": "+35% Blight Skill Chance vs Thing; +35% Bleed Skill Chance vs Thing; +12% CRIT vs Thing",
-"notes": "Sometimes dropped after killing the Thing from the Stars."
+"notes": "Sometimes dropped after killing the Thing from the Stars.",
+"ko": "분광 심장 수정"
 },
 {
 "name": "Pile of Ash",
 "section": "Fire's Edge Trinkets",
 "rarity": "(Very) Common",
 "effect": "-4 DODGE; Trigger Limit: 6; On Attack Hit: 2; On Round End: If in Inventory: Random Monster: 2; When Trigger Limit Exhausted: Destroy Item",
-"notes": "Cannot appear as a random drop or in the Nomad Wagon.; Has a sell price of 1g, not 750g like the other Very Common trinkets.; The icon for this trinket changes depending on how many uses it has left:; Trigger Limit; 8-76-43-0"
+"notes": "Cannot appear as a random drop or in the Nomad Wagon.; Has a sell price of 1g, not 750g like the other Very Common trinkets.; The icon for this trinket changes depending on how many uses it has left:; Trigger Limit; 8-76-43-0",
+"ko": "재 무더기"
 },
 {
 "name": "Focus Talisman",
 "section": "Fire's Edge Trinkets",
 "rarity": "Common",
-"effect": "Quest Uses: 5; +5 ACC; +5 ACC after First Round; -6 DODGE"
+"effect": "Quest Uses: 5; +5 ACC; +5 ACC after First Round; -6 DODGE",
+"ko": "집중의 부적"
 },
 {
 "name": "Offering Pendant",
 "section": "Fire's Edge Trinkets",
 "rarity": "Common",
-"effect": "Quest Uses: 5; +10% Stress Skills; +10% Healing Skills"
+"effect": "Quest Uses: 5; +10% Stress Skills; +10% Healing Skills",
+"ko": "공물 펜던트"
 },
 {
 "name": "Crier's Bell",
 "section": "Fire's Edge Trinkets",
 "rarity": "Uncommon",
 "effect": "Quest Uses: 1; +15% Scouting Chance; +20% Chance Party Surprised; On Quest Complete: Self: Guaranteed Town Event",
-"notes": "\"Forced\" town events will override the Crier's Bell, causing it to have no effect.; Notable forced town events include Brigand Incursion and The Town is Abuzz!."
+"notes": "\"Forced\" town events will override the Crier's Bell, causing it to have no effect.; Notable forced town events include Brigand Incursion and The Town is Abuzz!.",
+"ko": "소식통의 종"
 },
 {
 "name": "Lifestyle Guide",
 "section": "Fire's Edge Trinkets",
 "rarity": "Uncommon",
-"effect": "Quest Uses: 3; +33% Healing Received if HP above 40%; -20% Stress if Stress below 40; On Quest Complete: Self: Gain a random Quirk"
+"effect": "Quest Uses: 3; +33% Healing Received if HP above 40%; -20% Stress if Stress below 40; On Quest Complete: Self: Gain a random Quirk",
+"ko": "생존요령 가이드"
 },
 {
 "name": "Nullifying Contract",
 "section": "Fire's Edge Trinkets",
 "rarity": "Uncommon",
 "effect": "Quest Uses: 3; +33% Debuff Resist; +33% Blight Resist; +33% Bleed Resist; -100% Resolve XP",
-"notes": "This trinket effectively prevents a hero from gaining experience without additional bonuses to XP (from Town Events, for example)."
+"notes": "This trinket effectively prevents a hero from gaining experience without additional bonuses to XP (from Town Events, for example).",
+"ko": "허무화의 계약"
 },
 {
 "name": "Jar of Ash",
 "section": "Fire's Edge Trinkets",
 "rarity": "Rare",
 "effect": "-12 DODGE; +100% Burn Skill Amount vs Corpses; Trigger Limit: 16; On Attack Hit: 3; On Combat End: Gain a Pile of Ash",
-"notes": "The icon for this trinket changes when it has no remaining uses.; Trigger Limit; 1+ Uses0 Uses"
+"notes": "The icon for this trinket changes when it has no remaining uses.; Trigger Limit; 1+ Uses0 Uses",
+"ko": "재가 담긴 병"
 },
 {
 "name": "Slumber Pendant",
 "section": "Fire's Edge Trinkets",
 "rarity": "Rare",
-"effect": "-20% Stress; -4 SPD on First Round; On Quest Complete: Transform into Waking Pendant"
+"effect": "-20% Stress; -4 SPD on First Round; On Quest Complete: Transform into Waking Pendant",
+"ko": "수면의 목걸이"
 },
 {
 "name": "Sunset Ring",
 "section": "Fire's Edge Trinkets",
 "rarity": "Rare",
-"effect": "Quest Uses: 3; +10 ACC if Torch above 75; +20% Stress; +5% DMG per Quest Use remaining."
+"effect": "Quest Uses: 3; +10 ACC if Torch above 75; +20% Stress; +5% DMG per Quest Use remaining.",
+"ko": "황혼 반지"
 },
 {
 "name": "Vice Crown",
 "section": "Fire's Edge Trinkets",
 "rarity": "Rare",
-"effect": "+5% DMG per Negative Quirk; +6% CRIT; -25% Virtue Chance; On Quest Complete: Self: Gain a negative Quirk"
+"effect": "+5% DMG per Negative Quirk; +6% CRIT; -25% Virtue Chance; On Quest Complete: Self: Gain a negative Quirk",
+"ko": "악의의 왕관"
 },
 {
 "name": "Waking Pendant",
 "section": "Fire's Edge Trinkets",
 "rarity": "Rare",
-"effect": "+15% DMG; +4 SPD; +20% Stress; On Quest Complete: Transform into Slumber Pendant"
+"effect": "+15% DMG; +4 SPD; +20% Stress; On Quest Complete: Transform into Slumber Pendant",
+"ko": "기상의 목걸이"
 },
 {
 "name": "Crumbling Timekeeper",
 "section": "Fire's Edge Trinkets",
 "rarity": "Very Rare",
-"effect": "Quest Uses: 12; +10 ACC; -10% MAX HP; On Quest Complete: This Trinket: +3% DMG; On Quest Complete: This Trinket: -3% MAX HP; On Hero Killed: Destroy this Trinket"
+"effect": "Quest Uses: 12; +10 ACC; -10% MAX HP; On Quest Complete: This Trinket: +3% DMG; On Quest Complete: This Trinket: -3% MAX HP; On Hero Killed: Destroy this Trinket",
+"ko": "붕괴하는 시계"
 },
 {
 "name": "Dark Catalyst",
 "section": "Fire's Edge Trinkets",
 "rarity": "Very Rare",
 "effect": "Other Trinket does not expend Trigger Limits; Other Trinket does not expend Quest Uses; +20% Stress",
-"notes": "Does not work with Pile of Ash in your inventory"
+"notes": "Does not work with Pile of Ash in your inventory",
+"ko": "어두운 촉매"
 },
 {
 "name": "Flickering Lamplight",
 "section": "Fire's Edge Trinkets",
 "rarity": "Very Rare",
-"effect": "Trigger Limit: 6; On Combat End: This Trinket: Trigger Limit +1-6; On Turn End: Self: Heal 6 HP"
+"effect": "Trigger Limit: 6; On Combat End: This Trinket: Trigger Limit +1-6; On Turn End: Self: Heal 6 HP",
+"ko": "꺼져가는 등불"
 },
 {
 "name": "Tinker Box",
 "section": "Fire's Edge Trinkets",
 "rarity": "Very Rare",
 "effect": "Quest Uses: 5; On Quest Complete: Gain a random Trinket; +5 ACC; +5% PROT",
-"notes": "Rarity; Chance; Common; 40%; Uncommon; 30%; Rare; 20%; Very Rare; 10%"
+"notes": "Rarity; Chance; Common; 40%; Uncommon; 30%; Rare; 20%; Very Rare; 10%",
+"ko": "땜질 상자"
 },
 {
 "name": "Stone of Patience",
@@ -10528,7 +10845,8 @@ window.DD_DATA = {
 "rarity": "Darkest Dungeon",
 "dungeon": "The Darkest Dungeon",
 "effect": "Revelation: -100% Stress; Revelation: -100% DMG Taken",
-"notes": "Quest reward for the first Darkest Dungeon quest, \"We Are The Flame.\"; Despite claiming to be -100% Stress, the trinket will only reduce the stress received by 80%, since that is the cap of stress-reducing buffs."
+"notes": "Quest reward for the first Darkest Dungeon quest, \"We Are The Flame.\"; Despite claiming to be -100% Stress, the trinket will only reduce the stress received by 80%, since that is the cap of stress-reducing buffs.",
+"ko": "불꽃의 부적"
 }
 ],
 "myTrinkets": {
@@ -10704,6 +11022,21 @@ window.DD_DATA = {
 "name": "Dark Tambourine",
 "count": 1,
 "note": "Kill the Sonorous Prophet reward (expedition 16)"
+},
+{
+"name": "Health Stone",
+"count": 1,
+"note": "week 21 tooltip (건강의 돌), probably expedition 20 loot"
+},
+{
+"name": "Bloody Herb",
+"count": 1,
+"note": "bought week 21 at the Nomad Wagon, 80% off event (핏빛 약초)"
+},
+{
+"name": "Infernal Coalstone",
+"count": 1,
+"note": "Kill the Wizened Hag reward, expedition 20 (지옥불 석탄)"
 }
 ]
 },
@@ -11311,8 +11644,8 @@ window.DD_DATA = {
 "shared": "공통",
 "ruins": "폐허",
 "warrens": "사육장",
-"weald": "잡목숲",
-"cove": "해안 동굴",
+"weald": "삼림지대",
+"cove": "해안 만",
 "courtyard": "안뜰",
 "farmstead": "농장",
 "special": "특수/퀘스트"

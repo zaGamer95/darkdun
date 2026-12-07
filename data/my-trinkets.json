@@ -36,6 +36,9 @@
   {"name": "Venomous Vial", "count": 1, "note": "tooltip 2026-12-07 (not in earlier records)"},
   {"name": "Warm Scarf", "count": 1, "note": "tooltip 2026-12-07 (not in earlier records)"},
   {"name": "Eldritch Killing Incense", "count": 1, "note": "expedition 15 loot"},
-  {"name": "Dark Tambourine", "count": 1, "note": "Kill the Sonorous Prophet reward (expedition 16)"}
+  {"name": "Dark Tambourine", "count": 1, "note": "Kill the Sonorous Prophet reward (expedition 16)"},
+  {"name": "Health Stone", "count": 1, "note": "week 21 tooltip (건강의 돌), probably expedition 20 loot"},
+  {"name": "Bloody Herb", "count": 1, "note": "bought week 21 at the Nomad Wagon, 80% off event (핏빛 약초)"},
+  {"name": "Infernal Coalstone", "count": 1, "note": "Kill the Wizened Hag reward, expedition 20 (지옥불 석탄)"}
  ]
 }
