@@ -9440,7 +9440,7 @@ window.DD_DATA = {
 "rarity": "Common",
 "class": "Man-at-Arms",
 "effect": "+4 DODGE; -10% Stun Resist; -10% Move Resist",
-"ko": "교활한 안대"
+"ko": "비밀스러운 안대"
 },
 {
 "name": "Longevity Eyepatch",
