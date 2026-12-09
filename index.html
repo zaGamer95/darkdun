@@ -381,6 +381,26 @@
     </ul>
     <p class="legend"><b>후퇴 기준</b> (추론, 후퇴 = 원정 종료): ① 보스전 전에 영웅 둘이 스트레스 80 이상이고 남은 방에 스트레스 큐리오가 없을 때. ② 한 영웅이 죽음의 문턱에 있는데 보드리가 그 영웅보다 늦게 움직이고 적이 아직 행동이 남아 있을 때(낫질 한 번에 사망할 수 있어요). ③ 보드리가 기절했거나 고통 상태가 되어 회복이 끊겼을 때. 결의 낮은 영웅을 베테랑에 넣었다가 실패한 기록이 있어요(원정 24, 아데니 결의1).</p>
 
+
+    <h3 class="section-h">파편의 용병 점수 <small>Shard mercenary score (끝없는 수확 전용)</small></h3>
+    <p class="legend">파편의 용병은 결의 6에 스킬이 전부 5레벨로 고정이라 <b>직업 궁합 + 기벽</b>만 봐요. 일반 영입 점수와는 다른 식이에요. 모든 용병에게 붙는 '파편의 용병'(파편 10% 가져감, 끝없는 수확만 참여)은 계산에서 빼요. 자리를 차지하니 <b>끝없는 수확을 실제로 돌릴 때만</b> 데려가세요.</p>
+    <ul class="plain">
+      <li><b>직업 궁합</b>: Gamepressure 추천(성전사·노상강도·야만인·광대·성녀·역병 의사) +10, Steam·wiki 근거(중보병·방패 파괴자·결투가) +6, 사냥개·도굴꾼 +3, 근거 없음 0, Gamepressure 비추(고행자·석궁사수·현상금 사냥꾼) -6.</li>
+      <li><b>기벽</b>: 영입 점수와 같은 기본 점수에 농장 규칙을 적용해요. 빛 100 고정이라 "횃불 낮을 때" 효과는 0이고 "횃불 75 초과" 효과는 항상 켜져요. 허기·지역 전용·강제 큐리오 기벽은 0이에요. 스트레스 기벽은 ×1.5(fandom: 스트레스가 더 큰 위협), 불경·짐승·이물 상대 기벽은 ×0.5(다른 지역 웨이브에서만), 황혼의 몽상가는 +10(은신 적 대응)이에요.</li>
+      <li><b>판정</b>: +10 이상이면 데려가기, 0~9면 자리 남을 때만, 0 미만이면 거르기.</li>
+    </ul>
+    <div class="controls">
+      <div class="frow"><span class="flabel">직업<small>Class</small></span><div class="chips rail" id="m-cls"></div></div>
+      <div class="r-add">
+        <input id="m-qin" type="search" list="m-qlist" placeholder="기벽 추가: 영문 또는 한국어, 쉼표로 여러 개" autocomplete="off">
+        <datalist id="m-qlist"></datalist>
+        <button id="m-add" class="chip">추가 Add</button>
+        <button id="m-clear" class="chip">비우기 Clear</button>
+      </div>
+      <div class="chips small" id="m-quirks"></div>
+    </div>
+    <div id="m-result"></div>
+
     <h3 class="section-h">별에서 온 존재 <small>Thing from the Stars (떠도는 보스)</small></h3>
     <ul class="plain">
       <li><b>등장</b>: 첫 농장 원정을 깬 뒤부터 매주 한 지역을 돌아다녀요 (지도에 표시, 안뜰과 가장 어두운 던전 제외). 그 지역 원정에서 50% 확률로 복도 추가 전투가 생겨요. 끝없는 수확의 무작위 보스로도 나와요.</li>
