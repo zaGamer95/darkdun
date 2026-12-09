@@ -7918,14 +7918,18 @@ window.DD_DATA = {
 "ko": "빛나는 파편",
 "region": "farmstead",
 "dlc": "color-of-madness",
+"unsure": "Gamepressure and our data list only Comet Shards x5-15; the wiki.gg curio table could not be read for this curio. In play it also gave a trinket, so the loot table has more than shards (odds unknown).",
+"unsure_ko": "Gamepressure·기존 데이터는 혜성 파편 5~15개만 표기, wiki.gg 큐리오 표는 이 큐리오 부분을 못 읽음. 실제 플레이에서 장신구도 나왔으므로 파편 외 전리품 있음(확률 모름).",
+"seen": "In-game check (2026-12 playthrough, week 32, Veteran Farmstead): bare hands gave a trinket, Sickening Satchel (Grave Robber only, Common).",
+"seen_ko": "실제 플레이 확인 (2026-12 플레이 32주차, 농장 베테랑): 맨손 → 장신구 질병의 가방(Sickening Satchel, 도굴꾼 전용, 일반).",
 "options": [
 {
 "activator": "nothing",
 "outcomes": [
 {
 "chance": 100,
-"label": "Comet Shards x5-15",
-"ko": "혜성 파편 ×5–15",
+"label": "Comet Shards x5-15 (may also give other loot, e.g. a trinket; see seen)",
+"ko": "혜성 파편 ×5–15 (장신구 등 다른 전리품도 나옴, 실제 확인 참고)",
 "tone": 1
 }
 ]
@@ -10851,7 +10855,7 @@ window.DD_DATA = {
 ],
 "myTrinkets": {
 "about": "2026 Dec playthrough: trinkets W owns. Source (names W showed via tooltips or reward screens): /mnt/project-files/playthrough/state.md (trinket screen 2026-12-02 20:51 + rewards noted after). Names are exactly as W showed them; effects come from data/trinkets.json (wiki.gg).",
-"updated": "2026-12-07",
+"updated": "2026-12-09",
 "items": [
 {
 "name": "Eldritch Slayer's Ring",
@@ -11037,6 +11041,12 @@ window.DD_DATA = {
 "name": "Infernal Coalstone",
 "count": 1,
 "note": "Kill the Wizened Hag reward, expedition 20 (지옥불 석탄)"
+},
+{
+"name": "Sickening Satchel",
+"count": 1,
+"tooltip_checked": "2026-12-09",
+"note": "Gleaming Shards (빛나는 파편) bare hands, Farmstead Veteran, week 32 (질병의 가방, Grave Robber only, Common, +20% DMG vs Blighted)"
 }
 ]
 },

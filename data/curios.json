@@ -2676,6 +2676,10 @@
    "ko": "빛나는 파편",
    "region": "farmstead",
    "dlc": "color-of-madness",
+   "unsure": "Gamepressure and our data list only Comet Shards x5-15; the wiki.gg curio table could not be read for this curio. In play it also gave a trinket, so the loot table has more than shards (odds unknown).",
+   "unsure_ko": "Gamepressure·기존 데이터는 혜성 파편 5~15개만 표기, wiki.gg 큐리오 표는 이 큐리오 부분을 못 읽음. 실제 플레이에서 장신구도 나왔으므로 파편 외 전리품 있음(확률 모름).",
+   "seen": "In-game check (2026-12 playthrough, week 32, Veteran Farmstead): bare hands gave a trinket, Sickening Satchel (Grave Robber only, Common).",
+   "seen_ko": "실제 플레이 확인 (2026-12 플레이 32주차, 농장 베테랑): 맨손 → 장신구 질병의 가방(Sickening Satchel, 도굴꾼 전용, 일반).",
    "description": "Glittering crystals spill onto the ground.",
    "options": [
     {
@@ -2683,7 +2687,7 @@
      "outcomes": [
       {
        "chance": 100,
-       "label": "Comet Shards x5-15"
+       "label": "Comet Shards x5-15 (may also give other loot, e.g. a trinket; see seen)"
       }
      ]
     }
