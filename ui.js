@@ -133,7 +133,7 @@
     });
   }
 
-  ['tab-hamlet', 'tab-events', 'tab-quests', 'tab-map'].forEach((id) => {
+  ['tab-hamlet', 'tab-events', 'tab-farmstead', 'tab-quests', 'tab-map'].forEach((id) => {
     const p = document.getElementById(id);
     if (p) sectionize(p);
   });

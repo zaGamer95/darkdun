@@ -22,6 +22,7 @@
     <button role="tab" data-tab="provisions"><span class="ko">보급품</span><span class="en">Provisions</span></button>
     <button role="tab" data-tab="hamlet"><span class="ko">마을 시설</span><span class="en">Hamlet</span></button>
     <button role="tab" data-tab="events"><span class="ko">마을 이벤트</span><span class="en">Town events</span></button>
+    <button role="tab" data-tab="farmstead"><span class="ko">농장 공략</span><span class="en">Farmstead</span></button>
     <button role="tab" data-tab="quests"><span class="ko">퀘스트·보상</span><span class="en">Quests</span></button>
     <button role="tab" data-tab="map"><span class="ko">지도 범례</span><span class="en">Map</span></button>
     <a class="tab-link" href="playthrough.html"><span class="ko">플레이 기록</span><span class="en">Playthrough</span></a>
@@ -270,6 +271,136 @@
       <tr><td>+ <b>They Made a Tonic</b> <span class="ko">(Color of Madness)</span></td><td>파편 30개: 영웅마다 질병 1개 치료 (진홍의 저주 포함)</td><td>무작위</td></tr>
     </tbody></table></div>
   </section>
+  <section id="tab-farmstead" class="panel" hidden>
+    <p class="legend">농장(Farmstead, The Color of Madness DLC) 공략 모음. 근거는 wiki.gg, fandom, Gamepressure, GameSkinny, Steam 토론과 실제 플레이 화면이고, 줄마다 출처를 달았어요. 출처에 문장으로 없는 판단은 <b>(추론)</b>으로 표시했어요. 숫자는 <b>베테랑(Veteran)</b> 기준이고, 다른 기준이면 따로 적었어요. 한국어 이름은 게임 화면에서 본 것은 (게임), 나무위키 미러에서 가져온 것은 (나무)로 표시했어요. <small>Farmstead guide. Sources: <a href="https://darkestdungeon.wiki.gg/wiki/Farmstead" target="_blank" rel="noopener">wiki.gg Farmstead</a>, <a href="https://darkestdungeon.wiki.gg/wiki/Endless_Harvest" target="_blank" rel="noopener">Endless Harvest</a>, <a href="https://darkestdungeon.wiki.gg/wiki/Miller" target="_blank" rel="noopener">Miller</a>, <a href="https://darkestdungeon.fandom.com/wiki/Farmstead" target="_blank" rel="noopener">fandom</a>, <a href="https://www.gamepressure.com/darkestdungeon/the-miller/zbb180" target="_blank" rel="noopener">Gamepressure</a>, <a href="https://www.gameskinny.com/tips/darkest-dungeon-color-of-madness-dlc-boss-fight-guide/" target="_blank" rel="noopener">GameSkinny</a>. Checked 2026-12-09.</small></p>
+
+    <details class="primer" open>
+      <summary>원정 중 30초 요약 · In-run cheat sheet</summary>
+      <ul>
+        <li><b>처치 순서</b>: 수정체(시체가 변한 것) → 밭 가는 말 → 십장 → 반격 버프 받은 농부 → 잠든 자의 전령 → 나머지 농부 → 허수아비 (마지막). <small>(wiki.gg 적 문서들 종합, 순서 자체는 추론)</small></li>
+        <li><b>웨이브는 10킬</b>이면 끝나요. 넘친 킬은 다음 웨이브로 이월돼요. 할당량을 채운 뒤에는 공격을 멈추고 회복·버프만 해도 돼요. 잠든 자의 꿈이 나타나 다음 방으로 옮겨 줘요. <small>(wiki.gg, fandom)</small></li>
+        <li><b>적을 죽이면 다음 라운드 끝에 빈칸이 다시 채워져요.</b> 증원은 2라운드 연속으로는 오지 않아요. 보스전에는 증원이 없어요.</li>
+        <li><b>전투당 횟수 제한 스킬</b>은 웨이브 그룹이 끝나야 다시 채워져요. 보스용으로 아껴 두세요.</li>
+        <li><b>후퇴하면 원정이 끝나요.</b> 위키에는 "패널티 없음"이라고 되어 있지만, W가 직접 해 봤을 때(원정 24) 퀘스트가 실패로 끝났어요.</li>
+        <li><b>방앗간지기</b>: 출혈은 안 통하고(저항 220%) 기절도 거의 안 통해요(95%). 역병(60%)과 직접 피해로 잡으세요. 얼어붙은 농부가 보스를 보호하면 그것부터 잡으세요. 스트레스를 50 미만으로 유지하면 보스의 회복 스킬 '수확'을 막을 수 있어요.</li>
+      </ul>
+    </details>
+
+    <h3 class="section-h">조명 효과 <small>Lighting effects (횃불 대신)</small></h3>
+    <p class="legend">농장에는 횃불 게이지가 없고, 웨이브마다 조명 효과가 붙어요. 농장 적이 나오는 웨이브는 <b>농장의 독기</b>, 다른 지역 적이 나오는 웨이브는 시작할 때 무작위로 정해져요. 장신구와 기벽은 빛을 항상 100으로 계산해요. 그래서 "빛 75 이상" 조건 효과는 켜지고 "빛 낮음" 조건은 꺼져요. <small>(wiki.gg Farmstead, <a href="https://steamcommunity.com/app/262060/discussions/0/1727575977534824526" target="_blank" rel="noopener">Steam</a>)</small></p>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th>효과 Effect</th><th>영웅 Heroes</th><th>적 Enemies</th><th>대응 (추론) Tip</th></tr></thead><tbody>
+      <tr><td><b>Farmstead Miasma</b><br>농장의 독기 (나무)</td><td>받는 회복 -10%, 스트레스 +10%</td><td>없음</td><td>회복이 약해요. 체력이 떨어지기 전에 미리 채우세요.</td></tr>
+      <tr><td><b>Blazing</b><br>타오름 (게임)</td><td>표식 대상 피해 +20%, 약화 스킬 확률 +20%</td><td>속도 +3, 보호 +10%</td><td>적이 먼저 움직이고 더 단단해요. 표식 보너스가 있지만, Gamepressure는 농장에서는 적이 빨리 죽어 표식이 낭비된다며 석궁사수·현상금 사냥꾼을 비추천해요.</td></tr>
+      <tr><td><b>Haunting</b><br>넋 나갈듯함 (게임)</td><td>역병 스킬 확률 +15%, 스트레스 +10%</td><td>역병 확률 +15%, <b>회피 +10</b></td><td>역병 의사 독이 더 잘 붙어요. 적이 잘 피하니 명중 높은 스킬 위주로 쓰고, 해독제를 준비하세요.</td></tr>
+      <tr><td><b>Gleaming</b><br>번쩍임 (나무)</td><td>출혈 스킬 확률 +15%, 회복 스킬 +15%</td><td>출혈 확률 +15%, 치명 +5%</td><td>성녀 회복이 강해지는 웨이브예요. 붕대를 준비하세요. 허수아비와 방앗간지기에게는 출혈이 여전히 안 통해요.</td></tr>
+      <tr><td><b>Splendorous</b><br>찬란함 (나무)</td><td>미덕 확률 +5%, 스트레스 회복 스킬 +20%</td><td>출혈·역병 저항 -10%</td><td>격려의 함성 같은 스트레스 회복을 이때 몰아 쓰세요.</td></tr>
+    </tbody></table></div>
+    <p class="note-line">끝없는 수확에서만 Reflection(Unbearable·Decay·Sanguine·Obscura) 중 하나가 정해져서 200킬 이후 조명 효과에 더해져요. <small>(wiki.gg Endless Harvest)</small></p>
+
+    <h3 class="section-h">웨이브 규칙 <small>Wave mechanics</small></h3>
+    <ul class="plain">
+      <li><b>견습(하늘의 빛)</b>: 웨이브 1개, 20킬, 보스 없음. 처치 진행도가 다 차면 자동으로 끝나요 (W 원정 22에서 확인).</li>
+      <li><b>베테랑(농장을 탈환하라)</b>: 웨이브 그룹 1개를 지나면 방앗간지기가 나와요. 위키에는 그룹이 보통 2~3웨이브라고만 되어 있어요. 베테랑의 정확한 웨이브 수는 문서에 없어요.</li>
+      <li><b>10킬</b>이면 웨이브가 끝나요. 수정체는 킬 수에 안 들어가요. 넘친 킬은 이월돼요 (12킬이면 다음 웨이브는 8킬).</li>
+      <li><b>증원</b>: 적을 죽이면 <i>다음 라운드 끝에</i> 빈칸이 전부 채워져요. 2라운드 연속으로는 오지 않아요.</li>
+      <li><b>시체 → 수정체</b>: 라운드가 끝나면 시체가 수정체(Crystalline Aberration)로 변해요. 크기 2인 적의 시체는 수정체 2개가 돼요. 증원이 오는 라운드에는 증원이 빈칸을 먼저 채워요. 라운드 끝 처리 순서는 잠든 자의 꿈 → 증원 → 수정체예요.</li>
+      <li><b>웨이브 사이</b>: 잠든 자의 꿈이 파티를 다음 방으로 옮겨 줘요. 방마다 큐리오가 하나 있어요. 정찰·복도·배고픔·대기·횃불이 없고, 장작도 없어요. 캠핑은 <b>방앗간지기의 난로</b> 큐리오에서만 할 수 있어요.</li>
+      <li><b>사망</b>: 견습과 베테랑에서는 영구 사망이에요. 끝없는 수확에서는 '시공간 속 실종'이 되고 1~2주 뒤에 돌아와요. 전멸하면 장신구와 가방을 잃어요 (장신구는 슈리커에게서 되찾을 수 있어요).</li>
+    </ul>
+    <p class="note-line">출처: wiki.gg Farmstead, Endless Harvest, fandom Farmstead.</p>
+
+    <h3 class="section-h">적 (베테랑) <small>Enemies, Veteran stats</small></h3>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th>순위</th><th>적</th><th>HP · 회피 · 보호 · 속도</th><th>저항 (기절/역병/출혈/약화/이동)</th><th>위협 · 대처</th></tr></thead><tbody>
+      <tr><td>1</td><td><b>Crystalline Aberration</b><br>수정체 (나무: 일그러진 수정체)</td><td>6 · -20 · 0 · -4</td><td>400/0/100/200/0</td><td>자기 차례에 자폭해요. 12~16 피해 + 역병 + 스트레스 8, 또는 3~6 피해 + 공포. 한 대면 죽어요. 잡은 영웅은 HP 4를 회복해요.</td></tr>
+      <tr><td>2</td><td><b>Plow Horse</b><br>밭 가는 말 (나무)</td><td>28 · 14 · 15% · 8 (크기 2)</td><td>70/40/40/60/80</td><td>HP 35% 이상이면 뒤로 빠지며 은신한 뒤, 다음 차례에 짓밟기로 <b>4명 모두</b> 공격(1~2열 3~5, 3열 3~4, 4열 2~3) + 90% 확률로 <b>대열 섞기</b>를 해요. 앞발 치기는 기절과 출혈, 울부짖음은 전원 스트레스 8. 빠지기 전에 잡거나 35% 아래로 깎으세요.</td></tr>
+      <tr><td>3</td><td><b>Foreman</b><br>십장 (게임)</td><td>36 · 9 · 15% · 4</td><td>40/70/40/40/40</td><td>No Trespassers는 7~12 피해 + 출혈 3 + <b>표식</b>이고, 농부들이 표식 대상을 노려요. 무료 행동으로 농부에게 반격 버프를 걸어요. 보통 뒷줄에 있어요.</td></tr>
+      <tr><td>4</td><td><b>Farmhand</b><br>농부 (게임)</td><td>17 · 17 · 0 · 3</td><td>40/70/40/40/30</td><td>파종(Sow the Seeds)은 아무 열이나 역병 3 + 스트레스 10. 체력 50% 미만이면 자가 회복해요. 반격 버프 받은 농부부터 잡으세요.</td></tr>
+      <tr><td>4</td><td><b>Sleeper's Herald</b><br>잠든 자의 전령 (나무)</td><td>8 · 9 · <b>45%</b> · 2</td><td>120/120/120/80/40</td><td>매 턴 스트레스 8 + 받는 회복 -25%. 항상 반격해요. 보호가 높으니 강한 단일 공격으로 한 번에 잡으세요 (추론).</td></tr>
+      <tr><td>6</td><td><b>Scarecrow</b><br>허수아비 (게임)</td><td>17 · 24 · 0 · 7</td><td>80/45/<b>220</b>/60/30</td><td>시작하고 2라운드 동안 은신해요. 공포 4, 역병 3. 베테랑에서는 우선순위가 낮아요 (위키). 출혈이 안 통해요.</td></tr>
+    </tbody></table></div>
+    <p class="note-line">출처: wiki.gg <a href="https://darkestdungeon.wiki.gg/wiki/Farmhand" target="_blank" rel="noopener">Farmhand</a>, <a href="https://darkestdungeon.wiki.gg/wiki/Foreman" target="_blank" rel="noopener">Foreman</a>, <a href="https://darkestdungeon.wiki.gg/wiki/Scarecrow" target="_blank" rel="noopener">Scarecrow</a>, <a href="https://darkestdungeon.wiki.gg/wiki/Plow_Horse" target="_blank" rel="noopener">Plow Horse</a>, <a href="https://darkestdungeon.wiki.gg/wiki/Sleeper%27s_Herald" target="_blank" rel="noopener">Sleeper's Herald</a>, <a href="https://darkestdungeon.wiki.gg/wiki/Crystalline_Aberration" target="_blank" rel="noopener">Crystalline Aberration</a>, <a href="https://gamepressure.com/darkestdungeon/dangerous-enemies/zdb0fe" target="_blank" rel="noopener">Gamepressure</a>. 견습 수치는 더 낮아요 (농부 HP 12, 십장 26). 2웨이브부터는 다른 지역 적이 나올 수 있어요 (wiki.gg Endless Harvest, 끝없는 수확 기준).</p>
+
+    <h3 class="section-h">방앗간지기 <small>The Miller (베테랑 보스)</small></h3>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th></th><th>베테랑 Veteran</th><th>최고 난이도·끝없는 수확</th></tr></thead><tbody>
+      <tr><td>HP · 회피 · 보호 · 속도</td><td><b>143</b> · 14 · 20% · 5</td><td>181 · 26 · 20% · 6</td></tr>
+      <tr><td>저항 기절/역병/출혈/약화/이동</td><td>95 / <b>60</b> / <b>220</b> / 60 / 70</td><td>115 / 80 / 240 / 80 / 90</td></tr>
+      <tr><td>행동</td><td colspan="2">라운드당 2회, 크기 2, 종류 Poor Soul</td></tr>
+    </tbody></table></div>
+    <ul class="plain">
+      <li><b>낫질 (The Reaping)</b>: 4명을 모두 때려요. 1열 6~10, 2열 5~8, 3열 5~7, 4열 2~4 피해이고 스트레스는 없어요. 밀드레드의 로켓을 찬 영웅은 피해를 안 받아요.</li>
+      <li><b>수확 (The Harvest)</b>: <b>스트레스 50을 넘은 영웅이 있고</b> 보스 HP가 70% 미만일 때만 써요. 3~5 피해, 대상 스트레스 -5, 보스 회복 15, 보호 +15%(2라운드), 재사용 대기 4턴. → 스트레스를 50 아래로 유지하면 이 회복을 막을 수 있어요 (추론).</li>
+      <li><b>겨울의 입김 (Winter's Breath)</b>: 농부를 <b>얼어붙은 농부</b>로 바꿔요. 얼어붙은 농부는 HP 25, 보호 35%이고, 살아 있는 동안 <b>보스를 보호</b>해요. 우리 편 보호 스킬도 막아요(이미 건 보호는 유지). 3턴 넘게 살면 다시 농부로 돌아가요. 방패 파괴자의 Puncture는 이 보호를 깨요.</li>
+      <li><b>주인의 손짓 (The Master Beckons)</b>: 허수아비, 잠든 자의 전령, 농부 중 하나를 소환해요. 소환된 적은 바로 행동할 수 있어요.</li>
+      <li><b>영원한 사랑 (Immortal Beloved)</b>: 밀드레드의 로켓을 찬 영웅이 있을 때만 써요. 그 영웅에게 피해 2 + <b>받는 스트레스 회복 -15%</b>(3라운드, 약화). 보스는 보호 -20%.</li>
+      <li>보스가 죽으면 소환된 적도 같이 죽어요 (GameSkinny).</li>
+    </ul>
+    <p class="legend"><b>공략 출처 비교</b> · wiki.gg: 출혈은 사실상 무효이고 역병이 상대적으로 잘 들어가요. 역병 의사와 방패 파괴자를 추천하고, 소환된 적을 먼저 정리하라고 해요. 결투가·노상강도처럼 반격하는 파티는 낫질에 반격이 터져서 유리해요. Gamepressure: 성전사/노상강도/성녀/역병 의사 파티를 추천해요. 소환된 적을 한 방에 잡는 강한 딜러 1명, 성녀 단체 회복, 회피 35~40이면 낫질을 잘 버텨요. 짧은 전투라 스트레스는 큰 문제가 아니라고 해요. GameSkinny: 직접 피해와 치명 장신구, 단체 회복.</p>
+
+    <h3 class="section-h">큐리오 <small>Curios (농장 전용, 대부분 손으로)</small></h3>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th>큐리오</th><th>아이템</th><th>결과</th></tr></thead><tbody>
+      <tr><td><b>Gleaming Shards</b> 빛나는 파편</td><td>없음</td><td>혜성 파편 5~15. <b>장신구도 나와요</b>: W가 2026-12-09에 질병의 가방을 받았어요 (문서에는 없음).</td></tr>
+      <tr><td><b>Fresh Harvest</b> 신선한 수확물</td><td>없음</td><td>HP 90% 회복 (Gamepressure: 파티 전체)</td></tr>
+      <tr><td><b>Plentiful Bounty</b> 풍성한 수확물</td><td>없음</td><td>파티 HP 65% 회복</td></tr>
+      <tr><td><b>Rotted Fare</b> 썩은 작물</td><td>없음</td><td><b>스트레스 -100</b> (파티 전체인지는 문서에 없음)</td></tr>
+      <tr><td><b>Corrupted Harvest</b> 타락한 수확물</td><td>없음</td><td><b>파티 스트레스 -60</b></td></tr>
+      <tr><td><b>Stockpile</b> 비축물</td><td><b>해골 열쇠</b></td><td>열쇠를 쓰면 식량 6~12 + 보급품 + <b>장신구</b>. 손으로 열면 66% 확률로 아편제·약초·식량, 33% 확률로 꽝.</td></tr>
+      <tr><td><b>Miller's Hearth</b> 방앗간지기의 난로</td><td>없음</td><td>캠핑할 수 있어요 (농장에서 유일한 캠핑). 캠핑 점수는 문서에 없어요.</td></tr>
+      <tr><td><b>Mildred</b> 밀드레드</td><td>없음</td><td>처음 만나면 <b>밀드레드의 로켓</b>을 줘요 (낫질 피해 -100%, 역병 저항 +40%, 속도 +3, 방앗간지기 상대 피해 +40%). 그 뒤로는 장신구나 파편을 줘요. 베테랑에서 반드시 나오지는 않아요 (Steam 의견이 엇갈림). 끝없는 수확에서 더 잘 나와요 (추론). 1열 영웅에게 채우세요 (위키).</td></tr>
+    </tbody></table></div>
+    <p class="note-line">출처: <a href="https://darkestdungeon.fandom.com/wiki/Farmstead" target="_blank" rel="noopener">fandom</a>, <a href="https://www.gamepressure.com/darkestdungeon/new-curios/zdb17c" target="_blank" rel="noopener">Gamepressure 큐리오</a>, wiki.gg Miller, <a href="https://steamcommunity.com/app/262060/discussions/0/1742231705657692682" target="_blank" rel="noopener">Steam (밀드레드 위치)</a>. 대부분 손해 보는 결과가 없어요 (Gamepressure).</p>
+
+    <h3 class="section-h">보급품 <small>Provisions</small></h3>
+    <ul class="plain">
+      <li><b>횃불과 삽은 필요 없어요.</b> 빛을 조절할 수 없고 복도도 없어요 (Gamepressure, fandom).</li>
+      <li><b>상점 구성</b> (W 화면): 견습 상점에는 식량과 횃불이 없었어요 (fandom도 견습·베테랑엔 식량이 없다고 적었어요). 하지만 W의 베테랑 상점에는 식량, 삽, 해독제, 붕대, 약초, 열쇠, 성수, 아편제, 파편 가루, <b>피(The Blood) 5개</b>가 있었어요.</li>
+      <li><b>베테랑 추천</b> (추론, W 기준): 저주 걸린 영웅 1명당 피 1개 + 예비 1개. 해독제 2(농부·허수아비 역병, 넋 나갈듯함 조명), 붕대 2(십장·밭 가는 말 출혈), 약초 1, 아편제 1(허수아비·얼어붙은 농부 공포), 열쇠 1(비축물). 식량은 방앗간지기의 난로에서 캠핑할 때만 쓰니, 곡물 창고에서 무료로 받은 식량 8개 정도만 챙기세요.</li>
+      <li><b>견습 추천</b>: 붕대 1, 해독제 1, 약초 1. 원정 22에서는 하나도 안 썼어요.</li>
+      <li><b>파편 가루 (Shard Dust, 파편 3개)</b>: 속도 +2(wiki.gg Shard Dust 문서와 fandom, Items 표만 +1), 피해 +15%. 전투당 횟수 제한 스킬도 다시 채워져요. 대신 <b>원정 끝까지 스트레스 +10%, 미덕 확률 -10%</b>이고 즉시 스트레스 +10이에요. 두 번째 사용부터는 스트레스 +20과 받는 스트레스 +20%, 세 번째부터는 스트레스 +40이에요. 미덕 상태인 영웅에게는 못 써요. 스트레스 회복 수단이 부족한 파티에서는 쓰지 마세요 (추론).</li>
+    </ul>
+
+    <h3 class="section-h">혜성 파편 쓰는 곳 <small>Comet Shards</small></h3>
+    <ul class="plain">
+      <li><b>얻는 곳</b>: 빛나는 파편 큐리오, 퀘스트 보상(W 화면 기준 견습 12, 베테랑 방앗간지기 30), 별에서 온 존재 15·20·25, 끝없는 수확 보스, 마을 이벤트(Shard Harvest +25, The Lights는 그 주 파편 2배).</li>
+      <li><b>쓰는 곳</b>: 파편 가루(3), 유랑 마차 보석상의 수정(Crystalline) 장신구, 가보 교환, 구역 건물(지질학 연구실 125, 타락한 우물 99, 독기 품은 과수원 99), 마을 이벤트(Crystalline Focii 30: 전 로스터 스트레스 -50 · They Made a Tonic 30: 전원 질병 1개 치료 · 노련한 영웅 고용 20).</li>
+    </ul>
+    <p class="note-line">출처: wiki.gg <a href="https://darkestdungeon.wiki.gg/wiki/Comet_Shard" target="_blank" rel="noopener">Comet Shard</a>, <a href="https://darkestdungeon.wiki.gg/wiki/Districts" target="_blank" rel="noopener">Districts</a>, <a href="https://darkestdungeon.wiki.gg/wiki/Town_Event" target="_blank" rel="noopener">Town Events</a>.</p>
+
+    <h3 class="section-h">W 로스터 추천 파티 <small>Parties from W's roster (2026-12-09 시트 기준)</small></h3>
+    <p class="legend">스킬과 장신구는 state.md의 2026-12-09 시트를 기준으로 했어요. 직업 조합은 Gamepressure 추천(성전사 / 노상강도 / 성녀 / 역병 의사)과 같아요. 시그만(석궁사수)은 Gamepressure가 "적이 빨리 죽어서 표식이 낭비된다"며 비추천했고, 장비도 2/2라서 뺐어요. 바우바동(고행자)도 출혈 위주라 뺐어요.</p>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th>열</th><th>A안: 방앗간지기 (지금 원정)</th><th>B안: 방패 파괴자 투입</th></tr></thead><tbody>
+      <tr><td>1</td><td><b>레이널드</b> 성전사 결의5 · 강타·광신적 고발·기절의 일격·격려의 함성</td><td><b>레이널드</b> (같음)</td></tr>
+      <tr><td>2</td><td><b>디스마스</b> 노상강도 결의5 · 권총 사격·근접 사격·결투가의 전진·핏줄 끊기 → 출발 전이라면 <b>핏줄 끊기를 악랄한 베기로</b> 바꾸세요 (보스 출혈 220%). ⚠️ 근접 사격(Point Blank Shot)은 <b>1열에서만</b> 쓸 수 있어요. 2열에서는 결투가의 전진으로 앞으로 나간 뒤에 쓰세요 (게임 지식, 위키는 열 표시가 그림이라 텍스트로 확인 못 함).</td><td><b>코르벳</b> 방패 파괴자 결의6 · Pierce·Puncture·Impale·Serpent Sway. Pierce는 보호를 무시하고 Puncture는 얼어붙은 농부의 보호를 깨요 (wiki.gg 추천).</td></tr>
+      <tr><td>3</td><td><b>보드리</b> 성녀 결의6 · Judgement·Dazzling Light·Divine Grace4·Divine Comfort4</td><td><b>보드리</b> (같음)</td></tr>
+      <tr><td>4</td><td><b>페캉</b> 역병 의사 결의3 · 유독성 폭발·역병 수류탄·실명 가스·전장 의술</td><td><b>페캉</b> (같음)</td></tr>
+    </tbody></table></div>
+    <ul class="plain">
+      <li><b>HP 회복</b>: 보드리 Divine Comfort(파티 전체, 낫질 대응)와 Divine Grace(단일 대량)가 중심이고, 주니아의 머리로 회복 +30%예요. 레이널드 격려의 함성은 소량 회복(HP 1~2), 보드리 Judgement는 공격하면서 자기 HP 3~5 회복, 페캉 전장 의술은 역병·출혈 해제 + 소량 회복이에요. 수정체를 잡으면 HP 4씩 회복돼요. 큐리오(신선한 수확물 90%, 풍성한 수확물 65%)와 붕대·해독제도 있어요. 농장의 독기 때문에 받는 회복이 10% 줄어요.</li>
+      <li><b>스트레스 회복</b> ⚠️ <b>이 파티의 약점이에요.</b> 전투 중 회복은 레이널드 격려의 함성 하나뿐이에요 (한 명, 스트레스 -5~8). 보드리의 Divine Comfort는 HP 회복이에요. 나머지는 이렇게 버텨요. ① 큐리오: 타락한 수확물(파티 -60), 썩은 작물(-100), 방앗간지기의 난로 캠핑. ② 보드리 인성의 서 -20%(주니아의 머리 +20%와 상쇄). ③ 찬란함 조명일 때 격려의 함성 +20%. ④ 파편 가루는 스트레스를 올리니 쓰지 마세요. 스트레스를 50 아래로 유지하면 보스의 회복 스킬 '수확'도 막을 수 있어요.</li>
+      <li><b>B안의 주의점</b>: 레이널드, 디스마스, 코르벳 셋 다 진홍의 저주(갈망) 상태라 <b>피(The Blood)</b>가 꼭 있어야 해요. 코르벳 Pierce·Puncture는 쓰면 앞으로 1칸 나가서 1열 레이널드와 자리가 바뀌어요 (wiki.gg). Impale은 뒤로 1칸 물러나요. 사용 가능한 열은 텍스트로 확인하지 못했으니 게임에서 확인하세요.</li>
+      <li><b>보강 아이디어</b> (추론): 광대처럼 전투 중 스트레스를 회복하는 영웅을 결의 3 이상으로 키워 두면 끝없는 수확에도 쓸 수 있어요. Steam 끝없는 수확 조합은 성녀/광대/중보병/방패 파괴자예요.</li>
+    </ul>
+    <p class="legend"><b>후퇴 기준</b> (추론, 후퇴 = 원정 종료): ① 보스전 전에 영웅 둘이 스트레스 80 이상이고 남은 방에 스트레스 큐리오가 없을 때. ② 한 영웅이 죽음의 문턱에 있는데 보드리가 그 영웅보다 늦게 움직이고 적이 아직 행동이 남아 있을 때(낫질 한 번에 사망할 수 있어요). ③ 보드리가 기절했거나 고통 상태가 되어 회복이 끊겼을 때. 결의 낮은 영웅을 베테랑에 넣었다가 실패한 기록이 있어요(원정 24, 아데니 결의1).</p>
+
+    <h3 class="section-h">별에서 온 존재 <small>Thing from the Stars (떠도는 보스)</small></h3>
+    <ul class="plain">
+      <li><b>등장</b>: 첫 농장 원정을 깬 뒤부터 매주 한 지역을 돌아다녀요 (지도에 표시, 안뜰과 가장 어두운 던전 제외). 그 지역 원정에서 50% 확률로 복도 추가 전투가 생겨요. 끝없는 수확의 무작위 보스로도 나와요.</li>
+      <li><b>베테랑</b>: HP 148, 회피 14, 보호 0, 속도 3, 2회 행동. 저항 기절 105, 역병 60, 출혈 53, 약화 60, 이동 45.</li>
+      <li><b>패턴</b>: 2라운드부터 매 라운드 무료로 Return to the Stars를 써요. 수정체 1개를 소환하고, 파티에 60% 확률로 스트레스 +7, 자기 HP -7 대신 자기 출혈·역병을 해제해요. Phase Gnaw는 1~2열에 5~6 피해(보호 무시) + 스트레스 14 + 역병 6 + 질병(하늘의 오염) 22%. Vorpal Strike는 아무 열에 9~12 피해 + 스트레스 9. 파편 3종은 기절, 저항 -20%, 속도·피해 감소. <b>HP 45% 이하</b>가 되면 보호 +80%, 속도 +6, 피해 +40%, 치명 +13%가 돼요.</li>
+      <li><b>공략</b>: 출혈·역병은 첫 턴 전에 걸어야 해요(곧 해제돼요). 수정체는 바로 잡으세요. 2페이즈에는 보호 무시 공격(방패 파괴자 Pierce)과 사냥개 Target Whistle(보호 감소)이 좋아요. 위키는 초반이라면 농장을 늦게 깨서 이 보스가 아예 돌아다니지 않게 하라고 권해요.</li>
+      <li><b>보상</b>: 파편 15·20·25, 금화, 영웅 1명에게 프리즘 기벽. 베테랑에서 약 14% 확률로 전용 장신구(Mesmerizing Eye, Crystalline Fang, Phase Shifting Hide, Prismatic Heart Crystal).</li>
+    </ul>
+    <p class="note-line">출처: <a href="https://darkestdungeon.wiki.gg/wiki/Thing_from_the_Stars" target="_blank" rel="noopener">wiki.gg Thing from the Stars</a>, <a href="https://www.gamepressure.com/darkestdungeon/thing-from-the-stars/zeb18c" target="_blank" rel="noopener">Gamepressure</a>. 한국어 이름은 디시·나무 기준이고, 예전 기록의 '별에서 온 것'과 같은 적이에요.</p>
+
+    <h3 class="section-h">끝없는 수확 · 잠든 자 <small>Endless Harvest &amp; The Sleeper</small></h3>
+    <ul class="plain">
+      <li><b>해금</b>: 견습과 베테랑(방앗간지기)을 모두 깨면 열려요. 죽거나 후퇴할 때까지 계속되고, <b>마을 주가 지나지 않아요</b> (요양원 치료와 스트레스 해소도 진행되지 않아요).</li>
+      <li><b>보스 순서</b>: 1그룹은 보스 없음 → 2그룹 방앗간지기 → 3그룹 Fracture에서 잠든 자로 변신 → 이후 무작위(별에서 온 존재 등).</li>
+      <li><b>Fracture</b>: HP 115, 3회 행동. 초점(Focus Point)을 소환해 색깔별 수정체로 키워요. 보라(기절)와 빨강(보스 회복)부터 잡으세요. HP 20% 미만이 되면 잠든 자로 변해요.</li>
+      <li><b>잠든 자 (The Sleeper)</b>: HP 225, 보호 30%. 파티 전체에 14~22 피해 + 스트레스 20, 또는 6~14 피해 + 역병 4 + 공포를 줘요. 원정마다 처음 잡은 잠든 자는 <b>기억(Memory)</b>을 꼭 줘요 (방앗간 건물에 기억 10개 필요). 져도 영웅이 죽지 않고 'Refracted' 상태가 돼요. 언제든 후퇴할 수 있어요.</li>
+    </ul>
+    <p class="note-line">출처: wiki.gg <a href="https://darkestdungeon.wiki.gg/wiki/Endless_Harvest" target="_blank" rel="noopener">Endless Harvest</a>, <a href="https://darkestdungeon.wiki.gg/wiki/Fracture" target="_blank" rel="noopener">Fracture</a>, <a href="https://darkestdungeon.wiki.gg/wiki/The_Sleeper" target="_blank" rel="noopener">The Sleeper</a>.</p>
+  </section>
+
   <section id="tab-quests" class="panel" hidden>
     <p class="legend">지역마다 고정으로 나오는 퀘스트(보스, 정원, 농장, 가장 어두운 던전, 이벤트 퀘스트)와 그 보상. 모든 내용은 darkestdungeon.wiki.gg 문서로 확인했고, 위키에 문장으로 없는 부분은 <b>(추론)</b>이라고 표시했어요. 한국어 이름은 비공식 번역. <small>Fixed / recurring DD1 quests and their rewards. Source: darkestdungeon.wiki.gg (Expeditions, Choosing a quest, Bosses, Trinkets, Courtyard, Farmstead, Darkest Dungeon, Wolves at the Door, The Shrieker, Blueprint, Game Modes), checked 2026-12-02.</small></p>
 
@@ -384,7 +515,7 @@
       <tr><td><b>숙련 농장 원정</b></td><td>파도 그룹 1개 + 방앗간 주인(Miller) 보스. 영웅 사망은 진짜 죽음.</td><td>일반 퀘스트 보상. 밀드레드(Mildred)를 찾으면 <b>Mildred's Locket</b>(Miller 상대 피해 +40%, Reaping 피해 무효, 역병 저항 +40%, 속도 +3)</td></tr>
       <tr><td><b>Endless Harvest</b> 끝없는 수확</td><td>투사, <b>반복 가능</b>. 2·3번째 그룹 보스는 Miller, Fracture/Sleeper, 이후는 무작위 보스. 200킬 이후 난이도 상승(Reflection). 죽은 영웅은 1~2주 실종 후 복귀. 다녀와도 <b>주가 지나지 않음</b>(요양원·수도원 치료 진행 안 됨).</td><td><b>혜성 파편(Comet Shard)</b>: 큐리오·보스 처치. 파편으로 보석상에서 수정(Crystalline) 장신구, 파편 가루, 일부 구역(District) 구입. 가보 교환(흉상 3:1, 초상화 6:1, 증서 3:1, 문장 3:2). 100라운드 이후 조상(Ancestral) 장신구.</td></tr>
     </tbody></table></div>
-    <p class="note-line">첫 농장 원정을 깬 뒤부터 별에서 온 것(Thing from the Stars)이 매주 50% 확률로 다른 지역 원정 하나에 나타나요 (지도에 특별 아이콘). 장작은 안 주고, Miller's Hearth 큐리오에서만 캠핑.</p>
+    <p class="note-line">첫 농장 원정을 깬 뒤부터 별에서 온 것(Thing from the Stars)이 매주 50% 확률로 다른 지역 원정 하나에 나타나요 (지도에 특별 아이콘). 장작은 안 주고, Miller's Hearth 큐리오에서만 캠핑. 자세한 공략은 <a href="#tab=farmstead">농장 공략 탭</a>.</p>
 
     <h3 class="section-h">Darkest Dungeon 가장 어두운 던전</h3>
     <p class="legend">4개를 순서대로 깨면 엔딩. 난이도는 "Darkest"(결의 6 상당). 퇴각하면 무작위 영웅 1명 사망(혼자 남으면 생존), 마지막 퀘스트는 퇴각 불가. 성공하면 마을의 모든 영웅 스트레스 0. 실패·포기 시 결의 5~6 영웅이 있었다면 다음 퀘스트 결의 경험치 2배. <b>Radiant</b>: 깬 영웅도 다시 들어갈 수 있지만 입장 시 스트레스 +80, 미덕 확률 -25%.</p>

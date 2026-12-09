@@ -47,7 +47,7 @@
   function writeHash() {
     const h = new URLSearchParams({ tab: state.tab });
     const g = state.tab[0];
-    for (const [f, v] of Object.entries(state[g])) {
+    for (const [f, v] of Object.entries(state[g] || {})) {
       if (!v || v === 'all') continue;
       if (g === 'p' && (D.loadouts[state.p.region] ? f === 'quest' : f === 'length' || f === 'sheet')) continue;
       if (g === 'p' && f === 'sheet' && v === 'v1') continue;
@@ -626,7 +626,7 @@
 
   function load() {
     readHash();
-    if (!['quirks', 'jobs', 'recruit', 'curios', 'trinkets', 'provisions', 'hamlet', 'events', 'quests', 'map'].includes(state.tab)) state.tab = 'quirks';
+    if (!['quirks', 'jobs', 'recruit', 'curios', 'trinkets', 'provisions', 'hamlet', 'events', 'farmstead', 'quests', 'map'].includes(state.tab)) state.tab = 'quirks';
     $('#q-search').value = state.q.s;
     $('#c-search').value = state.c.s;
     $('#t-search').value = state.t.s;
