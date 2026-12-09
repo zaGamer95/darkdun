@@ -1,6 +1,6 @@
 {
  "about": "2026 Dec playthrough: trinkets W owns. Source (names W showed via tooltips or reward screens): /mnt/project-files/playthrough/state.md (trinket screen 2026-12-02 20:51 + rewards noted after). Names are exactly as W showed them; effects come from data/trinkets.json (wiki.gg).",
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "items": [
   {"name": "Eldritch Slayer's Ring", "count": 1, "tooltip_checked": "2026-12-07"},
   {"name": "Defender's Seal", "count": 2},
@@ -39,6 +39,7 @@
   {"name": "Dark Tambourine", "count": 1, "note": "Kill the Sonorous Prophet reward (expedition 16)"},
   {"name": "Health Stone", "count": 1, "note": "week 21 tooltip (건강의 돌), probably expedition 20 loot"},
   {"name": "Bloody Herb", "count": 1, "note": "bought week 21 at the Nomad Wagon, 80% off event (핏빛 약초)"},
-  {"name": "Infernal Coalstone", "count": 1, "note": "Kill the Wizened Hag reward, expedition 20 (지옥불 석탄)"}
+  {"name": "Infernal Coalstone", "count": 1, "note": "Kill the Wizened Hag reward, expedition 20 (지옥불 석탄)"},
+  {"name": "Sickening Satchel", "count": 1, "tooltip_checked": "2026-12-09", "note": "Gleaming Shards (빛나는 파편) bare hands, Farmstead Veteran, week 32 (질병의 가방, Grave Robber only, Common, +20% DMG vs Blighted)"}
  ]
 }
