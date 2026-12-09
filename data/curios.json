@@ -844,7 +844,7 @@
    "region": "warrens",
    "checked": "2026-12-02",
    "unsure": "Gamepressure lists the 12.5% disease as random; the wiki (checked Nov 2026) says The Black Plague. Herbs result from Gamepressure (Companion had gold, food or trinket x2).",
-   "unsure_ko": "12.5% 질병: 고게임프레셔는 무작위 질병, 위키(11월 확인)는 흑사병. 약초 결과는 고게임프레셔 기준 (이전 데이터: 금화/식량/장신구 ×2).",
+   "unsure_ko": "12.5% 질병: 고게임프레셔는 무작위 질병, 위키(11월 확인)는 흑사병. 약초 결과는 고게임프레셔 기준 (이전 데이터: 금화/음식/장신구 ×2).",
    "description": "A cart of human remains. It looks much like a feeding trough. Disgusting.",
    "options": [
     {
@@ -1905,7 +1905,7 @@
   {
    "id": "cove-giant-oyster",
    "name": "Giant Oyster",
-   "ko": "거대 굴",
+   "ko": "커다란 굴",
    "region": "cove",
    "checked": "2026-12-02",
    "description": "A live oyster. Who knows what value it hides...",
@@ -2551,7 +2551,7 @@
   {
    "id": "lost-treasure-box",
    "name": "Lost Treasure Box",
-   "ko": "잃어버린 보물 상자",
+   "ko": "잃어버린 금고",
    "region": "courtyard",
    "dlc": "crimson-court",
    "where": "Treasure room. Tip: a key swaps the trinkets for random loot.",
@@ -2841,7 +2841,7 @@
   {
    "id": "brigands-tent",
    "name": "Brigand's Tent",
-   "ko": "산적의 천막",
+   "ko": "도적의 천막",
    "region": "special",
    "where": "Old Road (not in Stygian mode)",
    "description": "Clearly where the ambushers camp.",
@@ -2944,7 +2944,7 @@
   {
    "id": "iron-crown",
    "name": "Iron Crown",
-   "ko": "아이언 크라운",
+   "ko": "철제 왕관",
    "region": "special",
    "where": "Darkest Dungeon, quest 2 (cannot interact without Hand of Glory)",
    "description": "We can light this with a Hand of Glory.",

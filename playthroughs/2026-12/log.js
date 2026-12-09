@@ -295,7 +295,7 @@
         },
         {
           en: 'Curio room: won the room battle, then a Holy Fountain. Fecamp at 17/22 HP, 46 stress. Site data: by hand 50% heal 10 stress + cure + 5 HP, 50% gold or gems; with Holy Water 100% heal 20 stress + cure + 12 HP. Result: used Holy Water with Fecamp selected; Fecamp stress 46 → 26, HP 17/22 → 22/22.',
-          ko: '큐리오 방: 방 전투 승리 후 성스러운 분수 (Holy Fountain). 페캄 체력 17/22, 스트레스 46. 사이트 데이터: 맨손 50% 스트레스 10 회복 + 상태이상 치료 + 체력 5, 50% 금화 또는 보석. 성수 사용 시 100% 스트레스 20 회복 + 상태이상 치료 + 체력 12. 결과: 페캄을 선택한 채로 성수 사용. 페캄 스트레스 46 → 26, 체력 17/22 → 22/22.',
+          ko: '큐리오 방: 방 전투 승리 후 성스러운 분수대 (Holy Fountain). 페캄 체력 17/22, 스트레스 46. 사이트 데이터: 맨손 50% 스트레스 10 회복 + 상태이상 치료 + 체력 5, 50% 금화 또는 보석. 성수 사용 시 100% 스트레스 20 회복 + 상태이상 치료 + 체력 12. 결과: 페캄을 선택한 채로 성수 사용. 페캄 스트레스 46 → 26, 체력 17/22 → 22/22.',
         },
         {
           en: 'A scouted trap appeared in the corridor ahead. Selected Dismas and clicked the trap to disarm: success, Dismas stress -8.',
@@ -337,7 +337,7 @@
         { src: 'img/e01-heirloom-chest.webp', en: 'Heirloom Chest opened with a key: food, 50 gold, Onyx', ko: '열쇠로 연 가보 상자: 음식, 금화 50, 오닉스' },
         { src: 'img/e01-scouting-map.webp', en: 'Map revealed by scouting (see the map legend entry)', ko: '정찰로 드러난 지도 (지도 범례 항목 참고)' },
         { src: 'img/e01-lower-curio.webp', en: 'Lower corridor curio: Holy Water, torch', ko: '아래쪽 복도 큐리오: 성수, 횃불' },
-        { src: 'img/e01-holy-fountain.webp', en: 'Holy Fountain after the room battle', ko: '방 전투 후 성스러운 분수' },
+        { src: 'img/e01-holy-fountain.webp', en: 'Holy Fountain after the room battle', ko: '방 전투 후 성스러운 분수대' },
         { src: 'img/e01-trap.webp', en: 'Scouted trap ahead in the corridor', ko: '복도 앞의 정찰된 함정' },
         { src: 'img/e01-victory.webp', en: 'Victory screen: quest rewards, treasure, heirlooms', ko: '승리 화면: 퀘스트 보상, 재화, 가보' },
       ],
@@ -373,7 +373,7 @@
       notes: [
         {
           en: 'After the first Ruins Scout expedition (week 1 → 2): Abbey, Tavern and Nomad Wagon are open; the Blacksmith and the Sanitarium are still locked.',
-          ko: '첫 폐허 정찰 원정 후 (1주차 → 2주차): 수도원, 주점, 유랑 상인은 열려 있음. 대장간과 요양원은 아직 잠김.',
+          ko: '첫 폐허 정찰 원정 후 (1주차 → 2주차): 수도원, 여관, 유랑 상인은 열려 있음. 대장간과 요양원은 아직 잠김.',
         },
         {
           en: 'Nomad Wagon in week 2: 2 trinkets for sale at 10,000 gold each (e.g. Book of Rage, Uncommon). Wagon Size costs 10 crests, Merchant Network 8 crests for the first step. Ludo.guide says the Nomad Wagon opens in week 10, which is wrong for this run.',
@@ -383,7 +383,7 @@
       lessons: [
         {
           en: 'Buildings open over the weeks, not by spending. Guide timings (Ludo.guide) are only a rough reference: Blacksmith/Guild week 3, Sanitarium week 4, first district blueprint week 10, but the Nomad Wagon was already open in week 2 here. Save deeds, portraits and crests for the Blacksmith and Guild before spending crests on the Nomad Wagon.',
-          ko: '건물은 주차가 지나면 열림 (비용 없음). 공략(Ludo.guide)의 주차는 대략적인 참고용: 대장간·길드 3주차, 요양원 4주차, 첫 구역 설계도 10주차라지만 유랑 상인은 이번 플레이에서 2주차에 이미 열려 있었음. 유랑 상인에 문장을 쓰기 전에 대장간·길드용 증서·초상화·문장을 먼저 아껴두기.',
+          ko: '건물은 주차가 지나면 열림 (비용 없음). 공략(Ludo.guide)의 주차는 대략적인 참고용: 대장간·길드 3주차, 요양원 4주차, 첫 구역 청사진 10주차라지만 유랑 상인은 이번 플레이에서 2주차에 이미 열려 있었음. 유랑 상인에 문장을 쓰기 전에 대장간·길드용 증서·초상화·문장을 먼저 아껴두기.',
         },
       ],
       images: [{ src: 'img/d02-nomad-wagon.webp', en: 'Nomad Wagon, week 2', ko: '2주차 유랑 상인' }],
@@ -419,7 +419,7 @@
           img: 'img/w02-tournebulle.webp',
         },
         {
-          name: 'Pont', cls: 'Houndmaster', cls_ko: '사냥개 조련사', title: 'Seeker Houndmaster', resolve: 0,
+          name: 'Pont', cls: 'Houndmaster', cls_ko: '조련사', title: 'Seeker Houndmaster', resolve: 0,
           quirks: { pos: ['Second Wind', 'Robust'], neg: ['Bloodthirsty'] },
           stats: { hp: 21, dodge: 10, prot: '0%', spd: 5, acc: '+0', crit: '4.0%', dmg: '4-7' },
           res: { stun: 40, blight: 40, disease: 45, deathblow: 67, move: 40, bleed: 40, debuff: 30, trap: 40 },
@@ -433,7 +433,7 @@
         },
         {
           en: 'Three free recruits offered: Arundel and Tournebulle (both Seeker Vestal) and Pont (Seeker Houndmaster). Hired Pont only; passed on both Vestals.',
-          ko: '무료 영웅 3명: 아룬델, 투르느뷜 (둘 다 Seeker 성녀), 퐁 (Seeker 사냥개 조련사). 고용 결정: 퐁만 고용, 성녀 2명은 패스.',
+          ko: '무료 영웅 3명: 아룬델, 투르느뷜 (둘 다 Seeker 성녀), 퐁 (Seeker 조련사). 고용 결정: 퐁만 고용, 성녀 2명은 패스.',
         },
         {
           en: 'Recruit scores from the site\'s scoring tab: Pont 53 (hold), Arundel 39 (skip), Tournebulle 38 (skip). The party already has a Vestal (Claville), and both new Vestals carry negative quirks (Hylomania; Nervous + Shocker).',
@@ -453,7 +453,7 @@
       party: [
         { name: 'Reynauld', cls: 'Crusader (rank 1)', cls_ko: '성전사 · 1열', lvl: 1 },
         { name: 'Dismas', cls: 'Highwayman (rank 2)', cls_ko: '노상강도 · 2열', lvl: 1 },
-        { name: 'Pont', cls: 'Houndmaster (rank 3)', cls_ko: '사냥개 조련사 · 3열', lvl: 0 },
+        { name: 'Pont', cls: 'Houndmaster (rank 3)', cls_ko: '조련사 · 3열', lvl: 0 },
         { name: 'Claville', cls: 'Vestal (rank 4)', cls_ko: '성녀 · 4열', lvl: 1 },
       ],
       stats: [
@@ -530,11 +530,11 @@
         },
         {
           en: 'Pont hit 100 stress and became Abusive (affliction): he can act on his own and adds stress to the rest of the party. At 200 stress a hero has a heart attack (Death\'s Door, or death if already there).',
-          ko: '퐁 스트레스 100 도달, 고통 상태 "학대적 (Abusive)": 멋대로 행동하고 파티원 스트레스를 올림. 스트레스 200이면 심장마비 (죽음의 문턱, 이미 문턱이면 사망).',
+          ko: '퐁 스트레스 100 도달, 고통 상태 "폭력적 (Abusive)": 멋대로 행동하고 파티원 스트레스를 올림. 스트레스 200이면 심장마비 (죽음의 문턱, 이미 문턱이면 사망).',
         },
         {
           en: 'Decorative Urn with light at 0, Dismas 9/23 HP, Pont still Abusive, bag full. Site data: by hand 44% gold/trinket x2, 22% Blight, 7% Creeping Cough, 3% random disease, 22% nothing; Holy Water 100% loot; shovel gives Guilty Conscience. No Holy Water left. Result: not recorded.',
-          ko: '빛 0 상태에서 장식 항아리 발견. 디스마스 체력 9/23, 퐁은 여전히 학대적, 가방 가득. 사이트 데이터: 맨손 44% 금화/장신구 x2, 22% 중독, 7% 기침병, 3% 무작위 질병, 22% 아무 일 없음. 성수 100% 전리품. 삽은 죄책감 (부정 기벽). 성수 없음. 결과: 기록 안 됨.',
+          ko: '빛 0 상태에서 장식 항아리 발견. 디스마스 체력 9/23, 퐁은 여전히 폭력적, 가방 가득. 사이트 데이터: 맨손 44% 금화/장신구 x2, 22% 중독, 7% 기침병, 3% 무작위 질병, 22% 아무 일 없음. 성수 100% 전리품. 삽은 죄책감 (부정 기벽). 성수 없음. 결과: 기록 안 됨.',
         },
       ],
       lessons: [
@@ -552,7 +552,7 @@
         },
         {
           en: 'What went wrong: torches were cut to 6 against the site\'s Ruins / Short recommendation of 8 (the chat advice said 6). Light hit 0 before the end, stress climbed fast in the dark, and Pont broke (Abusive). Pack at least the recommended torches; on a short run spare torches cost little and the dark costs a lot.',
-          ko: '잘못된 점: 사이트의 폐허 / 짧은 원정 추천(횃불 8)보다 적은 6개만 챙김 (채팅 조언이 6개였음). 끝나기 전에 빛이 0이 되었고 어둠 속에서 스트레스가 빠르게 올라 퐁이 붕괴 (학대적). 횃불은 최소 추천량만큼 챙길 것. 짧은 원정에서 남는 횃불은 손해가 작지만 어둠의 손해는 큼.',
+          ko: '잘못된 점: 사이트의 폐허 / 짧은 원정 추천(횃불 8)보다 적은 6개만 챙김 (채팅 조언이 6개였음). 끝나기 전에 빛이 0이 되었고 어둠 속에서 스트레스가 빠르게 올라 퐁이 붕괴 (폭력적). 횃불은 최소 추천량만큼 챙길 것. 짧은 원정에서 남는 횃불은 손해가 작지만 어둠의 손해는 큼.',
         },
       ],
       sources: [{ name: 'Quirks, Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Quirks' }, { name: 'Expeditions (aborting a mission), Darkest Dungeon Wiki', url: 'https://darkestdungeon.wiki.gg/wiki/Expeditions' }],
@@ -560,11 +560,11 @@
         { src: 'img/e02-bookshelf.webp', en: 'Bookshelf, Reynauld selected', ko: '책장, 레이놀드 선택' },
         { src: 'img/e02-confession-booth.webp', en: 'Confession Booth', ko: '고해실' },
         { src: 'img/e02-pont-bloodthirsty.webp', en: 'Pont forced onto a torture curio (Bloodthirsty)', ko: '퐁이 고문 큐리오에 강제 상호작용 (피에 굶주림)' },
-        { src: 'img/e02-pont-abusive.webp', en: 'Pont: Abusive', ko: '퐁: 학대적 (Abusive)' },
+        { src: 'img/e02-pont-abusive.webp', en: 'Pont: Abusive', ko: '퐁: 폭력적 (Abusive)' },
         { src: 'img/e02-urn.webp', en: 'Decorative Urn at light 0', ko: '빛 0에서 장식 항아리' },
         { src: 'img/e02-reynauld-after-bookshelf.webp', en: 'Reynauld after the Bookshelf: Eldritch Slayer, red icon on God Fearing', ko: '책장 후 레이놀드: Eldritch Slayer, 신을 두려워함에 빨간 아이콘' },
         { src: 'img/e02-victory.webp', en: 'Victory: quest rewards, treasure, heirlooms', ko: '승리: 퀘스트 보상, 재화, 가보' },
-        { src: 'img/e02-quirks-gained.webp', en: 'Resolve XP and new quirks; Pont still Abusive', ko: '결의 경험치와 새 기벽, 퐁은 여전히 학대적' },
+        { src: 'img/e02-quirks-gained.webp', en: 'Resolve XP and new quirks; Pont still Abusive', ko: '결의 경험치와 새 기벽, 퐁은 여전히 폭력적' },
       ],
       tags: ['expedition', 'ruins', 'curio', 'affliction', 'torch', 'victory'],
     },
@@ -623,14 +623,14 @@
           img: 'img/w03-mont-canisi.webp',
         },
         {
-          name: 'Tourlaville', cls: 'Occultist', cls_ko: '오컬티스트', title: 'Seeker Occultist', resolve: 0,
+          name: 'Tourlaville', cls: 'Occultist', cls_ko: '신비학자', title: 'Seeker Occultist', resolve: 0,
           quirks: { pos: ['Balanced'], neg: ['God Fearing'] },
           stats: { hp: 19, dodge: 10, prot: '0%', spd: 6, acc: '+0', crit: '6.0%', dmg: '4-7' },
           res: { stun: 20, blight: 30, disease: 40, deathblow: 67, move: 35, bleed: 40, debuff: 60, trap: 10 },
           img: 'img/w03-tourlaville.webp',
         },
         {
-          name: 'Mathan', cls: 'Occultist', cls_ko: '오컬티스트', title: 'Seeker Occultist', resolve: 0,
+          name: 'Mathan', cls: 'Occultist', cls_ko: '신비학자', title: 'Seeker Occultist', resolve: 0,
           quirks: { pos: ['Skilled Gambler'], neg: ['Fear of Unholy'] },
           stats: { hp: 19, dodge: 10, prot: '0%', spd: 6, acc: '+0', crit: '6.0%', dmg: '4-7' },
           res: { stun: 20, blight: 30, disease: 40, deathblow: 67, move: 20, bleed: 40, debuff: 60, trap: 10 },
@@ -656,7 +656,7 @@
         { name: 'Reynauld', cls: 'Crusader', cls_ko: '성전사', lvl: 1 },
         { name: 'Dismas', cls: 'Highwayman', cls_ko: '노상강도', lvl: 1 },
         { name: 'Fecamp', cls: 'Plague Doctor', cls_ko: '역병 의사', lvl: 1 },
-        { name: 'Tourlaville', cls: 'Occultist', cls_ko: '오컬티스트', lvl: 0 },
+        { name: 'Tourlaville', cls: 'Occultist', cls_ko: '신비학자', lvl: 0 },
       ],
       stats: [
         { en: 'Gold', ko: '금화', value: '10,770' },
@@ -699,7 +699,7 @@
         { name: 'Reynauld', cls: 'Crusader (rank 1)', cls_ko: '성전사 · 1열', lvl: 1 },
         { name: 'Dismas', cls: 'Highwayman (rank 2)', cls_ko: '노상강도 · 2열', lvl: 1 },
         { name: 'Fecamp', cls: 'Plague Doctor (rank 3)', cls_ko: '역병 의사 · 3열', lvl: 1 },
-        { name: 'Tourlaville', cls: 'Occultist (rank 4)', cls_ko: '오컬티스트 · 4열', lvl: 0 },
+        { name: 'Tourlaville', cls: 'Occultist (rank 4)', cls_ko: '신비학자 · 4열', lvl: 0 },
       ],
       stats: [
         { en: 'Quest', ko: '퀘스트', value: 'Ruins · Skirmish · Short · Apprentice (Lvl 1)' },
@@ -731,7 +731,7 @@
         },
         {
           en: 'Fecamp\'s sheet: Blinding Gas is learned at rank 2 but was not equipped (equipped: Noxious Blast 2, Plague Grenade 2, Emboldening Vapours 1, Disorienting Blast 2). Learned skills can be swapped in and out of the 4 slots anywhere outside combat; learning new skills and ranking up happen only at the Guild.',
-          ko: '페캄 캐릭터창: 눈멀게 하는 가스 (Blinding Gas)를 2등급으로 배웠지만 장착 안 되어 있었음 (장착: Noxious Blast 2, Plague Grenade 2, Emboldening Vapours 1, Disorienting Blast 2). 배운 스킬은 전투 밖이면 어디서든 4칸에 바꿔 낄 수 있고, 새로 배우기·등급 올리기만 길드 전용.',
+          ko: '페캄 캐릭터창: 실명 기체 (Blinding Gas)를 2등급으로 배웠지만 장착 안 되어 있었음 (장착: Noxious Blast 2, Plague Grenade 2, Emboldening Vapours 1, Disorienting Blast 2). 배운 스킬은 전투 밖이면 어디서든 4칸에 바꿔 낄 수 있고, 새로 배우기·등급 올리기만 길드 전용.',
         },
         {
           en: 'Heirloom Chest with a full bag. Site data: key 100% heirlooms x3; bare hand 75% gold/gems x2, 12.5% Bleed, 12.5% Blight. Plan: free a slot, use the key. Result: not recorded.',
@@ -786,7 +786,7 @@
       ],
       heroes: [
         {
-          name: 'Corbet', cls: 'Shieldbreaker', cls_ko: '실드브레이커', title: 'Seeker Shieldbreaker', resolve: 0,
+          name: 'Corbet', cls: 'Shieldbreaker', cls_ko: '방패 파괴자', title: 'Seeker Shieldbreaker', resolve: 0,
           quirks: { pos: ['Balanced', 'Unyielding'], neg: ['Deviant Tastes'] },
           stats: { hp: 20, dodge: 8, prot: '0%', spd: 5, acc: '+0', crit: '6.0%', dmg: '5-10' },
           res: { stun: 50, blight: 20, disease: 30, deathblow: 77, move: 65, bleed: 30, debuff: 30, trap: 20 },
@@ -796,11 +796,11 @@
       notes: [
         {
           en: 'Tavern: Claville recovered 45 stress. Abbey: Pont recovered 45 stress and is no longer Abusive, but gained Enlightened (negative: from now on he will only Meditate for stress relief).',
-          ko: '주점: 클라빌 스트레스 45 회복. 수도원: 퐁 스트레스 45 회복, 학대적 해제. 대신 깨달음 획득 (부정: 이후 명상으로만 스트레스 해소).',
+          ko: '여관: 클라빌 스트레스 45 회복. 수도원: 퐁 스트레스 45 회복, 폭력적 해제. 대신 깨달음 획득 (부정: 이후 명상으로만 스트레스 해소).',
         },
         {
           en: 'After expedition 3, the town event "A Desert Wind" fired and Corbet (Seeker Shieldbreaker, The Shieldbreaker DLC) joined the roster for free, without the Stage Coach.',
-          ko: '원정 3 후 마을 이벤트 "A Desert Wind"가 발생해 코르베 (Seeker 실드브레이커, Shieldbreaker DLC)가 역마차 없이 무료로 합류.',
+          ko: '원정 3 후 마을 이벤트 "A Desert Wind"가 발생해 코르베 (Seeker 방패 파괴자, Shieldbreaker DLC)가 역마차 없이 무료로 합류.',
         },
         {
           en: 'Roster badges now: Reynauld and Dismas Resolve 2, Fecamp, Claville, Pont and Tourlaville Resolve 1, Corbet 0.',
@@ -839,9 +839,9 @@
       ],
       notes: [
         { en: 'Hired Sigman (Arbalest, Resolve 0) from the stagecoach. Roster is now 8 of 15.',
-          ko: '역마차에서 시그먼(석궁수, 결의 0)을 영입. 로스터 8/15.' },
+          ko: '역마차에서 시그먼(석궁사수, 결의 0)을 영입. 로스터 8/15.' },
         { en: 'Bought Sanitarium Treatment Library levels 1 and 2. Removing Kleptomaniac now costs 4,000 gold.',
-          ko: '요양원 치료 서고(Treatment Library) 1, 2단계 구매. 도벽(Kleptomaniac) 제거 비용 4,000 금화.' },
+          ko: '치료법 연구(Treatment Library) 1, 2단계 구매. 도벽(Kleptomaniac) 제거 비용 4,000 금화.' },
         { en: 'Treatment Library level 3 costs 12 busts + 8 crests. Held off to keep crests for Blacksmith Armorsmithing 1. Medical Devices 1 is 3 busts + 3 crests; Patient Cells 1 is 10 busts + 6 crests.',
           ko: '치료 서고 3단계는 흉상 12 + 문장 8. 대장간 방어구 1단계에 쓸 문장을 아끼려고 보류. 의료 기구 1단계는 흉상 3 + 문장 3, 환자 병실 1단계는 흉상 10 + 문장 6.' },
         { en: 'Reynauld went into the Treatment Ward to remove Kleptomaniac. God Fearing is locked (skull icon). Removed for 4,000 gold.',
@@ -859,9 +859,9 @@
       kind: 'town',
       title: { en: 'Prep for expedition 4: skills, trinkets, Treatment Library 3', ko: '원정 4 준비: 스킬, 장신구, 치료 서고 3단계' },
       party: [
-        { name: 'Corbet', cls: 'Shieldbreaker (rank 1)', cls_ko: '실드브레이커 · 1열', lvl: null },
+        { name: 'Corbet', cls: 'Shieldbreaker (rank 1)', cls_ko: '방패 파괴자 · 1열', lvl: null },
         { name: 'Dismas', cls: 'Highwayman (rank 2)', cls_ko: '노상강도 · 2열', lvl: 2 },
-        { name: 'Tourlaville', cls: 'Occultist (rank 3)', cls_ko: '오컬티스트 · 3열', lvl: null },
+        { name: 'Tourlaville', cls: 'Occultist (rank 3)', cls_ko: '신비학자 · 3열', lvl: null },
         { name: 'Claville', cls: 'Vestal (rank 4)', cls_ko: '성녀 · 4열', lvl: null },
       ],
       stats: [
@@ -903,9 +903,9 @@
       kind: 'expedition',
       title: { en: 'Expedition 4: Ruins, Kill the Necromancer Apprentice (Victory)', ko: '원정 4: 폐허, 강령술사 견습생 처치 (승리)' },
       party: [
-        { name: 'Corbet', cls: 'Shieldbreaker (rank 1)', cls_ko: '실드브레이커 · 1열', lvl: null },
+        { name: 'Corbet', cls: 'Shieldbreaker (rank 1)', cls_ko: '방패 파괴자 · 1열', lvl: null },
         { name: 'Dismas', cls: 'Highwayman (rank 2)', cls_ko: '노상강도 · 2열', lvl: 2 },
-        { name: 'Tourlaville', cls: 'Occultist (rank 3)', cls_ko: '오컬티스트 · 3열', lvl: null },
+        { name: 'Tourlaville', cls: 'Occultist (rank 3)', cls_ko: '신비학자 · 3열', lvl: null },
         { name: 'Claville', cls: 'Vestal (rank 4)', cls_ko: '성녀 · 4열', lvl: null },
       ],
       newQuirks: [
@@ -954,12 +954,12 @@
       title: { en: 'Expedition 5: Warrens short skirmish (Victory)', ko: '원정 5: 사육장 짧은 소탕전 (승리)' },
       party: [
         { name: 'Reynauld', cls: 'Crusader', cls_ko: '성전사', lvl: 2 },
-        { name: 'Pont', cls: 'Houndmaster', cls_ko: '사냥개 조련사', lvl: 1 },
+        { name: 'Pont', cls: 'Houndmaster', cls_ko: '조련사', lvl: 1 },
         { name: 'Fecamp', cls: 'Plague Doctor', cls_ko: '역병 의사', lvl: 1 },
-        { name: 'Sigman', cls: 'Arbalest', cls_ko: '석궁수', lvl: 0 },
+        { name: 'Sigman', cls: 'Arbalest', cls_ko: '석궁사수', lvl: 0 },
       ],
       newQuirks: [
-        { hero: 'Reynauld', note: 'disease: Ennui · 질병: 권태', neg: ['Weald Phobe', 'Ennui'] },
+        { hero: 'Reynauld', note: 'disease: Ennui · 질병: 권태감', neg: ['Weald Phobe', 'Ennui'] },
         { hero: 'Pont', neg: ['Winded'] },
         { hero: 'Fecamp', neg: ['Anemic'] },
       ],
@@ -975,7 +975,7 @@
         { en: 'Curios used: Dinner Cart with Medicinal Herbs (food and gold), Bone Altar, Pile of Bones, Rack of Blades.',
           ko: '사용한 큐리오: 약초를 쓴 Dinner Cart(음식과 금화), Bone Altar, Pile of Bones, Rack of Blades.' },
         { en: 'The run left several negative results: Reynauld caught the disease Ennui and the quirk Weald Phobe; Pont gained Winded and Fecamp Anemic (both negative quirks, not diseases). Sigman came back Abusive.',
-          ko: '부정 결과가 많았음: 레이널드는 질병 권태(Ennui)와 기벽 잡목숲 공포증(Weald Phobe), 폰트는 숨참(Winded), 페캉은 빈혈(Anemic) (둘 다 질병이 아니라 부정 기벽). 시그먼은 학대(Abusive) 붕괴로 귀환.' },
+          ko: '부정 결과가 많았음: 레이널드는 질병 권태감(Ennui)와 기벽 삼림지대 공포증(Weald Phobe), 폰트는 가쁜 숨(Winded), 페캉은 빈혈(Anemic) (둘 다 질병이 아니라 부정 기벽). 시그먼은 학대(Abusive) 붕괴로 귀환.' },
         { en: '12 crests and 4 deeds from heirlooms plus 3 deeds from the quest bring deeds up for Blacksmith Armorsmithing.',
           ko: '가보 문장 12, 증서 4에 퀘스트 증서 3까지 더해 대장간 방어구 업그레이드용 증서가 늘어남.' },
       ],
@@ -995,7 +995,7 @@
         { hero: 'Claville', note: 'from the Abbey (Meditation) · 수도원 명상 중 획득', neg: ['Unquiet Mind'] },
       ],
       stats: [
-        { en: 'Corbet (Tavern)', ko: '코르벳 (주점)', value: '-45 stress, no longer Hopeless' },
+        { en: 'Corbet (Tavern)', ko: '코르벳 (여관)', value: '-45 stress, no longer Hopeless' },
         { en: 'Tourlaville (Abbey, Prayer)', ko: '투를라빌 (수도원 기도)', value: '-55 stress, no longer Masochistic' },
         { en: 'Claville (Abbey, Meditation)', ko: '클라빌 (수도원 명상)', value: '-56 stress, no longer Fearful' },
       ],
@@ -1005,14 +1005,14 @@
         { en: 'Tourlaville "has been inspired with holy worship and wishes to remain in Prayer": a town event that keeps the hero in that activity next week too.',
           ko: '투를라빌은 "신앙에 감화되어 기도를 계속하고 싶어 함": 다음 주에도 같은 시설에 머무르는 마을 이벤트.' },
         { en: 'Claville "could not achieve a meditative state" and gained Unquiet Mind (cannot Meditate in the Cloister). Prayer and Flagellation in the Abbey still work, and so does the Tavern.',
-          ko: '클라빌은 "명상에 들지 못해" 불안한 마음(Unquiet Mind, 회랑 명상 불가) 획득. 수도원의 기도·채찍질과 주점은 그대로 이용 가능.' },
+          ko: '클라빌은 "명상에 들지 못해" 정서 불안(Unquiet Mind, 명상실 명상 불가) 획득. 수도원의 기도·채찍질과 여관은 그대로 이용 가능.' },
       ],
       lessons: [
         { en: 'Stress-relief buildings can add a negative quirk or keep a hero for an extra week, so plan around a hero being unavailable.',
           ko: '스트레스 회복 시설은 부정 기벽을 붙이거나 영웅을 한 주 더 붙잡을 수 있음. 그 영웅이 빠질 수 있다고 보고 계획할 것.' },
       ],
       images: [
-        { src: 'img/w06-stress-relief.webp', en: 'Week 6 report: Tavern and Abbey results', ko: '6주차 보고: 주점·수도원 결과' },
+        { src: 'img/w06-stress-relief.webp', en: 'Week 6 report: Tavern and Abbey results', ko: '6주차 보고: 여관·수도원 결과' },
       ],
       tags: ['town', 'stress', 'affliction', 'quirks'],
     },
@@ -1021,10 +1021,10 @@
       date: '2026-12-02',
       week: 6,
       kind: 'expedition',
-      title: { en: 'Expedition 6: Weald short skirmish (Victory)', ko: '원정 6: 잡목숲 짧은 소탕전 (승리)' },
+      title: { en: 'Expedition 6: Weald short skirmish (Victory)', ko: '원정 6: 삼림지대 짧은 소탕전 (승리)' },
       party: [
         { name: 'Dismas', cls: 'Highwayman', cls_ko: '노상강도', lvl: 3 },
-        { name: 'Pont', cls: 'Houndmaster', cls_ko: '사냥개 조련사', lvl: 1 },
+        { name: 'Pont', cls: 'Houndmaster', cls_ko: '조련사', lvl: 1 },
         { name: 'Fecamp', cls: 'Plague Doctor', cls_ko: '역병 의사', lvl: 2 },
         { name: 'Claville', cls: 'Vestal', cls_ko: '성녀', lvl: 2 },
       ],
@@ -1051,7 +1051,7 @@
       ],
       lessons: [
         { en: 'Antivenom doubles as a key in the Weald: Old Tree and Left Luggage both give guaranteed loot with it.',
-          ko: '잡목숲에서는 해독제가 열쇠 역할: 고목과 버려진 짐 모두 해독제를 쓰면 확정 전리품.' },
+          ko: '삼림지대에서는 해독제가 열쇠 역할: 고목과 버려진 짐 모두 해독제를 쓰면 확정 전리품.' },
       ],
       images: [
         { src: 'img/e06-victory.webp', en: 'Victory: 3,000 gold + 3 crests, 6,360 treasure, heirlooms 2 / 2 / 2 / 20', ko: '승리: 금화 3,000 + 문장 3, 재화 6,360, 가보 2/2/2/20' },
@@ -1101,7 +1101,7 @@
           img: 'img/w06-claville.webp',
         },
         {
-          name: 'Pont', cls: 'Houndmaster', cls_ko: '사냥개 조련사', title: 'Apprentice Houndmaster', resolve: 1,
+          name: 'Pont', cls: 'Houndmaster', cls_ko: '조련사', title: 'Apprentice Houndmaster', resolve: 1,
           quirks: { pos: ['Second Wind', 'Robust', 'Irrepressible'], neg: ['Bloodthirsty', 'Enlightened', 'Winded', 'Germophobe'] },
           locked: ['Bloodthirsty'],
           stats: { hp: 21, dodge: 10, prot: '0%', spd: 5, acc: '+0', crit: '4.0%', dmg: '4-7' },
@@ -1109,7 +1109,7 @@
           img: 'img/w06-pont.webp',
         },
         {
-          name: 'Tourlaville', cls: 'Occultist', cls_ko: '오컬티스트', title: 'Apprentice Occultist', resolve: 1,
+          name: 'Tourlaville', cls: 'Occultist', cls_ko: '신비학자', title: 'Apprentice Occultist', resolve: 1,
           quirks: { pos: ['Balanced', 'Warrior of Light', 'Skilled Gambler'], neg: ['God Fearing', 'Weak Grip', 'Thanatophobia'] },
           locked: [],
           stats: { hp: 19, dodge: 10, prot: '0%', spd: 6, acc: '+0', crit: '6.0%', dmg: '4-7' },
@@ -1117,7 +1117,7 @@
           img: 'img/w06-tourlaville.webp',
         },
         {
-          name: 'Corbet', cls: 'Shieldbreaker', cls_ko: '실드브레이커', title: 'Apprentice Shieldbreaker', resolve: 1,
+          name: 'Corbet', cls: 'Shieldbreaker', cls_ko: '방패 파괴자', title: 'Apprentice Shieldbreaker', resolve: 1,
           quirks: { pos: ['Evasive', 'Balanced', 'Ruins Adventurer', 'Unyielding'], neg: ['Deviant Tastes'] },
           locked: [],
           diseases: ['Tapeworm'],
@@ -1126,7 +1126,7 @@
           img: 'img/w06-corbet.webp',
         },
         {
-          name: 'Sigman', cls: 'Arbalest', cls_ko: '석궁수', title: 'Apprentice Arbalest', resolve: 1,
+          name: 'Sigman', cls: 'Arbalest', cls_ko: '석궁사수', title: 'Apprentice Arbalest', resolve: 1,
           quirks: { pos: ['Ruins Adventurer'], neg: ['Ascetic', 'Germophobe'] },
           locked: [],
           stats: { hp: 27, dodge: 0, prot: '0%', spd: 3, acc: '+0', crit: '6.0%', dmg: '4-8' },
@@ -1144,7 +1144,7 @@
         { en: 'Kleptomaniac is gone (removed in week 4 for 4,000). God Fearing and Known Cheat are now both locked (skull icon). Weald Phobe came from expedition 5.',
           ko: '도벽은 4주차에 4,000으로 제거 완료. God Fearing과 Known Cheat는 둘 다 고정(해골 아이콘). Weald Phobe는 원정 5에서 생김.' },
         { en: 'The Diseases box is empty: the Ennui from expedition 5 no longer shows.',
-          ko: '질병 칸이 비어 있음: 원정 5에서 걸린 권태(Ennui)가 더 이상 표시되지 않음.' },
+          ko: '질병 칸이 비어 있음: 원정 5에서 걸린 권태감(Ennui)가 더 이상 표시되지 않음.' },
         { en: 'Weapon and armor are both rank 2.',
           ko: '무기·방어구 모두 2단계.' },
         { en: 'Current diseases: Fecamp Tetanus, Corbet Tapeworm. Locked quirks (🔒): Dismas Quick Reflexes (positive, locked on purpose) plus Known Cheat, Bloodthirsty and Misses the Spot; Fecamp Soft and Anemic; Claville Tuckered Out; Pont Bloodthirsty.',
@@ -1163,13 +1163,13 @@
       party: [
         { name: 'Reynauld', cls: 'Crusader', cls_ko: '성전사', lvl: 2 },
         { name: 'Dismas', cls: 'Highwayman', cls_ko: '노상강도', lvl: 3 },
-        { name: 'Pont', cls: 'Houndmaster', cls_ko: '사냥개 조련사', lvl: 2 },
+        { name: 'Pont', cls: 'Houndmaster', cls_ko: '조련사', lvl: 2 },
         { name: 'Claville', cls: 'Vestal', cls_ko: '성녀', lvl: 2 },
       ],
       newQuirks: [
         { hero: 'Reynauld', neg: ['Necromania'] },
         { hero: 'Pont', note: 'reached Resolve 2 · 결의 2 달성' },
-        { hero: 'Claville', note: 'lost Unquiet Mind (Pile of Scrolls) · 두루마리 더미로 불안한 마음 제거', pos: ['Cove Scrounger'] },
+        { hero: 'Claville', note: 'lost Unquiet Mind (Pile of Scrolls) · 두루마리 더미로 정서 불안 제거', pos: ['Cove Scrounger'] },
       ],
       stats: [
         { en: 'Result', ko: '결과', value: 'Victory · 승리' },
@@ -1184,13 +1184,13 @@
         { en: 'Eldritch Altar opened bare-handed by mistake: Pont +25 stress. (Site data: Holy Water purges a negative quirk 100%; bare hand is 40% +25 stress, 10% purge, 50% nothing.)',
           ko: '섬뜩한 제단을 실수로 맨손으로 열어서 폰트 스트레스 +25. (사이트 데이터: 성수면 100% 부정 기벽 제거, 맨손은 40% 스트레스 +25, 10% 제거, 50% 없음.)' },
         { en: 'Pile of Scrolls + torch: purges a negative quirk 100%. Claville lost Unquiet Mind.',
-          ko: '두루마리 더미 + 횃불: 100% 부정 기벽 제거. 클라빌의 불안한 마음(Unquiet Mind)이 사라짐.' },
+          ko: '두루마리 더미 + 횃불: 100% 부정 기벽 제거. 클라빌의 정서 불안(Unquiet Mind)이 사라짐.' },
         { en: 'Also used a Pile of Bones.',
           ko: '뼈 무더기도 사용.' },
         { en: "Trinkets: Healing Armlet (Leper only, Common, +20% Healing Received) from the quest reward; Stun Stone (Common, +10% Stun Skill Chance, -1 SPD) from a battle.",
           ko: '장신구: 퀘스트 보상 Healing Armlet(나병환자 전용, 일반, 받는 치유 +20%), 전투 보상 Stun Stone(일반, 기절 스킬 확률 +10%, 속도 -1).' },
         { en: 'Reynauld gained Necromania (negative: 40% forced interaction with body curios).',
-          ko: '레이널드가 시체 애호(Necromania) 획득 (부정: 시체 큐리오 40% 강제 상호작용).' },
+          ko: '레이널드가 시체광(Necromania) 획득 (부정: 시체 큐리오 40% 강제 상호작용).' },
       ],
       lessons: [
         { en: 'A free quirk cure in the dungeon: Pile of Scrolls + torch (Warrens) and Eldritch Altar + Holy Water both purge a negative quirk 100%. Use the item, never bare hands, on the Altar.',
@@ -1199,7 +1199,7 @@
       images: [
         { src: 'img/e07-victory.webp', en: 'Victory: 3,000 gold + 3 deeds + Healing Armlet, 5,900 treasure, heirlooms 2 / 2 / 0 / 16', ko: '승리: 금화 3,000 + 증서 3 + Healing Armlet, 재화 5,900, 가보 2/2/0/16' },
         { src: 'img/e07-trinkets.webp', en: 'Healing Armlet (quest) and Stun Stone (battle)', ko: 'Healing Armlet(퀘스트), Stun Stone(전투)' },
-        { src: 'img/e07-results.webp', en: 'Reynauld Necromania, Claville Cove Scrounger, Pont Resolve 2', ko: '레이널드 시체 애호, 클라빌 해안 동굴 수집가, 폰트 결의 2' },
+        { src: 'img/e07-results.webp', en: 'Reynauld Necromania, Claville Cove Scrounger, Pont Resolve 2', ko: '레이널드 시체광, 클라빌 해안 동굴 수집가, 폰트 결의 2' },
       ],
       tags: ['warrens', 'scout', 'quirks', 'curios'],
     },
@@ -1228,7 +1228,7 @@
       date: '2026-12-02',
       week: 8,
       kind: 'expedition',
-      title: { en: 'Expedition 8: Weald medium cleanse (Victory)', ko: '원정 8: 잡목숲 중간 정화 (승리)' },
+      title: { en: 'Expedition 8: Weald medium cleanse (Victory)', ko: '원정 8: 삼림지대 중간 정화 (승리)' },
       party: [
         { name: 'Vaubadon', cls: 'Flagellant (rank 1)', cls_ko: '고행자 · 1열', lvl: 0 },
         { name: 'Dismas', cls: 'Highwayman (rank 2)', cls_ko: '노상강도 · 2열', lvl: 3 },
@@ -1276,7 +1276,7 @@
       party: [
         { name: 'Vaubadon', cls: 'Flagellant (rank 1)', cls_ko: '고행자 · 1열', lvl: 1 },
         { name: 'Reynauld', cls: 'Crusader (rank 2)', cls_ko: '성전사 · 2열', lvl: 3 },
-        { name: 'Pont', cls: 'Houndmaster (rank 3)', cls_ko: '사냥개 조련사 · 3열', lvl: 2 },
+        { name: 'Pont', cls: 'Houndmaster (rank 3)', cls_ko: '조련사 · 3열', lvl: 2 },
         { name: 'Baudry', cls: 'Vestal (rank 4)', cls_ko: '성녀 · 4열', lvl: 1 },
       ],
       newQuirks: [
@@ -1293,7 +1293,7 @@
       ],
       notes: [
         { en: 'Grancourt stayed in the Tavern this week. Pont had no quirk change (Resolve 2).',
-          ko: '그랑쿠르는 이번 주 주점에 있었음. 폰트는 기벽 변화 없음 (결의 2).' },
+          ko: '그랑쿠르는 이번 주 여관에 있었음. 폰트는 기벽 변화 없음 (결의 2).' },
         { en: 'Curios: Makeshift Dining Table, Moonshine Barrel with Medicinal Herbs (+30% DMG until camp), Rack of Blades, Occult Scrawlings with Holy Water (below).',
           ko: '큐리오: 임시 식탁, 밀주 통 + 약초(캠프까지 피해 +30%), 칼날 진열대, 오컬트 낙서 + 성수(아래).' },
         { en: 'Bad Humours is a disease (-20% MAX HP), not a quirk: cure it in the Sanitarium Medical Ward. Slow Reflexes (-1 SPD) is a negative quirk.',
@@ -1317,9 +1317,9 @@
       date: '2026-12-02',
       week: 10,
       kind: 'event',
-      title: { en: 'Week 10 report: Cornerstones blueprint, Dismas locks Luminous', ko: '10주차 보고: Cornerstones 설계도, 디스마스 빛나는 고정' },
+      title: { en: 'Week 10 report: Cornerstones blueprint, Dismas locks Luminous', ko: '10주차 보고: Cornerstones 청사진, 디스마스 빛나는 고정' },
       newQuirks: [
-        { hero: 'Grancourt', note: 'Tavern: swore off liquor, -45 stress · 주점: 금주 선언, 스트레스 -45', neg: ['Resolution'] },
+        { hero: 'Grancourt', note: 'Tavern: swore off liquor, -45 stress · 여관: 금주 선언, 스트레스 -45', neg: ['Resolution'] },
         { hero: 'Dismas', note: 'Sanitarium: Bloodthirsty removed, Luminous made permanent · 요양원: 피에 굶주림 제거, 빛나는 고정', pos: ['Luminous'] },
       ],
       stats: [
@@ -1328,11 +1328,11 @@
       ],
       notes: [
         { en: 'Town event "Cornerstones": artisans and merchants move into the empty lots around the square, and 1 Blueprint is awarded. A Blueprint builds one District (DLC hamlet buildings); later ones come from Veteran+ bosses.',
-          ko: '마을 이벤트 "Cornerstones": 광장 주변 빈 땅에 장인·상인이 들어오고 설계도(Blueprint) 1장 지급. 설계도로 구역(DLC 마을 건물) 하나를 지을 수 있고, 이후 설계도는 Veteran 이상 보스에서 획득.' },
+          ko: '마을 이벤트 "Cornerstones": 광장 주변 빈 땅에 장인·상인이 들어오고 청사진(Blueprint) 1장 지급. 청사진로 구역(DLC 마을 건물) 하나를 지을 수 있고, 이후 청사진는 Veteran 이상 보스에서 획득.' },
         { en: 'This matches the site\'s Hamlet tab, which lists the Cornerstone event at week 10 (7 to 10). The District costs are on that tab too.',
           ko: '사이트 마을 업그레이드 탭에 적힌 10주차(7~10주차) Cornerstone 이벤트와 일치. 구역 비용도 그 탭에 정리돼 있음.' },
         { en: 'Grancourt (Runaway) gained Resolution: no more drinking at the Tavern Bar. Gambling and the Brothel, plus the Abbey, still work.',
-          ko: '그랑쿠르(도망자)가 금주 결심(Resolution) 획득: 주점의 술집(Bar)은 못 씀. 도박·유곽과 수도원은 그대로 이용 가능.' },
+          ko: '그랑쿠르(도망자)가 금주 결심(Resolution) 획득: 여관의 술집(Bar)은 못 씀. 도박·유곽과 수도원은 그대로 이용 가능.' },
         { en: 'Dismas: Bloodthirsty (locked) removed, and Luminous (+2 SPD, +5 DODGE) locked in with reinforcement therapy.',
           ko: '디스마스: 고정돼 있던 피에 굶주림(Bloodthirsty) 제거, 빛나는(Luminous, 속도 +2·회피 +5)을 강화 치료로 고정.' },
       ],
@@ -1340,7 +1340,7 @@
         { name: 'Site Hamlet tab · 마을 업그레이드 탭', url: 'index.html#tab=hamlet' },
       ],
       images: [
-        { src: 'img/w10-cornerstones.webp', en: 'Town event: Cornerstones, 1 Blueprint', ko: '마을 이벤트: Cornerstones, 설계도 1장' },
+        { src: 'img/w10-cornerstones.webp', en: 'Town event: Cornerstones, 1 Blueprint', ko: '마을 이벤트: Cornerstones, 청사진 1장' },
         { src: 'img/w10-report.webp', en: 'Week 10 report', ko: '10주차 보고' },
       ],
       tags: ['town', 'event', 'dlc', 'districts', 'sanitarium', 'quirks'],
@@ -1352,16 +1352,16 @@
       kind: 'expedition',
       title: { en: 'Expedition 10: Courtyard, Burn the Hives (Victory)', ko: '원정 10: 안뜰, Burn the Hives (승리)' },
       party: [
-        { name: 'Corbet', cls: 'Shieldbreaker', cls_ko: '실드브레이커', lvl: 2 },
+        { name: 'Corbet', cls: 'Shieldbreaker', cls_ko: '방패 파괴자', lvl: 2 },
         { name: 'Dismas', cls: 'Highwayman', cls_ko: '노상강도', lvl: 4 },
-        { name: 'Pont', cls: 'Houndmaster', cls_ko: '사냥개 조련사', lvl: 3 },
+        { name: 'Pont', cls: 'Houndmaster', cls_ko: '조련사', lvl: 3 },
         { name: 'Claville', cls: 'Vestal', cls_ko: '성녀', lvl: 3 },
       ],
       newQuirks: [
         { hero: 'Corbet', note: 'Resolve 2', pos: ['Hard Noggin'] },
         { hero: 'Dismas', note: 'Resolve 4', neg: ['Ashen'] },
         { hero: 'Pont', note: 'Resolve 3; disease Hemophilia · 결의 3, 질병 혈우병', pos: ['Warrens Tactician'], neg: ['Slow Reflexes', 'Hemophilia'] },
-        { hero: 'Claville', note: 'Resolve 3; Crimson Curse · 결의 3, 진홍의 저주', pos: ['Fairweather Fighter'], neg: ['Sitiomania'] },
+        { hero: 'Claville', note: 'Resolve 3; Crimson Curse · 결의 3, 핏빛 저주', pos: ['Fairweather Fighter'], neg: ['Sitiomania'] },
       ],
       stats: [
         { en: 'Result', ko: '결과', value: 'Victory · 승리' },
@@ -1375,7 +1375,7 @@
         { en: 'First Courtyard (Crimson Court DLC) quest. The boss Crocodilian dropped the Sharpened Letter Opener (Grave Robber only; no Grave Robber on the roster yet).',
           ko: '첫 안뜰(Crimson Court DLC) 퀘스트. 보스 크로커딜리언이 Sharpened Letter Opener(도굴꾼 전용, 아직 로스터에 도굴꾼 없음)를 떨굼.' },
         { en: 'Claville caught the Crimson Curse. Hemophilia on Pont is a disease (-50% Bleed Resist); Ashen and Sitiomania are negative quirks.',
-          ko: '클라빌이 진홍의 저주에 걸림. 폰트의 혈우병(Hemophilia)은 질병(출혈 저항 -50%). 잿빛(Ashen)·식탐(Sitiomania)은 부정 기벽.' },
+          ko: '클라빌이 핏빛 저주에 걸림. 폰트의 혈우병(Hemophilia)은 질병(출혈 저항 -50%). 잿빛(Ashen)·식탐(Sitiomania)은 부정 기벽.' },
         { en: 'Resolve after the run: Dismas 4, Pont 3, Claville 3, Corbet 2.',
           ko: '원정 후 결의: 디스마스 4, 폰트 3, 클라빌 3, 코르벳 2.' },
       ],
@@ -1394,8 +1394,8 @@
       party: [
         { name: 'Tourneville', cls: '—', cls_ko: '', lvl: 1 },
         { name: 'Grancourt', cls: 'Runaway', cls_ko: '도망자', lvl: 1 },
-        { name: 'Sigman', cls: 'Arbalest', cls_ko: '석궁수', lvl: 1 },
-        { name: 'Tourlaville', cls: 'Occultist', cls_ko: '오컬티스트', lvl: 1 },
+        { name: 'Sigman', cls: 'Arbalest', cls_ko: '석궁사수', lvl: 1 },
+        { name: 'Tourlaville', cls: 'Occultist', cls_ko: '신비학자', lvl: 1 },
       ],
       newQuirks: [
         { hero: 'Tourneville', note: 'reached Resolve 1; affliction Paranoid · 결의 1, 붕괴: 편집증', neg: ['Tone Deaf'] },
@@ -1455,7 +1455,7 @@
         { en: 'Event quest from the "Fresh Air" town event. First run for Maunsell, a newly recruited Jester (Resolve 1 after the run).',
           ko: '"Fresh Air" 마을 이벤트로 열린 퀘스트. 새로 영입한 광대 몬셀의 첫 원정(원정 후 결의 1).' },
         { en: 'Claville started the run in the Wasting stage of the Crimson Curse and was fed The Blood.',
-          ko: '클라빌은 진홍의 저주 쇠약(Wasting) 단계로 출발해서 The Blood를 먹임.' },
+          ko: '클라빌은 핏빛 저주 쇠약(Wasting) 단계로 출발해서 The Blood를 먹임.' },
         { en: "The secret room gave Junia's Head and Dismas' Head. W was hoping for better rewards, so the heads were the highlight.",
           ko: '비밀 방에서 Junia\'s Head와 Dismas\' Head 획득. 더 좋은 보상을 노렸지만 머리 두 개는 건짐.' },
         { en: 'Pile of Scrolls + torch purged Claville\'s Shocker. Sacrificial Stone gave +50 stress (site data: 50% +50 stress, 25% purge, 25% Warrens positive quirk).',

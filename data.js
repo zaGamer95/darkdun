@@ -22,7 +22,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "pair",
 "name": "Beast Slayer",
-"ko": "야수 학살자",
+"ko": "야수 사냥꾼",
 "effects_en": "+10 ACC and +5% CRIT vs Beast",
 "effects_ko": "야수 상대 명중 +10, 치명 +5%",
 "pair": "Zoophobia",
@@ -204,7 +204,7 @@ window.DD_DATA = {
 "dlc": "CoM",
 "ptier": "ok",
 "pwhy_en": "Minor or niche (resists, healing received, food). Keep them, but lock only if nothing better (T: B-D).",
-"pwhy_ko": "작거나 틈새 효과 (저항, 받는 치유, 식량). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D).",
+"pwhy_ko": "작거나 틈새 효과 (저항, 받는 치유, 음식). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D).",
 "classes": [
 "man_at_arms"
 ]
@@ -273,7 +273,7 @@ window.DD_DATA = {
 "pair": "Mercurial",
 "ptier": "ok",
 "pwhy_en": "Minor or niche (resists, healing received, food). Keep them, but lock only if nothing better (T: B-D).",
-"pwhy_ko": "작거나 틈새 효과 (저항, 받는 치유, 식량). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D)."
+"pwhy_ko": "작거나 틈새 효과 (저항, 받는 치유, 음식). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D)."
 },
 {
 "type": "positive",
@@ -561,7 +561,7 @@ window.DD_DATA = {
 "pair": "Sickly",
 "ptier": "ok",
 "pwhy_en": "Minor or niche (resists, healing received, food). Keep them, but lock only if nothing better (T: B-D).",
-"pwhy_ko": "작거나 틈새 효과 (저항, 받는 치유, 식량). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D)."
+"pwhy_ko": "작거나 틈새 효과 (저항, 받는 치유, 음식). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D)."
 },
 {
 "type": "positive",
@@ -663,11 +663,11 @@ window.DD_DATA = {
 "name": "Stress Faster",
 "ko": "거식증",
 "effects_en": "-100% Food Consumed if Stress above 50",
-"effects_ko": "스트레스 50 초과 시 식량 소모 -100%",
+"effects_ko": "스트레스 50 초과 시 음식 소모 -100%",
 "pair": "Stress Eater",
 "ptier": "ok",
 "pwhy_en": "Minor or niche (resists, healing received, food). Keep them, but lock only if nothing better (T: B-D).",
-"pwhy_ko": "작거나 틈새 효과 (저항, 받는 치유, 식량). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D).",
+"pwhy_ko": "작거나 틈새 효과 (저항, 받는 치유, 음식). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D).",
 "classes": [
 "flagellant"
 ]
@@ -682,7 +682,7 @@ window.DD_DATA = {
 "pair": "Thin Blooded",
 "ptier": "ok",
 "pwhy_en": "Minor or niche (resists, healing received, food). Keep them, but lock only if nothing better (T: B-D).",
-"pwhy_ko": "작거나 틈새 효과 (저항, 받는 치유, 식량). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D).",
+"pwhy_ko": "작거나 틈새 효과 (저항, 받는 치유, 음식). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D).",
 "classes": [
 "abomination",
 "shieldbreaker"
@@ -870,7 +870,7 @@ window.DD_DATA = {
 "effects_ko": "이동 저항 +15%",
 "ptier": "ok",
 "pwhy_en": "Minor or niche (resists, healing received, food). Keep them, but lock only if nothing better (T: B-D).",
-"pwhy_ko": "작거나 틈새 효과 (저항, 받는 치유, 식량). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D)."
+"pwhy_ko": "작거나 틈새 효과 (저항, 받는 치유, 음식). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D)."
 },
 {
 "type": "positive",
@@ -1395,7 +1395,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Automatonophobia",
-"ko": "인형 공포증",
+"ko": "인형공포증",
 "effects_en": "+20% Stress vs Human",
 "effects_ko": "인간 상대 스트레스 +20%",
 "pair": "Man Slayer",
@@ -1420,7 +1420,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Lazy Eye",
-"ko": "약시",
+"ko": "나쁜 시력",
 "effects_en": "-5 ACC Ranged Skills",
 "effects_ko": "원거리 스킬 명중 -5",
 "pair": "Natural Eye",
@@ -1615,11 +1615,11 @@ window.DD_DATA = {
 "name": "Stress Eater",
 "ko": "스트레스성 폭식",
 "effects_en": "+100% Food Consumed if Stress above 50",
-"effects_ko": "스트레스 50 초과 시 식량 소모 +100%",
+"effects_ko": "스트레스 50 초과 시 음식 소모 +100%",
 "pair": "Stress Faster",
 "tier": 1,
 "why_en": "Doubles food eaten when stress is above 50: food runs out and starvation adds stress.",
-"why_ko": "스트레스 50 이상이면 식량 2배 소모. 식량이 떨어지면 굶주림으로 스트레스 추가."
+"why_ko": "스트레스 50 이상이면 음식 2배 소모. 음식이 떨어지면 굶주림으로 스트레스 추가."
 },
 {
 "type": "negative",
@@ -1637,7 +1637,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Fragile",
-"ko": "약골",
+"ko": "연약함",
 "effects_en": "-10% MAX HP",
 "effects_ko": "최대 HP -10%",
 "pair": "Tough",
@@ -1649,7 +1649,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "pair",
 "name": "Soft",
-"ko": "연약함",
+"ko": "약골",
 "effects_en": "-5% MAX HP",
 "effects_ko": "최대 HP -5%",
 "pair": "Hard Skinned",
@@ -2084,7 +2084,7 @@ window.DD_DATA = {
 "name": "Enlightened",
 "ko": "계몽됨",
 "effects_en": "In town, will only Meditate for stress relief",
-"effects_ko": "마을에서 명상(수도원 회랑)만 이용",
+"effects_ko": "마을에서 명상(수도원 명상실)만 이용",
 "pair": "Unquiet Mind",
 "tier": 3,
 "why_en": "Only one stress-relief activity in town. Fine as long as that building has a free slot.",
@@ -2148,7 +2148,7 @@ window.DD_DATA = {
 "pair": "Deviant Tastes",
 "tier": 2,
 "why_en": "Will only use the Brothel (a Tavern upgrade) for stress relief: often unavailable early.",
-"why_ko": "스트레스 해소를 사창가(주점 시설)만 이용. 초반에는 열리지 않았거나 자리가 없을 때가 많음."
+"why_ko": "스트레스 해소를 사창가(여관 시설)만 이용. 초반에는 열리지 않았거나 자리가 없을 때가 많음."
 },
 {
 "type": "negative",
@@ -2156,7 +2156,7 @@ window.DD_DATA = {
 "name": "Unquiet Mind",
 "ko": "정서 불안",
 "effects_en": "Will not Meditate in the Cloister",
-"effects_ko": "회랑 명상 불가",
+"effects_ko": "명상실 명상 불가",
 "pair": "Enlightened",
 "tier": 3,
 "why_en": "Bans one town activity; the others still work.",
@@ -2253,7 +2253,7 @@ window.DD_DATA = {
 "type": "positive",
 "group": "corvid",
 "name": "Corvid's Resilience",
-"ko": "까마귀의 치유력",
+"ko": "까마귀의 회복력",
 "effects_en": "+33% Disease Resist",
 "effects_ko": "질병 저항 +33%",
 "note_ko": "슈리커 원정 전용",
@@ -2265,7 +2265,7 @@ window.DD_DATA = {
 "type": "negative",
 "group": "corvid",
 "name": "Corvid's Blindness",
-"ko": "까마귀의 맹목",
+"ko": "까마귀의 맹증",
 "effects_en": "-10 ACC if Torch above 50",
 "effects_ko": "횃불 50 초과 시 명중 -10",
 "note_ko": "슈리커 원정 전용"
@@ -2276,7 +2276,7 @@ window.DD_DATA = {
 "name": "Corvid's Appetite",
 "ko": "까마귀의 식욕",
 "effects_en": "+100% Food Consumed; 33% chance to interact with Body curios",
-"effects_ko": "식량 소모 +100%, 시체 큐리오 강제 상호작용 33%",
+"effects_ko": "음식 소모 +100%, 시체 큐리오 강제 상호작용 33%",
 "note_ko": "슈리커 원정 전용"
 },
 {
@@ -2296,7 +2296,7 @@ window.DD_DATA = {
 "effects_en": "+25% Debuff Resist",
 "effects_ko": "약화 저항 +25%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 처치 보상 1번째. 자동 잠금 (잠금 3개 한도에 미포함)",
+"note_ko": "별에서 온 존재 처치 보상 1번째. 자동 잠금 (잠금 3개 한도에 미포함)",
 "ptier": "auto",
 "pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
 "pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
@@ -2309,7 +2309,7 @@ window.DD_DATA = {
 "effects_en": "+25% Move Resist",
 "effects_ko": "이동 저항 +25%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 2번째",
+"note_ko": "별에서 온 존재 보상 2번째",
 "ptier": "auto",
 "pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
 "pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
@@ -2322,7 +2322,7 @@ window.DD_DATA = {
 "effects_en": "+25% Stun Resist",
 "effects_ko": "기절 저항 +25%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 3번째",
+"note_ko": "별에서 온 존재 보상 3번째",
 "ptier": "auto",
 "pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
 "pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
@@ -2335,7 +2335,7 @@ window.DD_DATA = {
 "effects_en": "+25% Bleed Resist",
 "effects_ko": "출혈 저항 +25%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 4번째",
+"note_ko": "별에서 온 존재 보상 4번째",
 "ptier": "auto",
 "pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
 "pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
@@ -2348,7 +2348,7 @@ window.DD_DATA = {
 "effects_en": "+25% Blight Resist",
 "effects_ko": "중독 저항 +25%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 5번째",
+"note_ko": "별에서 온 존재 보상 5번째",
 "ptier": "auto",
 "pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
 "pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
@@ -2361,7 +2361,7 @@ window.DD_DATA = {
 "effects_en": "-30% Stress",
 "effects_ko": "스트레스 -30%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 6번째",
+"note_ko": "별에서 온 존재 보상 6번째",
 "ptier": "auto",
 "pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
 "pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
@@ -2374,7 +2374,7 @@ window.DD_DATA = {
 "effects_en": "+15% DMG",
 "effects_ko": "피해 +15%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 7번째",
+"note_ko": "별에서 온 존재 보상 7번째",
 "ptier": "auto",
 "pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
 "pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
@@ -2387,7 +2387,7 @@ window.DD_DATA = {
 "effects_en": "+3 SPD",
 "effects_ko": "속도 +3",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 8번째",
+"note_ko": "별에서 온 존재 보상 8번째",
 "ptier": "auto",
 "pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
 "pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
@@ -2400,7 +2400,7 @@ window.DD_DATA = {
 "effects_en": "+4% CRIT",
 "effects_ko": "치명 +4%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 9번째",
+"note_ko": "별에서 온 존재 보상 9번째",
 "ptier": "auto",
 "pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
 "pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
@@ -2413,7 +2413,7 @@ window.DD_DATA = {
 "effects_en": "+8 ACC",
 "effects_ko": "명중 +8",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 10번째",
+"note_ko": "별에서 온 존재 보상 10번째",
 "ptier": "auto",
 "pwhy_en": "Locked automatically and outside the 3-lock limit (wiki); one hero each. Prismatic Calm and Speed are S-tier (T).",
 "pwhy_ko": "자동 잠금, 잠금 3개 한도와 별개 (위키). 영웅 한 명당 하나. Prismatic Calm·Speed는 S티어 (T)."
@@ -2422,11 +2422,11 @@ window.DD_DATA = {
 "type": "positive",
 "group": "prismatic",
 "name": "Husk Slayer",
-"ko": "허물 살해자",
+"ko": "허물 학살자",
 "effects_en": "+10 ACC and +5% CRIT vs Husk",
 "effects_ko": "허물 상대 명중 +10, 치명 +5%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 11번째",
+"note_ko": "별에서 온 존재 보상 11번째",
 "ptier": "no",
 "pwhy_en": "Farmstead (Color of Madness) enemies only.",
 "pwhy_ko": "농장(Color of Madness) 적에게만."
@@ -2439,7 +2439,7 @@ window.DD_DATA = {
 "effects_en": "+15% DMG vs Husk",
 "effects_ko": "허물 상대 피해 +15%",
 "dlc": "CoM",
-"note_ko": "별에서 온 것 보상 12번째",
+"note_ko": "별에서 온 존재 보상 12번째",
 "ptier": "no",
 "pwhy_en": "Farmstead (Color of Madness) enemies only.",
 "pwhy_ko": "농장(Color of Madness) 적에게만."
@@ -2448,7 +2448,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "disease",
 "name": "Bad Humors",
-"ko": "과민증",
+"ko": "신경과민",
 "effects_en": "-20% MAX HP",
 "effects_ko": "최대 HP -20%"
 },
@@ -2513,7 +2513,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "disease",
 "name": "Lethargy",
-"ko": "무기력증",
+"ko": "무기력",
 "effects_en": "-4 SPD",
 "effects_ko": "속도 -4"
 },
@@ -2556,7 +2556,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "disease",
 "name": "Spotted Fever",
-"ko": "홍반열",
+"ko": "반점열",
 "effects_en": "-50% Blight Resist",
 "effects_ko": "중독 저항 -50%"
 },
@@ -2574,7 +2574,7 @@ window.DD_DATA = {
 "name": "Tapeworm",
 "ko": "촌충",
 "effects_en": "+100% Food Consumed; 60% chance to interact with Food curios (steals loot)",
-"effects_ko": "식량 소모 +100%, 음식 큐리오 강제 상호작용 60% (전리품 훔침)"
+"effects_ko": "음식 소모 +100%, 음식 큐리오 강제 상호작용 60% (전리품 훔침)"
 },
 {
 "type": "disease",
@@ -2605,7 +2605,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "disease",
 "name": "The Red Plague",
-"ko": "천연두",
+"ko": "적사병",
 "effects_en": "-75% Bleed Resist; -10% MAX HP; -5% CRIT",
 "effects_ko": "출혈 저항 -75%, 최대 HP -10%, 치명 -5%"
 },
@@ -2645,7 +2645,7 @@ window.DD_DATA = {
 "type": "disease",
 "group": "disease",
 "name": "Wasting Sickness",
-"ko": "소모성 질환",
+"ko": "전신 쇠약",
 "effects_en": "-50% Disease Resist",
 "effects_ko": "질병 저항 -50%"
 },
@@ -2842,7 +2842,7 @@ window.DD_DATA = {
 "en": "Highwayman",
 "ko": "노상강도",
 "role_en": "Hybrid: Pistol Shot / Grapeshot (ranged) and Wicked Slice / Point Blank (melee)",
-"role_ko": "혼합형: 권총·산탄 (원거리) + 베기·근접 사격 (근접)",
+"role_ko": "혼합형: 권총·산탄 (원거리) + 베기·영거리 사격 (근접)",
 "lock": [
 {
 "q": "Quick Reflexes",
@@ -5402,7 +5402,7 @@ window.DD_DATA = {
 {
 "chance": 100,
 "label": "Summon Shambler",
-"ko": "섐블러 소환",
+"ko": "기는 혼돈 소환",
 "tone": -1
 }
 ]
@@ -5960,7 +5960,7 @@ window.DD_DATA = {
 "ko": "식량 수레",
 "region": "warrens",
 "unsure": "Gamepressure lists the 12.5% disease as random; the wiki (checked Nov 2026) says The Black Plague. Herbs result from Gamepressure (Companion had gold, food or trinket x2).",
-"unsure_ko": "12.5% 질병: 고게임프레셔는 무작위 질병, 위키(11월 확인)는 흑사병. 약초 결과는 고게임프레셔 기준 (이전 데이터: 금화/식량/장신구 ×2).",
+"unsure_ko": "12.5% 질병: 고게임프레셔는 무작위 질병, 위키(11월 확인)는 흑사병. 약초 결과는 고게임프레셔 기준 (이전 데이터: 금화/음식/장신구 ×2).",
 "options": [
 {
 "activator": "medicinalHerb",
@@ -5968,7 +5968,7 @@ window.DD_DATA = {
 {
 "chance": 100,
 "label": "Food x3 + gold/supplies x1",
-"ko": "식량 ×3 + 금화/보급품 ×1",
+"ko": "음식 ×3 + 금화/보급품 ×1",
 "tone": 1
 }
 ]
@@ -5979,7 +5979,7 @@ window.DD_DATA = {
 {
 "chance": 37.5,
 "label": "Food + gold or trinket",
-"ko": "식량 + 금화 또는 장신구",
+"ko": "음식 + 금화 또는 장신구",
 "tone": 1
 },
 {
@@ -6016,7 +6016,7 @@ window.DD_DATA = {
 {
 "chance": 100,
 "label": "Food x2 + gold/supplies x1",
-"ko": "식량 ×2 + 금화/보급품 ×1",
+"ko": "음식 ×2 + 금화/보급품 ×1",
 "tone": 1
 }
 ]
@@ -6028,7 +6028,7 @@ window.DD_DATA = {
 "chance": 25,
 "label": "Food + gold or supplies",
 "amount": 1,
-"ko": "식량 + 금화 또는 보급품",
+"ko": "음식 + 금화 또는 보급품",
 "tone": 1
 },
 {
@@ -6076,7 +6076,7 @@ window.DD_DATA = {
 {
 "chance": 33.3,
 "label": "Food x1 + gold/supplies x1",
-"ko": "식량 ×1 + 금화/보급품 ×1",
+"ko": "음식 ×1 + 금화/보급품 ×1",
 "tone": 1
 },
 {
@@ -6272,7 +6272,7 @@ window.DD_DATA = {
 {
 "chance": 100,
 "label": "Gold/gems x2 + food x1",
-"ko": "금화/보석 ×2 + 식량 ×1",
+"ko": "금화/보석 ×2 + 음식 ×1",
 "tone": 1
 }
 ]
@@ -6283,7 +6283,7 @@ window.DD_DATA = {
 {
 "chance": 40,
 "label": "Gold/gems x1 + food x1",
-"ko": "금화/보석 ×1 + 식량 ×1",
+"ko": "금화/보석 ×1 + 음식 ×1",
 "tone": 1
 },
 {
@@ -6450,7 +6450,7 @@ window.DD_DATA = {
 "chance": 100,
 "label": "Food",
 "amount": 2,
-"ko": "식량",
+"ko": "음식",
 "tone": 1
 }
 ]
@@ -6461,7 +6461,7 @@ window.DD_DATA = {
 {
 "chance": 42.9,
 "label": "Food",
-"ko": "식량",
+"ko": "음식",
 "tone": 1
 },
 {
@@ -7085,7 +7085,7 @@ window.DD_DATA = {
 {
 "chance": 16.7,
 "label": "The Red Plague disease",
-"ko": "질병: 천연두",
+"ko": "질병: 적사병",
 "tone": -1
 },
 {
@@ -7113,7 +7113,7 @@ window.DD_DATA = {
 {
 "id": "cove-giant-oyster",
 "name": "Giant Oyster",
-"ko": "거대 굴",
+"ko": "커다란 굴",
 "region": "cove",
 "options": [
 {
@@ -7244,7 +7244,7 @@ window.DD_DATA = {
 {
 "chance": 10,
 "label": "Crimson Curse",
-"ko": "진홍의 저주",
+"ko": "핏빛 저주",
 "tone": -1
 },
 {
@@ -7385,7 +7385,7 @@ window.DD_DATA = {
 {
 "chance": 20,
 "label": "Crimson Curse",
-"ko": "진홍의 저주",
+"ko": "핏빛 저주",
 "tone": -1
 },
 {
@@ -7473,7 +7473,7 @@ window.DD_DATA = {
 {
 "chance": 100,
 "label": "Food x2 + gold/supplies x1",
-"ko": "식량 ×2 + 금화/보급품 ×1",
+"ko": "음식 ×2 + 금화/보급품 ×1",
 "tone": 1
 }
 ]
@@ -7502,7 +7502,7 @@ window.DD_DATA = {
 {
 "chance": 13.3,
 "label": "Crimson Curse",
-"ko": "진홍의 저주",
+"ko": "핏빛 저주",
 "tone": -1
 },
 {
@@ -7699,7 +7699,7 @@ window.DD_DATA = {
 {
 "chance": 16.7,
 "label": "Crimson Curse",
-"ko": "진홍의 저주",
+"ko": "핏빛 저주",
 "tone": -1
 },
 {
@@ -7807,7 +7807,7 @@ window.DD_DATA = {
 {
 "id": "lost-treasure-box",
 "name": "Lost Treasure Box",
-"ko": "잃어버린 보물 상자",
+"ko": "잃어버린 금고",
 "region": "courtyard",
 "dlc": "crimson-court",
 "where": "Treasure room. Tip: a key swaps the trinkets for random loot.",
@@ -8011,7 +8011,7 @@ window.DD_DATA = {
 {
 "chance": 100,
 "label": "Food x6-12 + any supplies + trinket",
-"ko": "식량 ×6–12 + 보급품 + 장신구",
+"ko": "음식 ×6–12 + 보급품 + 장신구",
 "tone": 1
 }
 ]
@@ -8022,7 +8022,7 @@ window.DD_DATA = {
 {
 "chance": 66.7,
 "label": "Laudanum, medicinal herbs or food",
-"ko": "아편팅크, 약초 또는 식량",
+"ko": "아편, 약초 또는 음식",
 "tone": 1
 },
 {
@@ -8058,7 +8058,7 @@ window.DD_DATA = {
 {
 "id": "brigands-tent",
 "name": "Brigand's Tent",
-"ko": "산적의 천막",
+"ko": "도적의 천막",
 "region": "special",
 "where": "Old Road (not in Stygian mode)",
 "options": [
@@ -8156,7 +8156,7 @@ window.DD_DATA = {
 {
 "id": "iron-crown",
 "name": "Iron Crown",
-"ko": "아이언 크라운",
+"ko": "철제 왕관",
 "region": "special",
 "where": "Darkest Dungeon, quest 2 (cannot interact without Hand of Glory)",
 "options": [
@@ -8430,7 +8430,7 @@ window.DD_DATA = {
 "rarity": "Common",
 "dungeon": "Weald",
 "effect": "+10% Scouting Chance; -10 SPD on First Round",
-"ko": "주의의 망토"
+"ko": "초병의 망토"
 },
 {
 "name": "Damage Stone",
@@ -8467,7 +8467,7 @@ window.DD_DATA = {
 "section": "Generic Trinkets",
 "rarity": "Common",
 "effect": "+4 DODGE; -20% Move Resist",
-"ko": "미끄러운 신발"
+"ko": "미끄러운 장화"
 },
 {
 "name": "Snake Oil",
@@ -8589,7 +8589,7 @@ window.DD_DATA = {
 "section": "Generic Trinkets",
 "rarity": "Uncommon",
 "effect": "+8% CRIT if Torch below 26; +5 DODGE if Torch below 51; -10% DMG if Torch above 51",
-"ko": "어둠의 팔찌"
+"ko": "어둠의 토시"
 },
 {
 "name": "Debuff Amulet",
@@ -8640,7 +8640,7 @@ window.DD_DATA = {
 "rarity": "Uncommon",
 "dungeon": "Ruins",
 "effect": "+8 DODGE; -33% Healing Received",
-"ko": "희미하게 빛나는 망토"
+"ko": "깜부기 망토"
 },
 {
 "name": "Solar Bracer",
@@ -8765,7 +8765,7 @@ window.DD_DATA = {
 "section": "Generic Trinkets",
 "rarity": "Rare",
 "effect": "+15% DMG if Torch below 26; +10 ACC if Torch below 26; +10% Stress",
-"ko": "달의 반지"
+"ko": "달빛 반지"
 },
 {
 "name": "Quick Draw Charm",
@@ -8936,7 +8936,7 @@ window.DD_DATA = {
 "rarity": "Uncommon",
 "class": "Antiquarian",
 "effect": "+33% Healing Received",
-"ko": "혈관 메달"
+"ko": "핏줄의 메달"
 },
 {
 "name": "Carapace Idol",
@@ -8984,7 +8984,7 @@ window.DD_DATA = {
 "rarity": "Uncommon",
 "class": "Arbalest",
 "effect": "+33% Healing Skills",
-"ko": "위생병의 각반"
+"ko": "간호병의 각반"
 },
 {
 "name": "Bull's Eye Bandana",
@@ -9025,7 +9025,7 @@ window.DD_DATA = {
 "rarity": "Uncommon",
 "class": "Bounty Hunter",
 "effect": "+20% Stress Heal Received while Camping; +10% Scouting Chance",
-"ko": "야영자의 투구"
+"ko": "야영의 투구"
 },
 {
 "name": "Hunter's Talons",
@@ -9139,7 +9139,7 @@ window.DD_DATA = {
 "rarity": "Common",
 "class": "Flagellant",
 "effect": "+4 SPD if HP below 40%",
-"ko": "심장파열 두건"
+"ko": "심장파열의 두건"
 },
 {
 "name": "Resurrection's Collar",
@@ -9147,7 +9147,7 @@ window.DD_DATA = {
 "rarity": "Uncommon",
 "class": "Flagellant",
 "effect": "+33% Healing Skills; -15% Bleed Skill Chance",
-"ko": "부활의 목줄"
+"ko": "부활의 목걸이"
 },
 {
 "name": "Punishment's Hood",
@@ -9186,7 +9186,8 @@ window.DD_DATA = {
 "section": "Hero Trinkets",
 "rarity": "Common",
 "class": "Grave Robber",
-"effect": "+20% DMG vs Blighted"
+"effect": "+20% DMG vs Blighted",
+"ko": "질병의 가방"
 },
 {
 "name": "Blighting Satchel",
@@ -9391,7 +9392,7 @@ window.DD_DATA = {
 "rarity": "Common",
 "class": "Leper",
 "effect": "+20% Healing Received",
-"ko": "치유의 팔 보호대"
+"ko": "치유의 팔찌"
 },
 {
 "name": "Redemption Armlet",
@@ -9447,7 +9448,8 @@ window.DD_DATA = {
 "section": "Hero Trinkets",
 "rarity": "Uncommon",
 "class": "Man-at-Arms",
-"effect": "+15% MAX HP; -2 SPD"
+"effect": "+15% MAX HP; -2 SPD",
+"ko": "오래된 안대"
 },
 {
 "name": "Rampart Shield",
@@ -9471,7 +9473,7 @@ window.DD_DATA = {
 "rarity": "Common",
 "class": "Musketeer",
 "effect": "+30% Move Resist; +30% Move Skill Chance; -1 SPD",
-"ko": "튼튼한 신발"
+"ko": "튼튼한 장화"
 },
 {
 "name": "Vengeful Boots",
@@ -9479,7 +9481,7 @@ window.DD_DATA = {
 "rarity": "Common",
 "class": "Musketeer",
 "effect": "+3% CRIT",
-"ko": "복수의 신발"
+"ko": "복수의 장화"
 },
 {
 "name": "Medic's Boots",
@@ -9487,7 +9489,7 @@ window.DD_DATA = {
 "rarity": "Uncommon",
 "class": "Musketeer",
 "effect": "+33% Healing Skills",
-"ko": "의무병의 신발"
+"ko": "위생병의 장화"
 },
 {
 "name": "Bull's Eye Hat",
@@ -9722,7 +9724,8 @@ window.DD_DATA = {
 "section": "Hero Trinkets",
 "rarity": "Rare",
 "class": "Vestal",
-"effect": "+25% Healing Skills; -15% MAX HP"
+"effect": "+25% Healing Skills; -15% MAX HP",
+"ko": "성스러운 치유의 서"
 },
 {
 "name": "Sacred Scroll",
@@ -9850,7 +9853,7 @@ window.DD_DATA = {
 "section": "Ancestral",
 "rarity": "Ancestral",
 "effect": "+10 ACC; +10% PROT; +10% Stress",
-"ko": "선조의 인장 반지"
+"ko": "선조의 인장반지"
 },
 {
 "name": "Ancestor's Bottle",
@@ -9917,7 +9920,7 @@ window.DD_DATA = {
 "dungeon": "Weald",
 "effect": "+30% Blight Skill Chance; +40% Blight Resist; +40% Disease Resist",
 "notes": "Quest reward for \"Kill the Hag Witch.\"",
-"ko": "마녀의 국자"
+"ko": "마귀할멈의 국자"
 },
 {
 "name": "Fuseman's Matchstick",
@@ -9953,7 +9956,7 @@ window.DD_DATA = {
 "dungeon": "Cove",
 "effect": "+50% Debuff Resist; -20% Stress",
 "notes": "Quest reward for \"Kill the Beguiling Siren.\"",
-"ko": "세이렌의 소라고둥"
+"ko": "세이렌의 고둥"
 },
 {
 "name": "Crew's Bell",
@@ -9998,7 +10001,7 @@ window.DD_DATA = {
 "dungeon": "Courtyard",
 "effect": "+50% Healing Received if has Crimson Curse; -25% Bleed Resist if has Crimson Curse",
 "notes": "Quest Reward for \"A Bewitching Predator\"",
-"ko": "백작부인의 부채"
+"ko": "여백작의 부채"
 },
 {
 "name": "Callous Talon",
@@ -10007,7 +10010,7 @@ window.DD_DATA = {
 "dungeon": "Weald",
 "effect": "+7% CRIT; +33% Disease Resist if Torch below 75; +33% Bleed Skill Chance if Torch below 50; +15% Stress",
 "notes": "Possible quest reward for Shrieker's Prize.",
-"ko": "냉혹한 발톱"
+"ko": "굳어진 발톱"
 },
 {
 "name": "Distended Crowseye",
@@ -10025,7 +10028,7 @@ window.DD_DATA = {
 "dungeon": "Weald",
 "effect": "+4 SPD; +33% Disease Resist if Torch below 75; +33% Stun Resist if Torch below 50; +15% Stress",
 "notes": "Possible quest reward for Shrieker's Prize.",
-"ko": "털갈이 꽁지깃"
+"ko": "털갈이 된 꼬리깃"
 },
 {
 "name": "Molted Wingfeather",
@@ -10034,7 +10037,7 @@ window.DD_DATA = {
 "dungeon": "Weald",
 "effect": "+10 DODGE; +33% Disease Resist if Torch below 75; +33% Move Resist if Torch below 50; +15% Stress",
 "notes": "Possible quest reward for Shrieker's Prize.",
-"ko": "털갈이 날개깃"
+"ko": "털갈이 된 날개깃"
 },
 {
 "name": "Ancestor's Vintage",
@@ -10158,7 +10161,7 @@ window.DD_DATA = {
 "class": "Bounty Hunter",
 "effect": "+20% DMG vs Marked; +20% DMG vs Stunned; +20% DMG vs Bleeding; -10 DODGE",
 "set_effect": "+5% CRIT vs Marked; +5% CRIT vs Stunned; +5% CRIT vs Bleeding",
-"ko": "범죄 거물들의 어금니"
+"ko": "범죄 거물의 어금니들"
 },
 {
 "name": "Vengeful Kill List",
@@ -10232,7 +10235,7 @@ window.DD_DATA = {
 "class": "Grave Robber",
 "effect": "+25% DMG Melee Skills; +10 ACC Melee Skills; +5 DODGE",
 "set_effect": "+5% CRIT",
-"ko": "날카로운 편지 칼"
+"ko": "날카로운 편지 여는 칼"
 },
 {
 "name": "Lioness Warpaint",
@@ -10280,7 +10283,7 @@ window.DD_DATA = {
 "class": "Houndmaster",
 "effect": "+15 ACC Ranged Skills; +50% Stress Skills while Camping; +25% Healing Skills; -20% Stun Resist; -20% Debuff Resist",
 "set_effect": "+25% DMG vs Bleeding; +5% CRIT vs Bleeding",
-"ko": "낡아빠진 보안관 뱃지"
+"ko": "낡아빠진 보안관 배지"
 },
 {
 "name": "Tyrant's Tasting Cup",
@@ -10312,7 +10315,7 @@ window.DD_DATA = {
 "class": "Leper",
 "effect": "-20% Stress; +33% Stress Skills while Camping",
 "set_effect": "+15 ACC if HP above 60%",
-"ko": "주석 플룻"
+"ko": "주석 플루트"
 },
 {
 "name": "Old Unit Standard",
@@ -10352,7 +10355,7 @@ window.DD_DATA = {
 "class": "Occultist",
 "effect": "+4 SPD if Torch below 60; +25% DMG if Torch below 60; -25% Bleed Skill Chance; -10% MAX HP",
 "set_effect": "+15 DODGE",
-"ko": "피의 계약"
+"ko": "피의 계약물"
 },
 {
 "name": "Vial of Sand",
@@ -10360,7 +10363,7 @@ window.DD_DATA = {
 "class": "Occultist",
 "effect": "+20% Debuff Skill Chance; +20% Stun Skill Chance; +20% Move Skill Chance; +20% Stun Resist",
 "set_effect": "+15 DODGE",
-"ko": "모래가 담긴 유리병"
+"ko": "모래가 담긴 약병"
 },
 {
 "name": "Subject #40 Notes",
@@ -10368,7 +10371,7 @@ window.DD_DATA = {
 "class": "Plague Doctor",
 "effect": "+25% MAX HP; +35% Disease Resist",
 "set_effect": "+15% Blight Skill Chance; +15% Stun Skill Chance",
-"ko": "실험체 40번 기록"
+"ko": "실험체 40번 기록서"
 },
 {
 "name": "Dissection Kit",
@@ -10418,7 +10421,7 @@ window.DD_DATA = {
 "class": "Vestal",
 "effect": "+15% DMG Melee Skills; +8% CRIT Melee Skills; -15% Virtue Chance",
 "set_effect": "+35% Debuff Skill Chance; +35% Stun Skill Chance",
-"ko": "속죄의 묵주"
+"ko": "속죄의 목걸이"
 },
 {
 "name": "Salacious Diary",
@@ -10486,7 +10489,7 @@ window.DD_DATA = {
 "class": "Antiquarian",
 "effect": "+35 DODGE if Shard Dust in inventory; -15 ACC; -15% Blight Resist",
 "shard_cost": "45 Shards",
-"ko": "연기나는 해골"
+"ko": "연기 나는 해골"
 },
 {
 "name": "Keening Bolts",
@@ -10585,7 +10588,7 @@ window.DD_DATA = {
 "class": "Leper",
 "effect": "+10 ACC if Bandage in inventory; +15% MAX HP; -15% Bleed Resist",
 "shard_cost": "80 Shards",
-"ko": "결정화된 부적"
+"ko": "결정화된 목걸이"
 },
 {
 "name": "Mirror Shield",
@@ -10604,7 +10607,7 @@ window.DD_DATA = {
 "class": "Musketeer",
 "effect": "+20% DMG; +20% Random Target Chance",
 "shard_cost": "150 Shards",
-"ko": "이십면체 머스킷 총탄"
+"ko": "이십면체 머스킷 총알"
 },
 {
 "name": "Petrified Skull",
@@ -10690,7 +10693,7 @@ window.DD_DATA = {
 "rarity": "Thing",
 "effect": "+4% CRIT if HP above 41%; +8% CRIT if HP below 40%",
 "notes": "Sometimes dropped after killing the Thing from the Stars.",
-"ko": "존재의 최면안"
+"ko": "존재의 넋을 빼앗는 눈"
 },
 {
 "name": "Crystalline Fang",
@@ -10698,7 +10701,7 @@ window.DD_DATA = {
 "rarity": "Thing",
 "effect": "+10% Stun Skill Chance if HP above 40%; +40% Stun Skill Chance if HP below 41%",
 "notes": "Sometimes dropped after killing the Thing from the Stars.",
-"ko": "수정체 송곳니"
+"ko": "존재의 수정 송곳니"
 },
 {
 "name": "Phase Shifting Hide",
@@ -10706,7 +10709,7 @@ window.DD_DATA = {
 "rarity": "Thing",
 "effect": "-15% Stress if HP above 41%; -50% Stress if HP below 40%",
 "notes": "Sometimes dropped after killing the Thing from the Stars.",
-"ko": "위상변화 거죽"
+"ko": "존재의 위상 변이 가죽"
 },
 {
 "name": "Prismatic Heart Crystal",
@@ -10714,7 +10717,7 @@ window.DD_DATA = {
 "rarity": "Thing",
 "effect": "+35% Blight Skill Chance vs Thing; +35% Bleed Skill Chance vs Thing; +12% CRIT vs Thing",
 "notes": "Sometimes dropped after killing the Thing from the Stars.",
-"ko": "분광 심장 수정"
+"ko": "각진 수정 심장"
 },
 {
 "name": "Pile of Ash",
@@ -10833,7 +10836,8 @@ window.DD_DATA = {
 "rarity": "Uncommon",
 "dungeon": "In inventory at start",
 "effect": "-10% Stress; +5% Virtue Chance",
-"notes": "Exclusive to the Playstation 4 and Vita versions."
+"notes": "Exclusive to the Playstation 4 and Vita versions.",
+"ko": "참을성의 돌"
 },
 {
 "name": "Stone of Endurance",
@@ -10841,7 +10845,8 @@ window.DD_DATA = {
 "rarity": "Rare",
 "dungeon": "In inventory at start",
 "effect": "+8% Death Blow Resist",
-"notes": "Exclusive to the Playstation 4 and Vita versions."
+"notes": "Exclusive to the Playstation 4 and Vita versions.",
+"ko": "인내심의 돌"
 },
 {
 "name": "Talisman of the Flame",
@@ -11053,7 +11058,7 @@ window.DD_DATA = {
 "provisions": {
 "food": {
 "en": "Food",
-"ko": "식량",
+"ko": "음식",
 "cost": 75,
 "stack": 12
 },
@@ -11101,7 +11106,7 @@ window.DD_DATA = {
 },
 "laudanum": {
 "en": "Laudanum",
-"ko": "아편팅크",
+"ko": "아편",
 "cost": 100,
 "stack": 6
 },
@@ -11283,7 +11288,7 @@ window.DD_DATA = {
 "why": [
 {
 "en": "Short quest (ludo.guide): base short food, no firewood.",
-"ko": "짧은 퀘스트 (ludo.guide): 짧은 원정 기준 식량, 장작 없음."
+"ko": "짧은 퀘스트 (ludo.guide): 짧은 원정 기준 음식, 장작 없음."
 },
 {
 "en": "Torches don't light the Courtyard; one stack for +3 ACC, hives, cocoons and mist.",
@@ -11291,7 +11296,7 @@ window.DD_DATA = {
 },
 {
 "en": "3 shovels: Pillars, Bloodflowers, Disturbing Diversion, Wine Crate.",
-"ko": "삽 3개: 기둥, 피꽃, 불온한 오락거리, 와인 상자."
+"ko": "삽 3개: 기둥, 피꽃, 불온한 오락거리, 포도주 상자."
 },
 {
 "en": "Extra bandages: Bloodsuckers bleed. Holy water for Damned Fountains.",
@@ -11299,11 +11304,11 @@ window.DD_DATA = {
 },
 {
 "en": "No skeleton keys. One stack of The Blood in case of Crimson Curse.",
-"ko": "만능 열쇠 없음. 진홍의 저주 대비 피 1묶음."
+"ko": "만능 열쇠 없음. 핏빛 저주 대비 피 1묶음."
 },
 {
 "en": "No antivenom or herbs: the wiki says almost no Courtyard curio needs antivenom, herbs only add food at Forgotten Delicacies, and Supplicant blight is light. A 2026-12 run used neither.",
-"ko": "해독제·약초 뺌: 위키상 해독제가 필요한 안뜰 큐리오는 사실상 없고, 약초는 잊힌 진미에서 식량만 더 줌. Supplicant 중독도 약함. 2026-12 실제 플레이에서 둘 다 안 씀."
+"ko": "해독제·약초 뺌: 위키상 해독제가 필요한 안뜰 큐리오는 사실상 없고, 약초는 잊힌 진미에서 음식만 더 줌. Supplicant 중독도 약함. 2026-12 실제 플레이에서 둘 다 안 씀."
 }
 ]
 },
@@ -11331,7 +11336,7 @@ window.DD_DATA = {
 "why": [
 {
 "en": "Short quest (ludo.guide): base short food, no firewood.",
-"ko": "짧은 퀘스트 (ludo.guide): 짧은 원정 기준 식량, 장작 없음."
+"ko": "짧은 퀘스트 (ludo.guide): 짧은 원정 기준 음식, 장작 없음."
 },
 {
 "en": "One stack of torches; shovels and bandages as for Burn the Hives.",
@@ -11339,7 +11344,7 @@ window.DD_DATA = {
 },
 {
 "en": "Extra herb for Forgotten Delicacies (more food).",
-"ko": "잊혀진 진미(식량 추가)용 약초 +1."
+"ko": "잊혀진 진미(음식 추가)용 약초 +1."
 },
 {
 "en": "One stack of The Blood; the quest refills it and leftovers go home.",
@@ -11371,7 +11376,7 @@ window.DD_DATA = {
 "why": [
 {
 "en": "One of the shortest Courtyard quests (wiki): base short food, no firewood.",
-"ko": "가장 짧은 안뜰 퀘스트 중 하나 (위키): 짧은 원정 기준 식량, 장작 없음."
+"ko": "가장 짧은 안뜰 퀘스트 중 하나 (위키): 짧은 원정 기준 음식, 장작 없음."
 },
 {
 "en": "+1 antivenom and +1 herb for the boss fight (our guess).",
@@ -11408,7 +11413,7 @@ window.DD_DATA = {
 "why": [
 {
 "en": "Food, shovels, bandages, herbs, antivenom, holy water: gamepressure's Courtyard list (top of its ranges).",
-"ko": "식량·삽·붕대·약초·해독제·성수: gamepressure 안뜰 목록 (범위 상단값)."
+"ko": "음식·삽·붕대·약초·해독제·성수: gamepressure 안뜰 목록 (범위 상단값)."
 },
 {
 "en": "The Blood: three stacks (ludo.guide).",
@@ -11530,7 +11535,7 @@ window.DD_DATA = {
 },
 {
 "en": "The Farmstead provisioner sells no food or torches (seen in-game 2026-12-08). Food comes from the Stockpile curio (key) for a Miller's Hearth camp.",
-"ko": "농장 상점은 식량·횃불을 안 팜 (2026-12-08 게임 화면 확인). 방앗간 화로 캠핑 식량은 비축물 큐리오(열쇠)에서 얻음."
+"ko": "농장 상점은 음식·횃불을 안 팜 (2026-12-08 게임 화면 확인). 방앗간 화로 캠핑 음식은 비축물 큐리오(열쇠)에서 얻음."
 },
 {
 "en": "One key for the Stockpile curio. A few healing and cure items.",
@@ -11563,11 +11568,11 @@ window.DD_DATA = {
 "why": [
 {
 "en": "A few waves, then The Miller (wiki). Deaths are permanent.",
-"ko": "웨이브 몇 번 뒤 방앗간 주인 보스 (위키). 사망은 영구."
+"ko": "웨이브 몇 번 뒤 방앗간지기 보스 (위키). 사망은 영구."
 },
 {
 "en": "The provisioner sells no food or torches here (seen in-game). No shovels or firewood.",
-"ko": "농장 상점은 식량·횃불을 안 팜 (게임 화면 확인). 삽·장작 없음."
+"ko": "농장 상점은 음식·횃불을 안 팜 (게임 화면 확인). 삽·장작 없음."
 },
 {
 "en": "Holy water helps in the boss fight (gamepressure). Keys for the Stockpile.",
@@ -11600,7 +11605,7 @@ window.DD_DATA = {
 "why": [
 {
 "en": "Two full stacks each of herbs, holy water, bandages, antivenom, plus up to 24 food (gamepressure).",
-"ko": "약초·성수·붕대·해독제 각 2묶음, 식량 최대 24 (gamepressure)."
+"ko": "약초·성수·붕대·해독제 각 2묶음, 음식 최대 24 (gamepressure)."
 },
 {
 "en": "Two keys for Stockpile curios. No torches, shovels or firewood (wiki).",
@@ -11697,7 +11702,7 @@ window.DD_DATA = {
 },
 "laudanum": {
 "en": "Laudanum",
-"ko": "아편팅크"
+"ko": "아편"
 },
 "theBlood": {
 "en": "The Blood",

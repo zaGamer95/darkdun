@@ -113,9 +113,9 @@ for c in curios:
     c['options'].sort(key=lambda o: o['activator']=='nothing')
 if missing: print('MISSING KO:', missing)
 P = {
- 'food': ('Food','식량',75,12),'torches': ('Torch','횃불',75,8),'shovels': ('Shovel','삽',250,4),'antivenoms': ('Antivenom','해독제',150,6),
+ 'food': ('Food','음식',75,12),'torches': ('Torch','횃불',75,8),'shovels': ('Shovel','삽',250,4),'antivenoms': ('Antivenom','해독제',150,6),
  'bandages': ('Bandage','붕대',150,6),'herbs': ('Medicinal Herbs','약초',200,6),'keys': ('Skeleton Key','만능 열쇠',200,6),
- 'holyWaters': ('Holy Water','성수',150,6),'laudanum': ('Laudanum','아편팅크',100,6),'firewood': ('Firewood','장작',0,1),'theBlood': ('The Blood','피',0,6),
+ 'holyWaters': ('Holy Water','성수',150,6),'laudanum': ('Laudanum','아편',100,6),'firewood': ('Firewood','장작',0,1),'theBlood': ('The Blood','피',0,6),
 }
 provisions = {k: dict(en=a, ko=b, cost=c, stack=d) for k,(a,b,c,d) in P.items()}
 LOAD = {

@@ -46,3 +46,6 @@ Fixed/recurring quests and rewards (`#tab=quests`): darkestdungeon.wiki.gg pages
 ## Trinkets (2026-12-03)
 - `data/trinkets.json`: all 323 DD1 trinkets (generic, hero, Crimson Court, sets, Color of Madness, Fire's Edge, ancestral, trophies, enemy, Shrieker, special) copied from the rendered tables of https://darkestdungeon.wiki.gg/wiki/Trinkets_(Darkest_Dungeon) (CC BY-SA). Effects kept in English as in game.
 - `data/my-trinkets.json`: the 2026 Dec playthrough trinket inventory (from the playthrough state record). `tools/build.py` fails if a name there isn't in trinkets.json.
+
+## Official Korean names (2026-12-09)
+`data/official-names.json`: Korean ↔ English names paired from the game's own localization files (koreana/english .loc2 for the base game, Crimson Court, Color of Madness, Shieldbreaker, Butcher's Circus and rd), matched by string-ID hash. All `ko` names on the site follow this file. The Fire's Edge strings are not in it yet.

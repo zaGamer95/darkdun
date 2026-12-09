@@ -83,7 +83,7 @@
     ['corvid', 'Corvid', '까마귀 (슈리커)'],
     ['prismatic', 'Prismatic', '프리즘 (CoM)'],
     ['disease', 'Disease', '일반 질병'],
-    ['curse', 'Crimson Curse', '진홍의 저주'],
+    ['curse', 'Crimson Curse', '핏빛 저주'],
   ];
   const FLAGS = [['all', 'Any', '전체'], ['must', '★★ Must lock', '필수 잠금'], ['lock', '★ Lock-worthy', '필수+추천 잠금'], ['nolock', '✗ Not worth a lock', '잠금 비추'], ['cure', '✚ Treat ASAP', '최우선 치료'],
     ['soon', '◆ Treat soon', '여유 될 때 치료'], ['minor', '○ Can ignore', '무시 가능'], ['base', 'Base game only', '본편만'], ['dlc', 'DLC only', 'DLC만']];
@@ -244,7 +244,7 @@
   ];
   function quirkPts(c, n) {
     const q = QBY[n], kind = (c.recruit && c.recruit.kind) || 'hybrid';
-    if (q.type === 'disease') return q.group === 'curse' ? [RW.curse, '진홍의 저주'] : [RW.disease, '질병: 요양원 치료비 필요'];
+    if (q.type === 'disease') return q.group === 'curse' ? [RW.curse, '핏빛 저주'] : [RW.disease, '질병: 요양원 치료비 필요'];
     if (q.type === 'positive') {
       if ((kind === 'ranged' && MELEE_Q.includes(n)) || (kind === 'melee' && RANGED_Q.includes(n))) return [0, '이 직업 공격 방식에 적용 안 됨'];
       if (c.lock.some((x) => x.q === n)) return [RW.classLock, '이 직업 추천 잠금'];
@@ -364,7 +364,7 @@
       Object.assign(state.r, { cls, q: qs.join('|'), sk: sk.join(''), lvl: '0', ctx });
       update();
     });
-    $('#r-weights').textContent = `원점수 가중치 Raw weights: 직업 추천 잠금 +${RW.classLock} · 공통 추천 잠금 +${RW.univLock} · 일반 긍정 +${RW.pos} · 한정 효과 긍정 +${RW.minorPos} · ✚ ${RW.tier1} · ◆ ${RW.tier2} · ○ ${RW.tier3} · 직업이 피할 기벽 추가 ${RW.classAvoid} · 공격 방식 안 맞는 부정 ${RW.offRole} · 질병 ${RW.disease} · 진홍의 저주 ${RW.curse} · 핵심 스킬 없음 ${RW.coreMissing}/개. 점수 = 같은 직업 0레벨 신병(긍정 1~2개, 부정 1~2개 무작위, 스킬 7개 중 4개) 4,000명 중 백분위, 그 위에 레벨 +${RX.level}/레벨 · 새 직업 +${RX.newClass} · 로스터 8명 미만 +${RX.smallRoster} (최대 100). 기준: ${RECRUIT_AT}점 이상 영입, ${SKIP_BELOW}~${RECRUIT_AT - 1} 보류, ${SKIP_BELOW}점 미만 거르기.`;
+    $('#r-weights').textContent = `원점수 가중치 Raw weights: 직업 추천 잠금 +${RW.classLock} · 공통 추천 잠금 +${RW.univLock} · 일반 긍정 +${RW.pos} · 한정 효과 긍정 +${RW.minorPos} · ✚ ${RW.tier1} · ◆ ${RW.tier2} · ○ ${RW.tier3} · 직업이 피할 기벽 추가 ${RW.classAvoid} · 공격 방식 안 맞는 부정 ${RW.offRole} · 질병 ${RW.disease} · 핏빛 저주 ${RW.curse} · 핵심 스킬 없음 ${RW.coreMissing}/개. 점수 = 같은 직업 0레벨 신병(긍정 1~2개, 부정 1~2개 무작위, 스킬 7개 중 4개) 4,000명 중 백분위, 그 위에 레벨 +${RX.level}/레벨 · 새 직업 +${RX.newClass} · 로스터 8명 미만 +${RX.smallRoster} (최대 100). 기준: ${RECRUIT_AT}점 이상 영입, ${SKIP_BELOW}~${RECRUIT_AT - 1} 보류, ${SKIP_BELOW}점 미만 거르기.`;
   })();
 
   // ---------- CURIOS ----------
@@ -442,7 +442,7 @@
     warrens: {
       good: [T('Bleed: low resist', '출혈 잘 먹힘'), T('Houndmaster: extra DMG vs Beast', '조련사: 야수 상대 추가 피해'), T('Scouting: specific map layouts', '정찰: 독특한 맵 구조')],
       bad: [T('Blight: high resist', '중독: 저항 높음')],
-      danger: [T('Swinetaur, especially in the back rows', '돼지 거인(Swinetaur), 특히 뒷열'), T('Swine Chopper: high bleed, hard to kill', '돼지 도살꾼: 강한 출혈, 잘 안 죽음')],
+      danger: [T('Swinetaur, especially in the back rows', '돼지타우로스(Swinetaur), 특히 뒷열'), T('Swine Chopper: high bleed, hard to kill', '돼지 도살꾼: 강한 출혈, 잘 안 죽음')],
     },
     weald: {
       good: [T('Bandages: many curios + bleed enemies', '붕대: 큐리오·출혈 적이 많음'), T('Antivenom: many curios + blight enemies', '해독제: 큐리오·중독 적이 많음'), T('Shovels: more obstacles', '삽: 장애물이 많음'), T('Holy water: quirk & stress curios', '성수: 기벽·스트레스 관련 큐리오')],
@@ -452,19 +452,19 @@
     cove: {
       good: [T('Medicinal herbs: curios, traps, debuffs', '약초: 큐리오, 함정, 디버프 해제'), T('Shovels: curio interactions', '삽: 큐리오 상호작용'), T('Bandages: many bleed enemies', '붕대: 출혈 적이 많음'), T('Blight: low resist + high PROT', '중독: 저항 낮고 방어 높은 적'), T('PROT debuff vs high-PROT enemies', '방어 감소 디버프'), T('Occultist: mostly Eldritch enemies', '신비학자: 적 대부분이 이계')],
       bad: [T('Bleed: high resist', '출혈: 저항 높음')],
-      danger: [T('Pelagic Grouper: big damage', '바다 농어(Pelagic Grouper): 큰 피해'), T('Thrall: explodes if left alive', '노예(Thrall): 오래 두면 폭발')],
+      danger: [T('Pelagic Grouper: big damage', '농어 대양인(Pelagic Grouper): 큰 피해'), T('Thrall: explodes if left alive', '노예(Thrall): 오래 두면 폭발')],
     },
     courtyard: {
-      good: [T('The Blood: feeds Crimson Curse heroes; bring stacks', '피(The Blood): 진홍의 저주 영웅 유지용, 넉넉히'), T('Bleed: Bloodsuckers are weak to Bleed, resist Blight', '출혈: 흡혈귀는 출혈에 약하고 중독에 강함'), T("Torches don't change light here: +3 ACC for one battle, burn hives/cocoons. One stack is enough", '횃불은 빛을 바꾸지 않음: 한 전투 명중 +3, 벌집·고치 태우기. 1묶음이면 충분')],
+      good: [T('The Blood: feeds Crimson Curse heroes; bring stacks', '피(The Blood): 핏빛 저주 영웅 유지용, 넉넉히'), T('Bleed: Bloodsuckers are weak to Bleed, resist Blight', '출혈: 흡혈귀는 출혈에 약하고 중독에 강함'), T("Torches don't change light here: +3 ACC for one battle, burn hives/cocoons. One stack is enough", '횃불은 빛을 바꾸지 않음: 한 전투 명중 +3, 벌집·고치 태우기. 1묶음이면 충분')],
       bad: [T('Skeleton keys on Courtyard chests swap trinkets for random loot', '안뜰 상자에 열쇠를 쓰면 장신구가 무작위 전리품으로 바뀜')],
-      danger: [T('Crimson Curse: beating Baron/Viscount/Countess cures it for all', '진홍의 저주: 남작/자작/백작부인 처치 시 전원 치료'), T('Bloodlight: fixed light, +stress, -bleed resist', '핏빛 조명: 고정 조명, 스트레스 증가, 출혈 저항 감소'), T('The Fanatic hunts parties with many cursed heroes (in regular dungeons)', '광신자: 저주 영웅이 많은 파티를 일반 던전에서 추격')],
-      prov: [T('One stack of torches should be enough.', '횃불은 1묶음이면 충분.'), T('Bring a reserve of The Blood.', '피를 여유 있게.'), T('Holy water, bandages, shovels and herbs are useful; antivenom less so.', '성수·붕대·삽·약초 유용, 해독제는 덜 필요.'), T('No firewood on boss quests. A shovel on a Wine Crate is the only Courtyard firewood.', '보스 퀘스트엔 장작 없음. 와인 상자에 삽 = 유일한 장작.')],
+      danger: [T('Crimson Curse: beating Baron/Viscount/Countess cures it for all', '핏빛 저주: 남작/자작/백작부인 처치 시 전원 치료'), T('Bloodlight: fixed light, +stress, -bleed resist', '혈광: 고정 조명, 스트레스 증가, 출혈 저항 감소'), T('The Fanatic hunts parties with many cursed heroes (in regular dungeons)', '광신자: 저주 영웅이 많은 파티를 일반 던전에서 추격')],
+      prov: [T('One stack of torches should be enough.', '횃불은 1묶음이면 충분.'), T('Bring a reserve of The Blood.', '피를 여유 있게.'), T('Holy water, bandages, shovels and herbs are useful; antivenom less so.', '성수·붕대·삽·약초 유용, 해독제는 덜 필요.'), T('No firewood on boss quests. A shovel on a Wine Crate is the only Courtyard firewood.', '보스 퀘스트엔 장작 없음. 포도주 상자에 삽 = 유일한 장작.')],
     },
     farmstead: {
       good: [T('Bleed/Blight and crits: leave no corpses (they become Crystalline Aberrations)', '출혈·중독·치명타로 시체를 남기지 말 것 (결정 이형체가 됨)'), T('Stun, debuff, dodge; e.g. Arbalest/Jester/Houndmaster/Occultist', '기절·디버프·회피 위주. 예: 석궁병/광대/조련사/신비학자'), T("Miller's Hearth is the only camp; keys open the Stockpile", '방앗간 화로가 유일한 캠프, 열쇠로 비축품 개방')],
       bad: [T('Torches & shovels: not needed', '횃불·삽: 필요 없음'), T('Limited-use skills on long runs', '긴 진행에서 사용 횟수 제한 스킬')],
       danger: [],
-      prov: [T("No firewood is given: you camp at the Miller's Hearth.", '장작 없음: 방앗간 화로에서 캠핑.'), T('Food (for camping) and skeleton keys (Stockpile) are the most useful.', '식량(캠핑용)과 만능 열쇠(비축품)가 가장 유용.'), T('No need for torches or shovels.', '횃불·삽 불필요.')],
+      prov: [T("No firewood is given: you camp at the Miller's Hearth.", '장작 없음: 방앗간 화로에서 캠핑.'), T('Food (for camping) and skeleton keys (Stockpile) are the most useful.', '음식(캠핑용)과 만능 열쇠(비축품)가 가장 유용.'), T('No need for torches or shovels.', '횃불·삽 불필요.')],
     },
   };
 
