@@ -48,4 +48,4 @@ Fixed/recurring quests and rewards (`#tab=quests`): darkestdungeon.wiki.gg pages
 - `data/my-trinkets.json`: the 2026 Dec playthrough trinket inventory (from the playthrough state record). `tools/build.py` fails if a name there isn't in trinkets.json.
 
 ## Official Korean names (2026-12-09)
-`data/official-names.json`: Korean ↔ English names paired from the game's own localization files (koreana/english .loc2 for the base game, Crimson Court, Color of Madness, Shieldbreaker, Butcher's Circus and rd), matched by string-ID hash. All `ko` names on the site follow this file. The Fire's Edge strings are not in it yet.
+`data/official-names.json`: Korean ↔ English names paired from the game's own localization files (koreana/english .loc2 for the base game, Crimson Court, Color of Madness, Shieldbreaker, Butcher's Circus and rd), matched by string-ID hash. All `ko` names on the site follow this file. Includes The Fire's Edge (rd) and the Duelist/Runaway feature files.
