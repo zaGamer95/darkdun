@@ -18,6 +18,7 @@
     h: {},
     m: {},
     e: {},
+    f: { cls: 'duelist', q: '' },
   };
   const STORE = 'dd1-notes-state-v1';
   function readStored() {
@@ -597,6 +598,69 @@
     }).join('') : '<p class="empty">결과가 없습니다. No matches.</p>';
   }
 
+
+  // ---------- Shard mercenary score (Endless Harvest only) ----------
+  // Mercenaries are fixed at Resolve 6 with all skills at 5, so only class fit + quirks matter.
+  // Quirk base points reuse quirkPts(); Farmstead rules adjust them (sources on the Farmstead tab).
+  const MERC_FIT = {
+    crusader: [10, 'GP 추천 1열'], highwayman: [10, 'GP 추천 2열'], hellion: [10, 'GP 추천 2열'], jester: [10, 'GP 추천 2열 · 스트레스 회복'],
+    vestal: [10, 'GP 추천 3열 단체 회복'], plague_doctor: [10, 'GP 추천 4열'], man_at_arms: [6, 'Steam 끝없는 수확 조합'],
+    shieldbreaker: [6, 'Steam 조합 · wiki Miller(Puncture)'], duelist: [6, 'wiki Miller: 낫질에 반격'], houndmaster: [3, 'wiki Sleeper: Target Whistle'],
+    grave_robber: [3, 'wiki: Pick to the Face로 고보호 적'], leper: [0, 'GP 의견 엇갈림(명중 낮음)'], occultist: [0, '근거 없음'], abomination: [0, '근거 없음'],
+    antiquarian: [0, '근거 없음'], runaway: [0, '근거 없음'], musketeer: [0, '근거 없음'],
+    flagellant: [-6, 'GP 비추: 농장 적 출혈 저항'], arbalest: [-6, 'GP 비추: 표식 낭비'], bounty_hunter: [-6, 'GP 비추: 표식 낭비'],
+  };
+  function mercQuirk(c, n) {
+    const q = QBY[n], fx = q.effects_en || '';
+    if (n === 'Shard Mercenary') return [0, '모든 용병 공통 (제외)'];
+    if (n === 'Twilight Dreamer') return [RW.classLock, '은신 무시: 허수아비·밭 가는 말 은신 대응'];
+    if (/Torch below/i.test(fx)) return [0, '농장은 빛 100 고정 → 발동 안 함'];
+    if (/Food Consumed|Hunger/i.test(fx)) return [0, '농장엔 허기 없음'];
+    if (/Forced interaction/i.test(fx)) return [0, '농장 큐리오는 대부분 손해 없음'];
+    if (/in (Ruins|Weald|Cove|Warrens|Courtyard)|Scouting/i.test(fx)) return [0, '다른 지역 전용'];
+    let [p, w] = quirkPts(c, n);
+    if (/Torch above/i.test(fx)) w += ' · 농장 빛 100: 항상 발동';
+    if (/vs (Unholy|Beast|Eldritch)/i.test(fx)) { p = Math.round(p / 2); w += ' · 다른 지역 웨이브에서만'; }
+    else if (/Stress/i.test(fx) && !/In town|Brothel|Gambl|Drink|Pray|Flagellat|Meditat/i.test(fx)) { p = Math.round(p * 1.5); w += ' · 스트레스 가중 ×1.5 (fandom: 스트레스가 더 큰 위협)'; }
+    return [p, w];
+  }
+  function mercScore(clsId, names) {
+    const c = CLS[clsId], [fit, fw] = MERC_FIT[clsId] || [0, '근거 없음'];
+    const rows = [[`직업 궁합 ${c.en} ${c.ko}`, fit, fw]];
+    for (const n of names) if (QBY[n]) { const [p, w] = mercQuirk(c, n); rows.push([`${n} ${QBY[n].ko}`, p, w]); }
+    const total = rows.reduce((a, r) => a + r[1], 0);
+    const verdict = total >= 10 ? ['go', '데려가기 (자리 쓸 가치 있음)'] : total >= 0 ? ['hold', '보통: 자리 남을 때만'] : ['skip', '거르기'];
+    return { rows, total, verdict };
+  }
+  function renderMerc() {
+    const st = state.f;
+    if (!CLS[st.cls]) st.cls = 'duelist';
+    chips($('#m-cls'), D.classes.map((x) => [x.id, x.en, x.ko]), st.cls, (v) => { st.cls = v; update(); });
+    const names = st.q ? st.q.split('|').filter((n) => QBY[n]) : [];
+    $('#m-quirks').innerHTML = names.map((n) => `<button class="chip qtok ${QBY[n].type}" data-rm="${esc(n)}">${esc(n)} <small>${esc(QBY[n].ko)}</small> ✕</button>`).join('') || '<span class="count">아직 추가한 기벽 없음</span>';
+    const res = mercScore(st.cls, names);
+    $('#m-result').innerHTML = `<div class="score ${res.verdict[0]}"><b>${res.total > 0 ? '+' : ''}${res.total}</b><span>${esc(res.verdict[1])}<small>+10 이상 데려가기 · 0~9 보통 · 0 미만 거르기</small></span></div>
+      <table class="breakdown"><tbody>${res.rows.map(([l, p, w]) => `<tr><td>${esc(l)}<small>${esc(w)}</small></td><td class="${p > 0 ? 't1' : p < 0 ? 't-1' : 't0'}">${p > 0 ? '+' : ''}${p}</td></tr>`).join('')}</tbody></table>`;
+  }
+  (function wireMerc() {
+    if (!$('#m-qin')) return;
+    $('#m-qlist').innerHTML = D.quirks.map((q) => `<option value="${esc(q.name)}">${esc(q.ko)}</option>`).join('');
+    const byKo = Object.fromEntries(D.quirks.map((q) => [norm(q.ko), q.name]));
+    const byEn = Object.fromEntries(D.quirks.map((q) => [norm(q.name), q.name]));
+    const add = () => {
+      const raw = $('#m-qin').value.split(/[,/]/).map((x) => norm(x.trim())).filter(Boolean);
+      const cur = state.f.q ? state.f.q.split('|') : [];
+      for (const r of raw) { const n = byEn[r] || byKo[r]; if (n && !cur.includes(n)) cur.push(n); }
+      state.f.q = cur.join('|'); $('#m-qin').value = ''; update();
+    };
+    $('#m-add').addEventListener('click', add);
+    $('#m-qin').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); add(); } });
+    $('#m-clear').addEventListener('click', () => { state.f.q = ''; update(); });
+    $('#m-quirks').addEventListener('click', (e) => {
+      const b = e.target.closest('[data-rm]'); if (!b) return;
+      state.f.q = state.f.q.split('|').filter((n) => n !== b.dataset.rm).join('|'); update();
+    });
+  })();
   // ---------- wiring ----------
   function update() {
     document.querySelectorAll('.tabs button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === state.tab)));
@@ -607,6 +671,7 @@
     else if (state.tab === 'recruit') renderRecruit();
     else if (state.tab === 'provisions') renderProvisions();
     else if (state.tab === 'trinkets') renderTrinkets();
+    else if (state.tab === 'farmstead') renderMerc();
     writeHash();
   }
   document.querySelector('.tabs').addEventListener('click', (e) => {
