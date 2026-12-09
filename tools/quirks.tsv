@@ -1,6 +1,6 @@
 type	group	name	ko	effects_en	effects_ko	pair	dlc	note_ko
 positive	pair	Beast Hater	야수 혐오	+15% DMG and -15% Stress vs Beast	야수 상대 피해 +15%, 스트레스 -15%	Fear of Beasts		
-positive	pair	Beast Slayer	야수 학살자	+10 ACC and +5% CRIT vs Beast	야수 상대 명중 +10, 치명 +5%	Zoophobia		
+positive	pair	Beast Slayer	야수 사냥꾼	+10 ACC and +5% CRIT vs Beast	야수 상대 명중 +10, 치명 +5%	Zoophobia		
 positive	pair	Clotter	혈전	+15% Bleed Resist	출혈 저항 +15%	Anemic		
 positive	pair	Clutch Hitter	회심의 일격	+5% CRIT if HP below 50%	HP 50% 미만 시 치명 +5%	Dud Hitter		
 positive	pair	Cove Adventurer	해안 만 모험가	-20% Stress in Cove	해안 만에서 스트레스 -20%	Cove Phobe		
@@ -37,7 +37,7 @@ positive	pair	Skilled Gambler	노련한 도박꾼	+12.9% chance of winning money
 positive	pair	Slugger	강타자	+10% DMG Melee Skills	근접 스킬 피해 +10%	Torn Rotator		추천 잠금 (근접 영웅)
 positive	pair	Spiritual	심령주의자	Divine Grace, Divine Comfort: +25% Healing Received	신성한 은총·위안(성녀)으로 받는 치유 +25%	Scientific	CoM	
 positive	pair	Steady	안정적	-10% Stress	스트레스 -10%	Nervous		추천 잠금
-positive	pair	Stress Faster	거식증	-100% Food Consumed if Stress above 50	스트레스 50 초과 시 식량 소모 -100%	Stress Eater		
+positive	pair	Stress Faster	거식증	-100% Food Consumed if Stress above 50	스트레스 50 초과 시 음식 소모 -100%	Stress Eater		
 positive	pair	Thick Blooded	진한 혈액	+10% Blight Resist	중독 저항 +10%	Thin Blooded		
 positive	pair	Tough	강인함	+10% MAX HP	최대 HP +10%	Fragile		추천 잠금
 positive	pair	Hard Skinned	단단한 피부	+10% PROT	방어 +10%	Soft		추천 잠금 (탱커)
@@ -94,9 +94,9 @@ negative	pair	Winded	가쁜 숨	-1 SPD if HP below 50%	HP 50% 미만 시 속도 
 negative	pair	Night Blindness	야맹증	-10% DMG if Torch below 26	횃불 26 미만 시 피해 -10%	Lurker		
 negative	pair	Fading	흐릿함	-2 SPD, -5 DODGE	속도 -2, 회피 -5	Luminous	CoM	우선 치료
 negative	pair	Fear of Mankind	인간 공포증	+15% Stress and -10 ACC vs Human	인간 상대 스트레스 +15%, 명중 -10	Mankind Hater		
-negative	pair	Automatonophobia	인형 공포증	+20% Stress vs Human	인간 상대 스트레스 +20%	Man Slayer		
+negative	pair	Automatonophobia	인형공포증	+20% Stress vs Human	인간 상대 스트레스 +20%	Man Slayer		
 negative	pair	Tone Deaf	음치	Inspiring Tune: -20% Stress Heal Received	고무적인 선율(광대)로 받는 스트레스 회복 -20%	Musical	CoM	
-negative	pair	Lazy Eye	약시	-5 ACC Ranged Skills	원거리 스킬 명중 -5	Natural Eye		
+negative	pair	Lazy Eye	나쁜 시력	-5 ACC Ranged Skills	원거리 스킬 명중 -5	Natural Eye		
 negative	pair	The Yips	수전증	-5 ACC	명중 -5	Natural Swing		
 negative	pair	Diurnal	주행성	-2 SPD if Torch below 26	횃불 26 미만 시 속도 -2	Night Owl		
 negative	pair	Off Guard	방심	-4 SPD and -5 DODGE on First Round	첫 라운드 속도 -4, 회피 -5	On Guard		
@@ -112,10 +112,10 @@ negative	pair	Bad Gambler	서툰 노름꾼	+11.4% chance of losing money and +13
 negative	pair	Torn Rotator	인대 파열	-5% DMG Melee Skills	근접 스킬 피해 -5%	Slugger		
 negative	pair	Scientific	과학주의자	Divine Grace, Divine Comfort: -20% Healing Received	신성한 은총·위안(성녀)으로 받는 치유 -20%	Spiritual	CoM	
 negative	pair	Nervous	신경쇠약	+10% Stress	스트레스 +10%	Steady		우선 치료
-negative	pair	Stress Eater	스트레스성 폭식	+100% Food Consumed if Stress above 50	스트레스 50 초과 시 식량 소모 +100%	Stress Faster		
+negative	pair	Stress Eater	스트레스성 폭식	+100% Food Consumed if Stress above 50	스트레스 50 초과 시 음식 소모 +100%	Stress Faster		
 negative	pair	Thin Blooded	묽은 혈액	-10% Blight Resist	중독 저항 -10%	Thick Blooded		
-negative	pair	Fragile	약골	-10% MAX HP	최대 HP -10%	Tough		우선 치료
-negative	pair	Soft	연약함	-5% MAX HP	최대 HP -5%	Hard Skinned		
+negative	pair	Fragile	연약함	-10% MAX HP	최대 HP -10%	Tough		우선 치료
+negative	pair	Soft	약골	-5% MAX HP	최대 HP -5%	Hard Skinned		
 negative	pair	Fear of Unholy	불경 공포증	+15% Stress and -10 ACC vs Unholy	불경 상대 스트레스 +15%, 명중 -10	Unholy Hater		
 negative	pair	Satanophobia	악마공포증	+20% Stress vs Unholy	불경 상대 스트레스 +20%	Unholy Slayer		
 negative	pair	Scattering	흐트러진 조준	-5% DMG Ranged Skills	원거리 스킬 피해 -5%	Unerring		
@@ -153,13 +153,13 @@ negative	forced	Necromania	시체광	Forced interaction: Body curios (40%)	시�
 negative	forced	Paranormania	초자연현상광	Forced interaction: Haunted curios (40%)	유령 들린 큐리오와 강제 상호작용 (40%)			
 negative	forced	Plutomania	황금 숭배	Forced interaction: Treasure curios (40%)	보물 큐리오와 강제 상호작용 (40%)			
 negative	forced	Sitiomania	식탐	Forced interaction: Food curios (40%)	음식 큐리오와 강제 상호작용 (40%)			
-negative	treatment	Enlightened	계몽됨	In town, will only Meditate for stress relief	마을에서 명상(수도원 회랑)만 이용	Unquiet Mind		
+negative	treatment	Enlightened	계몽됨	In town, will only Meditate for stress relief	마을에서 명상(수도원 명상실)만 이용	Unquiet Mind		
 negative	treatment	God Fearing	신에 대한 외경	In town, will only Pray for stress relief	마을에서 기도(수도원 익랑)만 이용	Witness		
 negative	treatment	Flagellant	고행자	In town, will only Flagellate for stress relief	마을에서 채찍질 고행(속죄의 전당)만 이용	Faithless		
 negative	treatment	Tippler	술꾼	In town, will only visit the Bar for stress relief	마을에서 술집만 이용	Resolution		
 negative	treatment	Gambler	노름꾼	In town, will only Gamble for stress relief	마을에서 도박장만 이용	Known Cheat		
 negative	treatment	Love Interest	애정결핍	In town, will only visit the Brothel for stress relief	마을에서 사창가만 이용	Deviant Tastes		
-negative	treatment	Unquiet Mind	정서 불안	Will not Meditate in the Cloister	회랑 명상 불가	Enlightened		
+negative	treatment	Unquiet Mind	정서 불안	Will not Meditate in the Cloister	명상실 명상 불가	Enlightened		
 negative	treatment	Witness	목격자	Will not Pray	기도 불가	God Fearing		
 negative	treatment	Faithless	무신앙	Will not Pray or Flagellate	기도·채찍질 고행 불가	Flagellant		
 negative	treatment	Resolution	결심	In town, will never Drink	술집 이용 불가	Tippler		
@@ -167,23 +167,23 @@ negative	treatment	Known Cheat	소문난 사기꾼	Is not allowed to visit the G
 negative	treatment	Deviant Tastes	변태	Is not allowed to visit the Brothel	사창가 이용 불가	Love Interest		
 positive	corvid	Corvid's Eye	까마귀의 눈	+8 ACC; +8% Scouting Chance	명중 +8, 정찰 확률 +8%			슈리커 원정 전용
 positive	corvid	Corvid's Grace	까마귀의 가호	+6 DODGE; +25% Move Resist	회피 +6, 이동 저항 +25%			슈리커 원정 전용
-positive	corvid	Corvid's Resilience	까마귀의 치유력	+33% Disease Resist	질병 저항 +33%			슈리커 원정 전용
-negative	corvid	Corvid's Blindness	까마귀의 맹목	-10 ACC if Torch above 50	횃불 50 초과 시 명중 -10			슈리커 원정 전용
-negative	corvid	Corvid's Appetite	까마귀의 식욕	+100% Food Consumed; 33% chance to interact with Body curios	식량 소모 +100%, 시체 큐리오 강제 상호작용 33%			슈리커 원정 전용
+positive	corvid	Corvid's Resilience	까마귀의 회복력	+33% Disease Resist	질병 저항 +33%			슈리커 원정 전용
+negative	corvid	Corvid's Blindness	까마귀의 맹증	-10 ACC if Torch above 50	횃불 50 초과 시 명중 -10			슈리커 원정 전용
+negative	corvid	Corvid's Appetite	까마귀의 식욕	+100% Food Consumed; 33% chance to interact with Body curios	음식 소모 +100%, 시체 큐리오 강제 상호작용 33%			슈리커 원정 전용
 negative	corvid	Corvid's Curiosity	까마귀의 호기심	27.5% chance to interact with all curios	모든 큐리오 강제 상호작용 27.5%			슈리커 원정 전용
-positive	prismatic	Prismatic Isolation	분광체의 고립	+25% Debuff Resist	약화 저항 +25%		CoM	별에서 온 것 처치 보상 1번째. 자동 잠금 (잠금 3개 한도에 미포함)
-positive	prismatic	Prismatic Stability	분광체의 안정	+25% Move Resist	이동 저항 +25%		CoM	별에서 온 것 보상 2번째
-positive	prismatic	Prismatic Solidity	분광체의 형상	+25% Stun Resist	기절 저항 +25%		CoM	별에서 온 것 보상 3번째
-positive	prismatic	Prismatic Coagulation	분광체의 응고	+25% Bleed Resist	출혈 저항 +25%		CoM	별에서 온 것 보상 4번째
-positive	prismatic	Prismatic Purity	분광체의 순수	+25% Blight Resist	중독 저항 +25%		CoM	별에서 온 것 보상 5번째
-positive	prismatic	Prismatic Calm	분광체의 침착	-30% Stress	스트레스 -30%		CoM	별에서 온 것 보상 6번째
-positive	prismatic	Prismatic Force	분광체의 힘	+15% DMG	피해 +15%		CoM	별에서 온 것 보상 7번째
-positive	prismatic	Prismatic Speed	분광체의 속도	+3 SPD	속도 +3		CoM	별에서 온 것 보상 8번째
-positive	prismatic	Prismatic Precision	분광체의 겨냥	+4% CRIT	치명 +4%		CoM	별에서 온 것 보상 9번째
-positive	prismatic	Prismatic Eye	분광체의 시력	+8 ACC	명중 +8		CoM	별에서 온 것 보상 10번째
-positive	prismatic	Husk Slayer	허물 살해자	+10 ACC and +5% CRIT vs Husk	허물 상대 명중 +10, 치명 +5%		CoM	별에서 온 것 보상 11번째
-positive	prismatic	Scythemaster	낫질의 달인	+15% DMG vs Husk	허물 상대 피해 +15%		CoM	별에서 온 것 보상 12번째
-disease	disease	Bad Humors	과민증	-20% MAX HP	최대 HP -20%			
+positive	prismatic	Prismatic Isolation	분광체의 고립	+25% Debuff Resist	약화 저항 +25%		CoM	별에서 온 존재 처치 보상 1번째. 자동 잠금 (잠금 3개 한도에 미포함)
+positive	prismatic	Prismatic Stability	분광체의 안정	+25% Move Resist	이동 저항 +25%		CoM	별에서 온 존재 보상 2번째
+positive	prismatic	Prismatic Solidity	분광체의 형상	+25% Stun Resist	기절 저항 +25%		CoM	별에서 온 존재 보상 3번째
+positive	prismatic	Prismatic Coagulation	분광체의 응고	+25% Bleed Resist	출혈 저항 +25%		CoM	별에서 온 존재 보상 4번째
+positive	prismatic	Prismatic Purity	분광체의 순수	+25% Blight Resist	중독 저항 +25%		CoM	별에서 온 존재 보상 5번째
+positive	prismatic	Prismatic Calm	분광체의 침착	-30% Stress	스트레스 -30%		CoM	별에서 온 존재 보상 6번째
+positive	prismatic	Prismatic Force	분광체의 힘	+15% DMG	피해 +15%		CoM	별에서 온 존재 보상 7번째
+positive	prismatic	Prismatic Speed	분광체의 속도	+3 SPD	속도 +3		CoM	별에서 온 존재 보상 8번째
+positive	prismatic	Prismatic Precision	분광체의 겨냥	+4% CRIT	치명 +4%		CoM	별에서 온 존재 보상 9번째
+positive	prismatic	Prismatic Eye	분광체의 시력	+8 ACC	명중 +8		CoM	별에서 온 존재 보상 10번째
+positive	prismatic	Husk Slayer	허물 학살자	+10 ACC and +5% CRIT vs Husk	허물 상대 명중 +10, 치명 +5%		CoM	별에서 온 존재 보상 11번째
+positive	prismatic	Scythemaster	낫질의 달인	+15% DMG vs Husk	허물 상대 피해 +15%		CoM	별에서 온 존재 보상 12번째
+disease	disease	Bad Humors	신경과민	-20% MAX HP	최대 HP -20%			
 disease	disease	The Black Plague	흑사병	-75% Blight Resist; -75% Disease Resist; -10% MAX HP; -5 SPD	중독 저항 -75%, 질병 저항 -75%, 최대 HP -10%, 속도 -5			우선 치료
 disease	disease	Bulimic	폭식증	-20% Healing Skills while Camping	캠핑 중 치유 스킬 -20%			
 disease	disease	Creeping Cough	멈추지 않는 기침	-20% DMG	피해 -20%			
@@ -191,23 +191,23 @@ disease	disease	Ennui	권태감	-25% Virtue Chance	미덕 확률 -25%
 disease	disease	Grey Rot	잿빛 부패	+20% MAX HP; -10 ACC; -10% DMG	최대 HP +20%, 명중 -10, 피해 -10%		CoM	
 disease	disease	Hemophilia	혈우병	-50% Bleed Resist	출혈 저항 -50%			
 disease	disease	Hysterical Blindness	히스테리성 시각상실	-20 ACC if Stress above 70	스트레스 70 초과 시 명중 -20			
-disease	disease	Lethargy	무기력증	-4 SPD	속도 -4			
+disease	disease	Lethargy	무기력	-4 SPD	속도 -4			
 disease	disease	Rabies	광견병	+15% DMG; -10 ACC	피해 +15%, 명중 -10			이로운 면도 있음
 disease	disease	Scurvy	괴혈병	-40% Bleed Resist; -40% Move Resist	출혈 저항 -40%, 이동 저항 -40%			
 disease	disease	Sky Taint	하늘의 부패	+20% Stress; -20% Bleed Resist; -20% Blight Resist	스트레스 +20%, 출혈 저항 -20%, 중독 저항 -20%		CoM	
 disease	disease	Spasm of the Entrails	위경련	-20% Healing Skills while Camping	캠핑 중 치유 스킬 -20%			구 명칭 Griping in the Guts
-disease	disease	Spotted Fever	홍반열	-50% Blight Resist	중독 저항 -50%			
+disease	disease	Spotted Fever	반점열	-50% Blight Resist	중독 저항 -50%			
 disease	disease	Syphilis	매독	-5 ACC; -10% DMG; -10% MAX HP	명중 -5, 피해 -10%, 최대 HP -10%			
-disease	disease	Tapeworm	촌충	+100% Food Consumed; 60% chance to interact with Food curios (steals loot)	식량 소모 +100%, 음식 큐리오 강제 상호작용 60% (전리품 훔침)			
+disease	disease	Tapeworm	촌충	+100% Food Consumed; 60% chance to interact with Food curios (steals loot)	음식 소모 +100%, 음식 큐리오 강제 상호작용 60% (전리품 훔침)			
 disease	disease	Tetanus	파상풍	-5 ACC; -5% CRIT	명중 -5, 치명 -5%			
 disease	disease	The Ague	학질	-10% DMG; -3 SPD; -10% MAX HP	피해 -10%, 속도 -3, 최대 HP -10%			
 disease	disease	The Fits	발작	+3 SPD; -5 ACC; -5% CRIT	속도 +3, 명중 -5, 치명 -5%			이로운 면도 있음
-disease	disease	The Red Plague	천연두	-75% Bleed Resist; -10% MAX HP; -5% CRIT	출혈 저항 -75%, 최대 HP -10%, 치명 -5%			우선 치료
+disease	disease	The Red Plague	적사병	-75% Bleed Resist; -10% MAX HP; -5% CRIT	출혈 저항 -75%, 최대 HP -10%, 치명 -5%			우선 치료
 disease	disease	The Runs	설사	-20 DODGE; -10% MAX HP	회피 -20, 최대 HP -10%			
 disease	disease	The Worries	불안장애	+30% Stress	스트레스 +30%			우선 치료
 disease	disease	Vertigo	현기증	-50% Move Resist	이동 저항 -50%			
 disease	disease	Vampiric Spirits	흡혈 충동	-50% Debuff Resist	약화 저항 -50%			
-disease	disease	Wasting Sickness	소모성 질환	-50% Disease Resist	질병 저항 -50%			
+disease	disease	Wasting Sickness	전신 쇠약	-50% Disease Resist	질병 저항 -50%			
 disease	curse	Crimson Curse: Passive	핏빛 저주: 약한 갈증	-5% Stun/Blight/Bleed Resist; -10% MAX HP; +1 SPD (31–75 rounds). The Blood: +7 DODGE, +4 SPD for 3 rounds	기절·중독·출혈 저항 -5%, 최대 HP -10%, 속도 +1 (31–75라운드). 피 사용 시 3라운드간 회피 +7, 속도 +4		CC	다른 질병에 면역, 기존 질병 제거. 기간이 지나면 갈망 단계로
 disease	curse	Crimson Curse: Craving	핏빛 저주: 갈망	-10% Stun/Blight/Bleed Resist; -10% MAX HP; -10% Virtue Chance; +2 SPD (31–46 rounds); 10% forced interaction with some Courtyard curios	기절·중독·출혈 저항 -10%, 최대 HP -10%, 미덕 -10%, 속도 +2 (31–46라운드). 일부 안뜰 큐리오 강제 상호작용 10%		CC	피 사용 시 혈욕, 안 쓰면 쇠약 단계로. 아군 공격·스트레스·치유 거부 등 돌발 행동
 disease	curse	Crimson Curse: Wasting	핏빛 저주: 쇠약	-10% Stun/Blight/Bleed Resist; -20% MAX HP; -4 SPD; -10% Death Blow Resist (61 rounds); 25% forced interaction with some Courtyard curios	기절·중독·출혈 저항 -10%, 최대 HP -20%, 속도 -4, 죽음의 일격 저항 -10% (61라운드). 일부 안뜰 큐리오 강제 상호작용 25%		CC	피 사용 시 잠복으로 복귀. 오래 방치하면 즉사, 원정 종료 시 피 1병 자동 소모 (없으면 사망)

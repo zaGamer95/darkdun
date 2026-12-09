@@ -149,7 +149,7 @@
    "rarity": "Common",
    "dungeon": "Weald",
    "effect": "+10% Scouting Chance; -10 SPD on First Round",
-   "ko": "주의의 망토"
+   "ko": "초병의 망토"
   },
   {
    "name": "Damage Stone",
@@ -186,7 +186,7 @@
    "section": "Generic Trinkets",
    "rarity": "Common",
    "effect": "+4 DODGE; -20% Move Resist",
-   "ko": "미끄러운 신발"
+   "ko": "미끄러운 장화"
   },
   {
    "name": "Snake Oil",
@@ -308,7 +308,7 @@
    "section": "Generic Trinkets",
    "rarity": "Uncommon",
    "effect": "+8% CRIT if Torch below 26; +5 DODGE if Torch below 51; -10% DMG if Torch above 51",
-   "ko": "어둠의 팔찌"
+   "ko": "어둠의 토시"
   },
   {
    "name": "Debuff Amulet",
@@ -359,7 +359,7 @@
    "rarity": "Uncommon",
    "dungeon": "Ruins",
    "effect": "+8 DODGE; -33% Healing Received",
-   "ko": "희미하게 빛나는 망토"
+   "ko": "깜부기 망토"
   },
   {
    "name": "Solar Bracer",
@@ -484,7 +484,7 @@
    "section": "Generic Trinkets",
    "rarity": "Rare",
    "effect": "+15% DMG if Torch below 26; +10 ACC if Torch below 26; +10% Stress",
-   "ko": "달의 반지"
+   "ko": "달빛 반지"
   },
   {
    "name": "Quick Draw Charm",
@@ -655,7 +655,7 @@
    "rarity": "Uncommon",
    "class": "Antiquarian",
    "effect": "+33% Healing Received",
-   "ko": "혈관 메달"
+   "ko": "핏줄의 메달"
   },
   {
    "name": "Carapace Idol",
@@ -703,7 +703,7 @@
    "rarity": "Uncommon",
    "class": "Arbalest",
    "effect": "+33% Healing Skills",
-   "ko": "위생병의 각반"
+   "ko": "간호병의 각반"
   },
   {
    "name": "Bull's Eye Bandana",
@@ -744,7 +744,7 @@
    "rarity": "Uncommon",
    "class": "Bounty Hunter",
    "effect": "+20% Stress Heal Received while Camping; +10% Scouting Chance",
-   "ko": "야영자의 투구"
+   "ko": "야영의 투구"
   },
   {
    "name": "Hunter's Talons",
@@ -858,7 +858,7 @@
    "rarity": "Common",
    "class": "Flagellant",
    "effect": "+4 SPD if HP below 40%",
-   "ko": "심장파열 두건"
+   "ko": "심장파열의 두건"
   },
   {
    "name": "Resurrection's Collar",
@@ -866,7 +866,7 @@
    "rarity": "Uncommon",
    "class": "Flagellant",
    "effect": "+33% Healing Skills; -15% Bleed Skill Chance",
-   "ko": "부활의 목줄"
+   "ko": "부활의 목걸이"
   },
   {
    "name": "Punishment's Hood",
@@ -905,7 +905,8 @@
    "section": "Hero Trinkets",
    "rarity": "Common",
    "class": "Grave Robber",
-   "effect": "+20% DMG vs Blighted"
+   "effect": "+20% DMG vs Blighted",
+   "ko": "질병의 가방"
   },
   {
    "name": "Blighting Satchel",
@@ -1110,7 +1111,7 @@
    "rarity": "Common",
    "class": "Leper",
    "effect": "+20% Healing Received",
-   "ko": "치유의 팔 보호대"
+   "ko": "치유의 팔찌"
   },
   {
    "name": "Redemption Armlet",
@@ -1166,7 +1167,8 @@
    "section": "Hero Trinkets",
    "rarity": "Uncommon",
    "class": "Man-at-Arms",
-   "effect": "+15% MAX HP; -2 SPD"
+   "effect": "+15% MAX HP; -2 SPD",
+   "ko": "오래된 안대"
   },
   {
    "name": "Rampart Shield",
@@ -1190,7 +1192,7 @@
    "rarity": "Common",
    "class": "Musketeer",
    "effect": "+30% Move Resist; +30% Move Skill Chance; -1 SPD",
-   "ko": "튼튼한 신발"
+   "ko": "튼튼한 장화"
   },
   {
    "name": "Vengeful Boots",
@@ -1198,7 +1200,7 @@
    "rarity": "Common",
    "class": "Musketeer",
    "effect": "+3% CRIT",
-   "ko": "복수의 신발"
+   "ko": "복수의 장화"
   },
   {
    "name": "Medic's Boots",
@@ -1206,7 +1208,7 @@
    "rarity": "Uncommon",
    "class": "Musketeer",
    "effect": "+33% Healing Skills",
-   "ko": "의무병의 신발"
+   "ko": "위생병의 장화"
   },
   {
    "name": "Bull's Eye Hat",
@@ -1441,7 +1443,8 @@
    "section": "Hero Trinkets",
    "rarity": "Rare",
    "class": "Vestal",
-   "effect": "+25% Healing Skills; -15% MAX HP"
+   "effect": "+25% Healing Skills; -15% MAX HP",
+   "ko": "성스러운 치유의 서"
   },
   {
    "name": "Sacred Scroll",
@@ -1569,7 +1572,7 @@
    "section": "Ancestral",
    "rarity": "Ancestral",
    "effect": "+10 ACC; +10% PROT; +10% Stress",
-   "ko": "선조의 인장 반지"
+   "ko": "선조의 인장반지"
   },
   {
    "name": "Ancestor's Bottle",
@@ -1636,7 +1639,7 @@
    "dungeon": "Weald",
    "effect": "+30% Blight Skill Chance; +40% Blight Resist; +40% Disease Resist",
    "notes": "Quest reward for \"Kill the Hag Witch.\"",
-   "ko": "마녀의 국자"
+   "ko": "마귀할멈의 국자"
   },
   {
    "name": "Fuseman's Matchstick",
@@ -1672,7 +1675,7 @@
    "dungeon": "Cove",
    "effect": "+50% Debuff Resist; -20% Stress",
    "notes": "Quest reward for \"Kill the Beguiling Siren.\"",
-   "ko": "세이렌의 소라고둥"
+   "ko": "세이렌의 고둥"
   },
   {
    "name": "Crew's Bell",
@@ -1717,7 +1720,7 @@
    "dungeon": "Courtyard",
    "effect": "+50% Healing Received if has Crimson Curse; -25% Bleed Resist if has Crimson Curse",
    "notes": "Quest Reward for \"A Bewitching Predator\"",
-   "ko": "백작부인의 부채"
+   "ko": "여백작의 부채"
   },
   {
    "name": "Callous Talon",
@@ -1726,7 +1729,7 @@
    "dungeon": "Weald",
    "effect": "+7% CRIT; +33% Disease Resist if Torch below 75; +33% Bleed Skill Chance if Torch below 50; +15% Stress",
    "notes": "Possible quest reward for Shrieker's Prize.",
-   "ko": "냉혹한 발톱"
+   "ko": "굳어진 발톱"
   },
   {
    "name": "Distended Crowseye",
@@ -1744,7 +1747,7 @@
    "dungeon": "Weald",
    "effect": "+4 SPD; +33% Disease Resist if Torch below 75; +33% Stun Resist if Torch below 50; +15% Stress",
    "notes": "Possible quest reward for Shrieker's Prize.",
-   "ko": "털갈이 꽁지깃"
+   "ko": "털갈이 된 꼬리깃"
   },
   {
    "name": "Molted Wingfeather",
@@ -1753,7 +1756,7 @@
    "dungeon": "Weald",
    "effect": "+10 DODGE; +33% Disease Resist if Torch below 75; +33% Move Resist if Torch below 50; +15% Stress",
    "notes": "Possible quest reward for Shrieker's Prize.",
-   "ko": "털갈이 날개깃"
+   "ko": "털갈이 된 날개깃"
   },
   {
    "name": "Ancestor's Vintage",
@@ -1877,7 +1880,7 @@
    "class": "Bounty Hunter",
    "effect": "+20% DMG vs Marked; +20% DMG vs Stunned; +20% DMG vs Bleeding; -10 DODGE",
    "set_effect": "+5% CRIT vs Marked; +5% CRIT vs Stunned; +5% CRIT vs Bleeding",
-   "ko": "범죄 거물들의 어금니"
+   "ko": "범죄 거물의 어금니들"
   },
   {
    "name": "Vengeful Kill List",
@@ -1951,7 +1954,7 @@
    "class": "Grave Robber",
    "effect": "+25% DMG Melee Skills; +10 ACC Melee Skills; +5 DODGE",
    "set_effect": "+5% CRIT",
-   "ko": "날카로운 편지 칼"
+   "ko": "날카로운 편지 여는 칼"
   },
   {
    "name": "Lioness Warpaint",
@@ -1999,7 +2002,7 @@
    "class": "Houndmaster",
    "effect": "+15 ACC Ranged Skills; +50% Stress Skills while Camping; +25% Healing Skills; -20% Stun Resist; -20% Debuff Resist",
    "set_effect": "+25% DMG vs Bleeding; +5% CRIT vs Bleeding",
-   "ko": "낡아빠진 보안관 뱃지"
+   "ko": "낡아빠진 보안관 배지"
   },
   {
    "name": "Tyrant's Tasting Cup",
@@ -2031,7 +2034,7 @@
    "class": "Leper",
    "effect": "-20% Stress; +33% Stress Skills while Camping",
    "set_effect": "+15 ACC if HP above 60%",
-   "ko": "주석 플룻"
+   "ko": "주석 플루트"
   },
   {
    "name": "Old Unit Standard",
@@ -2071,7 +2074,7 @@
    "class": "Occultist",
    "effect": "+4 SPD if Torch below 60; +25% DMG if Torch below 60; -25% Bleed Skill Chance; -10% MAX HP",
    "set_effect": "+15 DODGE",
-   "ko": "피의 계약"
+   "ko": "피의 계약물"
   },
   {
    "name": "Vial of Sand",
@@ -2079,7 +2082,7 @@
    "class": "Occultist",
    "effect": "+20% Debuff Skill Chance; +20% Stun Skill Chance; +20% Move Skill Chance; +20% Stun Resist",
    "set_effect": "+15 DODGE",
-   "ko": "모래가 담긴 유리병"
+   "ko": "모래가 담긴 약병"
   },
   {
    "name": "Subject #40 Notes",
@@ -2087,7 +2090,7 @@
    "class": "Plague Doctor",
    "effect": "+25% MAX HP; +35% Disease Resist",
    "set_effect": "+15% Blight Skill Chance; +15% Stun Skill Chance",
-   "ko": "실험체 40번 기록"
+   "ko": "실험체 40번 기록서"
   },
   {
    "name": "Dissection Kit",
@@ -2137,7 +2140,7 @@
    "class": "Vestal",
    "effect": "+15% DMG Melee Skills; +8% CRIT Melee Skills; -15% Virtue Chance",
    "set_effect": "+35% Debuff Skill Chance; +35% Stun Skill Chance",
-   "ko": "속죄의 묵주"
+   "ko": "속죄의 목걸이"
   },
   {
    "name": "Salacious Diary",
@@ -2205,7 +2208,7 @@
    "class": "Antiquarian",
    "effect": "+35 DODGE if Shard Dust in inventory; -15 ACC; -15% Blight Resist",
    "shard_cost": "45 Shards",
-   "ko": "연기나는 해골"
+   "ko": "연기 나는 해골"
   },
   {
    "name": "Keening Bolts",
@@ -2304,7 +2307,7 @@
    "class": "Leper",
    "effect": "+10 ACC if Bandage in inventory; +15% MAX HP; -15% Bleed Resist",
    "shard_cost": "80 Shards",
-   "ko": "결정화된 부적"
+   "ko": "결정화된 목걸이"
   },
   {
    "name": "Mirror Shield",
@@ -2323,7 +2326,7 @@
    "class": "Musketeer",
    "effect": "+20% DMG; +20% Random Target Chance",
    "shard_cost": "150 Shards",
-   "ko": "이십면체 머스킷 총탄"
+   "ko": "이십면체 머스킷 총알"
   },
   {
    "name": "Petrified Skull",
@@ -2409,7 +2412,7 @@
    "rarity": "Thing",
    "effect": "+4% CRIT if HP above 41%; +8% CRIT if HP below 40%",
    "notes": "Sometimes dropped after killing the Thing from the Stars.",
-   "ko": "존재의 최면안"
+   "ko": "존재의 넋을 빼앗는 눈"
   },
   {
    "name": "Crystalline Fang",
@@ -2417,7 +2420,7 @@
    "rarity": "Thing",
    "effect": "+10% Stun Skill Chance if HP above 40%; +40% Stun Skill Chance if HP below 41%",
    "notes": "Sometimes dropped after killing the Thing from the Stars.",
-   "ko": "수정체 송곳니"
+   "ko": "존재의 수정 송곳니"
   },
   {
    "name": "Phase Shifting Hide",
@@ -2425,7 +2428,7 @@
    "rarity": "Thing",
    "effect": "-15% Stress if HP above 41%; -50% Stress if HP below 40%",
    "notes": "Sometimes dropped after killing the Thing from the Stars.",
-   "ko": "위상변화 거죽"
+   "ko": "존재의 위상 변이 가죽"
   },
   {
    "name": "Prismatic Heart Crystal",
@@ -2433,7 +2436,7 @@
    "rarity": "Thing",
    "effect": "+35% Blight Skill Chance vs Thing; +35% Bleed Skill Chance vs Thing; +12% CRIT vs Thing",
    "notes": "Sometimes dropped after killing the Thing from the Stars.",
-   "ko": "분광 심장 수정"
+   "ko": "각진 수정 심장"
   },
   {
    "name": "Pile of Ash",
@@ -2552,7 +2555,8 @@
    "rarity": "Uncommon",
    "dungeon": "In inventory at start",
    "effect": "-10% Stress; +5% Virtue Chance",
-   "notes": "Exclusive to the Playstation 4 and Vita versions."
+   "notes": "Exclusive to the Playstation 4 and Vita versions.",
+   "ko": "참을성의 돌"
   },
   {
    "name": "Stone of Endurance",
@@ -2560,7 +2564,8 @@
    "rarity": "Rare",
    "dungeon": "In inventory at start",
    "effect": "+8% Death Blow Resist",
-   "notes": "Exclusive to the Playstation 4 and Vita versions."
+   "notes": "Exclusive to the Playstation 4 and Vita versions.",
+   "ko": "인내심의 돌"
   },
   {
    "name": "Talisman of the Flame",
@@ -2571,5 +2576,6 @@
    "notes": "Quest reward for the first Darkest Dungeon quest, \"We Are The Flame.\"; Despite claiming to be -100% Stress, the trinket will only reduce the stress received by 80%, since that is the cap of stress-reducing buffs.",
    "ko": "불꽃의 부적"
   }
- ]
+ ],
+ "ko_source": "ko = 게임 번역 파일(loc2) 공식 문자열, 2026-12-09 (official-names). The Fire's Edge 장신구 일부는 미확인."
 }

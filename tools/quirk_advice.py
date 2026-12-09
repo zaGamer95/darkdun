@@ -33,7 +33,7 @@ _t(1, 'Fragile, Weak Grip on Life', 'Less max HP / less Death\'s Door survival: 
 _t(1, 'Fading', '-2 SPD and -5 DODGE at all times.', '항상 속도 -2, 회피 -5.')
 _t(1, 'Claustrophobia', '+20% stress in hallways, where you spend most of the run.', '복도 스트레스 +20%. 원정 대부분이 복도.')
 _t(1, 'Stress Eater', 'Doubles food eaten when stress is above 50: food runs out and starvation adds stress.',
-   '스트레스 50 이상이면 식량 2배 소모. 식량이 떨어지면 굶주림으로 스트레스 추가.')
+   '스트레스 50 이상이면 음식 2배 소모. 음식이 떨어지면 굶주림으로 스트레스 추가.')
 _t(2, 'Slow Reflexes, Off Guard, Slowdraw, Winded, Nocturnal, Diurnal', 'Speed loss: the enemy acts first more often (GP).',
    '속도 감소: 적이 먼저 행동하는 일이 잦아짐 (GP).')
 _t(2, 'Light Sensitive, Night Blindness, Tuckered Out, Calm, Scattering, Torn Rotator', 'Damage loss (GP). Light Sensitive hurts most if you keep the torch high.',
@@ -51,7 +51,7 @@ _t(2, 'Fear of Beasts, Fear of Eldritch, Fear of Mankind, Fear of Unholy, Zoopho
    'Extra stress (and -ACC for "Fear of") vs one enemy type. Treat if your region is full of that type.',
    '특정 적 종류 상대로 스트레스 증가 ("Fear of"는 명중도 -10). 그 적이 많은 지역에 간다면 치료.')
 _t(2, 'Love Interest', 'Will only use the Brothel (a Tavern upgrade) for stress relief: often unavailable early.',
-   '스트레스 해소를 사창가(주점 시설)만 이용. 초반에는 열리지 않았거나 자리가 없을 때가 많음.')
+   '스트레스 해소를 사창가(여관 시설)만 이용. 초반에는 열리지 않았거나 자리가 없을 때가 많음.')
 _t(3, 'God Fearing, Enlightened, Flagellant, Tippler, Gambler',
    'Only one stress-relief activity in town. Fine as long as that building has a free slot.',
    '마을 스트레스 해소를 한 시설만 이용. 그 시설에 자리만 있으면 문제 없음.')
@@ -102,7 +102,7 @@ _p('ok', 'Fairweather Fighter, Second Wind, Clutch Hitter, Last Gasp, Daredevil'
    'HP 구간 조건부. 그 HP 구간에서 싸우는 직업에만 확실함 (저체력은 고행자). T: Daredevil은 일반 운영과 상충.')
 _p('ok', 'Thick Blooded, Robust, Balanced, Gifted, Stress Faster, Irrepressible',
    'Minor or niche (resists, healing received, food). Keep them, but lock only if nothing better (T: B-D).',
-   '작거나 틈새 효과 (저항, 받는 치유, 식량). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D).')
+   '작거나 틈새 효과 (저항, 받는 치유, 음식). 유지는 하되 더 좋은 게 없을 때만 잠금 (T: B~D).')
 _p('no', 'Fated', 'Only converts some misses: about 1% effective at normal accuracy (ST calculation; T: E-tier).',
    '빗나감 일부만 명중으로 바꿈. 보통 명중률에선 실효 약 1% (ST 계산, T: E티어).')
 _p('no', 'Ruins Adventurer, Warrens Adventurer, Weald Adventurer, Cove Adventurer, Ruins Tactician, Warrens Tactician, Weald Tactician, Cove Tactician, Ruins Explorer, Warrens Explorer, Weald Explorer, Cove Explorer, Ruins Scrounger, Warrens Scrounger, Weald Scrounger, Cove Scrounger',
@@ -182,7 +182,7 @@ CLASSES = [
       avoid=MELEE_AVOID + TANK_AVOID + [('Slow Reflexes', 'J', 'Already slow (base SPD 1).', '기본 속도 1로 이미 느림.')],
       tip_en='Slow by default, so speed quirks help less than damage/defense ones.', tip_ko='원래 느려서 속도 기벽보다 피해·방어 기벽이 효율적.'),
  dict(id='highwayman', en='Highwayman', ko='노상강도', role_en='Hybrid: Pistol Shot / Grapeshot (ranged) and Wicked Slice / Point Blank (melee)',
-      role_ko='혼합형: 권총·산탄 (원거리) + 베기·근접 사격 (근접)',
+      role_ko='혼합형: 권총·산탄 (원거리) + 베기·영거리 사격 (근접)',
       lock=[('Quick Reflexes', 'H, O', 'Speed lets him kill before enemies act.', '선공으로 적이 행동하기 전에 처치.'),
             ('Deadly', 'H', 'Crit on both melee and ranged skills.', '근접·원거리 모두 치명 증가.'),
             ('Luminous', 'H', '+2 SPD, +5 DODGE.', '속도 +2, 회피 +5.'),
