@@ -11,7 +11,7 @@
     tab: 'quirks',
     q: { s: '', type: 'all', group: 'all', flag: 'all' },
     c: { s: '', region: 'all', item: 'all' },
-    p: { region: 'ruins', length: 'short', quest: '', sheet: 'v1' },
+    p: { region: 'ruins', diff: 'a', length: 'short', quest: '', sheet: 'v1' },
     j: { cls: 'crusader' },
     r: { cls: 'vestal', q: '', sk: '', lvl: '0', ctx: '' },
     t: { s: '', own: 'all', sec: 'all' },
@@ -498,6 +498,75 @@
       ${cells.length > 16 ? '<p class="warn">⚠ 16칸을 넘습니다. 실제로는 다 못 들고 가요.</p>' : ''}`;
   }
 
+  // ---------- MONSTERS (tools/monsters.py, wiki.gg ability tabs per level) ----------
+  const DIFFS = [['a', 'Apprentice', '견습'], ['v', 'Veteran', '숙련'], ['c', 'Champion', '영웅']];
+  const DI = { a: 0, v: 1, c: 2 };
+  const FX = [ // key, label, badge class, format
+    ['bleed', '출혈', 'fx-bleed', (n) => `출혈 ${n}/턴`],
+    ['blight', '중독', 'fx-blight', (n) => `중독 ${n}/턴`],
+    ['disease', '질병', 'fx-dis', (n) => `질병 ${n}%`],
+    ['curse', '핏빛 저주', 'fx-curse', (n) => `핏빛 저주 ${n}%`],
+    ['horror', '공포', 'fx-horror', (n) => `공포 ${n}/턴`],
+    ['stun', '기절', 'fx-stun', () => '기절'],
+    ['stress', '스트레스', 'fx-stress', (n) => `스트레스 +${n}`],
+    ['torch', '횃불', 'fx-torch', () => '빛 -10'],
+    ['healcut', '치유 감소', 'fx-heal', () => '받는 치유 감소'],
+  ];
+  const fxAt = (mo, k, i) => { const v = mo.fx[k]; return v ? v[i] : null; };
+  function monsterRow(id, i) {
+    const mo = D.monsters.mon[id];
+    const badges = FX.map(([k, , cls, f]) => { const v = fxAt(mo, k, i); return v ? `<span class="fx ${cls}">${esc(f(v))}</span>` : ''; }).join('');
+    const only = mo.lv[0] ? '' : mo.lv[1] ? '<span class="lvtag">숙련+</span>' : '<span class="lvtag">영웅만</span>';
+    return `<li><b>${esc(mo.ko)}</b> <small>${esc(mo.en)}</small> ${only}<div class="fxs">${badges || '<span class="fx fx-none">상태이상 없음 (피해만)</span>'}</div></li>`;
+  }
+  // Combat-only provision advice from the monsters present. Site rule (estimate), not a community sheet.
+  function monsterAdvice(ids, i, length) {
+    const L = { short: 0, medium: 1, long: 2 }[length] ?? 1;
+    const stat = (k) => { const hit = ids.filter((id) => fxAt(D.monsters.mon[id], k, i)); return { n: hit.length, max: Math.max(0, ...hit.map((id) => fxAt(D.monsters.mon[id], k, i))), who: hit.map((id) => D.monsters.mon[id].ko) }; };
+    const dot = (s) => {
+      if (!s.n) return 0;
+      let q = i === 0 ? (s.n >= 3 && s.max >= 2 ? [1, 1, 1][L] : 0)
+        : i === 1 ? (s.n >= 3 ? [1, 2, 3][L] : [0, 1, 1][L])
+        : (s.n >= 3 ? [2, 3, 4][L] : [1, 1, 2][L]);
+      if (s.max >= 8) q = Math.max(q, [2, 2, 3][L]);
+      return q;
+    };
+    const bl = stat('bleed'), bt = stat('blight'), ho = stat('horror'), hc = stat('healcut'), di = stat('disease'), cu = stat('curse');
+    const who = (s) => s.who.slice(0, 4).join('·') + (s.who.length > 4 ? ` 외 ${s.who.length - 4}` : '');
+    const rows = [];
+    const add = (item, n, why) => rows.push(`<tr class="${n ? '' : 'zero'}"><td>${esc(D.provisions[item].ko)}<span class="ko">${esc(D.provisions[item].en)}</span></td><td class="num qty">${n}</td><td>${why}</td></tr>`);
+    add('bandages', dot(bl), bl.n ? `출혈 몬스터 ${bl.n}종 (최대 ${bl.max}/턴): ${esc(who(bl))}` : '이 난이도엔 출혈 거는 몬스터 없음');
+    add('antivenoms', dot(bt), bt.n ? `중독 몬스터 ${bt.n}종 (최대 ${bt.max}/턴): ${esc(who(bt))}` : '이 난이도엔 중독 거는 몬스터 없음');
+    add('laudanum', ho.n ? (i === 2 ? [1, 2, 2][L] : [1, 1, 2][L]) : 0, ho.n ? `공포(턴마다 스트레스) ${esc(who(ho))}. 아편 = 공포 즉시 해제` : '이 지역 몬스터는 공포 없음 (공통 몬스터 광인만 가끔)');
+    add('herbs', 0, hc.n ? `받는 치유 감소 디버프: ${esc(who(hc))}. 약초로 풀 수 있지만 필수는 아님 (큐리오용은 아래 목록)` : '전투용으론 불필요 (큐리오용은 아래 목록 참고)');
+    return `<div class="card mon-adv"><h4>몬스터 기준 전투용 보급품 <small>${esc(DIFFS[i][2])} · ${esc(['짧은', '중간', '긴'][L])} 원정</small></h4>
+      <table><thead><tr><th>아이템</th><th class="num">수량</th><th>이유</th></tr></thead><tbody>${rows.join('')}</tbody></table>
+      <ul class="mon-notes">
+        ${di.n ? `<li>질병: ${esc(who(di))}. 보급품으로는 못 고침(약초도 안 됨). 귀환 후 요양원, 또는 역병 의사·도굴꾼 캠핑 스킬.</li>` : ''}
+        ${cu.n ? `<li>핏빛 저주: ${esc(who(cu))}. 저주 걸린 영웅이 있으면 <b>피(The Blood)</b>를 꼭 챙길 것.</li>` : ''}
+        <li>견습의 출혈·중독은 1~2/턴이라 몇 턴 지나면 풀려서 보통 안 씁니다. 숙련·영웅부터 3~4/턴, 농게는 8~10/턴이라 바로 치료.</li>
+        <li>역병 의사는 전투 스킬로 출혈·중독을 치료하고 해독제 1개를 자동으로 받습니다(석궁사수는 붕대 1개). 파티에 있으면 그만큼 줄이세요.</li>
+        <li>위 수량은 <b>전투용</b> 최소치(사이트 계산 규칙, 추정)입니다. 큐리오에 쓸 몫은 왼쪽 시트 수량과 아래 큐리오 목록을 보고 더하세요.</li>
+      </ul></div>`;
+  }
+  function monsterSection(region, d, length) {
+    const R = D.monsters.regions[region], i = DI[d];
+    const here = (id) => D.monsters.mon[id].lv[i];
+    const main = R.native.concat(R.common).filter(here);
+    const isBase = BASE.includes(region);
+    const shared = isBase ? D.monsters.shared.filter((id) => here(id) && !R.common.includes(id)) : [];
+    const infest = isBase ? D.monsters.infest.filter(here) : [];
+    const hidden = R.native.concat(R.common).filter((id) => !here(id)).map((id) => D.monsters.mon[id]);
+    return `${monsterAdvice(main, i, length)}
+      <div class="card mon-list"><h4>${esc(D.regionKo[region])} 몬스터 <small>${esc(DIFFS[i][2])} ${esc(DIFFS[i][1])}</small></h4>
+        <ul>${main.map((id) => monsterRow(id, i)).join('')}</ul>
+        ${hidden.length ? `<p class="note">높은 난이도에서만: ${hidden.map((m) => esc(m.ko) + (m.lv[1] ? ' (숙련+)' : ' (영웅만)')).join(', ')}</p>` : ''}
+        ${shared.length ? `<details><summary>모든 지역 공통 몬스터 (가끔 섞여 나옴) ${shared.length}종</summary><ul>${shared.map((id) => monsterRow(id, i)).join('')}</ul></details>` : ''}
+        ${infest.length ? `<details><summary>흡혈귀 침입 시 (핏빛 궁정 DLC, 감염도 높을 때) ${infest.length}종</summary><ul>${infest.map((id) => monsterRow(id, i)).join('')}</ul></details>` : ''}
+        <p class="src">출처: darkestdungeon.wiki.gg 몬스터별 능력 표(난이도 탭), 2026-12-12 확인. 한국어 이름은 게임 번역 파일. 수치는 그 난이도에서 가장 센 스킬 기준, 보스 제외.${region === 'farmstead' ? ' 농장은 위키의 Endless 단계를 영웅 칸에 표시.' : ''}</p>
+      </div>`;
+  }
+
   function renderProvisions() {
     const st = state.p;
     if (!P_REGIONS.includes(st.region)) st.region = 'ruins';
@@ -505,6 +574,9 @@
     const load = D.loadouts[st.region];
     const quests = D.dlcLoadouts.filter((q) => q.region === st.region);
     const tips = TIPS[st.region];
+    if (!DIFFS.some(([id]) => id === st.diff)) st.diff = 'a';
+    chips($('#p-diff'), DIFFS, st.diff, (v) => { st.diff = v; update(); });
+    $('#p-mon').innerHTML = monsterSection(st.region, st.diff, load ? st.length : 'medium');
     $('#p-sheet').closest('.frow').style.display = load ? '' : 'none';
 
     if (load) {

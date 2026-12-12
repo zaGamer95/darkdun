@@ -456,3 +456,27 @@ details.pt-toc > summary small { color: var(--muted); font-weight: 400; }
   table.stack td:not(:first-child):empty { display: none; }
   .table-wrap:has(table.stack) { border: 0; overflow: visible; }
 }
+
+/* Provisions: monsters & status effects */
+#p-mon { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); align-items: start; }
+#p-mon h4 small { color: var(--muted); font-weight: normal; margin-left: 6px; }
+.mon-list ul { list-style: none; margin: 0; padding: 0; }
+.mon-list li { padding: 6px 0; border-top: 1px solid var(--line); }
+.mon-list li:first-child { border-top: 0; }
+.mon-list li small { color: var(--muted); }
+.mon-list details { margin-top: 8px; }
+.mon-list summary { cursor: pointer; color: var(--muted); }
+.fxs { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 3px; }
+.fx { font-size: .78rem; padding: 1px 6px; border-radius: 999px; border: 1px solid var(--line); white-space: nowrap; }
+.fx-bleed { background: #5a1a1a; color: #ffd6d6; border-color: #8a2a2a; }
+.fx-blight { background: #2f4a17; color: #e2f7c8; border-color: #4f7a26; }
+.fx-dis { background: #4a3a17; color: #f7e7c0; border-color: #7a6226; }
+.fx-curse { background: #4a1030; color: #ffd0e8; border-color: #7a2050; }
+.fx-horror { background: #2a2040; color: #ddd0ff; border-color: #4a3a70; }
+.fx-none { color: var(--muted); }
+.lvtag { font-size: .72rem; padding: 0 5px; border-radius: 4px; background: var(--line); }
+.mon-adv table { width: 100%; }
+.mon-adv td:last-child { font-size: .85rem; }
+.mon-notes { margin: 8px 0 0; padding-left: 18px; font-size: .85rem; }
+.mon-notes li { margin: 3px 0; }
+.mon-adv th, .mon-adv td.qty { white-space: nowrap; }
