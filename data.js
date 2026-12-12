@@ -11653,6 +11653,1226 @@ window.DD_DATA = {
 }
 }
 },
+"monsters": {
+"mon": {
+"cultist_brawler": {
+"en": "Cultist Brawler",
+"ko": "광신도 싸움꾼",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"bleed": [
+1,
+2,
+3
+]
+}
+},
+"cultist_acolyte": {
+"en": "Cultist Acolyte",
+"ko": "수도사 광신도",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"stress": [
+15,
+17,
+20
+],
+"torch": [
+1,
+1,
+1
+]
+}
+},
+"brigand_cutthroat": {
+"en": "Brigand Cutthroat",
+"ko": "살인자 도적",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"bleed": [
+1,
+2,
+3
+]
+}
+},
+"brigand_fusilier": {
+"en": "Brigand Fusilier",
+"ko": "도적 총포수",
+"lv": [
+1,
+1,
+1
+],
+"fx": {}
+},
+"brigand_bloodletter": {
+"en": "Brigand Bloodletter",
+"ko": "도적 출혈기술자",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"bleed": [
+2,
+3,
+4
+],
+"stress": [
+5,
+5,
+5
+]
+}
+},
+"brigand_raider": {
+"en": "Brigand Raider",
+"ko": "도적 약탈자",
+"lv": [
+null,
+null,
+1
+],
+"fx": {
+"bleed": [
+null,
+null,
+3
+]
+}
+},
+"brigand_hunter": {
+"en": "Brigand Hunter",
+"ko": "도적 사냥꾼",
+"lv": [
+null,
+null,
+1
+],
+"fx": {
+"stress": [
+null,
+null,
+4
+]
+}
+},
+"madman": {
+"en": "Madman",
+"ko": "광인",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"stress": [
+7,
+9,
+9
+],
+"horror": [
+3,
+4,
+4
+]
+}
+},
+"maggot": {
+"en": "Maggot",
+"ko": "구더기",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"stun": [
+1,
+1,
+1
+],
+"disease": [
+15,
+15,
+15
+],
+"stress": [
+5,
+5,
+5
+]
+}
+},
+"webber": {
+"en": "Webber",
+"ko": "그물 잣는 거미",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"blight": [
+1,
+2,
+3
+],
+"stun": [
+1,
+1,
+1
+]
+}
+},
+"spitter": {
+"en": "Spitter",
+"ko": "침 뱉는 거미",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"blight": [
+1,
+2,
+3
+]
+}
+},
+"bone_rabble": {
+"en": "Bone Rabble",
+"ko": "해골 폭도",
+"lv": [
+1,
+1,
+1
+],
+"fx": {}
+},
+"ghoul": {
+"en": "Ghoul",
+"ko": "구울",
+"lv": [
+null,
+1,
+1
+],
+"fx": {
+"bleed": [
+null,
+3,
+4
+],
+"stun": [
+null,
+1,
+1
+],
+"stress": [
+null,
+15,
+15
+],
+"horror": [
+null,
+3,
+3
+],
+"torch": [
+null,
+1,
+1
+],
+"disease": [
+null,
+5,
+5
+]
+}
+},
+"gargoyle": {
+"en": "Gargoyle",
+"ko": "가고일",
+"lv": [
+null,
+1,
+1
+],
+"fx": {
+"stun": [
+null,
+1,
+1
+]
+}
+},
+"supplicant": {
+"en": "Supplicant",
+"ko": "기생충",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"curse": [
+31,
+31,
+31
+],
+"blight": [
+2,
+3,
+4
+]
+}
+},
+"sycophant": {
+"en": "Sycophant",
+"ko": "각다귀",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"curse": [
+31,
+31,
+31
+],
+"bleed": [
+2,
+3,
+3
+],
+"stun": [
+1,
+1,
+1
+],
+"stress": [
+12,
+12,
+13
+]
+}
+},
+"gatekeeper": {
+"en": "Gatekeeper",
+"ko": "문지기",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"stress": [
+10,
+12,
+14
+],
+"horror": [
+3,
+3,
+3
+]
+}
+},
+"chevalier": {
+"en": "Chevalier",
+"ko": "기사",
+"lv": [
+null,
+1,
+1
+],
+"fx": {
+"stun": [
+null,
+1,
+1
+],
+"bleed": [
+null,
+3,
+3
+]
+}
+},
+"bone_soldier": {
+"en": "Bone Soldier",
+"ko": "해골 병사",
+"lv": [
+1,
+1,
+1
+],
+"fx": {}
+},
+"bone_courtier": {
+"en": "Bone Courtier",
+"ko": "해골 보좌관",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"stress": [
+15,
+15,
+15
+]
+}
+},
+"bone_arbalist": {
+"en": "Bone Arbalist",
+"ko": "해골 석궁병",
+"lv": [
+1,
+1,
+1
+],
+"fx": {}
+},
+"bone_defender": {
+"en": "Bone Defender",
+"ko": "해골 수비병",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"stun": [
+1,
+1,
+1
+]
+}
+},
+"bone_spearman": {
+"en": "Bone Spearman",
+"ko": "해골 창병",
+"lv": [
+null,
+1,
+1
+],
+"fx": {}
+},
+"bone_captain": {
+"en": "Bone Captain",
+"ko": "해골 대장",
+"lv": [
+null,
+1,
+1
+],
+"fx": {
+"stun": [
+null,
+1,
+1
+]
+}
+},
+"bone_bearer": {
+"en": "Bone Bearer",
+"ko": "해골 기수",
+"lv": [
+null,
+null,
+1
+],
+"fx": {}
+},
+"swine_chopper": {
+"en": "Swine Chopper",
+"ko": "도살자 돼지",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"bleed": [
+2,
+3,
+4
+],
+"stun": [
+1,
+1,
+1
+],
+"healcut": [
+null,
+1,
+1
+]
+}
+},
+"swine_slasher": {
+"en": "Swine Slasher",
+"ko": "살인자 돼지",
+"lv": [
+1,
+1,
+1
+],
+"fx": {}
+},
+"swine_wretch": {
+"en": "Swine Wretch",
+"ko": "뒤틀린 돼지",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"disease": [
+33,
+33,
+33
+],
+"stress": [
+10,
+10,
+10
+]
+}
+},
+"swine_drummer": {
+"en": "Swine Drummer",
+"ko": "돼지 고수",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"stress": [
+5,
+5,
+5
+]
+}
+},
+"carrion_eater": {
+"en": "Carrion Eater",
+"ko": "청소부 구더기",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"blight": [
+1,
+2,
+3
+],
+"disease": [
+null,
+7,
+9
+]
+}
+},
+"large_carrion_eater": {
+"en": "Large Carrion Eater",
+"ko": "거대 청소부 구더기",
+"lv": [
+null,
+1,
+1
+],
+"fx": {}
+},
+"swinetaur": {
+"en": "Swinetaur",
+"ko": "돼지타우로스",
+"lv": [
+null,
+1,
+1
+],
+"fx": {
+"stun": [
+null,
+1,
+1
+]
+}
+},
+"swine_skiver": {
+"en": "Swine Skiver",
+"ko": "돼지 가죽 사냥꾼",
+"lv": [
+null,
+null,
+1
+],
+"fx": {
+"stun": [
+null,
+null,
+1
+],
+"blight": [
+null,
+null,
+3
+]
+}
+},
+"ectoplasm": {
+"en": "Ectoplasm",
+"ko": "엑토플라즘",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"stress": [
+10,
+10,
+10
+]
+}
+},
+"large_ectoplasm": {
+"en": "Large Ectoplasm",
+"ko": "대형 엑토플라즘",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"stun": [
+1,
+1,
+1
+]
+}
+},
+"rabid_gnasher": {
+"en": "Rabid Gnasher",
+"ko": "맹렬한 광견",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"bleed": [
+1,
+2,
+3
+],
+"disease": [
+10,
+10,
+10
+]
+}
+},
+"fungal_scratcher": {
+"en": "Fungal Scratcher",
+"ko": "긁어대는 곰팡이",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"blight": [
+null,
+2,
+3
+]
+}
+},
+"fungal_artillery": {
+"en": "Fungal Artillery",
+"ko": "포자 박격포",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"blight": [
+2,
+3,
+4
+],
+"disease": [
+15,
+15,
+15
+]
+}
+},
+"crone": {
+"en": "Crone",
+"ko": "노파",
+"lv": [
+null,
+1,
+1
+],
+"fx": {
+"blight": [
+null,
+3,
+4
+],
+"disease": [
+null,
+7,
+9
+],
+"stress": [
+null,
+10,
+10
+],
+"torch": [
+null,
+1,
+1
+]
+}
+},
+"unclean_giant": {
+"en": "Unclean Giant",
+"ko": "더러운 거인",
+"lv": [
+null,
+1,
+1
+],
+"fx": {
+"blight": [
+null,
+3,
+4
+]
+}
+},
+"hateful_virago": {
+"en": "Hateful Virago",
+"ko": "증오에 찬 악녀",
+"lv": [
+null,
+null,
+1
+],
+"fx": {
+"blight": [
+null,
+null,
+3
+]
+}
+},
+"pelagic_grouper": {
+"en": "Pelagic Grouper",
+"ko": "농어 대양인",
+"lv": [
+1,
+1,
+1
+],
+"fx": {}
+},
+"pelagic_shaman": {
+"en": "Pelagic Shaman",
+"ko": "대양인 주술사",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"stress": [
+15,
+15,
+15
+]
+}
+},
+"pelagic_guardian": {
+"en": "Pelagic Guardian",
+"ko": "대양인 수호자",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"bleed": [
+2,
+2,
+4
+]
+}
+},
+"sea_maggot": {
+"en": "Sea Maggot",
+"ko": "바다 구더기",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"disease": [
+8,
+8,
+8
+]
+}
+},
+"deep_stinger": {
+"en": "Deep Stinger",
+"ko": "심해의 가시 해파리",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"bleed": [
+2,
+3,
+4
+],
+"stun": [
+1,
+1,
+1
+],
+"disease": [
+6,
+6,
+6
+]
+}
+},
+"drowned_thrall": {
+"en": "Drowned Thrall",
+"ko": "익사한 노예",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"stress": [
+10,
+10,
+13
+]
+}
+},
+"uca_major": {
+"en": "Uca Major",
+"ko": "농게",
+"lv": [
+null,
+1,
+1
+],
+"fx": {
+"bleed": [
+null,
+8,
+10
+],
+"stun": [
+null,
+1,
+1
+],
+"healcut": [
+null,
+1,
+1
+]
+}
+},
+"squiffy_ghast": {
+"en": "Squiffy Ghast",
+"ko": "술에 절은 망자",
+"lv": [
+null,
+null,
+1
+],
+"fx": {
+"stress": [
+null,
+null,
+9
+],
+"horror": [
+null,
+null,
+5
+]
+}
+},
+"manservant": {
+"en": "Manservant",
+"ko": "하인",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"curse": [
+31,
+31,
+31
+],
+"bleed": [
+2,
+3,
+3
+],
+"stun": [
+1,
+1,
+1
+],
+"stress": [
+12,
+12,
+14
+]
+}
+},
+"esquire": {
+"en": "Esquire",
+"ko": "향사",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"curse": [
+45,
+45,
+45
+],
+"bleed": [
+2,
+3,
+4
+],
+"stress": [
+12,
+12,
+12
+]
+}
+},
+"courtesan": {
+"en": "Courtesan",
+"ko": "춘희",
+"lv": [
+null,
+1,
+1
+],
+"fx": {
+"curse": [
+null,
+45,
+45
+],
+"horror": [
+null,
+4,
+4
+],
+"blight": [
+null,
+3,
+4
+],
+"stress": [
+null,
+12,
+12
+]
+}
+},
+"farmhand": {
+"en": "Farmhand",
+"ko": "농부",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"blight": [
+2,
+3,
+4
+],
+"stress": [
+10,
+10,
+15
+]
+}
+},
+"foreman": {
+"en": "Foreman",
+"ko": "십장",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"bleed": [
+2,
+3,
+4
+]
+}
+},
+"scarecrow": {
+"en": "Scarecrow",
+"ko": "허수아비",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"horror": [
+3,
+4,
+4
+],
+"blight": [
+2,
+3,
+4
+]
+}
+},
+"plow_horse": {
+"en": "Plow Horse",
+"ko": "밭 가는 말",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"bleed": [
+1,
+2,
+3
+],
+"stun": [
+1,
+1,
+1
+],
+"stress": [
+8,
+8,
+8
+]
+}
+},
+"crystalline_aberration": {
+"en": "Crystalline Aberration",
+"ko": "수정의 유해",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"blight": [
+2,
+2,
+3
+],
+"horror": [
+3,
+3,
+3
+],
+"stress": [
+8,
+8,
+8
+]
+}
+},
+"sleepers_herald": {
+"en": "Sleeper's Herald",
+"ko": "잠든 자의 전조",
+"lv": [
+1,
+1,
+1
+],
+"fx": {
+"stress": [
+8,
+8,
+8
+],
+"healcut": [
+1,
+1,
+1
+]
+}
+}
+},
+"shared": [
+"cultist_brawler",
+"cultist_acolyte",
+"brigand_cutthroat",
+"brigand_fusilier",
+"brigand_bloodletter",
+"brigand_raider",
+"brigand_hunter",
+"madman",
+"maggot",
+"webber",
+"spitter",
+"bone_rabble",
+"ghoul",
+"gargoyle"
+],
+"infest": [
+"supplicant",
+"sycophant",
+"gatekeeper",
+"chevalier"
+],
+"regions": {
+"ruins": {
+"native": [
+"bone_soldier",
+"bone_courtier",
+"bone_arbalist",
+"bone_defender",
+"bone_spearman",
+"bone_captain",
+"bone_bearer"
+],
+"common": [
+"bone_rabble",
+"gargoyle"
+]
+},
+"warrens": {
+"native": [
+"swine_chopper",
+"swine_slasher",
+"swine_wretch",
+"swine_drummer",
+"carrion_eater",
+"large_carrion_eater",
+"swinetaur",
+"swine_skiver"
+],
+"common": []
+},
+"weald": {
+"native": [
+"ectoplasm",
+"large_ectoplasm",
+"rabid_gnasher",
+"fungal_scratcher",
+"fungal_artillery",
+"crone",
+"unclean_giant",
+"hateful_virago"
+],
+"common": [
+"brigand_cutthroat",
+"brigand_fusilier",
+"brigand_bloodletter"
+]
+},
+"cove": {
+"native": [
+"pelagic_grouper",
+"pelagic_shaman",
+"pelagic_guardian",
+"sea_maggot",
+"deep_stinger",
+"drowned_thrall",
+"uca_major",
+"squiffy_ghast"
+],
+"common": []
+},
+"courtyard": {
+"native": [
+"manservant",
+"esquire",
+"courtesan",
+"supplicant",
+"sycophant",
+"gatekeeper",
+"chevalier",
+"carrion_eater",
+"large_carrion_eater"
+],
+"common": []
+},
+"farmstead": {
+"native": [
+"farmhand",
+"foreman",
+"scarecrow",
+"plow_horse",
+"crystalline_aberration",
+"sleepers_herald"
+],
+"common": []
+}
+}
+},
 "regionKo": {
 "shared": "공통",
 "ruins": "폐허",
