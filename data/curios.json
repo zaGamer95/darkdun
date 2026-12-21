@@ -1,6 +1,6 @@
 {
- "_about": "Darkest Dungeon 1 curios: every item option and outcome with chance %. Single source of truth: edit this file, then run python3 tools/build.py. Amount = number of loot draws. checked = date the entry was compared against the sources listed. unsure = sources disagree.",
- "updated": "2026-12-02",
+ "_about": "Darkest Dungeon 1 curios: every item option and outcome with chance %. Single source of truth: edit this file, then run python3 tools/build.py. Amount = number of loot draws. checked = date the entry was compared against the sources listed. unsure = sources disagree. Base-game curios (shared, ruins, warrens, weald, cove) were checked 2026-12-21 against the game file curio_type_library.csv: chances, item interactions and loot draw counts follow it; effect amounts (stress, buffs) still come from the wiki.",
+ "updated": "2026-12-21",
  "count": 80,
  "regions": {
   "shared": "Any base dungeon",
@@ -14,6 +14,7 @@
  },
  "activators": [
   "nothing",
+  "food",
   "torch",
   "shovel",
   "skeletonKey",
@@ -65,7 +66,7 @@
    "name": "Crate",
    "ko": "나무 상자",
    "region": "shared",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "options": [
     {
      "activator": "nothing",
@@ -82,6 +83,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -90,7 +92,7 @@
    "name": "Discarded Pack",
    "ko": "버려진 가방",
    "region": "shared",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "options": [
     {
      "activator": "nothing",
@@ -111,6 +113,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -119,7 +122,7 @@
    "name": "Eldritch Altar",
    "ko": "괴이한 제단",
    "region": "shared",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A weird and unnatural statuette that appears to be an item of unholy worship.",
    "options": [
     {
@@ -150,6 +153,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -158,9 +162,7 @@
    "name": "Heirloom Chest (heirloom)",
    "ko": "가보 상자 (가보형)",
    "region": "shared",
-   "checked": "2026-12-02",
-   "unsure": "The wiki lists the trap as 25% Bleed and 25% Blight next to 75% heirlooms; read here as a 25% trap split evenly.",
-   "unsure_ko": "위키에는 가보 75% 옆에 출혈 25%·중독 25%로 적혀 있음. 여기선 함정 25%를 반반으로 해석.",
+   "checked": "2026-12-21",
    "description": "A chest with your family's sigil.",
    "options": [
     {
@@ -168,7 +170,7 @@
      "outcomes": [
       {
        "chance": 100,
-       "label": "Heirlooms",
+       "label": "Heirlooms x4",
        "amount": 4
       }
      ]
@@ -178,7 +180,7 @@
      "outcomes": [
       {
        "chance": 100,
-       "label": "Heirlooms",
+       "label": "Heirlooms x3",
        "amount": 3
       }
      ]
@@ -188,7 +190,7 @@
      "outcomes": [
       {
        "chance": 75,
-       "label": "Heirlooms",
+       "label": "Heirlooms x2",
        "amount": 2
       },
       {
@@ -203,6 +205,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -266,7 +269,7 @@
    "name": "Sack",
    "ko": "자루",
    "region": "shared",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "options": [
     {
      "activator": "nothing",
@@ -283,6 +286,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -291,7 +295,7 @@
    "name": "Sconce",
    "ko": "횃대",
    "region": "shared",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "options": [
     {
      "activator": "nothing",
@@ -304,6 +308,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -312,7 +317,7 @@
    "name": "Shambler's Altar",
    "ko": "기는 혼돈의 제단",
    "region": "shared",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "It says: \"The sacrifice of fire is the gate to ruin! Place a torch if you crave the void!\"",
    "options": [
     {
@@ -335,6 +340,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -343,7 +349,7 @@
    "name": "Unlocked Strongbox",
    "ko": "잠기지 않은 금고",
    "region": "shared",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A long-forgotten strongbox sits on the cold stone floor, its contents unknown.",
    "options": [
     {
@@ -362,6 +368,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -370,7 +377,7 @@
    "name": "Alchemy Table",
    "ko": "연금술 실험대",
    "region": "ruins",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A partially intact set of experimental equipment.",
    "options": [
     {
@@ -411,6 +418,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -419,7 +427,7 @@
    "name": "Altar of Light",
    "ko": "빛의 성소",
    "region": "ruins",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A small holy altar seems out of place against the backdrop of corruption.",
    "options": [
     {
@@ -442,6 +450,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -450,7 +459,7 @@
    "name": "Bookshelf",
    "ko": "책장",
    "region": "ruins",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A bookshelf full of old, leather-bound books.",
    "options": [
     {
@@ -484,6 +493,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -492,7 +502,7 @@
    "name": "Confession Booth",
    "ko": "고해실",
    "region": "ruins",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A forsaken confession booth. It hasn't been used in years.",
    "options": [
     {
@@ -523,6 +533,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -531,7 +542,7 @@
    "name": "Decorative Urn",
    "ko": "장식용 항아리",
    "region": "ruins",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "An urn holds ashes of the departed.",
    "options": [
     {
@@ -579,6 +590,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -587,7 +599,7 @@
    "name": "Holy Fountain",
    "ko": "성스러운 분수대",
    "region": "ruins",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "An ornate fountain of holy purport.",
    "options": [
     {
@@ -614,6 +626,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -622,7 +635,7 @@
    "name": "Iron Maiden",
    "ko": "아이언 메이든",
    "region": "ruins",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A rusty iron maiden stands against the wall, clasped shut.",
    "options": [
     {
@@ -663,6 +676,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -671,7 +685,7 @@
    "name": "Locked Display Cabinet",
    "ko": "잠긴 진열장",
    "region": "ruins",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "There could be valuables left inside, but this cabinet is locked.",
    "options": [
     {
@@ -707,6 +721,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -715,7 +730,7 @@
    "name": "Locked Sarcophagus",
    "ko": "잠긴 석관",
    "region": "ruins",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "An ornate sarcophagus. It's locked.",
    "options": [
     {
@@ -751,6 +766,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -759,7 +775,7 @@
    "name": "Sarcophagus",
    "ko": "석관",
    "region": "ruins",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "An ornate sarcophagus. It is slightly ajar.",
    "options": [
     {
@@ -782,6 +798,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -790,7 +807,7 @@
    "name": "Suit of Armor",
    "ko": "갑옷 한 벌",
    "region": "ruins",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "An antique suit of armor stands amidst the ruins.",
    "options": [
     {
@@ -812,6 +829,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -820,7 +838,7 @@
    "name": "Bone Altar",
    "ko": "해골 제단",
    "region": "warrens",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A dark altar with skulls prominently on display. A strange power can be felt in its presence.",
    "options": [
     {
@@ -834,6 +852,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
    ]
   },
@@ -842,9 +861,7 @@
    "name": "Dinner Cart",
    "ko": "식량 수레",
    "region": "warrens",
-   "checked": "2026-12-02",
-   "unsure": "Gamepressure lists the 12.5% disease as random; the wiki (checked Nov 2026) says The Black Plague. Herbs result from Gamepressure (Companion had gold, food or trinket x2).",
-   "unsure_ko": "12.5% 질병: 고게임프레셔는 무작위 질병, 위키(11월 확인)는 흑사병. 약초 결과는 고게임프레셔 기준 (이전 데이터: 금화/음식/장신구 ×2).",
+   "checked": "2026-12-21",
    "description": "A cart of human remains. It looks much like a feeding trough. Disgusting.",
    "options": [
     {
@@ -873,12 +890,13 @@
      "outcomes": [
       {
        "chance": 100,
-       "label": "Food x3 + gold/supplies x1"
+       "label": "Food x3 + gold/trinket x1"
       }
      ]
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios",
     "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
    ]
@@ -888,7 +906,7 @@
    "name": "Makeshift Dining Table",
    "ko": "급조된 식탁",
    "region": "warrens",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "An oddly assembled dining table. There might still be food scraps around.",
    "options": [
     {
@@ -924,6 +942,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios",
     "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
    ]
@@ -933,7 +952,7 @@
    "name": "Moonshine Barrel",
    "ko": "밀주통",
    "region": "warrens",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A barrel that reeks of powerful liquors.",
    "options": [
     {
@@ -968,6 +987,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "In-game check, 2026-12-02 playthrough: Medicinal Herbs gave +30% DMG (Until Camp); Gamepressure's -30% is wrong",
     "https://darkestdungeon.wiki.gg/wiki/Curios",
     "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
@@ -978,7 +998,7 @@
    "name": "Occult Scrawlings",
    "ko": "휘갈겨 쓴 주술",
    "region": "warrens",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "Scrawlings written on what looks like stretched and tanned human flesh...",
    "options": [
     {
@@ -1014,6 +1034,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "In-game check, 2026-12-02 playthrough: Holy Water gave the user -20 DODGE (Until Camp), a harmful debuff",
     "https://darkestdungeon.wiki.gg/wiki/Curios",
     "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
@@ -1024,7 +1045,7 @@
    "name": "Pile of Bones",
    "ko": "뼈 무더기",
    "region": "warrens",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "All that's left of a previous adventurer, perhaps.",
    "options": [
     {
@@ -1061,6 +1082,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
    ]
   },
@@ -1069,7 +1091,7 @@
    "name": "Pile of Scrolls",
    "ko": "두루마리 무더기",
    "region": "warrens",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A bunch of scrolls. The cursive is sloppy and difficult to read.",
    "options": [
     {
@@ -1112,6 +1134,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios",
     "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
    ]
@@ -1121,7 +1144,7 @@
    "name": "Rack of Blades",
    "ko": "칼 보관대",
    "region": "warrens",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A rack of dulled, rusty knives. They are covered in fresh blood.",
    "options": [
     {
@@ -1152,6 +1175,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
    ]
   },
@@ -1160,7 +1184,7 @@
    "name": "Sacrificial Stone",
    "ko": "희생의 제단",
    "region": "warrens",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A stone used for ancient, barbaric rituals.",
    "options": [
     {
@@ -1183,9 +1207,19 @@
        "label": "Gain Warrens Scrounger positive quirk"
       }
      ]
+    },
+    {
+     "activator": "food",
+     "outcomes": [
+      {
+       "chance": 100,
+       "label": "Purge a negative quirk"
+      }
+     ]
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios",
     "https://www.gamepressure.com/darkestdungeon/warrens-1/z38362"
    ]
@@ -1195,7 +1229,7 @@
    "name": "Stack of Books",
    "ko": "책 무더기",
    "region": "shared",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A stack of literary treasures in an unlikely location.",
    "options": [
     {
@@ -1238,6 +1272,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios"
    ]
   },
@@ -1246,7 +1281,7 @@
    "name": "Ancient Coffin",
    "ko": "오래된 관",
    "region": "weald",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "An old coffin. It is slightly ajar.",
    "options": [
     {
@@ -1273,6 +1308,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios",
     "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
    ]
@@ -1282,7 +1318,7 @@
    "name": "Beast Carcass",
    "ko": "야수 시체",
    "region": "weald",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "Something has recently mutilated this creature...",
    "options": [
     {
@@ -1315,13 +1351,14 @@
      "outcomes": [
       {
        "chance": 100,
-       "label": "Food",
+       "label": "Food x2",
        "amount": 2
       }
      ]
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios",
     "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
    ]
@@ -1331,7 +1368,7 @@
    "name": "Eerie Spiderweb",
    "ko": "으스스한 거미줄",
    "region": "weald",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A spiderweb with a strange glow to it. There might be something behind it.",
    "options": [
     {
@@ -1366,6 +1403,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
    ]
   },
@@ -1374,9 +1412,7 @@
    "name": "Left Luggage",
    "ko": "남겨진 짐",
    "region": "weald",
-   "checked": "2026-12-02",
-   "unsure": "Bare hands 50% = any loot x4 per Gamepressure (Darkest Companion had x1). Wiki not checked.",
-   "unsure_ko": "맨손 50% 전리품 ×4는 고게임프레셔 기준 (이전 데이터는 ×1). 위키 미확인.",
+   "checked": "2026-12-21",
    "description": "Someone dropped this recently. Probably on the run. It has a lock on it.",
    "options": [
     {
@@ -1397,7 +1433,7 @@
      "outcomes": [
       {
        "chance": 100,
-       "label": "Any loot",
+       "label": "Any loot x3",
        "amount": 3
       }
      ]
@@ -1407,13 +1443,14 @@
      "outcomes": [
       {
        "chance": 100,
-       "label": "Any loot",
+       "label": "Any loot x3",
        "amount": 3
       }
      ]
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
    ]
   },
@@ -1422,7 +1459,7 @@
    "name": "Mummified Remains",
    "ko": "미라화된 유체",
    "region": "weald",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "Ancient remains. The body looks well preserved.",
    "options": [
     {
@@ -1447,13 +1484,14 @@
      "outcomes": [
       {
        "chance": 100,
-       "label": "Gold or trinket",
+       "label": "Gold or trinket x2",
        "amount": 2
       }
      ]
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
    ]
   },
@@ -1462,7 +1500,7 @@
    "name": "Old Tree",
    "ko": "고목",
    "region": "weald",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "This tree has a huge hole in the trunk. Perhaps there's something inside...",
    "options": [
     {
@@ -1470,7 +1508,7 @@
      "outcomes": [
       {
        "chance": 50,
-       "label": "Any loot",
+       "label": "Any loot x2",
        "amount": 2
       },
       {
@@ -1488,13 +1526,14 @@
      "outcomes": [
       {
        "chance": 100,
-       "label": "Any loot",
+       "label": "Any loot x3",
        "amount": 3
       }
      ]
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
    ]
   },
@@ -1503,7 +1542,7 @@
    "name": "Pristine Fountain",
    "ko": "깨끗한 분수대",
    "region": "weald",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A beautiful fountain. It looks unaffected by the surrounding chaos.",
    "options": [
     {
@@ -1526,6 +1565,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
    ]
   },
@@ -1534,7 +1574,7 @@
    "name": "Shallow Grave",
    "ko": "얕은 무덤",
    "region": "weald",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A grave, dug in haste.",
    "options": [
     {
@@ -1555,13 +1595,14 @@
      "outcomes": [
       {
        "chance": 100,
-       "label": "Gems or heirlooms",
+       "label": "Gems or heirlooms x3",
        "amount": 3
       }
      ]
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
    ]
   },
@@ -1570,9 +1611,7 @@
    "name": "Traveler's Tent",
    "ko": "여행자의 천막",
    "region": "weald",
-   "checked": "2026-12-02",
-   "unsure": "Loot amount per Gamepressure (x4 + x4); Darkest Companion had x2. Wiki not checked.",
-   "unsure_ko": "전리품 수량은 고게임프레셔 기준 (×4 + ×4). 이전 데이터는 ×2. 위키 미확인.",
+   "checked": "2026-12-21",
    "description": "Someone has camped here recently.",
    "options": [
     {
@@ -1580,7 +1619,7 @@
      "outcomes": [
       {
        "chance": 37.5,
-       "label": "Gold/supplies x4 + gold/heirlooms x4"
+       "label": "Gold/supplies x4 + gold/heirlooms x4 + journal entry"
       },
       {
        "chance": 37.5,
@@ -1598,6 +1637,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
    ]
   },
@@ -1606,7 +1646,7 @@
    "name": "Troubling Effigy",
    "ko": "꺼림칙한 형상",
    "region": "weald",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "An unsettling effigy erected in service to a mysterious god.",
    "options": [
     {
@@ -1649,6 +1689,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://www.gamepressure.com/darkestdungeon/weald-1/z58364"
    ]
   },
@@ -1657,7 +1698,7 @@
    "name": "Barnacle Crusted Chest",
    "ko": "따개비로 덮인 상자",
    "region": "cove",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A treasure chest blanketed in barnacles.",
    "options": [
     {
@@ -1683,13 +1724,14 @@
      "outcomes": [
       {
        "chance": 100,
-       "label": "Any loot",
+       "label": "Any loot x3",
        "amount": 3
       }
      ]
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://www.gamepressure.com/darkestdungeon/the-cove/z48363"
    ]
   },
@@ -1698,9 +1740,7 @@
    "name": "Bas-Relief",
    "ko": "얕은 돋을새김 조각품",
    "region": "cove",
-   "checked": "2026-12-02",
-   "unsure": "Gamepressure: 66.7% positive / 33.3% negative quirk, no disease. Kept the wiki split (Nov 2026).",
-   "unsure_ko": "고게임프레셔는 긍정 66.7%/부정 33.3%(질병 없음). 위키(11월 확인) 기준 유지.",
+   "checked": "2026-12-21",
    "description": "A puzzingly ancient sculpture of dizzying implication...",
    "options": [
     {
@@ -1711,12 +1751,8 @@
        "label": "Gain random positive quirk"
       },
       {
-       "chance": 22.2,
+       "chance": 33.3,
        "label": "Gain random negative quirk"
-      },
-      {
-       "chance": 11.1,
-       "label": "Random disease"
       }
      ]
     },
@@ -1731,6 +1767,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios",
     "https://www.gamepressure.com/darkestdungeon/the-cove/z48363"
    ]
@@ -1740,9 +1777,7 @@
    "name": "Brackish Tide Pool",
    "ko": "소금물 웅덩이",
    "region": "cove",
-   "checked": "2026-12-02",
-   "unsure": "Antivenom: Gamepressure gives both stress -5 and heal 5 HP. Kept the wiki 50/50 split (Nov 2026).",
-   "unsure_ko": "해독제: 고게임프레셔는 스트레스 -5와 HP 5 회복을 둘 다 줌. 위키(11월 확인)의 50/50 유지.",
+   "checked": "2026-12-21",
    "description": "A pool of water cupped in smooth stone. Its color looks sightly off...",
    "options": [
     {
@@ -1773,6 +1808,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios",
     "https://www.gamepressure.com/darkestdungeon/the-cove/z48363"
    ]
@@ -1782,9 +1818,7 @@
    "name": "Eerie Coral",
    "ko": "으스스한 산호",
    "region": "cove",
-   "checked": "2026-12-02",
-   "unsure": "Herbs: Darkest Companion says purge a negative quirk, Gamepressure says stress -5 and heal 5 HP. Not settled.",
-   "unsure_ko": "약초 결과가 출처마다 다름: Darkest Companion은 부정 기벽 1개 제거, 고게임프레셔는 스트레스 -5·HP 5 회복. 미확정.",
+   "checked": "2026-12-21",
    "description": "There is something odd about this coral.",
    "options": [
     {
@@ -1815,6 +1849,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://www.gamepressure.com/darkestdungeon/the-cove/z48363"
    ]
   },
@@ -1823,7 +1858,7 @@
    "name": "Fish Idol",
    "ko": "물고기 우상",
    "region": "cove",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A strange presence is felt near this statue of worship.",
    "options": [
     {
@@ -1850,6 +1885,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios",
     "https://www.gamepressure.com/darkestdungeon/the-cove/z48363"
    ]
@@ -1859,7 +1895,7 @@
    "name": "Fish Carcass",
    "ko": "물고기 시체",
    "region": "cove",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A stuffed sea creature has washed ashore. Wonder that it ate...",
    "options": [
     {
@@ -1874,11 +1910,11 @@
        "label": "The Red Plague disease"
       },
       {
-       "chance": 11.1,
+       "chance": 5.6,
        "label": "Blight"
       },
       {
-       "chance": 5.6,
+       "chance": 11.1,
        "label": "Bleed"
       },
       {
@@ -1898,6 +1934,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios",
     "https://www.gamepressure.com/darkestdungeon/the-cove/z48363"
    ]
@@ -1907,7 +1944,7 @@
    "name": "Giant Oyster",
    "ko": "커다란 굴",
    "region": "cove",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "A live oyster. Who knows what value it hides...",
    "options": [
     {
@@ -1915,7 +1952,7 @@
      "outcomes": [
       {
        "chance": 40,
-       "label": "Gold or trinket",
+       "label": "Gold or trinket x2",
        "amount": 2
       },
       {
@@ -1933,7 +1970,7 @@
      "outcomes": [
       {
        "chance": 100,
-       "label": "Gold or trinket",
+       "label": "Gold or trinket x3",
        "amount": 3
       }
      ]
@@ -1949,6 +1986,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://www.gamepressure.com/darkestdungeon/the-cove/z48363"
    ]
   },
@@ -1957,7 +1995,7 @@
    "name": "Ship's Figurehead",
    "ko": "배의 선수상",
    "region": "cove",
-   "checked": "2026-12-02",
+   "checked": "2026-12-21",
    "description": "The figurehead emits a marvelous aura.",
    "options": [
     {
@@ -1975,6 +2013,7 @@
     }
    ],
    "sources": [
+    "Game file curios/curio_type_library.csv (base game, checked 2026-12-21)",
     "https://darkestdungeon.wiki.gg/wiki/Curios",
     "https://www.gamepressure.com/darkestdungeon/the-cove/z48363"
    ]
