@@ -28,9 +28,12 @@ QUEST_TYPES = ["explore", "cleanse", "gather", "activate", "inventory_activate",
                "kill_boss", "wave", "farm_bloodcrate", "tutorial_final_room", "tutorial_room"]
 CURRENCY = {"gold": "금화", "bust": "흉상", "portrait": "초상화", "deed": "증서",
             "crest": "문장", "shard": "파편", "memory": "기억", "blueprint": "청사진"}
-DISTRICTS = {"bank": "은행", "granary": "곡창", "theater": "인형 극장", "geologic_studyhall": "지질학 연구실"}
+DISTRICTS = {"bank": "은행", "granary": "곡창", "theater": "인형 극장", "geologic_studyhall": "지질학 연구실",
+             "tainted_well": "타락한 우물", "miasmal_orchard": "독기 품은 과수원", "house_of_the_yellow_hand": "흥신소",
+             "altar_of_light": "빛의 성소", "training_ring": "훈련장", "outsiders_bonfire": "이방인의 화톳불",
+             "craftworks": "공방", "the_mill": "방앗간"}
 UNKNOWN_TREES = {802358465: "역마차 교통망 또는 영웅 막사(이름 미확인)", -188906476: "역마차 교통망 또는 영웅 막사(이름 미확인)"}
-STATUS = {0: "마을", 1: "최근 원정 파티", 2: "건물/부재", 3: "사망"}
+STATUS = {0: "마을", 1: "출발 대기 파티", 2: "건물 이용 중", 3: "사망"}
 DIFF = {1: "견습", 3: "숙련", 5: "챔피언", 6: "가장 어두운"}
 LEN = {1: "짧음", 2: "중간", 3: "긴", 5: "특수"}
 EVENT = {
@@ -300,7 +303,8 @@ def build(profile, out, loc=None, types=None):
         aff = b.get("affliction_type_id") or b.get("virtue_type_id") or ""
         if aff:
             aff = N.get("str_affliction_name_" + aff, N.get("str_virtue_name_" + aff, aff))
-        return [a["name"], N.cls(c), "%d (xp %d)" % (lv, b["resolveXp"]), "%d" % b["m_Stress"], "%d/%d" % (b["weapon_rank"], b["armour_rank"]),
+        name = a["name"] + (" [농장 전용·파편의 용병]" if "shard_hungry" in q else "")
+        return [name, N.cls(c), "%d (xp %d)" % (lv, b["resolveXp"]), "%d" % b["m_Stress"], "%d/%d" % (b["weapon_rank"], b["armour_rank"]),
                 ", ".join(pos), ", ".join(neg + (["?" + x for x in unk])), ", ".join(dis),
                 ", ".join(sk), ", ".join(cp), ", ".join(tr),
                 (STATUS.get(b["roster.status"], b["roster.status"]) + (" " + N.building(b["roster.building_name"]) if b["roster.building_name"] else "")
