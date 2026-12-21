@@ -430,7 +430,7 @@
   const ORDER = ['food', 'torches', 'shovels', 'bandages', 'antivenoms', 'herbs', 'holyWaters', 'keys', 'laudanum', 'theBlood', 'firewood'];
   const SHEETS = [['v1', 'Classic sheet', '기존 수량'], ['now', 'Current sheet', '최신 시트 수량']];
   const BASIS = { community: ['Community', '커뮤니티 권장', 'basis-c'], estimate: ['Estimate', '추정치', 'basis-e'] };
-  const ITEM_ACT = { food: null, torches: 'torch', shovels: 'shovel', bandages: 'bandage', antivenoms: 'antivenom', herbs: 'medicinalHerb', holyWaters: 'holyWater', keys: 'skeletonKey', laudanum: 'laudanum', firewood: null, theBlood: 'theBlood' };
+  const ITEM_ACT = { food: 'food', torches: 'torch', shovels: 'shovel', bandages: 'bandage', antivenoms: 'antivenom', herbs: 'medicinalHerb', holyWaters: 'holyWater', keys: 'skeletonKey', laudanum: 'laudanum', firewood: null, theBlood: 'theBlood' };
 
   // Tips: base regions from Darkest Companion v1 (community), DLC from wiki.gg / gamepressure, translated.
   const T = (en, ko) => ({ en, ko });

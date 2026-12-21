@@ -5231,17 +5231,15 @@ window.DD_DATA = {
 "name": "Heirloom Chest (heirloom)",
 "ko": "가보 상자 (가보형)",
 "region": "shared",
-"unsure": "The wiki lists the trap as 25% Bleed and 25% Blight next to 75% heirlooms; read here as a 25% trap split evenly.",
-"unsure_ko": "위키에는 가보 75% 옆에 출혈 25%·중독 25%로 적혀 있음. 여기선 함정 25%를 반반으로 해석.",
 "options": [
 {
 "activator": "skeletonKey",
 "outcomes": [
 {
 "chance": 100,
-"label": "Heirlooms",
+"label": "Heirlooms x4",
 "amount": 4,
-"ko": "가보",
+"ko": "가보 ×4",
 "tone": 1
 }
 ]
@@ -5251,9 +5249,9 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 100,
-"label": "Heirlooms",
+"label": "Heirlooms x3",
 "amount": 3,
-"ko": "가보",
+"ko": "가보 ×3",
 "tone": 1
 }
 ]
@@ -5263,9 +5261,9 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 75,
-"label": "Heirlooms",
+"label": "Heirlooms x2",
 "amount": 2,
-"ko": "가보",
+"ko": "가보 ×2",
 "tone": 1
 },
 {
@@ -5959,16 +5957,14 @@ window.DD_DATA = {
 "name": "Dinner Cart",
 "ko": "식량 수레",
 "region": "warrens",
-"unsure": "Gamepressure lists the 12.5% disease as random; the wiki (checked Nov 2026) says The Black Plague. Herbs result from Gamepressure (Companion had gold, food or trinket x2).",
-"unsure_ko": "12.5% 질병: 고게임프레셔는 무작위 질병, 위키(11월 확인)는 흑사병. 약초 결과는 고게임프레셔 기준 (이전 데이터: 금화/음식/장신구 ×2).",
 "options": [
 {
 "activator": "medicinalHerb",
 "outcomes": [
 {
 "chance": 100,
-"label": "Food x3 + gold/supplies x1",
-"ko": "음식 ×3 + 금화/보급품 ×1",
+"label": "Food x3 + gold/trinket x1",
+"ko": "음식 ×3 + 금화/장신구 ×1",
 "tone": 1
 }
 ]
@@ -6309,6 +6305,17 @@ window.DD_DATA = {
 "region": "warrens",
 "options": [
 {
+"activator": "food",
+"outcomes": [
+{
+"chance": 100,
+"label": "Purge a negative quirk",
+"ko": "부정 기벽 1개 제거",
+"tone": 1
+}
+]
+},
+{
 "activator": "nothing",
 "outcomes": [
 {
@@ -6448,9 +6455,9 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 100,
-"label": "Food",
+"label": "Food x2",
 "amount": 2,
-"ko": "음식",
+"ko": "음식 ×2",
 "tone": 1
 }
 ]
@@ -6545,17 +6552,15 @@ window.DD_DATA = {
 "name": "Left Luggage",
 "ko": "남겨진 짐",
 "region": "weald",
-"unsure": "Bare hands 50% = any loot x4 per Gamepressure (Darkest Companion had x1). Wiki not checked.",
-"unsure_ko": "맨손 50% 전리품 ×4는 고게임프레셔 기준 (이전 데이터는 ×1). 위키 미확인.",
 "options": [
 {
 "activator": "skeletonKey",
 "outcomes": [
 {
 "chance": 100,
-"label": "Any loot",
+"label": "Any loot x3",
 "amount": 3,
-"ko": "무작위 전리품",
+"ko": "무작위 전리품 ×3",
 "tone": 1
 }
 ]
@@ -6565,9 +6570,9 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 100,
-"label": "Any loot",
+"label": "Any loot x3",
 "amount": 3,
-"ko": "무작위 전리품",
+"ko": "무작위 전리품 ×3",
 "tone": 1
 }
 ]
@@ -6602,9 +6607,9 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 100,
-"label": "Gold or trinket",
+"label": "Gold or trinket x2",
 "amount": 2,
-"ko": "금화 또는 장신구",
+"ko": "금화 또는 장신구 ×2",
 "tone": 1
 }
 ]
@@ -6645,9 +6650,9 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 100,
-"label": "Any loot",
+"label": "Any loot x3",
 "amount": 3,
-"ko": "무작위 전리품",
+"ko": "무작위 전리품 ×3",
 "tone": 1
 }
 ]
@@ -6657,9 +6662,9 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 50,
-"label": "Any loot",
+"label": "Any loot x2",
 "amount": 2,
-"ko": "무작위 전리품",
+"ko": "무작위 전리품 ×2",
 "tone": 1
 },
 {
@@ -6719,9 +6724,9 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 100,
-"label": "Gems or heirlooms",
+"label": "Gems or heirlooms x3",
 "amount": 3,
-"ko": "보석 또는 가보",
+"ko": "보석 또는 가보 ×3",
 "tone": 1
 }
 ]
@@ -6750,16 +6755,14 @@ window.DD_DATA = {
 "name": "Traveler's Tent",
 "ko": "여행자의 천막",
 "region": "weald",
-"unsure": "Loot amount per Gamepressure (x4 + x4); Darkest Companion had x2. Wiki not checked.",
-"unsure_ko": "전리품 수량은 고게임프레셔 기준 (×4 + ×4). 이전 데이터는 ×2. 위키 미확인.",
 "options": [
 {
 "activator": "nothing",
 "outcomes": [
 {
 "chance": 37.5,
-"label": "Gold/supplies x4 + gold/heirlooms x4",
-"ko": "금화/보급품 ×4 + 금화/가보 ×4",
+"label": "Gold/supplies x4 + gold/heirlooms x4 + journal entry",
+"ko": "금화/보급품 ×4 + 금화/가보 ×4 + 일지",
 "tone": 1
 },
 {
@@ -6855,9 +6858,9 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 100,
-"label": "Any loot",
+"label": "Any loot x3",
 "amount": 3,
-"ko": "무작위 전리품",
+"ko": "무작위 전리품 ×3",
 "tone": 1
 }
 ]
@@ -6893,8 +6896,6 @@ window.DD_DATA = {
 "name": "Bas-Relief",
 "ko": "얕은 돋을새김 조각품",
 "region": "cove",
-"unsure": "Gamepressure: 66.7% positive / 33.3% negative quirk, no disease. Kept the wiki split (Nov 2026).",
-"unsure_ko": "고게임프레셔는 긍정 66.7%/부정 33.3%(질병 없음). 위키(11월 확인) 기준 유지.",
 "options": [
 {
 "activator": "shovel",
@@ -6917,15 +6918,9 @@ window.DD_DATA = {
 "tone": 1
 },
 {
-"chance": 22.2,
+"chance": 33.3,
 "label": "Gain random negative quirk",
 "ko": "무작위 부정 기벽 획득",
-"tone": -1
-},
-{
-"chance": 11.1,
-"label": "Random disease",
-"ko": "무작위 질병",
 "tone": -1
 }
 ]
@@ -6937,8 +6932,6 @@ window.DD_DATA = {
 "name": "Brackish Tide Pool",
 "ko": "소금물 웅덩이",
 "region": "cove",
-"unsure": "Antivenom: Gamepressure gives both stress -5 and heal 5 HP. Kept the wiki 50/50 split (Nov 2026).",
-"unsure_ko": "해독제: 고게임프레셔는 스트레스 -5와 HP 5 회복을 둘 다 줌. 위키(11월 확인)의 50/50 유지.",
 "options": [
 {
 "activator": "antivenom",
@@ -6981,8 +6974,6 @@ window.DD_DATA = {
 "name": "Eerie Coral",
 "ko": "으스스한 산호",
 "region": "cove",
-"unsure": "Herbs: Darkest Companion says purge a negative quirk, Gamepressure says stress -5 and heal 5 HP. Not settled.",
-"unsure_ko": "약초 결과가 출처마다 다름: Darkest Companion은 부정 기벽 1개 제거, 고게임프레셔는 스트레스 -5·HP 5 회복. 미확정.",
 "options": [
 {
 "activator": "medicinalHerb",
@@ -7089,13 +7080,13 @@ window.DD_DATA = {
 "tone": -1
 },
 {
-"chance": 11.1,
+"chance": 5.6,
 "label": "Blight",
 "ko": "중독",
 "tone": -1
 },
 {
-"chance": 5.6,
+"chance": 11.1,
 "label": "Bleed",
 "ko": "출혈",
 "tone": -1
@@ -7121,9 +7112,9 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 100,
-"label": "Gold or trinket",
+"label": "Gold or trinket x3",
 "amount": 3,
-"ko": "금화 또는 장신구",
+"ko": "금화 또는 장신구 ×3",
 "tone": 1
 }
 ]
@@ -7144,9 +7135,9 @@ window.DD_DATA = {
 "outcomes": [
 {
 "chance": 40,
-"label": "Gold or trinket",
+"label": "Gold or trinket x2",
 "amount": 2,
-"ko": "금화 또는 장신구",
+"ko": "금화 또는 장신구 ×2",
 "tone": 1
 },
 {
@@ -12887,6 +12878,10 @@ null,
 "nothing": {
 "en": "Nothing (bare hands)",
 "ko": "맨손"
+},
+"food": {
+"en": "Food",
+"ko": "음식"
 },
 "antivenom": {
 "en": "Antivenom",
