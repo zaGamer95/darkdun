@@ -1,0 +1,1970 @@
+{
+"camping_skill_name_abandon_hope": {
+"ko": "저버린 희망",
+"en": "ABANDON HOPE"
+},
+"camping_skill_name_again": {
+"ko": "한 번 더!",
+"en": "AGAIN!"
+},
+"camping_skill_name_bandits_sense": {
+"ko": "강도의 감",
+"en": "BANDIT'S SENSE"
+},
+"camping_skill_name_bless": {
+"ko": "축복",
+"en": "BLESS"
+},
+"camping_skill_name_cauterize": {
+"ko": "인두 처치",
+"en": "CAUTERIZE"
+},
+"camping_skill_name_clean_guns": {
+"ko": "총기 손질",
+"en": "CLEAN GUNS"
+},
+"camping_skill_name_curious_incantation": {
+"ko": "기이한 주문",
+"en": "Curious Incantation"
+},
+"camping_skill_name_dark_ritual": {
+"ko": "어둠의 의식",
+"en": "DARK RITUAL"
+},
+"camping_skill_name_eldritch_blood": {
+"ko": "이물의 피",
+"en": "ELDRITCH BLOOD"
+},
+"camping_skill_name_encourage": {
+"ko": "격려",
+"en": "ENCOURAGE"
+},
+"camping_skill_name_every_rose": {
+"ko": "모든 장미에는 가시가 있는 법",
+"en": "EVERY ROSE HAS ITS THORN"
+},
+"camping_skill_name_experimental_vapours": {
+"ko": "실험적 증기요법",
+"en": "EXPERIMENTAL VAPOURS"
+},
+"camping_skill_name_first_aid": {
+"ko": "상처 치료",
+"en": "WOUND CARE"
+},
+"camping_skill_name_forage": {
+"ko": "코담배갑",
+"en": "SNUFF BOX"
+},
+"camping_skill_name_gallows_humor": {
+"ko": "뒤틀린 농담",
+"en": "GALLOWS HUMOR"
+},
+"camping_skill_name_hounds_watch": {
+"ko": "감시견",
+"en": "HOUND'S WATCH"
+},
+"camping_skill_name_instruction": {
+"ko": "전술 지시",
+"en": "INSTRUCTION"
+},
+"camping_skill_name_kindle": {
+"ko": "불씨 살리기",
+"en": "KINDLE"
+},
+"camping_skill_name_lash_anger": {
+"ko": "분노의 채찍질",
+"en": "Lash's Anger"
+},
+"camping_skill_name_lash_solace": {
+"ko": "위안의 채찍질",
+"en": "Lash's Solace"
+},
+"camping_skill_name_leeches": {
+"ko": "거머리 요법",
+"en": "LEECHES"
+},
+"camping_skill_name_marching_plan": {
+"ko": "행군 계획",
+"en": "MARCHING PLAN"
+},
+"camping_skill_name_meditation": {
+"ko": "명상",
+"en": "MEDITATION"
+},
+"camping_skill_name_night_steps": {
+"ko": "야간 정찰",
+"en": "NIGHT MOVES"
+},
+"camping_skill_name_pep_talk": {
+"ko": "위로",
+"en": "PEP TALK"
+},
+"camping_skill_name_pilfer": {
+"ko": "좀도둑질",
+"en": "PILFER"
+},
+"camping_skill_name_pray": {
+"ko": "기도",
+"en": "PRAY"
+},
+"camping_skill_name_preparation": {
+"ko": "대비",
+"en": "PREPARATION"
+},
+"camping_skill_name_preventative_medicine": {
+"ko": "치료",
+"en": "THE CURE"
+},
+"camping_skill_name_reject_the_gods": {
+"ko": "신성모독",
+"en": "REJECT THE GODS"
+},
+"camping_skill_name_restring_crossbow": {
+"ko": "활시위 가다듬기",
+"en": "RESTRING CROSSBOW"
+},
+"camping_skill_name_revel": {
+"ko": "술잔치",
+"en": "REVEL"
+},
+"camping_skill_name_sanctuary": {
+"ko": "성역",
+"en": "SANCTUARY"
+},
+"camping_skill_name_scout_ahead": {
+"ko": "전방 정찰",
+"en": "SCOUT AHEAD"
+},
+"camping_skill_name_sharpen_spear": {
+"ko": "창날 갈기",
+"en": "SHARPEN SPEAR"
+},
+"camping_skill_name_stand_tall": {
+"ko": "자신만만",
+"en": "STAND TALL"
+},
+"camping_skill_name_strange_powders": {
+"ko": "이상한 가루",
+"en": "Strange Powders"
+},
+"camping_skill_name_tactics": {
+"ko": "전략 수립",
+"en": "TACTICS"
+},
+"camping_skill_name_the_quickening": {
+"ko": "가속",
+"en": "THE QUICKENING"
+},
+"camping_skill_name_therapy_dog": {
+"ko": "치료견",
+"en": "THERAPY DOG"
+},
+"camping_skill_name_tigers_eye": {
+"ko": "호랑이의 눈",
+"en": "TIGER'S EYE"
+},
+"camping_skill_name_tracking": {
+"ko": "추적",
+"en": "TRACKING"
+},
+"camping_skill_name_triage": {
+"ko": "부상자 분류",
+"en": "TRIAGE"
+},
+"camping_skill_name_trinket_scrounge": {
+"ko": "장신구 탐색",
+"en": "Trinket Scrounge"
+},
+"camping_skill_name_uncatchable": {
+"ko": "능수능란",
+"en": "UNPARALLELED FINESSE"
+},
+"camping_skill_name_unshakeable_leader": {
+"ko": "확고부동한 지도자",
+"en": "UNSHAKEABLE LEADER"
+},
+"camping_skill_name_unspeakable_commune": {
+"ko": "형언할 수 없는 교감",
+"en": "UNSPEAKABLE COMMUNE"
+},
+"camping_skill_name_way_of_adder": {
+"ko": "살모사의 포옹",
+"en": "ADDER'S EMBRACE"
+},
+"camping_skill_name_way_of_scales": {
+"ko": "뱀가죽",
+"en": "SNAKESKIN"
+},
+"camping_skill_name_way_of_serpent": {
+"ko": "뱀눈",
+"en": "SNAKE EYES"
+},
+"camping_skill_name_way_of_sway": {
+"ko": "모래폭풍",
+"en": "SANDSTORM"
+},
+"camping_skill_name_zealous_speech": {
+"ko": "열정적인 연설",
+"en": "ZEALOUS SPEECH"
+},
+"combat_skill_name_abomination_absolution": {
+"ko": "참회",
+"en": "Absolution"
+},
+"combat_skill_name_abomination_manacles": {
+"ko": "사슬질",
+"en": "Manacles"
+},
+"combat_skill_name_abomination_rage": {
+"ko": "분노",
+"en": "Rage"
+},
+"combat_skill_name_abomination_rake": {
+"ko": "할퀴기",
+"en": "Rake"
+},
+"combat_skill_name_abomination_slam": {
+"ko": "박치기",
+"en": "Slam"
+},
+"combat_skill_name_abomination_transform": {
+"ko": "변신",
+"en": "Transform"
+},
+"combat_skill_name_abomination_vomit": {
+"ko": "아수의 담즙",
+"en": "Beast's Bile"
+},
+"combat_skill_name_antiquarian_festering_vapours": {
+"ko": "부패의 연막",
+"en": "Festering Vapours"
+},
+"combat_skill_name_antiquarian_flashpowder": {
+"ko": "섬광 가루",
+"en": "Flashpowder"
+},
+"combat_skill_name_antiquarian_fortifying_vapours": {
+"ko": "강화의 연막",
+"en": "Fortifying Vapours"
+},
+"combat_skill_name_antiquarian_kris_stab": {
+"ko": "서툰 칼질",
+"en": "Nervous Stab"
+},
+"combat_skill_name_antiquarian_protect_me": {
+"ko": "동료 방패",
+"en": "Protect Me"
+},
+"combat_skill_name_arbalest_battlefield_bandage": {
+"ko": "야전 붕대질",
+"en": "Battlefield Bandage"
+},
+"combat_skill_name_arbalest_blindfire": {
+"ko": "무차별 사격",
+"en": "Blindfire"
+},
+"combat_skill_name_arbalest_flare": {
+"ko": "결집 신호탄",
+"en": "Rallying Flare"
+},
+"combat_skill_name_arbalest_sniper_shot": {
+"ko": "저격",
+"en": "Sniper Shot"
+},
+"combat_skill_name_bounty_hunter_collect_bounty": {
+"ko": "현상금 수거",
+"en": "Collect Bounty"
+},
+"combat_skill_name_bounty_hunter_flashbang": {
+"ko": "섬광탄",
+"en": "Flashbang"
+},
+"combat_skill_name_bounty_hunter_target_tag": {
+"ko": "죽음의 표식",
+"en": "Mark for Death"
+},
+"combat_skill_name_bounty_hunter_uppercut": {
+"ko": "어퍼컷",
+"en": "Uppercut"
+},
+"combat_skill_name_crusader_bulwark_of_faith": {
+"ko": "신앙의 방패",
+"en": "Bulwark of Faith"
+},
+"combat_skill_name_crusader_holy_lance": {
+"ko": "성스러운 돌격",
+"en": "Holy Lance"
+},
+"combat_skill_name_crusader_inspiring_cry": {
+"ko": "격려의 함성",
+"en": "Inspiring Cry"
+},
+"combat_skill_name_crusader_smite": {
+"ko": "강타",
+"en": "Smite"
+},
+"combat_skill_name_crusader_stunning_blow": {
+"ko": "기절의 일격",
+"en": "Stunning Blow"
+},
+"combat_skill_name_crusader_zealous_accusation": {
+"ko": "광신적 고발",
+"en": "Zealous Accusation"
+},
+"combat_skill_name_duelist_anticipation": {
+"ko": "예상",
+"en": "Anticipation"
+},
+"combat_skill_name_duelist_coup_de_grace": {
+"ko": "최후의 일격",
+"en": "Coup de Grâce"
+},
+"combat_skill_name_duelist_disengage": {
+"ko": "회수",
+"en": "Disengage"
+},
+"combat_skill_name_duelist_feint": {
+"ko": "눈속임",
+"en": "Feint"
+},
+"combat_skill_name_duelist_fleche": {
+"ko": "날쌘 돌진",
+"en": "Flèche"
+},
+"combat_skill_name_duelist_the_boot": {
+"ko": "부츠",
+"en": "The Boot"
+},
+"combat_skill_name_duelist_touche": {
+"ko": "찌르기",
+"en": "Touché"
+},
+"combat_skill_name_flagellant_exsanguinate": {
+"ko": "방혈",
+"en": "Exsanguinate"
+},
+"combat_skill_name_flagellant_punish": {
+"ko": "처벌",
+"en": "Punish"
+},
+"combat_skill_name_flagellant_rain_of_sorrows": {
+"ko": "슬픔의 비",
+"en": "Rain of Sorrows"
+},
+"combat_skill_name_flagellant_redeem": {
+"ko": "구제",
+"en": "Redeem"
+},
+"combat_skill_name_grave_robber_lunge": {
+"ko": "돌진",
+"en": "Lunge"
+},
+"combat_skill_name_grave_robber_pick": {
+"ko": "얼굴 찍기",
+"en": "Pick to the Face"
+},
+"combat_skill_name_grave_robber_shadow_fade": {
+"ko": "그림자 은신",
+"en": "Shadow Fade"
+},
+"combat_skill_name_grave_robber_thrown_dagger": {
+"ko": "단검 투척",
+"en": "Thrown Dagger"
+},
+"combat_skill_name_hellion_barbaric_yawp": {
+"ko": "야만스러운 함성!",
+"en": "Barbaric YAWP!"
+},
+"combat_skill_name_hellion_breakthru": {
+"ko": "돌파",
+"en": "Breakthrough"
+},
+"combat_skill_name_hellion_iron_swan": {
+"ko": "강철의 추모곡",
+"en": "Iron Swan"
+},
+"combat_skill_name_hellion_wicked_hack": {
+"ko": "사악한 난도질",
+"en": "Wicked Hack"
+},
+"combat_skill_name_highwayman_duelist_advance": {
+"ko": "결투가의 진격",
+"en": "Duelist's Advance"
+},
+"combat_skill_name_highwayman_opened_vein": {
+"ko": "정맥 절개",
+"en": "Open Vein"
+},
+"combat_skill_name_highwayman_pistol_shot": {
+"ko": "권총 사격",
+"en": "Pistol Shot"
+},
+"combat_skill_name_highwayman_point_blank_shot": {
+"ko": "영거리 사격",
+"en": "Point Blank Shot"
+},
+"combat_skill_name_highwayman_take_aim": {
+"ko": "추적탄",
+"en": "Tracking Shot"
+},
+"combat_skill_name_highwayman_wicked_slice": {
+"ko": "사악한 칼질",
+"en": "Wicked Slice"
+},
+"combat_skill_name_houndmaster_guard_dog": {
+"ko": "경비견",
+"en": "Guard Dog"
+},
+"combat_skill_name_houndmaster_hounds_rush": {
+"ko": "사냥개 돌진",
+"en": "Hound's Rush"
+},
+"combat_skill_name_houndmaster_howl": {
+"ko": "위험 경보",
+"en": "Cry Havoc"
+},
+"combat_skill_name_houndmaster_whistle": {
+"ko": "목표물 지정",
+"en": "Target Whistle"
+},
+"combat_skill_name_jester_battle_ballad": {
+"ko": "전투의 발라드",
+"en": "Battle Ballad"
+},
+"combat_skill_name_jester_dirk_stab": {
+"ko": "단검 찌르기",
+"en": "Dirk Stab"
+},
+"combat_skill_name_jester_harvest": {
+"ko": "수확의 낫질",
+"en": "Harvest"
+},
+"combat_skill_name_jester_heroic_end": {
+"ko": "대단원",
+"en": "Finale"
+},
+"combat_skill_name_jester_inspiring_tune": {
+"ko": "격려의 선율",
+"en": "Inspiring Tune"
+},
+"combat_skill_name_man_at_arms_bellow": {
+"ko": "포효",
+"en": "Bellow"
+},
+"combat_skill_name_man_at_arms_bolster": {
+"ko": "고양",
+"en": "Bolster"
+},
+"combat_skill_name_man_at_arms_crush": {
+"ko": "분쇄",
+"en": "Crush"
+},
+"combat_skill_name_man_at_arms_defender": {
+"ko": "수호자",
+"en": "Defender"
+},
+"combat_skill_name_man_at_arms_rampart": {
+"ko": "성채의 일격",
+"en": "Rampart"
+},
+"combat_skill_name_man_at_arms_retribution": {
+"ko": "응징",
+"en": "Retribution"
+},
+"combat_skill_name_musketeer_aimed_shot": {
+"ko": "조준사격",
+"en": "Aimed Shot"
+},
+"combat_skill_name_musketeer_sidearm": {
+"ko": "권총사격",
+"en": "Sidearm"
+},
+"combat_skill_name_musketeer_skeet_shot": {
+"ko": "스키트 사격",
+"en": "Skeet Shot"
+},
+"combat_skill_name_musketeer_smokescreen": {
+"ko": "연막탄",
+"en": "Smokescreen"
+},
+"combat_skill_name_occultist_abyssal_artillery": {
+"ko": "심연의 포격",
+"en": "Abyssal Artillery"
+},
+"combat_skill_name_occultist_hands_from_abyss": {
+"ko": "심연에서의 손아귀",
+"en": "Hands from the Abyss"
+},
+"combat_skill_name_occultist_weakening_curse": {
+"ko": "약화 저주",
+"en": "Weakening Curse"
+},
+"combat_skill_name_occultist_wyrd_reconstruction": {
+"ko": "기괴한 재구축",
+"en": "Wyrd Reconstruction"
+},
+"combat_skill_name_plague_doctor_battlefield_medicine": {
+"ko": "야전 의술",
+"en": "Battlefield Medicine"
+},
+"combat_skill_name_plague_doctor_blinding_gas": {
+"ko": "실명 기체",
+"en": "Blinding Gas"
+},
+"combat_skill_name_plague_doctor_noxious_blast": {
+"ko": "유독기체 폭발",
+"en": "Noxious Blast"
+},
+"combat_skill_name_plague_doctor_plague_grenade": {
+"ko": "역병 수류탄",
+"en": "Plague Grenade"
+},
+"combat_skill_name_runaway_controlled_burn": {
+"ko": "통제된 화상",
+"en": "Controlled Burn"
+},
+"combat_skill_name_runaway_firefly": {
+"ko": "흩날리는 불티",
+"en": "Firefly"
+},
+"combat_skill_name_runaway_hearthlight": {
+"ko": "화톳불",
+"en": "Hearthlight"
+},
+"combat_skill_name_runaway_run_and_hide": {
+"ko": "도피",
+"en": "Run and Hide"
+},
+"combat_skill_name_shieldbreaker_break_guard": {
+"ko": "구멍내기",
+"en": "Puncture"
+},
+"combat_skill_name_shieldbreaker_expose": {
+"ko": "노출",
+"en": "Expose"
+},
+"combat_skill_name_shieldbreaker_pierce": {
+"ko": "찌르기",
+"en": "Pierce"
+},
+"combat_skill_name_shieldbreaker_serpents_sway": {
+"ko": "뱀의 형상",
+"en": "Serpent Sway"
+},
+"combat_skill_name_shieldbreaker_spearing": {
+"ko": "꿰뚫기",
+"en": "Impale"
+},
+"combat_skill_name_vestal_dazzling_light": {
+"ko": "눈부신 광채",
+"en": "Dazzling Light"
+},
+"combat_skill_name_vestal_divine_grace": {
+"ko": "신성한 은총",
+"en": "Divine Grace"
+},
+"combat_skill_name_vestal_gods_comfort": {
+"ko": "신성한 위무",
+"en": "Divine Comfort"
+},
+"combat_skill_name_vestal_judgement": {
+"ko": "심판",
+"en": "Judgement"
+},
+"dungeon_name_courtyard": {
+"ko": "안뜰",
+"en": "Courtyard"
+},
+"dungeon_name_cove": {
+"ko": "해안 만",
+"en": "Cove"
+},
+"dungeon_name_crypts": {
+"ko": "폐허",
+"en": "Ruins"
+},
+"dungeon_name_darkestdungeon": {
+"ko": "가장 어두운 던전",
+"en": "Darkest Dungeon"
+},
+"dungeon_name_farm": {
+"ko": "농장",
+"en": "Farmstead"
+},
+"dungeon_name_town": {
+"ko": "영지",
+"en": "Hamlet"
+},
+"dungeon_name_warrens": {
+"ko": "사육장",
+"en": "Warrens"
+},
+"dungeon_name_weald": {
+"ko": "삼림지대",
+"en": "Weald"
+},
+"hero_class_name_abomination": {
+"ko": "괴인",
+"en": "Abomination"
+},
+"hero_class_name_antiquarian": {
+"ko": "유물수집상",
+"en": "Antiquarian"
+},
+"hero_class_name_arbalest": {
+"ko": "석궁사수",
+"en": "Arbalest"
+},
+"hero_class_name_bounty_hunter": {
+"ko": "현상금 사냥꾼",
+"en": "Bounty Hunter"
+},
+"hero_class_name_crusader": {
+"ko": "성전사",
+"en": "Crusader"
+},
+"hero_class_name_duelist": {
+"ko": "결투가",
+"en": "Duelist"
+},
+"hero_class_name_flagellant": {
+"ko": "고행자",
+"en": "Flagellant"
+},
+"hero_class_name_grave_robber": {
+"ko": "도굴꾼",
+"en": "Grave Robber"
+},
+"hero_class_name_hellion": {
+"ko": "야만인",
+"en": "Hellion"
+},
+"hero_class_name_highwayman": {
+"ko": "노상강도",
+"en": "Highwayman"
+},
+"hero_class_name_houndmaster": {
+"ko": "조련사",
+"en": "Houndmaster"
+},
+"hero_class_name_jester": {
+"ko": "광대",
+"en": "Jester"
+},
+"hero_class_name_leper": {
+"ko": "나병환자",
+"en": "Leper"
+},
+"hero_class_name_man_at_arms": {
+"ko": "중보병",
+"en": "Man-at-Arms"
+},
+"hero_class_name_musketeer": {
+"ko": "총사",
+"en": "Musketeer"
+},
+"hero_class_name_occultist": {
+"ko": "신비학자",
+"en": "Occultist"
+},
+"hero_class_name_plague_doctor": {
+"ko": "역병 의사",
+"en": "Plague Doctor"
+},
+"hero_class_name_runaway": {
+"ko": "도망자",
+"en": "Runaway"
+},
+"hero_class_name_shieldbreaker": {
+"ko": "방패 파괴자",
+"en": "Shieldbreaker"
+},
+"hero_class_name_vestal": {
+"ko": "성녀",
+"en": "Vestal"
+},
+"str_affliction_name_color_madness": {
+"ko": "굴절",
+"en": "Refracted"
+},
+"str_inventory_title_estate_currencycrimson_court_invitation_A": {
+"ko": "남작의 초대장",
+"en": "Baron's Invitation"
+},
+"str_inventory_title_estate_currencycrimson_court_invitation_B": {
+"ko": "자작의 초대장",
+"en": "Viscount's Invitation"
+},
+"str_inventory_title_estate_currencycrimson_court_invitation_C": {
+"ko": "여백작의 초대장",
+"en": "Countess' Invitation"
+},
+"str_inventory_title_estatesnake_scale": {
+"ko": "수호의 비늘",
+"en": "Aegis Scale"
+},
+"str_inventory_title_estatethe_blood": {
+"ko": "피",
+"en": "The Blood"
+},
+"str_inventory_title_trinket_unlockdd_trinket": {
+"ko": "불꽃의 부적",
+"en": "Talisman of the Flame"
+},
+"str_inventory_title_trinketaccuracy_stone": {
+"ko": "명중의 돌",
+"en": "Accuracy Stone"
+},
+"str_inventory_title_trinketagility_whistle": {
+"ko": "민첩의 호각",
+"en": "Agility Whistle"
+},
+"str_inventory_title_trinketancestors_moustache_cream": {
+"ko": "선조의 수염크림",
+"en": "Ancestor's Moustache Cream"
+},
+"str_inventory_title_trinketancestors_pen": {
+"ko": "선조의 만년필",
+"en": "Ancestor's Pen"
+},
+"str_inventory_title_trinketancestors_pistol": {
+"ko": "선조의 권총",
+"en": "Ancestor's Pistol"
+},
+"str_inventory_title_trinketancestors_portrait": {
+"ko": "선조의 초상화",
+"en": "Ancestor's Portrait"
+},
+"str_inventory_title_trinketancestors_tentacle_idol": {
+"ko": "선조의 촉수 우상",
+"en": "Ancestor's Tentacle Idol"
+},
+"str_inventory_title_trinketantiq_3": {
+"ko": "등딱지 우상",
+"en": "Carapace Idol"
+},
+"str_inventory_title_trinketarchers_ring": {
+"ko": "궁수의 반지",
+"en": "Archer's Ring"
+},
+"str_inventory_title_trinketberserk_charm": {
+"ko": "광전사의 부적",
+"en": "Berserk Charm"
+},
+"str_inventory_title_trinketbleed_amulet": {
+"ko": "출혈의 목걸이",
+"en": "Bleed Amulet"
+},
+"str_inventory_title_trinketbleed_charm": {
+"ko": "출혈의 부적",
+"en": "Bleed Charm"
+},
+"str_inventory_title_trinketbleed_stone": {
+"ko": "출혈의 돌",
+"en": "Bleed Stone"
+},
+"str_inventory_title_trinketbleeding_pendant": {
+"ko": "출혈의 펜던트",
+"en": "Bleeding Pendant"
+},
+"str_inventory_title_trinketblight_amulet": {
+"ko": "중독의 목걸이",
+"en": "Blight Amulet"
+},
+"str_inventory_title_trinketblight_charm": {
+"ko": "중독의 부적",
+"en": "Blight Charm"
+},
+"str_inventory_title_trinketblight_stone": {
+"ko": "중독의 돌",
+"en": "Blight Stone"
+},
+"str_inventory_title_trinketbloody_dice": {
+"ko": "핏빛 주사위",
+"en": "Bloody Dice"
+},
+"str_inventory_title_trinketbloody_herb": {
+"ko": "핏빛 약초",
+"en": "Bloody Herb"
+},
+"str_inventory_title_trinketbook_of_constitution": {
+"ko": "법전",
+"en": "Book of Constitution"
+},
+"str_inventory_title_trinketbook_of_rage": {
+"ko": "분노의 서",
+"en": "Book of Rage"
+},
+"str_inventory_title_trinketbook_of_relaxation": {
+"ko": "안락의 서",
+"en": "Book of Relaxation"
+},
+"str_inventory_title_trinketbook_of_sanity": {
+"ko": "인성의 서",
+"en": "Book of Sanity"
+},
+"str_inventory_title_trinketboss_necromancer": {
+"ko": "강령술사의 목걸이",
+"en": "Necromancer's Collar"
+},
+"str_inventory_title_trinketboss_tassle": {
+"ko": "불프의 옷 장식",
+"en": "Vvulf's Tassel"
+},
+"str_inventory_title_trinketcampers_helmet": {
+"ko": "야영의 투구",
+"en": "Camper's Helmet"
+},
+"str_inventory_title_trinketcaution_cloak": {
+"ko": "초병의 망토",
+"en": "Caution Cloak"
+},
+"str_inventory_title_trinketcc_boss_baron": {
+"ko": "남작의 채찍",
+"en": "Baron's Lash"
+},
+"str_inventory_title_trinketcc_boss_viscount": {
+"ko": "자작의 향신료",
+"en": "Viscount's Spices"
+},
+"str_inventory_title_trinketcc_crystal_snifter": {
+"ko": "핏빛 코담배",
+"en": "Sanguine Snuff"
+},
+"str_inventory_title_trinketcc_mantra_of_fasting": {
+"ko": "금식 기도문",
+"en": "Mantra of Fasting"
+},
+"str_inventory_title_trinketcc_pagan_talisman": {
+"ko": "이교도 부적",
+"en": "Pagan Talisman"
+},
+"str_inventory_title_trinketcc_set_abom_wrought_osmond_chains": {
+"ko": "오스먼드의 사슬",
+"en": "Osmond Chains"
+},
+"str_inventory_title_trinketcc_set_arb_childhood_treasure": {
+"ko": "유년기의 보물",
+"en": "Childhood Treasure"
+},
+"str_inventory_title_trinketcc_set_flag_chipped_tooth": {
+"ko": "부러진 이빨",
+"en": "Chipped Tooth"
+},
+"str_inventory_title_trinketcc_set_gr_sharpened_letter_opener": {
+"ko": "날카로운 편지 여는 칼",
+"en": "Sharpened Letter Opener"
+},
+"str_inventory_title_trinketcc_set_hel_lioness_warpaint": {
+"ko": "암사자의 출진 물감",
+"en": "Lioness Warpaint"
+},
+"str_inventory_title_trinketcc_set_high_bloodied_neckerchief": {
+"ko": "피투성이 목두건",
+"en": "Bloodied Neckerchief"
+},
+"str_inventory_title_trinketcc_set_hm_lawmans_badge": {
+"ko": "낡아빠진 보안관 배지",
+"en": "Battered Lawman's Badge"
+},
+"str_inventory_title_trinketcc_set_jest_tasting_cup": {
+"ko": "폭군의 시음용 잔",
+"en": "Tyrant's Tasting Cup"
+},
+"str_inventory_title_trinketcc_set_maa_toy_soldier": {
+"ko": "장난감 병정",
+"en": "Toy Soldier"
+},
+"str_inventory_title_trinketcc_set_musk_first_place_trophy": {
+"ko": "준우승 트로피",
+"en": "Second Place Trophy"
+},
+"str_inventory_title_trinketcleansing_crystal": {
+"ko": "정화의 수정",
+"en": "Cleansing Crystal"
+},
+"str_inventory_title_trinketcollector_1": {
+"ko": "디스마스의 머리",
+"en": "Dismas' Head"
+},
+"str_inventory_title_trinketcollector_2": {
+"ko": "바리스탄의 머리",
+"en": "Barristan's Head"
+},
+"str_inventory_title_trinketcollector_3": {
+"ko": "주니아의 머리",
+"en": "Junia's Head"
+},
+"str_inventory_title_trinketcom_abom_broken_key": {
+"ko": "부러진 열쇠",
+"en": "Broken Key"
+},
+"str_inventory_title_trinketcom_ant_smoking_skull": {
+"ko": "연기 나는 해골",
+"en": "Smoking Skull"
+},
+"str_inventory_title_trinketcom_arb_keening_bolts": {
+"ko": "애가의 화살",
+"en": "Keening Bolts"
+},
+"str_inventory_title_trinketcom_bh_mask_of_timeless": {
+"ko": "영원의 가면",
+"en": "Mask Of The Timeless"
+},
+"str_inventory_title_trinketcom_coat_many_colours": {
+"ko": "다색의 코트",
+"en": "Coat Of Many Colors"
+},
+"str_inventory_title_trinketcom_comet_cluster_pendant": {
+"ko": "다발 목걸이",
+"en": "Cluster Pendant"
+},
+"str_inventory_title_trinketcom_comet_seed_pendant": {
+"ko": "수정 목걸이",
+"en": "Crystal Pendant"
+},
+"str_inventory_title_trinketcom_cru_non_euclidean_hilt": {
+"ko": "비기하학적 칼자루",
+"en": "Non-Euclidean Hilt"
+},
+"str_inventory_title_trinketcom_flag_acidic_husk_ichor": {
+"ko": "산성 허물 정수",
+"en": "Acidic Husk Ichor"
+},
+"str_inventory_title_trinketcom_grv_huskclaw_toxin": {
+"ko": "최고급 물약",
+"en": "Topshelf Tonic"
+},
+"str_inventory_title_trinketcom_hel_thirsting_blade": {
+"ko": "목마른 칼날",
+"en": "Thirsting Blade"
+},
+"str_inventory_title_trinketcom_hnd_huskfang_whistle": {
+"ko": "허물송곳니 호루라기",
+"en": "Huskfang Whistle"
+},
+"str_inventory_title_trinketcom_hwy_crystalline_gunpowder": {
+"ko": "수정 화약",
+"en": "Crystalline Gunpowder"
+},
+"str_inventory_title_trinketcom_jes_dirge_for_devoured": {
+"ko": "포식당한 자들을 위한 비가",
+"en": "Dirge For The Devoured"
+},
+"str_inventory_title_trinketcom_lens_of_comet": {
+"ko": "혜성의 수정체",
+"en": "Lens of the Comet"
+},
+"str_inventory_title_trinketcom_lep_crystalized_amulet": {
+"ko": "결정화된 목걸이",
+"en": "Petrified Amulet"
+},
+"str_inventory_title_trinketcom_maa_mirror_shield": {
+"ko": "거울 방패",
+"en": "Mirror Shield"
+},
+"str_inventory_title_trinketcom_mildredslocket": {
+"ko": "밀드레드의 로켓",
+"en": "Mildred's Locket"
+},
+"str_inventory_title_trinketcom_millers_pipe": {
+"ko": "방앗간지기의 곰방대",
+"en": "Miller's Pipe"
+},
+"str_inventory_title_trinketcom_msk_icosahedric_balls": {
+"ko": "이십면체 머스킷 총알",
+"en": "Icosahedric Musket Balls"
+},
+"str_inventory_title_trinketcom_occ_elder_sign": {
+"ko": "결정화된 두개골",
+"en": "Petrified Skull"
+},
+"str_inventory_title_trinketcom_pd_ashen_distillation": {
+"ko": "무색 정수",
+"en": "Ashen Distillation"
+},
+"str_inventory_title_trinketcom_sb_spectral_speartip": {
+"ko": "공허한 창끝",
+"en": "Spectral Speartip"
+},
+"str_inventory_title_trinketcom_ves_heretical_passages": {
+"ko": "이단의 길",
+"en": "Heretical Passage"
+},
+"str_inventory_title_trinketcommanders_orders": {
+"ko": "지휘명령서",
+"en": "Commander's Orders"
+},
+"str_inventory_title_trinketcrumbling_timekeeper": {
+"ko": "붕괴하는 시계",
+"en": "Crumbling Timekeeper"
+},
+"str_inventory_title_trinketcursed_buckle": {
+"ko": "튼튼한 버클",
+"en": "Stalwart Buckle"
+},
+"str_inventory_title_trinketcursed_incense": {
+"ko": "저주받은 향료",
+"en": "Cursed Incense"
+},
+"str_inventory_title_trinketdamage_stone": {
+"ko": "피해의 돌",
+"en": "Damage Stone"
+},
+"str_inventory_title_trinketdark_tambourine": {
+"ko": "어둠의 탬버린",
+"en": "Dark Tambourine"
+},
+"str_inventory_title_trinketdebuff_amulet": {
+"ko": "약화의 목걸이",
+"en": "Debuff Amulet"
+},
+"str_inventory_title_trinketdebuff_charm": {
+"ko": "약화의 부적",
+"en": "Debuff Charm"
+},
+"str_inventory_title_trinketdefenders_seal": {
+"ko": "방어자의 봉인",
+"en": "Defender's Seal"
+},
+"str_inventory_title_trinketdisease_charm": {
+"ko": "질병의 부적",
+"en": "Disease Charm"
+},
+"str_inventory_title_trinketdiseased_herb": {
+"ko": "시든 약초",
+"en": "Diseased Herb"
+},
+"str_inventory_title_trinketdodge_stone": {
+"ko": "회피의 돌",
+"en": "Dodge Stone"
+},
+"str_inventory_title_trinketdouble_edged_pendant": {
+"ko": "양날의 목걸이",
+"en": "Double-Edged Pendant"
+},
+"str_inventory_title_trinketduelist_champions_mantle": {
+"ko": "챔피언의 망토",
+"en": "Champion's Mantle"
+},
+"str_inventory_title_trinketduelist_phantom_wit": {
+"ko": "망령의 재치",
+"en": "Phantom Wit"
+},
+"str_inventory_title_trinketduelist_set_academie_ring": {
+"ko": "아카데미 반지",
+"en": "Académie Ring"
+},
+"str_inventory_title_trinketeldritch_slayers_ring": {
+"ko": "이물잡이의 반지",
+"en": "Eldritch Slayer's Ring"
+},
+"str_inventory_title_trinketethereal_crucifix": {
+"ko": "천상의 십자가상",
+"en": "Ethereal Crucifix"
+},
+"str_inventory_title_trinketflag_2": {
+"ko": "고통의 목걸이",
+"en": "Suffering's Collar"
+},
+"str_inventory_title_trinketflag_4": {
+"ko": "부활의 목걸이",
+"en": "Resurrection's Collar"
+},
+"str_inventory_title_trinketflashfire_gunpowder": {
+"ko": "섬광의 화약",
+"en": "Flashfire Gunpowder"
+},
+"str_inventory_title_trinketflickering_lamplight": {
+"ko": "꺼져가는 등불",
+"en": "Flickering Lamplight"
+},
+"str_inventory_title_trinkethealing_armlet": {
+"ko": "치유의 팔찌",
+"en": "Healing Armlet"
+},
+"str_inventory_title_trinkethealth_stone": {
+"ko": "건강의 돌",
+"en": "Health Stone"
+},
+"str_inventory_title_trinketheros_ring": {
+"ko": "영웅의 반지",
+"en": "Hero's Ring"
+},
+"str_inventory_title_trinketholy_orders": {
+"ko": "거룩한 사명",
+"en": "Holy Orders"
+},
+"str_inventory_title_trinketjar_of_ash": {
+"ko": "재가 담긴 병",
+"en": "Jar of Ash"
+},
+"str_inventory_title_trinketknights_crest": {
+"ko": "기사의 문장",
+"en": "Knight's Crest"
+},
+"str_inventory_title_trinketlife_crystal": {
+"ko": "생명의 수정",
+"en": "Life Crystal"
+},
+"str_inventory_title_trinketlucky_talisman": {
+"ko": "행운의 부적",
+"en": "Lucky Talisman"
+},
+"str_inventory_title_trinketmadman_3": {
+"ko": "크레센도 상자",
+"en": "Crescendo Box"
+},
+"str_inventory_title_trinketmartyrs_seal": {
+"ko": "순교자의 봉인",
+"en": "Martyr's Seal"
+},
+"str_inventory_title_trinketmedics_boots": {
+"ko": "위생병의 장화",
+"en": "Medic's Boots"
+},
+"str_inventory_title_trinketmoon_ring": {
+"ko": "달빛 반지",
+"en": "Moon Ring"
+},
+"str_inventory_title_trinketmove_charm": {
+"ko": "완력의 부적",
+"en": "Move Charm"
+},
+"str_inventory_title_trinketmove_stone": {
+"ko": "완력의 돌",
+"en": "Move Stone"
+},
+"str_inventory_title_trinketpadlock_1": {
+"ko": "인내의 자물쇠",
+"en": "Lock of Patience"
+},
+"str_inventory_title_trinketpadlock_2": {
+"ko": "전환의 자물쇠",
+"en": "Padlock of Transference"
+},
+"str_inventory_title_trinketpadlock_3": {
+"ko": "보호의 자물쇠",
+"en": "Protective Padlock"
+},
+"str_inventory_title_trinketparalyzers_crest": {
+"ko": "마비사의 문장",
+"en": "Paralyzer's Crest"
+},
+"str_inventory_title_trinketprofane_scroll": {
+"ko": "불경한 두루마리",
+"en": "Profane Scroll"
+},
+"str_inventory_title_trinketprotection_stone": {
+"ko": "방어의 돌",
+"en": "Protection Stone"
+},
+"str_inventory_title_trinketprotective_collar": {
+"ko": "보호의 목걸이",
+"en": "Protective Collar"
+},
+"str_inventory_title_trinketreckless_charm": {
+"ko": "부주의한 자의 부적",
+"en": "Reckless Charm"
+},
+"str_inventory_title_trinketrecovery_chalice": {
+"ko": "고결한 성배",
+"en": "Virtuous Chalice"
+},
+"str_inventory_title_trinketrotgut_censer": {
+"ko": "저질 향로",
+"en": "Rotgut Censer"
+},
+"str_inventory_title_trinketrw_charcoal_effigy": {
+"ko": "숯덩이 인형",
+"en": "Charcoal Effigy"
+},
+"str_inventory_title_trinketrw_infernal_coalstone": {
+"ko": "지옥불 석탄",
+"en": "Infernal Coalstone"
+},
+"str_inventory_title_trinketrw_set_carved_toy": {
+"ko": "깎아 만든 장난감",
+"en": "Carved Toy"
+},
+"str_inventory_title_trinketrw_sunstone_inert": {
+"ko": "꺼져버린 태양돌",
+"en": "Inert Sunstone"
+},
+"str_inventory_title_trinketrw_warm_scarf": {
+"ko": "온기의 스카프",
+"en": "Warm Scarf"
+},
+"str_inventory_title_trinketsacred_scroll": {
+"ko": "신성한 두루마리",
+"en": "Sacred Scroll"
+},
+"str_inventory_title_trinketsb_1": {
+"ko": "맹독을 담은 병",
+"en": "Venomous Vial"
+},
+"str_inventory_title_trinketsb_2": {
+"ko": "빛나는 비늘",
+"en": "Shimmering Scale"
+},
+"str_inventory_title_trinketsb_3": {
+"ko": "무희의 발싸개",
+"en": "Dancer's Footwraps"
+},
+"str_inventory_title_trinketsb_4": {
+"ko": "송곳니 창끝",
+"en": "Fanged Spear Tip"
+},
+"str_inventory_title_trinketscouting_whistle": {
+"ko": "정찰 호각",
+"en": "Scouting Whistle"
+},
+"str_inventory_title_trinketseers_satchel": {
+"ko": "중독의 가방",
+"en": "Blighting Satchel"
+},
+"str_inventory_title_trinketselfish_armlet": {
+"ko": "참회의 팔찌",
+"en": "Redemption Armlet"
+},
+"str_inventory_title_trinketshimmering_cloak": {
+"ko": "깜부기 망토",
+"en": "Shimmering Cloak"
+},
+"str_inventory_title_trinketslippery_boots": {
+"ko": "미끄러운 장화",
+"en": "Slippery Boots"
+},
+"str_inventory_title_trinketslumber_pendant": {
+"ko": "수면의 목걸이",
+"en": "Slumber Pendant"
+},
+"str_inventory_title_trinketsly_eyepatch": {
+"ko": "비밀스러운 안대",
+"en": "Sly Eyepatch"
+},
+"str_inventory_title_trinketsnipers_ring": {
+"ko": "저격수의 반지",
+"en": "Sniper's Ring"
+},
+"str_inventory_title_trinketspeed_stone": {
+"ko": "가속의 돌",
+"en": "Speed Stone"
+},
+"str_inventory_title_trinketsteady_bracer": {
+"ko": "확고함의 토시",
+"en": "Steady Bracer"
+},
+"str_inventory_title_trinketstun_charm": {
+"ko": "기절의 부적",
+"en": "Stun Charm"
+},
+"str_inventory_title_trinketstun_stone": {
+"ko": "기절의 돌",
+"en": "Stun Stone"
+},
+"str_inventory_title_trinketstunning_satchel": {
+"ko": "질병의 가방",
+"en": "Sickening Satchel"
+},
+"str_inventory_title_trinketsturdy_boots": {
+"ko": "튼튼한 장화",
+"en": "Sturdy Boots"
+},
+"str_inventory_title_trinketsun_cloak": {
+"ko": "태양 망토",
+"en": "Sun Cloak"
+},
+"str_inventory_title_trinketsun_ring": {
+"ko": "태양 반지",
+"en": "Sun Ring"
+},
+"str_inventory_title_trinketsurvival_guide": {
+"ko": "생존 가이드",
+"en": "Survival Guide"
+},
+"str_inventory_title_trinketswordsmans_crest": {
+"ko": "검사의 문장",
+"en": "Swordsman's Crest"
+},
+"str_inventory_title_trinkettinker_box": {
+"ko": "땜질 상자",
+"en": "Tinker Box"
+},
+"str_inventory_title_trinkettough_ring": {
+"ko": "강인함의 반지",
+"en": "Tough Ring"
+},
+"str_inventory_title_trinketunmovable_helmet": {
+"ko": "부동의 투구",
+"en": "Unmovable Helmet"
+},
+"str_inventory_title_trinketvengeful_boots": {
+"ko": "복수의 장화",
+"en": "Vengeful Boots"
+},
+"str_inventory_title_trinketvice_crown": {
+"ko": "악의의 왕관",
+"en": "Vice Crown"
+},
+"str_inventory_title_trinketwarriors_bracer": {
+"ko": "전사의 토시",
+"en": "Warrior's Bracer"
+},
+"str_inventory_title_trinketwarriors_cap": {
+"ko": "전사의 모자",
+"en": "Warrior's Cap"
+},
+"str_inventory_title_trinketwitchs_vial": {
+"ko": "마녀의 물약",
+"en": "Witch's Vial"
+},
+"str_inventory_title_trinketworrystone": {
+"ko": "신경의 돌",
+"en": "Worrystone"
+},
+"str_quirk_name_ablutomania": {
+"ko": "결벽증",
+"en": "Ablutomania"
+},
+"str_quirk_name_accurate": {
+"ko": "치명적",
+"en": "Deadly"
+},
+"str_quirk_name_alcoholism": {
+"ko": "술꾼",
+"en": "Tippler"
+},
+"str_quirk_name_alien_isolation": {
+"ko": "분광체의 고립",
+"en": "Prismatic Isolation"
+},
+"str_quirk_name_alien_stability": {
+"ko": "분광체의 안정",
+"en": "Prismatic Stability"
+},
+"str_quirk_name_anemic": {
+"ko": "빈혈",
+"en": "Anemic"
+},
+"str_quirk_name_antsy": {
+"ko": "안절부절",
+"en": "Antsy"
+},
+"str_quirk_name_armor_haggler": {
+"ko": "갑옷 장인",
+"en": "Armor Tinker"
+},
+"str_quirk_name_ascetic": {
+"ko": "금욕적",
+"en": "Ascetic"
+},
+"str_quirk_name_ashen": {
+"ko": "핏기없음",
+"en": "Ashen"
+},
+"str_quirk_name_automatonophobia": {
+"ko": "인형공포증",
+"en": "Automatonophobia"
+},
+"str_quirk_name_bad_gambler": {
+"ko": "서툰 노름꾼",
+"en": "Bad Gambler"
+},
+"str_quirk_name_claustrophobia": {
+"ko": "폐소공포증",
+"en": "Claustrophobia"
+},
+"str_quirk_name_clotter": {
+"ko": "혈전",
+"en": "Clotter"
+},
+"str_quirk_name_clutch_hitter": {
+"ko": "회심의 일격",
+"en": "Clutch Hitter"
+},
+"str_quirk_name_compulsive": {
+"ko": "강박증",
+"en": "Compulsive"
+},
+"str_quirk_name_cove_explorer": {
+"ko": "해안 만 탐험가",
+"en": "Cove Explorer"
+},
+"str_quirk_name_cove_phobe": {
+"ko": "해안 만 공포증",
+"en": "Cove Phobe"
+},
+"str_quirk_name_cove_scrounger": {
+"ko": "해안 만 약탈자",
+"en": "Cove Scrounger"
+},
+"str_quirk_name_cove_tactician": {
+"ko": "해안 만 전술가",
+"en": "Cove Tactician"
+},
+"str_quirk_name_curious": {
+"ko": "호기심",
+"en": "Curious"
+},
+"str_quirk_name_dacnomania": {
+"ko": "살육광",
+"en": "Dacnomania"
+},
+"str_quirk_name_daredevil": {
+"ko": "목숨 거는 곡예가",
+"en": "Daredevil"
+},
+"str_quirk_name_dark_temptation": {
+"ko": "어두운 유혹",
+"en": "Dark Temptation"
+},
+"str_quirk_name_demonomania": {
+"ko": "악마광",
+"en": "Demonomania"
+},
+"str_quirk_name_deviant_tastes": {
+"ko": "변태",
+"en": "Deviant Tastes"
+},
+"str_quirk_name_disease_vampire_crave": {
+"ko": "핏빛 저주 (갈망)",
+"en": "Crimson Curse (craving)"
+},
+"str_quirk_name_disease_vampire_passive": {
+"ko": "핏빛 저주",
+"en": "Crimson Curse"
+},
+"str_quirk_name_diurnal": {
+"ko": "주행성",
+"en": "Diurnal"
+},
+"str_quirk_name_dud_hitter": {
+"ko": "불발 타자",
+"en": "Dud Hitter"
+},
+"str_quirk_name_eagle_eye": {
+"ko": "매의 눈",
+"en": "Eagle Eye"
+},
+"str_quirk_name_early_riser": {
+"ko": "아침형 인간",
+"en": "Early Riser"
+},
+"str_quirk_name_egomania": {
+"ko": "자의식 과잉",
+"en": "Egomania"
+},
+"str_quirk_name_enlightened": {
+"ko": "계몽됨",
+"en": "Enlightened"
+},
+"str_quirk_name_evasive": {
+"ko": "날랜 몸놀림",
+"en": "Evasive"
+},
+"str_quirk_name_fading": {
+"ko": "흐릿함",
+"en": "Fading"
+},
+"str_quirk_name_fairweather_fighter": {
+"ko": "근성 없는 싸움꾼",
+"en": "Fairweather Fighter"
+},
+"str_quirk_name_faithless": {
+"ko": "무신앙",
+"en": "Faithless"
+},
+"str_quirk_name_fast_healer": {
+"ko": "타고난 치유사",
+"en": "Fast Healer"
+},
+"str_quirk_name_fated": {
+"ko": "운명의 인도",
+"en": "Fated"
+},
+"str_quirk_name_fear_of_eldritch": {
+"ko": "이물 공포증",
+"en": "Fear of Eldritch"
+},
+"str_quirk_name_fear_of_man": {
+"ko": "인간 공포증",
+"en": "Fear of Mankind"
+},
+"str_quirk_name_flagellant": {
+"ko": "고행자",
+"en": "Flagellant"
+},
+"str_quirk_name_flawed_release": {
+"ko": "떨리는 방아쇠",
+"en": "Flawed Release"
+},
+"str_quirk_name_gambler": {
+"ko": "노름꾼",
+"en": "Gambler"
+},
+"str_quirk_name_germophobe": {
+"ko": "세균 공포증",
+"en": "Germophobe"
+},
+"str_quirk_name_gift_of_the_healer": {
+"ko": "치료사의 재능",
+"en": "Healer's Gift"
+},
+"str_quirk_name_god_fearing": {
+"ko": "신에 대한 외경",
+"en": "God Fearing"
+},
+"str_quirk_name_gothic": {
+"ko": "음침함",
+"en": "Gothic"
+},
+"str_quirk_name_grey_rot": {
+"ko": "잿빛 부패",
+"en": "Grey Rot"
+},
+"str_quirk_name_guilty_conscience": {
+"ko": "죄책감",
+"en": "Guilty Conscience"
+},
+"str_quirk_name_hagiomania": {
+"ko": "성령 집착",
+"en": "Hagiomania"
+},
+"str_quirk_name_hard_noggin": {
+"ko": "돌머리",
+"en": "Hard Noggin"
+},
+"str_quirk_name_hard_skinned": {
+"ko": "단단한 피부",
+"en": "Hard Skinned"
+},
+"str_quirk_name_hatred_of_beast": {
+"ko": "야수 혐오",
+"en": "Beast Hater"
+},
+"str_quirk_name_hatred_of_eldritch": {
+"ko": "이물 혐오",
+"en": "Eldritch Hater"
+},
+"str_quirk_name_hatred_of_man": {
+"ko": "인간 혐오",
+"en": "Mankind Hater"
+},
+"str_quirk_name_hatred_of_unholy": {
+"ko": "불경 혐오",
+"en": "Unholy Hater"
+},
+"str_quirk_name_hippocratic": {
+"ko": "명의",
+"en": "Hippocratic"
+},
+"str_quirk_name_hot_to_trot": {
+"ko": "열정적인 초심",
+"en": "Hot to Trot"
+},
+"str_quirk_name_hylomania": {
+"ko": "재물 집착",
+"en": "Hylomania"
+},
+"str_quirk_name_improved_balance": {
+"ko": "균형의 달인",
+"en": "Balanced"
+},
+"str_quirk_name_inaccurate": {
+"ko": "빗맞힘",
+"en": "Misses the Spot"
+},
+"str_quirk_name_infirm": {
+"ko": "나약한 회복력",
+"en": "Infirm"
+},
+"str_quirk_name_irrepressible": {
+"ko": "생의 의지",
+"en": "Irrepressible"
+},
+"str_quirk_name_known_cheat": {
+"ko": "소문난 사기꾼",
+"en": "Known Cheat"
+},
+"str_quirk_name_last_gasp": {
+"ko": "최후의 발악",
+"en": "Last Gasp"
+},
+"str_quirk_name_luminous": {
+"ko": "선명함",
+"en": "Luminous"
+},
+"str_quirk_name_lurker": {
+"ko": "매복가",
+"en": "Lurker"
+},
+"str_quirk_name_lygophobia": {
+"ko": "암흑공포증",
+"en": "Lygophobia"
+},
+"str_quirk_name_meditator": {
+"ko": "명상가",
+"en": "Meditator"
+},
+"str_quirk_name_mercurial": {
+"ko": "변덕",
+"en": "Mercurial"
+},
+"str_quirk_name_musical": {
+"ko": "음악적",
+"en": "Musical"
+},
+"str_quirk_name_natural": {
+"ko": "자연주의자",
+"en": "Natural"
+},
+"str_quirk_name_natural_eye": {
+"ko": "타고난 시력",
+"en": "Natural Eye"
+},
+"str_quirk_name_natural_swing": {
+"ko": "타고난 검술가",
+"en": "Natural Swing"
+},
+"str_quirk_name_necromania": {
+"ko": "시체광",
+"en": "Necromania"
+},
+"str_quirk_name_nervous": {
+"ko": "신경쇠약",
+"en": "Nervous"
+},
+"str_quirk_name_night_blindness": {
+"ko": "야맹증",
+"en": "Night Blindness"
+},
+"str_quirk_name_night_owl": {
+"ko": "올빼미",
+"en": "Night Owl"
+},
+"str_quirk_name_nocturnal": {
+"ko": "야행성",
+"en": "Nocturnal"
+},
+"str_quirk_name_nymphomania": {
+"ko": "색정광",
+"en": "Nymphomania"
+},
+"str_quirk_name_off_guard": {
+"ko": "방심",
+"en": "Off Guard"
+},
+"str_quirk_name_on_guard": {
+"ko": "상시 경계",
+"en": "On Guard"
+},
+"str_quirk_name_perfectionist": {
+"ko": "완벽주의자",
+"en": "Perfectionist"
+},
+"str_quirk_name_phengophobia": {
+"ko": "빛 공포증",
+"en": "Phengophobia"
+},
+"str_quirk_name_photomania": {
+"ko": "빛 집착",
+"en": "Photomania"
+},
+"str_quirk_name_plutomania": {
+"ko": "황금 숭배",
+"en": "Plutomania"
+},
+"str_quirk_name_precision_striker": {
+"ko": "정밀한 타격",
+"en": "Precise Striker"
+},
+"str_quirk_name_quick_reflexes": {
+"ko": "재빠른 반사신경",
+"en": "Quick Reflexes"
+},
+"str_quirk_name_quickdraw": {
+"ko": "날랜 손놀림",
+"en": "Quickdraw"
+},
+"str_quirk_name_resilient": {
+"ko": "높은 회복력",
+"en": "Resilient"
+},
+"str_quirk_name_resolution": {
+"ko": "결심",
+"en": "Resolution"
+},
+"str_quirk_name_risktaker": {
+"ko": "승부사",
+"en": "Risktaker"
+},
+"str_quirk_name_robust": {
+"ko": "혈기왕성",
+"en": "Robust"
+},
+"str_quirk_name_ruins_adventurer": {
+"ko": "폐허 모험가",
+"en": "Ruins Adventurer"
+},
+"str_quirk_name_ruins_scrounger": {
+"ko": "폐허 약탈자",
+"en": "Ruins Scrounger"
+},
+"str_quirk_name_satanophobia": {
+"ko": "악마공포증",
+"en": "Satanophobia"
+},
+"str_quirk_name_scattering": {
+"ko": "흐트러진 조준",
+"en": "Scattering"
+},
+"str_quirk_name_scientific": {
+"ko": "과학주의자",
+"en": "Scientific"
+},
+"str_quirk_name_second_wind": {
+"ko": "두 번째 기회",
+"en": "Second Wind"
+},
+"str_quirk_name_sensitive_to_light": {
+"ko": "빛 민감증",
+"en": "Light Sensitive"
+},
+"str_quirk_name_shard_hungry": {
+"ko": "파편의 용병",
+"en": "Shard Mercenary"
+},
+"str_quirk_name_skilled_gambler": {
+"ko": "노련한 도박꾼",
+"en": "Skilled Gambler"
+},
+"str_quirk_name_slayer_of_beast": {
+"ko": "야수 사냥꾼",
+"en": "Beast Slayer"
+},
+"str_quirk_name_slayer_of_man": {
+"ko": "인간 학살자",
+"en": "Man Slayer"
+},
+"str_quirk_name_slayer_of_unholy": {
+"ko": "불경 학살자",
+"en": "Unholy Slayer"
+},
+"str_quirk_name_slugger": {
+"ko": "강타자",
+"en": "Slugger"
+},
+"str_quirk_name_spiritual": {
+"ko": "심령주의자",
+"en": "Spiritual"
+},
+"str_quirk_name_steady": {
+"ko": "안정적",
+"en": "Steady"
+},
+"str_quirk_name_stout": {
+"ko": "억셈",
+"en": "Stout"
+},
+"str_quirk_name_stress_eater": {
+"ko": "스트레스성 폭식",
+"en": "Stress Eater"
+},
+"str_quirk_name_stress_faster": {
+"ko": "거식증",
+"en": "Stress Faster"
+},
+"str_quirk_name_suicidal": {
+"ko": "자살 충동",
+"en": "Weak Grip on Life"
+},
+"str_quirk_name_thanatophobia": {
+"ko": "사망공포증",
+"en": "Thanatophobia"
+},
+"str_quirk_name_the_black_plague": {
+"ko": "흑사병",
+"en": "The Black Plague"
+},
+"str_quirk_name_thick_blooded": {
+"ko": "진한 혈액",
+"en": "Thick Blooded"
+},
+"str_quirk_name_thin_blooded": {
+"ko": "묽은 혈액",
+"en": "Thin Blooded"
+},
+"str_quirk_name_tone_deaf": {
+"ko": "음치",
+"en": "Tone Deaf"
+},
+"str_quirk_name_tough": {
+"ko": "강인함",
+"en": "Tough"
+},
+"str_quirk_name_tuckered_out": {
+"ko": "의지 박약",
+"en": "Tuckered Out"
+},
+"str_quirk_name_twilight_dreamer": {
+"ko": "황혼의 몽상가",
+"en": "Twilight Dreamer"
+},
+"str_quirk_name_unerring": {
+"ko": "정확한 조준",
+"en": "Unerring"
+},
+"str_quirk_name_unquiet_mind": {
+"ko": "정서 불안",
+"en": "Unquiet Mind"
+},
+"str_quirk_name_warren_explorer": {
+"ko": "사육장 탐험가",
+"en": "Warrens Explorer"
+},
+"str_quirk_name_warren_scrounger": {
+"ko": "사육장 약탈자",
+"en": "Warrens Scrounger"
+},
+"str_quirk_name_warrior_of_light": {
+"ko": "빛의 전사",
+"en": "Warrior of Light"
+},
+"str_quirk_name_weak_grip": {
+"ko": "약한 손아귀",
+"en": "Weak Grip"
+},
+"str_quirk_name_weald_adventurer": {
+"ko": "삼림지대 모험가",
+"en": "Weald Adventurer"
+},
+"str_quirk_name_weald_phobe": {
+"ko": "삼림지대 공포증",
+"en": "Weald Phobe"
+},
+"str_quirk_name_weald_tactician": {
+"ko": "삼림지대 전술가",
+"en": "Weald Tactician"
+},
+"str_quirk_name_winded": {
+"ko": "가쁜 숨",
+"en": "Winded"
+},
+"str_quirk_name_witness": {
+"ko": "목격자",
+"en": "Witness"
+},
+"str_quirk_name_zoophobia": {
+"ko": "동물공포증",
+"en": "Zoophobia"
+},
+"town_activity_name_bar": {
+"ko": "술집",
+"en": "Bar"
+},
+"town_activity_name_brothel": {
+"ko": "사창가",
+"en": "Brothel"
+},
+"town_activity_name_flagellation": {
+"ko": "고행실",
+"en": "Penance Hall"
+},
+"town_activity_name_gambling": {
+"ko": "도박장",
+"en": "Gambling Hall"
+},
+"town_activity_name_meditation": {
+"ko": "명상실",
+"en": "Cloister"
+},
+"town_activity_name_prayer": {
+"ko": "기도실",
+"en": "Transept"
+},
+"town_activity_name_treatment": {
+"ko": "치료소",
+"en": "Treatment Ward"
+},
+"town_name_abbey": {
+"ko": "수도원",
+"en": "Abbey"
+},
+"town_name_blacksmith": {
+"ko": "대장간",
+"en": "Blacksmith"
+},
+"town_name_camping_trainer": {
+"ko": "생존주의자 천막",
+"en": "Survivalist"
+},
+"town_name_guild": {
+"ko": "길드",
+"en": "Guild"
+},
+"town_name_nomad_wagon": {
+"ko": "유목민 마차",
+"en": "Nomad Wagon"
+},
+"town_name_sanitarium": {
+"ko": "요양원",
+"en": "Sanitarium"
+},
+"town_name_stage_coach": {
+"ko": "역마차",
+"en": "Stage Coach"
+},
+"town_name_tavern": {
+"ko": "여관",
+"en": "Tavern"
+},
+"upgrade_tree_name_abbey.flagellation": {
+"ko": "고행실",
+"en": "Penance Hall"
+},
+"upgrade_tree_name_abbey.meditation": {
+"ko": "명상실",
+"en": "Cloister"
+},
+"upgrade_tree_name_abbey.prayer": {
+"ko": "기도실",
+"en": "Transept"
+},
+"upgrade_tree_name_blacksmith.armour": {
+"ko": "갑옷 제조창",
+"en": "Armorsmithing"
+},
+"upgrade_tree_name_blacksmith.weapon": {
+"ko": "병기창",
+"en": "Weaponsmithing"
+},
+"upgrade_tree_name_guild.skill_levels": {
+"ko": "교관 숙련도",
+"en": "Instructor Mastery"
+},
+"upgrade_tree_name_sanitarium.disease_quirk_cost": {
+"ko": "의료 기구",
+"en": "Medical Devices"
+},
+"upgrade_tree_name_sanitarium.slots": {
+"ko": "병실",
+"en": "Patient Cells"
+},
+"upgrade_tree_name_stage_coach.upgraded_recruits": {
+"ko": "노련한 신병",
+"en": "Experienced Recruits"
+},
+"upgrade_tree_name_tavern.bar": {
+"ko": "술집",
+"en": "Bar"
+},
+"upgrade_tree_name_tavern.brothel": {
+"ko": "사창가",
+"en": "Brothel"
+},
+"upgrade_tree_name_tavern.gambling": {
+"ko": "도박장",
+"en": "Gambling"
+}
+}
