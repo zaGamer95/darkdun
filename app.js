@@ -19,6 +19,7 @@
     m: {},
     e: {},
     f: { cls: 'duelist', q: '' },
+    a: { cls: 'crusader', s: '', who: 'all' },
   };
   const STORE = 'dd1-notes-state-v1';
   function readStored() {
@@ -733,6 +734,35 @@
       state.f.q = state.f.q.split('|').filter((n) => n !== b.dataset.rm).join('|'); update();
     });
   })();
+  // ---------- Butcher's Circus (PvP) ----------
+  const AH = Object.fromEntries(D.circus.heroes.map((h) => [h.id, h]));
+  D.circus.trinkets.forEach((t) => { const h = AH[t.hero]; t._t = norm([t.name, t.ko, t.fx, h ? h.en + ' ' + h.ko : '공용 any hero'].join(' ')); });
+  const A_RES = ['기절 Stun', '이동 Move', '중독 Blight', '출혈 Bleed', '약화 Debuff', '죽음의 일격 Death Blow'];
+  function renderArena() {
+    const st = state.a;
+    if (!AH[st.cls]) st.cls = 'crusader';
+    if (!['all', 'shared'].includes(st.who) && !AH[st.who]) st.who = 'all';
+    const heroChips = D.circus.heroes.map((x) => [x.id, x.en, x.ko]);
+    chips($('#a-cls'), heroChips, st.cls, (v) => { st.cls = v; update(); });
+    const h = AH[st.cls];
+    const mod = (v) => (v === '-' ? '–' : (Number(v) > 0 ? '+' : '') + v + '%');
+    $('#a-hero').innerHTML = `<h4 class="a-name">${esc(h.ko)} <small>${esc(h.en)}</small></h4>
+      <p>${esc(h.role)}</p>
+      <div class="meta"><span class="tag">체력 HP ${h.hp}</span><span class="tag">회피 Dodge ${h.dodge}</span><span class="tag">방어 PROT ${h.prot}%</span><span class="tag">치명타 Crit ${h.crit}%</span><span class="tag">피해 DMG ${esc(h.dmg)}</span></div>
+      <div class="meta">${h.res.map((v, i) => `<span class="tag">${A_RES[i]} ${v}%</span>`).join('')}</div>
+      <div class="table-wrap"><table class="unlocks a-skills"><thead><tr><th>기술 Skill</th><th class="num">피해</th><th class="num">명중</th><th class="num">치명타</th><th>효과 Effect</th></tr></thead><tbody>
+      ${h.skills.map((k) => `<tr${k.dmg === '-' ? ' class="noatk"' : ''}><td><b>${esc(k.name)}</b><br><small>${k.base ? '본편: ' : ''}${esc(k.ko)}</small></td><td class="num" data-l="피해">${mod(k.dmg)}</td><td class="num" data-l="명중">${k.acc === '-' ? '–' : k.acc}</td><td class="num" data-l="치명타">${mod(k.crit)}</td><td>${esc(k.fx) || '추가 효과 없음'}</td></tr>`).join('')}
+      </tbody></table></div>`;
+    chips($('#a-who'), [['all', 'All', '전체'], ['shared', 'Any hero', '공용'], ...heroChips], st.who, (v) => { st.who = v; update(); });
+    const terms = norm(st.s).split(/\s+/).filter(Boolean);
+    const list = D.circus.trinkets.filter((t) => (st.who === 'all' || (st.who === 'shared' ? !t.hero : t.hero === st.who)) && terms.every((w) => t._t.includes(w)));
+    $('#a-count').textContent = `${list.length}개 장신구 (위신 단계 순)`;
+    $('#a-list').innerHTML = list.length ? list.map((t) => `<article class="card">
+        <h3>${esc(t.name)} <small>${esc(t.ko)}</small></h3>
+        <div class="meta"><span class="tag">위신 ${t.lv}단계</span><span class="tag">${t.hero ? esc(AH[t.hero].ko) + ' 전용' : '공용'}</span></div>
+        <ul>${t.fx.split('; ').map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
+      </article>`).join('') : '<p class="empty">결과가 없습니다. No matches.</p>';
+  }
   // ---------- wiring ----------
   function update() {
     document.querySelectorAll('.tabs button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === state.tab)));
@@ -744,6 +774,7 @@
     else if (state.tab === 'provisions') renderProvisions();
     else if (state.tab === 'trinkets') renderTrinkets();
     else if (state.tab === 'farmstead') renderMerc();
+    else if (state.tab === 'arena') renderArena();
     writeHash();
   }
   document.querySelector('.tabs').addEventListener('click', (e) => {
@@ -760,13 +791,15 @@
   $('#q-search').addEventListener('input', (e) => { state.q.s = e.target.value; update(); });
   $('#c-search').addEventListener('input', (e) => { state.c.s = e.target.value; update(); });
   $('#t-search').addEventListener('input', (e) => { state.t.s = e.target.value; update(); });
+  $('#a-search').addEventListener('input', (e) => { state.a.s = e.target.value; update(); });
 
   function load() {
     readHash();
-    if (!['quirks', 'jobs', 'recruit', 'curios', 'trinkets', 'provisions', 'hamlet', 'events', 'farmstead', 'quests', 'map'].includes(state.tab)) state.tab = 'quirks';
+    if (!['quirks', 'jobs', 'recruit', 'curios', 'trinkets', 'provisions', 'hamlet', 'events', 'farmstead', 'arena', 'quests', 'map'].includes(state.tab)) state.tab = 'quirks';
     $('#q-search').value = state.q.s;
     $('#c-search').value = state.c.s;
     $('#t-search').value = state.t.s;
+    $('#a-search').value = state.a.s;
     update();
   }
   // A tab link opened on an already-open page (address bar, bookmark) only changes the hash.

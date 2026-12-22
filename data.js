@@ -12874,6 +12874,2245 @@ null,
 "farmstead": "농장",
 "special": "특수/퀘스트"
 },
+"circus": {
+"heroes": [
+{
+"id": "crusader",
+"en": "Crusader",
+"ko": "성전사",
+"hp": 45,
+"dodge": 5,
+"prot": 15,
+"crit": 7,
+"dmg": "10-16",
+"res": [
+20,
+25,
+10,
+70,
+10,
+75
+],
+"role": "앞줄 탱커 겸 스트레스 회복 담당. 스트레스 파티를 상대하는 핵심 카드.",
+"skills": [
+{
+"name": "Smite",
+"ko": "강타",
+"base": null,
+"dmg": "0",
+"acc": "90",
+"crit": "8",
+"fx": ""
+},
+{
+"name": "Zealous Accusation",
+"ko": "광신적 고발",
+"base": null,
+"dmg": "-30",
+"acc": "90",
+"crit": "0",
+"fx": "스트레스 +20"
+},
+{
+"name": "Stunning Blow",
+"ko": "기절의 일격",
+"base": null,
+"dmg": "-50",
+"acc": "100",
+"crit": "4",
+"fx": "기절"
+},
+{
+"name": "Bulwark of Light",
+"ko": "신앙의 방패",
+"base": "Bulwark of Faith",
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "아군 전체 방어 +20% (전투 내내) · 전투당 1회"
+},
+{
+"name": "Rally to the Flame",
+"ko": "전투 치유",
+"base": "Battle Heal",
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "대상 약 4~6 회복, 자신 약 4 회복, 둘 다 약화 해제 · 혼자 남으면 사용 불가"
+},
+{
+"name": "Holy Lance",
+"ko": "성스러운 돌격",
+"base": null,
+"dmg": "0",
+"acc": "90",
+"crit": "10.5",
+"fx": "앞으로 1칸"
+},
+{
+"name": "Inspiring Cry",
+"ko": "격려의 함성",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "스트레스 -25, 공포 해제, 미덕 확률 +15% (5라운드)"
+}
+]
+},
+{
+"id": "highwayman",
+"en": "Highwayman",
+"ko": "노상강도",
+"hp": 36,
+"dodge": 15,
+"prot": 0,
+"crit": 9,
+"dmg": "7-14",
+"res": [
+20,
+25,
+30,
+30,
+30,
+75
+],
+"role": "반격과 단일 피해 담당. 복수(Vendetta)로 명중을 올린 뒤 싸움.",
+"skills": [
+{
+"name": "Wicked Slice",
+"ko": "사악한 칼질",
+"base": null,
+"dmg": "15",
+"acc": "90",
+"crit": "9",
+"fx": "죽음의 일격 확률 +20%"
+},
+{
+"name": "Pistol Shot",
+"ko": "권총 사격",
+"base": null,
+"dmg": "-15",
+"acc": "90",
+"crit": "11.5",
+"fx": "표식 대상에게 피해 +70%"
+},
+{
+"name": "Point Blank Shot",
+"ko": "영거리 사격",
+"base": null,
+"dmg": "50",
+"acc": "110",
+"crit": "9",
+"fx": "밀치기 1, 죽음의 일격 확률 +30%, 자신은 뒤로 1칸"
+},
+{
+"name": "Grapeshot Blast",
+"ko": "포도탄 발사",
+"base": null,
+"dmg": "-50",
+"acc": "80",
+"crit": "-5",
+"fx": "스트레스 +15"
+},
+{
+"name": "Vendetta",
+"ko": "추적탄",
+"base": "Tracking Shot",
+"dmg": "-80",
+"acc": "125",
+"crit": "1",
+"fx": "은신 무시, 대상 회피 -20. 자신 명중 +10·치명타 +8%·피해 +30% (전투 내내) · 전투당 1회"
+},
+{
+"name": "Duelist's Advance",
+"ko": "결투가의 진격",
+"base": null,
+"dmg": "-20",
+"acc": "100",
+"crit": "9",
+"fx": "앞으로 1칸, 반격 3라운드 (피해 -15%, 치명타 +5%, 기본 명중 85)"
+},
+{
+"name": "Open Vein",
+"ko": "정맥 절개",
+"base": null,
+"dmg": "-15",
+"acc": "100",
+"crit": "4",
+"fx": "출혈 4 × 3라운드"
+}
+]
+},
+{
+"id": "plague_doctor",
+"en": "Plague Doctor",
+"ko": "역병 의사",
+"hp": 31,
+"dodge": 5,
+"prot": 0,
+"crit": 6,
+"dmg": "6-11",
+"res": [
+20,
+5,
+70,
+10,
+35,
+75
+],
+"role": "중독과 스트레스를 같이 거는 뒷줄. 기절이 전부 사라져 본편보다 약해졌다는 평이 많음.",
+"skills": [
+{
+"name": "Noxious Blast",
+"ko": "유독기체 폭발",
+"base": null,
+"dmg": "-80",
+"acc": "95",
+"crit": "9",
+"fx": "중독 6 × 3라운드, 스트레스 +20"
+},
+{
+"name": "Plague Grenade",
+"ko": "역병 수류탄",
+"base": null,
+"dmg": "-90",
+"acc": "95",
+"crit": "4",
+"fx": "중독 5 × 3라운드, 스트레스 +8"
+},
+{
+"name": "Blinding Gas",
+"ko": "실명 기체",
+"base": null,
+"dmg": "-100",
+"acc": "95",
+"crit": "-",
+"fx": "스트레스 +25, 명중 -20"
+},
+{
+"name": "Incision",
+"ko": "절개",
+"base": null,
+"dmg": "0",
+"acc": "85",
+"crit": "9",
+"fx": "출혈 4 × 3라운드"
+},
+{
+"name": "Battlefield Medicine",
+"ko": "야전 의술",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "3 회복, 중독·출혈 해제"
+},
+{
+"name": "Emboldening Vapours",
+"ko": "강화 작용제",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "피해 +25%, 명중 +10 (전투 내내) · 전투당 2회"
+},
+{
+"name": "Disorienting Blast",
+"ko": "혼란 기체 폭발",
+"base": null,
+"dmg": "-100",
+"acc": "95",
+"crit": "-",
+"fx": "스트레스 +30, 위치 섞기, 멍해짐 1라운드, 적 시체 제거"
+}
+]
+},
+{
+"id": "vestal",
+"en": "Vestal",
+"ko": "성녀",
+"hp": 37,
+"dodge": 5,
+"prot": 0,
+"crit": 5,
+"dmg": "7-12",
+"res": [
+25,
+20,
+40,
+40,
+10,
+75
+],
+"role": "회복량이 가장 안정적인 힐러. 이리 오너라 같은 끌기에 앞줄로 나오면 약해짐.",
+"skills": [
+{
+"name": "Mace Bash",
+"ko": "철퇴 후려치기",
+"base": null,
+"dmg": "0",
+"acc": "90",
+"crit": "4",
+"fx": "멍해짐"
+},
+{
+"name": "Judgement",
+"ko": "심판",
+"base": null,
+"dmg": "-25",
+"acc": "90",
+"crit": "9",
+"fx": "자신 5 회복"
+},
+{
+"name": "Dazzling Light",
+"ko": "눈부신 광채",
+"base": null,
+"dmg": "-75",
+"acc": "100",
+"crit": "9",
+"fx": "기절, 스트레스 +8"
+},
+{
+"name": "Illumination",
+"ko": "광휘",
+"base": null,
+"dmg": "-75",
+"acc": "100",
+"crit": "-",
+"fx": "은신 해제, 회피 -30, 스트레스 +10"
+},
+{
+"name": "Hand of Light",
+"ko": "빛의 손길",
+"base": null,
+"dmg": "-30",
+"acc": "90",
+"crit": "5",
+"fx": "자신의 근접 기술에 명중 +10·피해 +35%·죽음의 일격 확률 +15% (4라운드)"
+},
+{
+"name": "Divine Grace",
+"ko": "신성한 은총",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "11~14 회복, 공포 해제"
+},
+{
+"name": "Divine Comfort",
+"ko": "신성한 위무",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "4~5 회복"
+}
+]
+},
+{
+"id": "hellion",
+"en": "Hellion",
+"ko": "야만인",
+"hp": 39,
+"dodge": 10,
+"prot": 0,
+"crit": 9,
+"dmg": "8-17",
+"res": [
+55,
+15,
+10,
+10,
+50,
+75
+],
+"role": "함성이 스트레스 공격으로 바뀜. 돌파와 출혈은 쓰면 자신이 멍해짐.",
+"skills": [
+{
+"name": "Wicked Hack",
+"ko": "사악한 난도질",
+"base": null,
+"dmg": "0",
+"acc": "90",
+"crit": "8",
+"fx": "죽음의 일격 확률 +30%"
+},
+{
+"name": "Iron Swan",
+"ko": "강철의 추모곡",
+"base": null,
+"dmg": "0",
+"acc": "90",
+"crit": "7",
+"fx": "죽음의 일격 확률 +40%"
+},
+{
+"name": "Terrifying YAWP!",
+"ko": "야만스러운 함성!",
+"base": "Barbaric YAWP!",
+"dmg": "-100",
+"acc": "110",
+"crit": "-",
+"fx": "스트레스 +20, 명중 -15"
+},
+{
+"name": "If It Bleeds",
+"ko": "유혈사태",
+"base": null,
+"dmg": "-35",
+"acc": "80",
+"crit": "4",
+"fx": "출혈 4 × 3라운드"
+},
+{
+"name": "Breakthrough",
+"ko": "돌파",
+"base": null,
+"dmg": "-50",
+"acc": "90",
+"crit": "3",
+"fx": "앞으로 1칸, 자신 피해 -10%·멍해짐 1라운드"
+},
+{
+"name": "Bleed Out",
+"ko": "출혈",
+"base": null,
+"dmg": "20",
+"acc": "80",
+"crit": "10",
+"fx": "출혈 5 × 3라운드, 죽음의 일격 저항 -20%. 자신 피해 -20%·멍해짐 1라운드"
+},
+{
+"name": "Adrenaline Rush",
+"ko": "아드레날린 분출",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "4 회복, 중독·출혈·약화 해제, 명중 +10, 피해 +30% · 전투당 4회"
+}
+]
+},
+{
+"id": "grave_robber",
+"en": "Grave Robber",
+"ko": "도굴꾼",
+"hp": 30,
+"dodge": 20,
+"prot": 0,
+"crit": 10,
+"dmg": "8-13",
+"res": [
+5,
+15,
+60,
+25,
+25,
+75
+],
+"role": "돌진 마무리와 단일 스트레스(+30)를 다 가진 직업. 은신과 회피로 버팀.",
+"skills": [
+{
+"name": "Pick to the Face",
+"ko": "얼굴 찍기",
+"base": null,
+"dmg": "0",
+"acc": "100",
+"crit": "5",
+"fx": "방어 관통"
+},
+{
+"name": "Lunge",
+"ko": "돌진",
+"base": null,
+"dmg": "40",
+"acc": "110",
+"crit": "12",
+"fx": "죽음의 일격 확률 +20%, 앞으로 2칸"
+},
+{
+"name": "Flashing Daggers",
+"ko": "번뜩이는 비도",
+"base": null,
+"dmg": "-20",
+"acc": "100",
+"crit": "-1",
+"fx": "여러 명 공격, 출혈 저항 -33%"
+},
+{
+"name": "Shadow Fade",
+"ko": "그림자 은신",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "뒤로 2칸, 은신 2라운드. 은신 중 피해 +100%·치명타 +8%·주는 스트레스 +50%·죽음의 일격 확률 +20% · 전투당 3회"
+},
+{
+"name": "Thrown Dagger",
+"ko": "단검 투척",
+"base": null,
+"dmg": "0",
+"acc": "120",
+"crit": "12",
+"fx": "표식 대상에게 피해 +60%"
+},
+{
+"name": "Panic Darts",
+"ko": "맹독 다트",
+"base": "Poison Darts",
+"dmg": "-60",
+"acc": "95",
+"crit": "11.5",
+"fx": "중독 4 × 4라운드, 스트레스 +30"
+},
+{
+"name": "Toxin Trickery",
+"ko": "극약처방",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "중독·출혈·약화 해제, 회피 +15 (전투 내내) · 전투당 1회"
+}
+]
+},
+{
+"id": "man_at_arms",
+"en": "Man-at-Arms",
+"ko": "중보병",
+"hp": 43,
+"dodge": 5,
+"prot": 10,
+"crit": 6,
+"dmg": "6-13",
+"res": [
+70,
+25,
+5,
+35,
+10,
+75
+],
+"role": "포효로 적 전체에 스트레스와 피해 감소. 보호·반격·버프까지 되는 만능 전략가.",
+"skills": [
+{
+"name": "Crush",
+"ko": "분쇄",
+"base": null,
+"dmg": "0",
+"acc": "90",
+"crit": "9",
+"fx": "방어 -10%"
+},
+{
+"name": "Rampart",
+"ko": "성채의 일격",
+"base": null,
+"dmg": "-60",
+"acc": "110",
+"crit": "9",
+"fx": "밀치기 1, 멍해짐 1라운드, 앞으로 1칸"
+},
+{
+"name": "Bellow",
+"ko": "포효",
+"base": null,
+"dmg": "-100",
+"acc": "100",
+"crit": "-",
+"fx": "적 전체 스트레스 +12, 피해 -20%"
+},
+{
+"name": "Defender",
+"ko": "수호자",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "아군 보호 3라운드. 대상 방어 +30%·출혈/중독 저항 +50%, 자신 방어 +30%"
+},
+{
+"name": "Retribution",
+"ko": "응징",
+"base": null,
+"dmg": "-75",
+"acc": "90",
+"crit": "6.5",
+"fx": "반격 3라운드 (피해 -20%, 치명타 +4%)"
+},
+{
+"name": "Command",
+"ko": "지휘",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "명중 +20, 치명타 +4%, 보호받는 중이면 피해 +25%"
+},
+{
+"name": "Bolster",
+"ko": "고양",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "회피 +10, 받는 스트레스 -15% (전투 내내) · 전투당 1회"
+}
+]
+},
+{
+"id": "occultist",
+"en": "Occultist",
+"ko": "신비학자",
+"hp": 29,
+"dodge": 15,
+"prot": 0,
+"crit": 10,
+"dmg": "6-11",
+"res": [
+10,
+5,
+30,
+15,
+70,
+75
+],
+"role": "스트레스 +30짜리 저주 두 개와 끌기. 회복은 0~24로 도박.",
+"skills": [
+{
+"name": "Sacrificial Stab",
+"ko": "제물 암습",
+"base": null,
+"dmg": "0",
+"acc": "85",
+"crit": "13",
+"fx": "붕괴한 대상에게 죽음의 일격 확률 +40%"
+},
+{
+"name": "Abyssal Artillery",
+"ko": "심연의 포격",
+"base": null,
+"dmg": "-33",
+"acc": "90",
+"crit": "4",
+"fx": "스트레스 +8, 공포 8"
+},
+{
+"name": "Weakening Curse",
+"ko": "약화 저주",
+"base": null,
+"dmg": "-75",
+"acc": "110",
+"crit": "9",
+"fx": "피해 -20%, 방어 -20%, 스트레스 +30"
+},
+{
+"name": "Wyrd Reconstruction",
+"ko": "기괴한 재구축",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "0~24 회복, 출혈 3 × 3라운드 (기본 확률 50%)"
+},
+{
+"name": "Vulnerability Hex",
+"ko": "취약화 주술",
+"base": null,
+"dmg": "-90",
+"acc": "110",
+"crit": "9",
+"fx": "표식 3라운드, 회피 -20, 스트레스 +30"
+},
+{
+"name": "Stygian Embrace",
+"ko": "칠흑의 포옹",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "1~2 회복, 은신 2라운드, 은신 중 주는 스트레스 +50% · 전투당 3회"
+},
+{
+"name": "Daemon's Pull",
+"ko": "악마의 아귀팔",
+"base": null,
+"dmg": "-50",
+"acc": "120",
+"crit": "9",
+"fx": "끌기 2, 공포 10, 적 시체 제거"
+}
+]
+},
+{
+"id": "leper",
+"en": "Leper",
+"ko": "나병환자",
+"hp": 48,
+"dodge": 0,
+"prot": 10,
+"crit": 5,
+"dmg": "13-24",
+"res": [
+50,
+60,
+25,
+15,
+5,
+75
+],
+"role": "체력과 피해는 최고, 명중은 최하. 명중 버프가 있어야 제값을 함.",
+"skills": [
+{
+"name": "Chop",
+"ko": "토막치기",
+"base": null,
+"dmg": "0",
+"acc": "80",
+"crit": "7",
+"fx": ""
+},
+{
+"name": "Hew",
+"ko": "가르기",
+"base": null,
+"dmg": "-40",
+"acc": "80",
+"crit": "0",
+"fx": "여러 명 공격"
+},
+{
+"name": "Purge",
+"ko": "축출",
+"base": null,
+"dmg": "-40",
+"acc": "110",
+"crit": "4",
+"fx": "밀치기 3, 시체 제거, 자신 명중 +10 (4라운드)"
+},
+{
+"name": "Revenge",
+"ko": "복수",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "명중 +15·피해 +35%·치명타 +11%, 대신 회피 -10·받는 피해 +15% (전투 내내) · 전투당 1회"
+},
+{
+"name": "Withstand",
+"ko": "인내",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "방어 +30%, 중독·출혈·약화 저항 +30% (전투 내내) · 전투당 1회"
+},
+{
+"name": "Solemnity",
+"ko": "평온",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "자신 22 회복, 스트레스 -15 · 전투당 2회"
+},
+{
+"name": "Intimidate",
+"ko": "위협",
+"base": null,
+"dmg": "-80",
+"acc": "110",
+"crit": "-",
+"fx": "은신 해제, 피해 -33%, 스트레스 +25"
+}
+]
+},
+{
+"id": "flagellant",
+"en": "Flagellant",
+"ko": "고행자",
+"hp": 36,
+"dodge": 0,
+"prot": 0,
+"crit": 6,
+"dmg": "4-9",
+"res": [
+55,
+40,
+15,
+5,
+25,
+80
+],
+"role": "출혈을 퍼뜨리는 담당. 체력 40% 미만에서 쓰는 큰 회복이 두 개.",
+"skills": [
+{
+"name": "Punish",
+"ko": "처벌",
+"base": null,
+"dmg": "0",
+"acc": "100",
+"crit": "9",
+"fx": "출혈 6 × 3라운드, 스트레스 +12"
+},
+{
+"name": "Rain of Sorrows",
+"ko": "슬픔의 비",
+"base": null,
+"dmg": "-67",
+"acc": "95",
+"crit": "6",
+"fx": "여러 명 출혈 4 × 3라운드, 스트레스 +12"
+},
+{
+"name": "Exsanguinate",
+"ko": "방혈",
+"base": null,
+"dmg": "0",
+"acc": "85",
+"crit": "7",
+"fx": "출혈 9 × 3라운드. 자신 최대 체력 50% 회복·회복 기술 -50%·멍해짐 1라운드 · 체력 40% 미만, 전투당 3회"
+},
+{
+"name": "Reclaim",
+"ko": "재기",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "대상 라운드당 6 회복 × 3라운드, 자신은 출혈 5 × 3라운드"
+},
+{
+"name": "Redeem",
+"ko": "구제",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "대상 43%·자신 50% 최대 체력 회복, 회복 기술 -50%·멍해짐 1라운드 · 체력 40% 미만, 전투당 2회"
+},
+{
+"name": "Endure",
+"ko": "인내",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "대상 스트레스 -30, 자신 스트레스 +20"
+},
+{
+"name": "Suffer",
+"ko": "고통",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "대상의 표식·중독·출혈을 자신이 가져옴. 받는 스트레스 -40%, 죽음의 일격 저항 +10% (4라운드)"
+}
+]
+},
+{
+"id": "arbalest",
+"en": "Arbalest",
+"ko": "석궁사수",
+"hp": 38,
+"dodge": 5,
+"prot": 5,
+"crit": 10,
+"dmg": "8-14",
+"res": [
+10,
+50,
+10,
+45,
+10,
+75
+],
+"role": "표식 파티의 주포이자 보조 힐러. 신호탄이 아군 전체의 기절·멍해짐을 풀어 줌.",
+"skills": [
+{
+"name": "Sniper Shot",
+"ko": "저격",
+"base": null,
+"dmg": "25",
+"acc": "110",
+"crit": "9",
+"fx": "표식 대상에게 피해 +50%·치명타 +13%·죽음의 일격 확률 +30%"
+},
+{
+"name": "Suppressing Fire",
+"ko": "제압 사격",
+"base": null,
+"dmg": "-80",
+"acc": "110",
+"crit": "-6",
+"fx": "스트레스 +12, 대상이 받는 스트레스 +25%·주는 스트레스 -25%"
+},
+{
+"name": "Sniper's Mark",
+"ko": "저격수의 표식",
+"base": null,
+"dmg": "-100",
+"acc": "130",
+"crit": "-",
+"fx": "표식 3라운드, 회피 -30"
+},
+{
+"name": "Bola",
+"ko": "사냥돌 발사",
+"base": null,
+"dmg": "-50",
+"acc": "110",
+"crit": "6",
+"fx": "밀치기 1 (기본 확률 85%), 자신은 뒤로 1칸"
+},
+{
+"name": "Blindfire",
+"ko": "무차별 사격",
+"base": null,
+"dmg": "-10",
+"acc": "80",
+"crit": "4",
+"fx": "무작위 대상, 은신 무시"
+},
+{
+"name": "Battlefield Bandage",
+"ko": "야전 붕대질",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "7~9 회복, 출혈 해제"
+},
+{
+"name": "Illuminating Flare",
+"ko": "결집 신호탄",
+"base": "Rallying Flare",
+"dmg": "-100",
+"acc": "110",
+"crit": "-",
+"fx": "은신 해제. 아군 전체의 기절·멍해짐·표식·약화 해제"
+}
+]
+},
+{
+"id": "bounty_hunter",
+"en": "Bounty Hunter",
+"ko": "현상금 사냥꾼",
+"hp": 38,
+"dodge": 10,
+"prot": 0,
+"crit": 8,
+"dmg": "7-14",
+"res": [
+50,
+35,
+10,
+35,
+10,
+75
+],
+"role": "끌기·표식·마무리를 혼자 다 하는 직업. 어느 파티에나 무난.",
+"skills": [
+{
+"name": "Collect Bounty",
+"ko": "현상금 수거",
+"base": null,
+"dmg": "0",
+"acc": "90",
+"crit": "11",
+"fx": "표식 대상에게 피해 +90%"
+},
+{
+"name": "Mark for Death",
+"ko": "죽음의 표식",
+"base": null,
+"dmg": "-100",
+"acc": "130",
+"crit": "-",
+"fx": "표식 4라운드, 죽음의 일격 저항 -30%"
+},
+{
+"name": "Come Hither",
+"ko": "이리 오너라",
+"base": null,
+"dmg": "-80",
+"acc": "120",
+"crit": "4",
+"fx": "표식 2라운드, 끌기 2"
+},
+{
+"name": "Uppercut",
+"ko": "어퍼컷",
+"base": null,
+"dmg": "-67",
+"acc": "110",
+"crit": "4",
+"fx": "밀치기 2, 멍해짐 1라운드"
+},
+{
+"name": "Flashbang",
+"ko": "섬광탄",
+"base": null,
+"dmg": "-100",
+"acc": "110",
+"crit": "-",
+"fx": "회피 -25, 위치 섞기"
+},
+{
+"name": "Finish Him",
+"ko": "끝장내기",
+"base": null,
+"dmg": "0",
+"acc": "90",
+"crit": "9",
+"fx": "기절 대상 피해 +60%, 멍해진 대상 피해 +30%, 죽음의 일격 확률 +50%"
+},
+{
+"name": "Caltrops",
+"ko": "마름쇠",
+"base": null,
+"dmg": "-90",
+"acc": "200",
+"crit": "9",
+"fx": "출혈 2 × 25라운드, 받는 스트레스 +5% · 전투당 1회"
+}
+]
+},
+{
+"id": "abomination",
+"en": "Abomination",
+"ko": "괴인",
+"hp": 37,
+"dodge": 5,
+"prot": 0,
+"crit": 6,
+"dmg": "9-17",
+"res": [
+25,
+25,
+60,
+15,
+10,
+75
+],
+"role": "변신할 때 적 전체에 공포. 본편과 달리 아군 스트레스 부담이 없음.",
+"skills": [
+{
+"name": "Transform",
+"ko": "변신",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "야수로: 적 전체 공포 8 × 3라운드, 자신 피해 +25%·이동 저항 +40%. 인간으로: 자신 멍해짐 1라운드 · 방향마다 전투당 2회"
+},
+{
+"name": "Manacles",
+"ko": "사슬질",
+"base": null,
+"dmg": "-60",
+"acc": "110",
+"crit": "5",
+"fx": "기절"
+},
+{
+"name": "Beast's Bile",
+"ko": "아수의 담즙",
+"base": null,
+"dmg": "-90",
+"acc": "95",
+"crit": "6",
+"fx": "중독 3 × 3라운드, 자신 스트레스 +12, 반격 2라운드 (중독 2 × 3라운드)"
+},
+{
+"name": "Absolution",
+"ko": "참회",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "자신 13 회복, 스트레스 -25 · 전투당 2회"
+},
+{
+"name": "Rake",
+"ko": "할퀴기",
+"base": null,
+"dmg": "-50",
+"acc": "100",
+"crit": "1",
+"fx": "(야수) 자신 피해 +25% (4라운드)"
+},
+{
+"name": "Rage",
+"ko": "분노",
+"base": null,
+"dmg": "0",
+"acc": "90",
+"crit": "11.5",
+"fx": "(야수)"
+},
+{
+"name": "Slam",
+"ko": "박치기",
+"base": null,
+"dmg": "-25",
+"acc": "100",
+"crit": "5",
+"fx": "(야수) 보호 무시·해제, 2라운드 동안 보호 불가, 밀치기 2, 앞으로 1칸"
+}
+]
+},
+{
+"id": "antiquarian",
+"en": "Antiquarian",
+"ko": "유물수집상",
+"hp": 29,
+"dodge": 15,
+"prot": 0,
+"crit": 5,
+"dmg": "6-11",
+"res": [
+10,
+20,
+45,
+10,
+45,
+75
+],
+"role": "본편과 달리 강한 지원가. 적 전체 중독과 아군 전체 지속 회복을 가짐.",
+"skills": [
+{
+"name": "Nervous Stab",
+"ko": "서툰 칼질",
+"base": null,
+"dmg": "0",
+"acc": "90",
+"crit": "7",
+"fx": ""
+},
+{
+"name": "Festering Vapours",
+"ko": "부패의 연막",
+"base": null,
+"dmg": "-80",
+"acc": "90",
+"crit": "4",
+"fx": "적 전체 중독 2 × 3라운드, 스트레스 +8"
+},
+{
+"name": "Take Cover",
+"ko": "엎드려!",
+"base": "Get Down!",
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "뒤로 2칸, 은신 2라운드, 죽음의 일격 저항 +20% · 전투당 3회"
+},
+{
+"name": "Flashpowder",
+"ko": "섬광 가루",
+"base": null,
+"dmg": "-100",
+"acc": "110",
+"crit": "-",
+"fx": "명중 -15, 은신 해제, 스트레스 +20"
+},
+{
+"name": "Rejuvenating Vapours",
+"ko": "강화의 연막",
+"base": "Fortifying Vapours",
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "아군 전체 라운드당 3 회복 × 3라운드"
+},
+{
+"name": "Invigorating Vapours",
+"ko": "고양의 연막",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "회피 +10"
+},
+{
+"name": "Protect Me",
+"ko": "동료 방패",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "아군이 자신을 보호하게 함 (2라운드). 회피 +10, 방어 +20% · 전투당 3회"
+}
+]
+},
+{
+"id": "houndmaster",
+"en": "Houndmaster",
+"ko": "조련사",
+"hp": 31,
+"dodge": 15,
+"prot": 0,
+"crit": 8,
+"dmg": "6-12",
+"res": [
+40,
+25,
+20,
+5,
+45,
+75
+],
+"role": "사냥개 습격으로 스트레스와 출혈을 같이 퍼뜨림. 경비견은 스트레스까지 막아 줌.",
+"skills": [
+{
+"name": "Hound's Rush",
+"ko": "사냥개 돌진",
+"base": null,
+"dmg": "0",
+"acc": "90",
+"crit": "9",
+"fx": "출혈 2 × 3라운드, 표식 대상에게 피해 +100%"
+},
+{
+"name": "Hound's Harry",
+"ko": "사냥개 습격",
+"base": null,
+"dmg": "-80",
+"acc": "85",
+"crit": "-1",
+"fx": "출혈 2 × 3라운드, 스트레스 +12"
+},
+{
+"name": "Target Whistle",
+"ko": "목표물 지정",
+"base": null,
+"dmg": "-100",
+"acc": "120",
+"crit": "-",
+"fx": "표식 3라운드, 방어 -30%"
+},
+{
+"name": "Cry Havoc",
+"ko": "위험 경보",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "스트레스 -15 (기본 확률 88%)"
+},
+{
+"name": "Guard Dog",
+"ko": "경비견",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "아군 보호 3라운드. 보호 중 받는 스트레스 -70%·약화 저항 +50%, 회피 +20"
+},
+{
+"name": "Lick Wounds",
+"ko": "상처 핥기",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "자신 5 회복 후 라운드당 4 회복 × 3라운드 · 전투당 2회"
+},
+{
+"name": "Blackjack",
+"ko": "둔기 강타",
+"base": null,
+"dmg": "-65",
+"acc": "110",
+"crit": "9",
+"fx": "기절"
+}
+]
+},
+{
+"id": "jester",
+"en": "Jester",
+"ko": "광대",
+"hp": 30,
+"dodge": 25,
+"prot": 0,
+"crit": 8,
+"dmg": "6-11",
+"res": [
+5,
+10,
+30,
+25,
+55,
+75
+],
+"role": "대단원은 죽음의 문턱 판정 없이 바로 죽일 수 있음. 준비 기술을 쌓고 한 방.",
+"skills": [
+{
+"name": "Dirk Stab",
+"ko": "단검 찌르기",
+"base": null,
+"dmg": "0",
+"acc": "90",
+"crit": "9",
+"fx": "보호 무시, 죽음의 일격 확률 +10%, 앞으로 1칸, 대단원 피해 +40%"
+},
+{
+"name": "Harvest",
+"ko": "수확의 낫질",
+"base": null,
+"dmg": "-50",
+"acc": "85",
+"crit": "4",
+"fx": "출혈 4 × 3라운드, 대단원 피해 +40%"
+},
+{
+"name": "Finale",
+"ko": "대단원",
+"base": null,
+"dmg": "0",
+"acc": "150",
+"crit": "9",
+"fx": "죽음의 문턱 무시. 뒤로 3칸, 자신 회피 -25·받는 스트레스 +100% (전투 내내)·멍해짐 3라운드 · 전투당 1회"
+},
+{
+"name": "Solo",
+"ko": "독주",
+"base": null,
+"dmg": "-100",
+"acc": "130",
+"crit": "-",
+"fx": "스트레스 +12, 앞으로 3칸, 자신에게 표식, 회피 +15, 대단원 피해 +40%·치명타 +8% · 전투당 4회"
+},
+{
+"name": "Mortal Wound",
+"ko": "저며내기",
+"base": "Slice Off",
+"dmg": "-33",
+"acc": "110",
+"crit": "12",
+"fx": "죽음의 일격 저항 -20%, 대단원 피해 +40%"
+},
+{
+"name": "Battle Ballad",
+"ko": "전투의 발라드",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "명중 +20 (전투 내내), 대단원 피해 +40%·치명타 +8% · 전투당 1회"
+},
+{
+"name": "Inspiring Tune",
+"ko": "격려의 선율",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "스트레스 -30, 받는 스트레스 -20%, 대단원 피해 +40%·치명타 +8%"
+}
+]
+},
+{
+"id": "musketeer",
+"en": "Musketeer",
+"ko": "총사",
+"hp": 39,
+"dodge": 5,
+"prot": 0,
+"crit": 10,
+"dmg": "8-14",
+"res": [
+10,
+50,
+20,
+35,
+10,
+75
+],
+"role": "석궁사수와 비슷한 표식 저격수. 아군 전체 스트레스 회복이 있어 지원도 가능.",
+"skills": [
+{
+"name": "Aimed Shot",
+"ko": "조준사격",
+"base": null,
+"dmg": "25",
+"acc": "110",
+"crit": "9",
+"fx": "표식 대상에게 피해 +50%·치명타 +13%·죽음의 일격 확률 +30%"
+},
+{
+"name": "Smokescreen",
+"ko": "연막탄",
+"base": null,
+"dmg": "-80",
+"acc": "110",
+"crit": "-6",
+"fx": "스트레스 +12, 명중 -20, 치명타 -20% (2라운드)"
+},
+{
+"name": "Call the Shot",
+"ko": "신호탄",
+"base": null,
+"dmg": "-100",
+"acc": "130",
+"crit": "-",
+"fx": "표식 3라운드, 회피 -30 (2라운드)"
+},
+{
+"name": "Buckshot",
+"ko": "산탄",
+"base": null,
+"dmg": "-50",
+"acc": "110",
+"crit": "6",
+"fx": "밀치기 1 (기본 확률 85%), 자신은 뒤로 이동"
+},
+{
+"name": "Quickdraw",
+"ko": "권총사격",
+"base": "Sidearm",
+"dmg": "-10",
+"acc": "80",
+"crit": "4",
+"fx": "무작위 대상, 가장 먼저 행동하면 피해 +30%"
+},
+{
+"name": "Patch Up",
+"ko": "응급처치",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "7~9 회복, 받는 회복 +25%"
+},
+{
+"name": "Ranging Shot",
+"ko": "스키트 사격",
+"base": "Skeet Shot",
+"dmg": "-100",
+"acc": "110",
+"crit": "-",
+"fx": "은신 해제. 아군 전체 스트레스 -12 (확률 85%), 명중 +10, 받는 스트레스 -10%"
+}
+]
+},
+{
+"id": "shieldbreaker",
+"en": "Shieldbreaker",
+"ko": "방패 파괴자",
+"hp": 30,
+"dodge": 20,
+"prot": 0,
+"crit": 10,
+"dmg": "8-15",
+"res": [
+10,
+35,
+10,
+35,
+30,
+75
+],
+"role": "보호를 깨고 대상을 끌어내는 담당. 중독과 막기도 있음.",
+"skills": [
+{
+"name": "Pierce",
+"ko": "찌르기",
+"base": null,
+"dmg": "-10",
+"acc": "100",
+"crit": "9",
+"fx": "방어 관통, 앞으로 1칸"
+},
+{
+"name": "Puncture",
+"ko": "구멍내기",
+"base": null,
+"dmg": "-50",
+"acc": "120",
+"crit": "0",
+"fx": "보호 무시·해제, 2라운드 동안 보호 불가, 끌기 2, 앞으로 1칸"
+},
+{
+"name": "Adder's Kiss",
+"ko": "살모사의 입맞춤",
+"base": null,
+"dmg": "-20",
+"acc": "85",
+"crit": "9",
+"fx": "중독 5 × 5라운드, 뒤로 1칸"
+},
+{
+"name": "Impale",
+"ko": "꿰뚫기",
+"base": null,
+"dmg": "-70",
+"acc": "90",
+"crit": "-2",
+"fx": "중독 2 × 3라운드, 뒤로 1칸"
+},
+{
+"name": "Expose",
+"ko": "노출",
+"base": null,
+"dmg": "-40",
+"acc": "100",
+"crit": "6.5",
+"fx": "은신 해제, 치명타 받을 확률 +20%, 스트레스 +20, 뒤로 1칸"
+},
+{
+"name": "Captivate",
+"ko": "휘감기",
+"base": null,
+"dmg": "-30",
+"acc": "80",
+"crit": "8",
+"fx": "중독 4 × 4라운드, 멍해짐 1라운드"
+},
+{
+"name": "Serpent Sway",
+"ko": "뱀의 형상",
+"base": null,
+"dmg": "-",
+"acc": "-",
+"crit": "-",
+"fx": "앞으로 1칸, 막기 2회, 회피 +15 · 전투당 2회"
+}
+]
+}
+],
+"trinkets": [
+{
+"name": "Rancid Cure All",
+"ko": "변질된 만병통치약",
+"lv": 1,
+"hero": null,
+"fx": "+40% Blight Resist; +40% Bleed Resist; +30% Debuff Resist"
+},
+{
+"name": "Jagged Chopper",
+"ko": "깨진 이빨",
+"lv": 2,
+"hero": null,
+"fx": "+15% DMG Melee Skills; +3% CRIT"
+},
+{
+"name": "Gladiator's Mask",
+"ko": "검투사의 가면",
+"lv": 2,
+"hero": "leper",
+"fx": "+15% DMG; +3% CRIT"
+},
+{
+"name": "Nepenthe",
+"ko": "진통제",
+"lv": 3,
+"hero": null,
+"fx": "-15% Stress; +25% Virtue Chance; +15% Debuff Resist"
+},
+{
+"name": "Bloodstained Gambeson",
+"ko": "피로 물든 누빔옷",
+"lv": 4,
+"hero": null,
+"fx": "+8 MAX HP; +4% Death Blow Resist"
+},
+{
+"name": "Volatile Concoction",
+"ko": "불안정한 혼합물",
+"lv": 4,
+"hero": "plague_doctor",
+"fx": "+20% Blight Skill Chance; +15 ACC"
+},
+{
+"name": "Numbing Incense",
+"ko": "마비 향료",
+"lv": 5,
+"hero": null,
+"fx": "-35% Stress; +20% Stun Resist; -4 DODGE"
+},
+{
+"name": "Eagle Eye Talisman",
+"ko": "매의 눈 부적",
+"lv": 6,
+"hero": null,
+"fx": "+10% DMG; +10 ACC"
+},
+{
+"name": "Razor Pin",
+"ko": "면도날 머리띠",
+"lv": 6,
+"hero": "hellion",
+"fx": "+10 ACC; +20% Bleed Skill Chance"
+},
+{
+"name": "Brass Bugle",
+"ko": "놋쇠 나팔",
+"lv": 7,
+"hero": null,
+"fx": "+50% Stress Skills"
+},
+{
+"name": "Carnival Masque",
+"ko": "카니발 마스크",
+"lv": 8,
+"hero": null,
+"fx": "+20% Stress Dealt; +4 ACC"
+},
+{
+"name": "Black Diamond Mirror",
+"ko": "검은 금강석 거울",
+"lv": 8,
+"hero": "antiquarian",
+"fx": "+15% MAX HP; +15 DODGE; +10% Stress"
+},
+{
+"name": "Spiked Bat",
+"ko": "가시 방망이",
+"lv": 9,
+"hero": null,
+"fx": "+10% DMG; +20% Bleed Skill Chance"
+},
+{
+"name": "Silver Syringe",
+"ko": "은빛 주사기",
+"lv": 10,
+"hero": null,
+"fx": "+35% Healing Skills"
+},
+{
+"name": "Insignia of Rank",
+"ko": "전열 휘장",
+"lv": 10,
+"hero": "man_at_arms",
+"fx": "+12 ACC; +3% CRIT; +20% Debuff Skill Chance; On Attack Crit: Party +8 ACC"
+},
+{
+"name": "Pitfighter's Helm",
+"ko": "투사의 투구",
+"lv": 11,
+"hero": null,
+"fx": "+20% PROT; +10% Stress Dealt"
+},
+{
+"name": "Brass Knuckles",
+"ko": "놋쇠 너클",
+"lv": 12,
+"hero": null,
+"fx": "+10% DMG; +20% Stun/Daze Skill Chance"
+},
+{
+"name": "Attack Whistle",
+"ko": "공격용 호각",
+"lv": 12,
+"hero": "houndmaster",
+"fx": "+20% Bleed Skill Chance; +12 ACC"
+},
+{
+"name": "Crimson Hook",
+"ko": "진홍 갈고리",
+"lv": 13,
+"hero": null,
+"fx": "+25% Stress Dealt vs Bleeding; +15% Bleed Skill Chance; +3% CRIT"
+},
+{
+"name": "Treated Bandage",
+"ko": "사용한 붕대",
+"lv": 14,
+"hero": null,
+"fx": "+30% Healing Received; +15% Bleed Resist; +15% Blight Resist"
+},
+{
+"name": "Reaper Shroud",
+"ko": "사신의 수의",
+"lv": 14,
+"hero": "jester",
+"fx": "+15% DMG; +3% CRIT; +20 ACC vs HP below 35%"
+},
+{
+"name": "Hunter's Charm",
+"ko": "사냥꾼의 부적",
+"lv": 15,
+"hero": null,
+"fx": "+15% DMG; +4 ACC"
+},
+{
+"name": "Ankh of Life",
+"ko": "생명의 앙크",
+"lv": 16,
+"hero": null,
+"fx": "+8% Death Blow Resist; +10 DODGE at Death's Door"
+},
+{
+"name": "Well Balanced Stiletto",
+"ko": "균형이 잘 맞는 스틸레토",
+"lv": 16,
+"hero": "grave_robber",
+"fx": "+10% DMG; On Melee Hit: +20% DMG and +6% CRIT Ranged Skills; On Ranged Hit: +15 ACC and +20% Death Blow Chance Melee Skills"
+},
+{
+"name": "Rotting Trophy",
+"ko": "부패한 전리품",
+"lv": 17,
+"hero": null,
+"fx": "+15% Stress Dealt; +30% Blight Skill Chance; -20% Blight Resist"
+},
+{
+"name": "The Finisher",
+"ko": "종결자",
+"lv": 18,
+"hero": null,
+"fx": "+25% Death Blow Dealt Chance; +20 ACC vs HP below 40%"
+},
+{
+"name": "Writ of Execution",
+"ko": "사살 명령",
+"lv": 18,
+"hero": "crusader",
+"fx": "+10% DMG; +8 ACC; +15% Stress Dealt; +10% Death Blow Dealt Chance"
+},
+{
+"name": "Retiarius' Net",
+"ko": "망꾼 그물",
+"lv": 19,
+"hero": null,
+"fx": "+20% Move Skill Chance; +6 ACC"
+},
+{
+"name": "Sanity's Bane",
+"ko": "이성의 해골",
+"lv": 20,
+"hero": null,
+"fx": "+15% DMG vs Afflicted; +10 ACC vs Afflicted; +25% Death Blow Dealt Chance vs Afflicted; +25% Stun/Daze Skill Chance vs Afflicted"
+},
+{
+"name": "Confessor's Gauntlet",
+"ko": "고해자의 장갑",
+"lv": 20,
+"hero": "flagellant",
+"fx": "+15% DMG vs Bleeding; +5% CRIT vs Bleeding; +6 ACC"
+},
+{
+"name": "Eerie Eye",
+"ko": "괴이한 눈",
+"lv": 21,
+"hero": null,
+"fx": "+12 ACC; +20% Debuff Skill Chance; Ignores Stealth"
+},
+{
+"name": "Crushed Hemlock",
+"ko": "뭉개진 독미나리",
+"lv": 22,
+"hero": null,
+"fx": "+20% Blight Skill Chance; On Melee Attack Hit: Blight (100% base) 2 pts/rd for 2 rds"
+},
+{
+"name": "Monkey's Paw",
+"ko": "원숭이 손",
+"lv": 23,
+"hero": null,
+"fx": "+15 DODGE; +8 ACC; +3% Crits Received; +10% Stress"
+},
+{
+"name": "Exotic Snuff",
+"ko": "이국의 코담배",
+"lv": 24,
+"hero": null,
+"fx": "+30% Stun Resist; +30% Move Resist; +10% DMG when acting First; -4 ACC"
+},
+{
+"name": "Fleshbound Grimoire",
+"ko": "가죽 표지 책",
+"lv": 24,
+"hero": "occultist",
+"fx": "+15 ACC Ranged Skills; +20% Move Skill Chance; +33% Horror Duration"
+},
+{
+"name": "Graceful Anklet",
+"ko": "우아한 발찌",
+"lv": 24,
+"hero": "shieldbreaker",
+"fx": "+15 DODGE; +4 ACC"
+},
+{
+"name": "Gladiator Helmet",
+"ko": "검투사 투구",
+"lv": 25,
+"hero": null,
+"fx": "+10% PROT; +5 MAX HP"
+},
+{
+"name": "Piercing Quarrel",
+"ko": "꿰뚫는 화살",
+"lv": 26,
+"hero": "arbalest",
+"fx": "+10% DMG Ranged Skills; +7% CRIT Ranged Skills; +20% Armor Piercing"
+},
+{
+"name": "Minié Ball",
+"ko": "미니에 탄",
+"lv": 26,
+"hero": "musketeer",
+"fx": "+10% DMG Ranged Skills; +7% CRIT Ranged Skills; +20% Armor Piercing"
+},
+{
+"name": "Idol of Purity",
+"ko": "정화의 우상",
+"lv": 27,
+"hero": "vestal",
+"fx": "+33% Healing Skills; -15% Stress"
+},
+{
+"name": "Grim Bandana",
+"ko": "음침한 반다나",
+"lv": 28,
+"hero": "highwayman",
+"fx": "+10% DMG; +3% CRIT; +20% Stress Dealt; +10% Stress"
+},
+{
+"name": "Bounty Notice",
+"ko": "현상 수배서",
+"lv": 28,
+"hero": "bounty_hunter",
+"fx": "+20% DMG vs Marked; +10 ACC vs Marked; +4% CRIT vs Marked"
+},
+{
+"name": "Shattered Padlock",
+"ko": "바스라진 자물쇠",
+"lv": 29,
+"hero": "abomination",
+"fx": "+15% DMG Melee Skills; +15% Move Skill Chance; +3% CRIT; On Melee Attack Hit: Bleed (120% base) 1 pt/rd for 2 rds"
+},
+{
+"name": "Medic's Fullplate",
+"ko": "위생병의 갑옷",
+"lv": 30,
+"hero": "arbalest",
+"fx": "+33% Healing Skills; +15% PROT; -15% Stress"
+},
+{
+"name": "Tincture of Iodine",
+"ko": "요오드팅크",
+"lv": 30,
+"hero": "musketeer",
+"fx": "+33% Healing Skills; -15% Stress; On Heal: Cure Blight, +25% Blight Resist (2 rds)"
+},
+{
+"name": "Glorious Standard",
+"ko": "영광의 깃발",
+"lv": 31,
+"hero": "crusader",
+"fx": "+33% Healing Skills; +30% Stress Skills; +30% Move Resist; -15% Stress"
+},
+{
+"name": "Bone Vest",
+"ko": "해골 조끼",
+"lv": 32,
+"hero": "hellion",
+"fx": "+10% PROT; +8% Death Blow Resist; +20% Stress Dealt; +10% Stress"
+},
+{
+"name": "Cloak and Dagger",
+"ko": "망토와 단검",
+"lv": 32,
+"hero": "grave_robber",
+"fx": "+15% DMG Melee Skills; +10% Death Blow Chance Melee Skills; +20 DODGE while Stealthed; Bypass Guard while Stealthed"
+},
+{
+"name": "Parrying Dagger",
+"ko": "튕겨내는 비도",
+"lv": 33,
+"hero": "highwayman",
+"fx": "+10% DMG Melee Skills; +5 ACC Melee Skills; +30% Bleed Skill Chance; Riposte: +10% DMG, +3% CRIT"
+},
+{
+"name": "Spiked Chain",
+"ko": "가시 돋친 사슬",
+"lv": 34,
+"hero": "abomination",
+"fx": "+20% DMG Ranged Skills; +15% Stun/Daze Skill Chance; +20% Blight Skill Chance"
+},
+{
+"name": "Tattered Chewtoy",
+"ko": "다 해진 개 장난감",
+"lv": 34,
+"hero": "houndmaster",
+"fx": "-15% Stress; +50% Stress Skills while Guarding; +15% Healing Received; +33% Restoration Duration"
+},
+{
+"name": "Well Tuned Lute",
+"ko": "잘 조율한 류트",
+"lv": 35,
+"hero": "jester",
+"fx": "+30% Stress Skills; -20% Stress"
+},
+{
+"name": "Grappling Mits",
+"ko": "격투용 미트",
+"lv": 36,
+"hero": "bounty_hunter",
+"fx": "+25% Move Skill Chance; +20% Stun/Daze Skill Chance; +8 ACC"
+},
+{
+"name": "Tears of the Lost",
+"ko": "잊힌 자의 눈물",
+"lv": 36,
+"hero": "antiquarian",
+"fx": "+30% Virtue Chance; -15% Stress; +20% Debuff Resist; +33% Restoration Duration"
+},
+{
+"name": "Durable Armlet",
+"ko": "튼튼한 팔찌",
+"lv": 37,
+"hero": "leper",
+"fx": "+10% MAX HP; +12 ACC"
+},
+{
+"name": "Gleaming Breastplate",
+"ko": "빛나는 흉갑",
+"lv": 38,
+"hero": "vestal",
+"fx": "+15% PROT; +8% Death Blow Resist; -4% Crits Received"
+},
+{
+"name": "Protector's Kite",
+"ko": "수호자의 연",
+"lv": 38,
+"hero": "man_at_arms",
+"fx": "+5% PROT; +15% MAX HP; +33% Guard Duration"
+},
+{
+"name": "Calling Saltes",
+"ko": "도래의 소금",
+"lv": 39,
+"hero": "occultist",
+"fx": "+15% DMG Ranged Skills; +4% CRIT Ranged Skills; +15% DMG vs Marked; +10 ACC vs Marked"
+},
+{
+"name": "Hazard Mask",
+"ko": "방역 가면",
+"lv": 40,
+"hero": "plague_doctor",
+"fx": "+8 ACC; +15% MAX HP; +15% Healing Received; +20% Blight Resist"
+},
+{
+"name": "Crown of Thorns",
+"ko": "가시관",
+"lv": 40,
+"hero": "flagellant",
+"fx": "+15 ACC; +15% DMG while Bleeding; +15% DMG Taken while Bleeding; On Melee Attack: Self Bleed (50% base) 2 pts/rd for 3 rds"
+},
+{
+"name": "Viper Spear Tip",
+"ko": "독사 창촉",
+"lv": 41,
+"hero": "shieldbreaker",
+"fx": "+10 ACC; +20% Blight Skill Chance"
+},
+{
+"name": "Powder Flask",
+"ko": "분진 플라스크",
+"lv": 42,
+"hero": "highwayman",
+"fx": "+20% DMG Ranged Skills; +15 ACC Ranged Skills; -20% Stun Resist"
+},
+{
+"name": "Wretch's Cloak",
+"ko": "가련한 자의 넝마",
+"lv": 42,
+"hero": "abomination",
+"fx": "+20% Stress Dealt; +10 ACC; +33% Horror Duration"
+},
+{
+"name": "Heart Seeker",
+"ko": "심장 추적자",
+"lv": 43,
+"hero": "bounty_hunter",
+"fx": "+25% DMG Melee Skills; +10% Death Blow Dealt Chance"
+},
+{
+"name": "Invigorating Balm",
+"ko": "고양의 연고",
+"lv": 44,
+"hero": "leper",
+"fx": "+20% Healing Received; +20% Blight Resist; +20% Bleed Resist; +8% Death Blow Resist"
+},
+{
+"name": "Ghoul Claw",
+"ko": "악귀의 발톱",
+"lv": 44,
+"hero": "antiquarian",
+"fx": "+25% DMG Melee Skills; +6% CRIT Melee Skills; +10 ACC; On Melee Attack Hit: Horror 6/rd for 2 rds"
+},
+{
+"name": "Scaled Shoulder",
+"ko": "비늘 견갑",
+"lv": 45,
+"hero": "shieldbreaker",
+"fx": "+5% PROT; +10% MAX HP; +12% Death Blow Resist"
+},
+{
+"name": "Stabilizing Tiller",
+"ko": "안정시키는 손잡이",
+"lv": 46,
+"hero": "arbalest",
+"fx": "+15% DMG when acting Last; +12 ACC when acting Last; +15% DMG vs Marked; +5% CRIT vs Marked; Bypass Guard vs Marked"
+},
+{
+"name": "Iron Sights",
+"ko": "가늠자",
+"lv": 46,
+"hero": "musketeer",
+"fx": "+15% DMG when acting Last; +12 ACC when acting Last; +15% DMG vs Marked; +5% CRIT vs Marked; Bypass Guard vs Marked"
+},
+{
+"name": "Purgation Talisman",
+"ko": "정결의 부적",
+"lv": 47,
+"hero": "vestal",
+"fx": "+25% DMG Melee Skills; +7% CRIT Melee Skills; +12 ACC; +20% Debuff Skill Chance"
+},
+{
+"name": "Hand of Glory",
+"ko": "영광의 손",
+"lv": 48,
+"hero": "occultist",
+"fx": "+20% Stress Dealt; +30% Debuff Skill Chance"
+},
+{
+"name": "Madman's Collar",
+"ko": "광인의 목줄",
+"lv": 48,
+"hero": "flagellant",
+"fx": "+10% Healing Received; +30% Bleed Skill Chance if Afflicted; +25% DMG if Afflicted; +20% Stress; +100% Heart Attack Stress Heal"
+},
+{
+"name": "Padded Armguard",
+"ko": "덧댄 토시",
+"lv": 49,
+"hero": "houndmaster",
+"fx": "+15% PROT while Guarding; +12 DODGE; +33% Guard Duration"
+},
+{
+"name": "Sacred Blade",
+"ko": "신성한 칼날",
+"lv": 50,
+"hero": "crusader",
+"fx": "+15% DMG Melee Skills; +20% Stun/Daze Skill Chance; +30% Virtue Chance"
+},
+{
+"name": "Blood-red Coin",
+"ko": "핏빛 동전",
+"lv": 50,
+"hero": "jester",
+"fx": "+20% Bleed Skill Chance; +25% DMG vs Bleeding; +10 ACC vs Bleeding"
+},
+{
+"name": "Acrid Vial",
+"ko": "매캐한 약병",
+"lv": 51,
+"hero": "plague_doctor",
+"fx": "+20% Stress Dealt; +20% Debuff Skill Chance; +30% Move Skill Chance"
+},
+{
+"name": "Savage Gauntlets",
+"ko": "야만의 장갑",
+"lv": 52,
+"hero": "hellion",
+"fx": "+8 ACC; +5% CRIT; +25% DMG if Afflicted; +15% Stress"
+},
+{
+"name": "Survivor's Eyepatch",
+"ko": "생존자의 안대",
+"lv": 52,
+"hero": "man_at_arms",
+"fx": "+12 DODGE; +20% Blight Resist; +15% Healing Received while Guarding"
+},
+{
+"name": "Leather Bandolier",
+"ko": "가죽 탄띠",
+"lv": 53,
+"hero": "grave_robber",
+"fx": "+10% DMG Ranged Skills; +8 DODGE; +5% CRIT"
+},
+{
+"name": "Weighted Bolas",
+"ko": "묵직한 사냥돌",
+"lv": 54,
+"hero": "arbalest",
+"fx": "+30% Move Skill Chance; +20% Debuff Skill Chance; +12 ACC"
+},
+{
+"name": "Buckshot Cartridge",
+"ko": "산탄 탄약통",
+"lv": 54,
+"hero": "musketeer",
+"fx": "+30% Move Skill Chance; +20% Debuff Skill Chance; +12 ACC"
+},
+{
+"name": "Bleeding Skull",
+"ko": "피 흘리는 해골",
+"lv": 55,
+"hero": "occultist",
+"fx": "+15% MAX HP; +4 HP Healed; On Heal, debuffed target: -10% Death Blow Resist"
+},
+{
+"name": "Tome of Fury",
+"ko": "분노의 서",
+"lv": 56,
+"hero": "vestal",
+"fx": "+15 ACC Ranged Skills; +40% Debuff Skill Chance; +30% Stun/Daze Skill Chance"
+},
+{
+"name": "Harlequin Masque",
+"ko": "할리퀸 마스크",
+"lv": 56,
+"hero": "jester",
+"fx": "+20% MAX HP; On Melee Attack Hit: Self Stress -10"
+},
+{
+"name": "Battle Scarred Helm",
+"ko": "상흔이 남은 투구",
+"lv": 57,
+"hero": "crusader",
+"fx": "+5% PROT; +15% MAX HP; +8% Death Blow Resist"
+},
+{
+"name": "Satchel of Dirty Tricks",
+"ko": "치사한 술수가 든 가방",
+"lv": 58,
+"hero": "grave_robber",
+"fx": "+10 ACC; +4 DODGE; +20% Blight Skill Chance; +10% Stress Dealt"
+},
+{
+"name": "Veteran's Gauntlet",
+"ko": "숙련자의 장갑",
+"lv": 58,
+"hero": "man_at_arms",
+"fx": "+10% DMG; +20% Stun/Daze Skill Chance; +20% Move Skill Chance; On Melee Attack Hit: Daze (50% base)"
+},
+{
+"name": "Executioner's Halberd",
+"ko": "집행자의 도끼창",
+"lv": 59,
+"hero": "hellion",
+"fx": "+15% DMG; +3% CRIT; +10% Death Blow Dealt Chance"
+},
+{
+"name": "Amputation Saw",
+"ko": "뼈톱",
+"lv": 60,
+"hero": "plague_doctor",
+"fx": "+30% DMG Melee Skills; +30% Bleed Skill Chance; +10 ACC vs Bleeding"
+},
+{
+"name": "Sharpening Stone",
+"ko": "예리한 돌",
+"lv": 60,
+"hero": "leper",
+"fx": "+6% CRIT; On Melee Attack Hit: Bleed (100% base) 1 pt/rd for 3 rds"
+},
+{
+"name": "Infamous Visage",
+"ko": "악한 형상",
+"lv": 61,
+"hero": "bounty_hunter",
+"fx": "+20% DMG vs Afflicted; +10% CRIT vs Afflicted; +5 ACC vs Afflicted; On Melee Attack Hit: Stress +15"
+},
+{
+"name": "Taste of Grandeur",
+"ko": "위엄의 맛",
+"lv": 62,
+"hero": "abomination",
+"fx": "+10% DMG; +4 ACC; +25% Virtue Chance; On Miss: Self Stress +8"
+},
+{
+"name": "Fang Talisman",
+"ko": "송곳니 부적",
+"lv": 62,
+"hero": "shieldbreaker",
+"fx": "+15% DMG; +3% CRIT; +10% DMG vs Blighted"
+},
+{
+"name": "Gauntlet of Absolution",
+"ko": "참회의 장갑",
+"lv": 63,
+"hero": "flagellant",
+"fx": "+33% Healing Skills; +10% PROT; When Hit: Stress -10"
+},
+{
+"name": "Sturdy Buckle",
+"ko": "튼튼한 죕쇠",
+"lv": 64,
+"hero": "highwayman",
+"fx": "+4 DODGE; +15% MAX HP; -10% Stress; +30% Stun Resist"
+},
+{
+"name": "Training Whistle",
+"ko": "훈련용 호각",
+"lv": 64,
+"hero": "houndmaster",
+"fx": "+15% DMG vs Marked; +15% DMG Ranged Skills; +8% CRIT Ranged Skills"
+},
+{
+"name": "Impossible Glyph",
+"ko": "불가능한 문자",
+"lv": 65,
+"hero": "antiquarian",
+"fx": "+20% Stress Dealt; +30% Debuff Skill Chance; +6 ACC"
+},
+{
+"name": "Last Breath Collar",
+"ko": "단말마 목줄",
+"lv": 66,
+"hero": "flagellant",
+"fx": "+12% Death Blow Resist; +20 DODGE at Death's Door; +30% Healing Received below 20% HP"
+},
+{
+"name": "Clasp of the Beast",
+"ko": "야수의 손아귀",
+"lv": 66,
+"hero": "abomination",
+"fx": "+10% PROT; +10% MAX HP; On Melee Attack Hit: Stress +5"
+},
+{
+"name": "Sacrificial Kris",
+"ko": "번제용 단검",
+"lv": 67,
+"hero": "occultist",
+"fx": "+20% DMG Melee Skills; +10 ACC Melee Skills; +25% Stress Dealt vs Marked; +10% Death Blow Chance vs Marked; On Melee Attack Hit: Mark Target (4 rds)"
+},
+{
+"name": "Duelist's Pistol",
+"ko": "결투가의 권총",
+"lv": 68,
+"hero": "highwayman",
+"fx": "+10% DMG Ranged Skills; +5% CRIT Ranged Skills; +30% Move Skill Chance; +10 ACC if in Position 1"
+},
+{
+"name": "Shield Spike",
+"ko": "가시 방패",
+"lv": 68,
+"hero": "man_at_arms",
+"fx": "Riposte: +25% DMG, +10 ACC, +8% CRIT; On Riposte Hit: Bleed (100% base) 1 pt/rd for 4 rds"
+},
+{
+"name": "Materia Pestis",
+"ko": "해로운 물질",
+"lv": 69,
+"hero": "antiquarian",
+"fx": "+20% Blight Skill Chance; +33% Blight Duration"
+}
+]
+},
 "activators": {
 "nothing": {
 "en": "Nothing (bare hands)",
