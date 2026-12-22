@@ -64,6 +64,7 @@ class Names:
                         if k:
                             self.qtype[k.lower()] = t
         self.missing = set()
+        self.ev_cache = {}
 
     def _key(self, key):
         if key in self.cache:
@@ -121,6 +122,27 @@ class Names:
 
     def estate(self, kind, i):
         return self.get("str_inventory_title_%s%s" % (kind, i), i)
+
+    def town_event(self, h):
+        """Title of a town event stored only as dd_hash(event id).
+
+        loc key is dd_hash("town_event_title_" + id); since the hash is
+        h*53^len + hash(suffix) (mod 2^32), try every plausible id length."""
+        h = int(h)
+        if h in self.ev_cache:
+            return self.ev_cache[h]
+        base = dd_hash("town_event_title_")
+        res = None
+        for n in range(1, 64):
+            k = (base * pow(53, n, 1 << 32) + h) & 0xFFFFFFFF
+            k = k - (1 << 32) if k >= 1 << 31 else k
+            if k in self.ko:
+                res = self.ko[k].strip()
+                break
+        self.ev_cache[h] = res or str(h)
+        if not res:
+            self.missing.add("town_event:%d" % h)
+        return self.ev_cache[h]
 
     def save_cache(self):
         os.makedirs(os.path.dirname(CACHE), exist_ok=True)
@@ -204,6 +226,7 @@ def build(profile, out, loc=None, types=None):
     last_level = {}
     raids, deaths, events = [], [], collections.Counter()
     curse, cures, locks, relief = [], [], [], collections.Counter()
+    town_events = []
     for ci in sorted(clog.get("chapters", {}), key=int):
         ch = clog["chapters"][ci]
         week = ch.get("chapterIndex", int(ci))
@@ -224,6 +247,8 @@ def build(profile, out, loc=None, types=None):
                 for n, c, d in party:
                     if d:
                         deaths.append({"week": week, "name": n, "class": c, "dungeon": r["dungeon"]})
+            elif kind == "town_event":
+                town_events.append((week, e["town_event_result_id"]))
             elif kind == "crimson_curse":
                 curse.append((week, e["hero_name"], e["transition_type_id"]))
             elif kind == "sanitarium_cure":
@@ -329,6 +354,10 @@ def build(profile, out, loc=None, types=None):
     L.append("## 장신구 보관함 (%d개, 영웅 장착분 제외)" % sum(inv.values()))
     L.append("- " + " · ".join("%s%s" % (k, " x%d" % v if v > 1 else "") for k, v in sorted(inv.items())))
     L.append("")
+    if town_events:
+        L.append("## 최근 마을 이벤트")
+        L.append("- " + " · ".join("%s주 %s" % (wk, N.town_event(h)) for wk, h in town_events[-5:]))
+        L.append("")
     L.append("## 퀘스트 보드")
     for q in quest.get("quests", {}).values():
         rw = []
@@ -360,7 +389,8 @@ def build(profile, out, loc=None, types=None):
             L.append("- %s 판매: %s" % (lab, ", ".join(N.trinket(i["id"]) for i in its.values())))
 
     # ---------- metrics ----------
-    M = {"raids": raids, "deaths": deaths, "events": dict(events)}
+    M = {"raids": raids, "deaths": deaths, "events": dict(events),
+         "town_events": [{"week": wk, "id_hash": h, "title": N.town_event(h)} for wk, h in town_events]}
     by_d = collections.defaultdict(lambda: [0, 0])
     by_diff = collections.defaultdict(lambda: [0, 0])
     for r in raids:
@@ -377,6 +407,10 @@ def build(profile, out, loc=None, types=None):
     G.append("- 스트레스 해소 이용: " + " · ".join("%s %d" % (N.activity(k), v) for k, v in relief.most_common()))
     G.append("- 요양원 치료 %d회 · 긍정 고정 %d회 · 핏빛 저주 단계 변화 %d회" % (len(cures), len(locks), len(curse)))
     G.append("- 많이 출전한 영웅: " + ", ".join("%s %d" % x for x in use.most_common(10)))
+    G.append("")
+    G.append("## 마을 이벤트 (주차 · 이벤트, 이벤트 없던 주는 빠짐)")
+    for wk, h in town_events:
+        G.append("- %s주 · %s" % (wk, N.town_event(h)))
     G.append("")
     G.append("## 사망 기록")
     for d in deaths:
