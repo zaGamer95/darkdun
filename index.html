@@ -23,6 +23,7 @@
     <button role="tab" data-tab="hamlet"><span class="ko">마을 시설</span><span class="en">Hamlet</span></button>
     <button role="tab" data-tab="events"><span class="ko">마을 이벤트</span><span class="en">Town events</span></button>
     <button role="tab" data-tab="farmstead"><span class="ko">농장 공략</span><span class="en">Farmstead</span></button>
+    <button role="tab" data-tab="arena"><span class="ko">서커스·경기장</span><span class="en">Butcher's Circus</span></button>
     <button role="tab" data-tab="quests"><span class="ko">퀘스트·보상</span><span class="en">Quests</span></button>
     <button role="tab" data-tab="map"><span class="ko">지도 범례</span><span class="en">Map</span></button>
     <a class="tab-link" href="playthrough.html"><span class="ko">플레이 기록</span><span class="en">Playthrough</span></a>
@@ -424,6 +425,116 @@
     <p class="note-line">출처: wiki.gg <a href="https://darkestdungeon.wiki.gg/wiki/Endless_Harvest" target="_blank" rel="noopener">Endless Harvest</a>, <a href="https://darkestdungeon.wiki.gg/wiki/Fracture" target="_blank" rel="noopener">Fracture</a>, <a href="https://darkestdungeon.wiki.gg/wiki/The_Sleeper" target="_blank" rel="noopener">The Sleeper</a>.</p>
   </section>
 
+  <section id="tab-arena" class="panel" hidden>
+    <p class="legend">도살자의 서커스(The Butcher's Circus)는 다른 플레이어의 파티와 4대4로 싸우는 무료 DLC예요. <b>서커스</b>는 마을에 생기는 장소 전체, <b>경기장</b>(The Ring)은 그 안에서 순위전을 하는 곳이에요. 이름은 게임 한국어판 표기, 수치는 wiki.gg 기준이에요. <small>PvP mode guide. Numbers from wiki.gg, checked 2026-12-22.</small></p>
+
+    <details class="primer" open>
+      <summary>먼저 알아둘 것 · At a glance</summary>
+      <ul>
+        <li><b>캠페인에는 거의 영향이 없어요.</b> 서커스 영웅과 장신구는 영지와 따로예요. 져도 내 영웅은 죽지 않고, 이겨도 금화·가보·경험치는 없어요. <small>(게임 안내문, <a href="https://steamcommunity.com/app/262060/discussions/0/3111395113758975880/" target="_blank" rel="noopener">Steam 토론 2021</a>)</small></li>
+        <li><b>예외는 마을 이벤트예요.</b> 드물게 서커스 이벤트가 뜨면 스트레스 회복을 받을 수 있고, 연습 전투에 들어가기만 해도 받았다는 후기가 있어요. 회복량은 확인하지 못했어요. <small>(<a href="https://steamcommunity.com/app/262060/discussions/0/3111395113758975880/" target="_blank" rel="noopener">Steam 토론 2021</a>)</small></li>
+        <li><b>본편 공략이 그대로 통하지 않아요.</b> 속도가 없고, 기술 수치와 장신구가 전부 따로예요. 이 사이트의 다른 탭 추천(기벽·장신구·스킬)은 여기에 쓰지 마세요.</li>
+        <li><b>처음이라면</b> 튜토리얼, 연습 전투, 경기장 순서로 하세요. 져도 위신이 쌓여 장신구가 열려요.</li>
+        <li><b>사람이 없으면 봇이 잡혀요.</b> 상대를 못 찾으면 봇과 붙고, 이때도 위신을 받아요. 2025년 2월에는 같은 상대만 만난다는 글이 있었어요. 지금 접속자가 얼마나 되는지는 확인하지 못했어요. <small>(<a href="https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=262060&enddate=1598915110" target="_blank" rel="noopener">공식 패치 공지 2020</a>, <a href="https://steamcommunity.com/app/262060/discussions/0/604147225855048205/" target="_blank" rel="noopener">Steam 토론 2025</a>)</small></li>
+      </ul>
+    </details>
+
+    <h3 class="section-h">서커스 안의 장소 <small>Places</small></h3>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th>장소 Place</th><th>하는 일 What it does</th></tr></thead><tbody>
+      <tr><td><b>경기장</b><br>The Ring</td><td>순위전. 비슷한 등급의 상대와 자동으로 연결돼요. 이기면 등급이 오르고 지면 내려가요.</td></tr>
+      <tr><td><b>결투장</b><br>Dueling Grounds</td><td>아는 사람과 직접 대결. 편지 봉투를 눌러 Steam 친구를 초대하거나, 로비 ID를 주고받아 친구가 아닌 사람과도 할 수 있어요.</td></tr>
+      <tr><td><b>연습 전투</b><br>Practice Battle</td><td>오프라인에서 봇과 대결. 위신은 없지만 깃발 장식과 대부분의 서커스 업적은 여기서도 열려요. 오른쪽 아래 해골 밑의 쌍검 아이콘이에요.</td></tr>
+      <tr><td><b>포상 상자</b><br>Prize Box</td><td>지금 위신 단계와 다음에 열릴 장신구·깃발 장식을 보여줘요.</td></tr>
+      <tr><td><b>순위표</b><br>Ranking Board</td><td>등급이 얼마나 올랐는지 보여줘요.</td></tr>
+      <tr><td><b>깃발 장식</b><br>Banner Designer</td><td>대전 화면에 나오는 내 깃발을 꾸며요. 장식은 위신, 등급, 업적, 캠페인의 집사 목표와 보스 처치로 열려요.</td></tr>
+    </tbody></table></div>
+    <p class="note-line">순위전은 Steam 온라인 상태여야 하고, 옵션에서 데이터 수집을 켜야 해요. 총사·방패 파괴자·고행자는 각 DLC가 있어야 쓸 수 있고, 결투가와 도망자는 서커스에 없어요. <small>(게임 안내문, <a href="https://darkestdungeon.wiki.gg/wiki/Butcher%27s_Circus" target="_blank" rel="noopener">wiki.gg</a>, <a href="https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=262060&enddate=1598915110" target="_blank" rel="noopener">공식 패치 공지 2020</a>, <a href="https://en.namu.wiki/w/%EB%8B%A4%ED%82%A4%EC%8A%A4%ED%8A%B8%20%EB%8D%98%EC%A0%84/%EB%8F%84%EC%82%B4%EC%9E%90%EC%9D%98%20%EC%84%9C%EC%BB%A4%EC%8A%A4" target="_blank" rel="noopener">나무위키</a>)</small></p>
+
+    <h3 class="section-h">본편과 다른 전투 규칙 <small>Combat rules</small></h3>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th>항목 Rule</th><th>서커스에서는 In the Circus</th></tr></thead><tbody>
+      <tr><td><b>영웅</b></td><td>모두 5레벨 장비·기술, 기벽과 질병 없음. 한 파티에 같은 직업은 한 명만.</td></tr>
+      <tr><td><b>행동 순서</b></td><td>속도가 없어요. 동전 던지기로 선공을 정하고, 두 사람이 번갈아 영웅 한 명씩 골라 행동해요. 클릭은 정보 보기, <b>길게 누르면 선택 확정</b>이에요.</td></tr>
+      <tr><td><b>후공 보너스</b></td><td>동전 던지기에서 지면 1라운드 동안 파티 전체 회피 +15.</td></tr>
+      <tr><td><b>제한 시간</b></td><td>화면 위 횃불이 타이머예요. 다 타면 그 턴을 잃어요. 빛 효과는 없어요.</td></tr>
+      <tr><td><b>보급품</b></td><td>음식·붕대 등 아이템을 쓸 수 없어요. 회복과 해제는 기술로만.</td></tr>
+      <tr><td><b>멍해짐</b><br>Daze</td><td>새 상태 이상. 멍해지지 않은 아군이 모두 행동한 뒤에야 움직여요. 이미 행동했다면 다음 라운드에 적용돼요. 기절 저항으로 막아요.</td></tr>
+      <tr><td><b>기절</b></td><td>한 번 기절해 턴을 잃으면 기절 저항 +50%.</td></tr>
+      <tr><td><b>죽음의 문턱</b></td><td>죽음의 일격 저항은 보통 75%에서 시작하고, 버틸 때마다 15%씩 줄어요. 출혈·중독은 죽음의 일격을 일으키지 않아서, 마지막은 직접 때려야 해요.</td></tr>
+      <tr><td><b>스트레스</b></td><td>미덕 확률이 기본 0%라 100이 되면 거의 붕괴해요. 200이면 심장마비예요. 스트레스를 주는 기술이 많아 주요 승리 수단이에요.</td></tr>
+      <tr><td><b>최후의 생존자</b></td><td>한 명만 남으면 명중 +10, 피해 +10%, 죽음의 일격 저항 +10%.</td></tr>
+    </tbody></table></div>
+    <p class="note-line">효과 확률은 따로 적지 않으면 기본 100%예요. <small>(<a href="https://darkestdungeon.wiki.gg/wiki/Butcher%27s_Circus" target="_blank" rel="noopener">wiki.gg</a>, 게임 안내문)</small></p>
+
+    <h3 class="section-h">등급·위신·시즌 <small>Rank, prestige, seasons</small></h3>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th></th><th>등급 Rank</th><th>위신 Prestige</th></tr></thead><tbody>
+      <tr><td><b>무엇</b></td><td>실력 순위. 상대를 고르는 기준</td><td>누적 경험치. 장신구를 여는 기준</td></tr>
+      <tr><td><b>올리는 법</b></td><td>승리로 해골을 모으면 단계 상승. 완승하면 여러 개</td><td>승리 15 - 죽은 아군 수, 패배 8 + 처치한 적 수</td></tr>
+      <tr><td><b>내려가나</b></td><td>지면 해골을 잃고 단계가 내려가요. 한번 오른 리그 아래로는 안 떨어져요</td><td>절대 안 내려가요</td></tr>
+      <tr><td><b>끝</b></td><td>신입 III부터 시작해 신입 → 견습 → 숙련 → 영웅 → 가장 어두운 리그 I</td><td>75단계. 마지막 장신구는 69단계</td></tr>
+    </tbody></table></div>
+    <p class="note-line">시즌은 6주로 안내됐고, 끝나면 도달한 리그까지의 깃발 장식을 주고 등급이 일부 내려가요. 지금도 시즌이 돌아가는지는 확인하지 못했어요. 등급과 위신은 다른 캠페인에서도 유지돼요. <small>(<a href="https://darkestdungeon.wiki.gg/wiki/Butcher%27s_Circus" target="_blank" rel="noopener">wiki.gg</a>, <a href="https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=262060&enddate=1598915110" target="_blank" rel="noopener">공식 패치 공지 2020</a>, 게임 안내문)</small></p>
+
+    <h3 class="section-h">파티와 상성 <small>Teams and counters</small></h3>
+    <p class="legend">파티를 짜기 전에 <b>무엇으로 이길지</b>(직접 피해, 지속 피해, 스트레스) 하나를 정하고, 회복·명중·끌기를 채우세요. <small>(<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2857507013" target="_blank" rel="noopener">Steam 종합 가이드 2022</a>)</small></p>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th>파티 Team</th><th>구성 (순서는 열이 아님)</th><th>이기는 방법</th><th>약점·대처</th></tr></thead><tbody>
+      <tr><td><b>스트레스</b><br><small>입문 추천</small></td><td>성전사, 중보병, 괴인, 조련사</td><td>중보병의 포효, 조련사의 사냥개 습격, 괴인 변신의 공포로 전원의 스트레스를 올려 심장마비를 노려요.</td><td>성전사의 격려의 함성이 핵심 대처예요.</td></tr>
+      <tr><td><b>지속 피해</b><br><small>입문 추천</small></td><td>방패 파괴자, 고행자, 광대, 유물수집상</td><td>출혈·중독을 여러 명에게 퍼뜨리고 광대의 대단원이나 유물수집상으로 마무리해요.</td><td>역병 의사의 야전 의술, 야만인의 아드레날린 분출처럼 해제하는 기술.</td></tr>
+      <tr><td><b>표식 (Heylow)</b><br><small>입문 추천</small></td><td>석궁사수, 성전사, 현상금 사냥꾼, 광대</td><td>표식을 찍고 석궁사수의 저격으로 빨리 한 명을 잡아 수적 우위를 만들어요.</td><td>초반에 못 잡으면 밀려요. 중보병·조련사의 보호, 표식 해제. 수비 파티 상대로는 승률이 크게 떨어진다는 글도 있어요.</td></tr>
+      <tr><td><b>표식 속공</b></td><td>뒤에서부터 총사, 조련사, 현상금 사냥꾼, 방패 파괴자</td><td>2라운드 안에 한 명 처치가 목표. 현상금 사냥꾼과 방패 파괴자가 뒷줄 힐러를 끌어내고, 조련사와 총사가 표식 대상을 때려요.</td><td>회복이 적어 길어지면 불리해요 (추론).</td></tr>
+      <tr><td><b>직접 피해</b></td><td>노상강도, 도굴꾼, 현상금 사냥꾼, 총사</td><td>노상강도의 반격과 복수(Vendetta), 도굴꾼의 돌진.</td><td>보호와 방어가 높은 파티에 약해요. 가이드 작성자도 재미용이라고 해요.</td></tr>
+      <tr><td><b>2023년 상위권 예시</b></td><td>도굴꾼, 괴인, 중보병, 성전사</td><td>작성자는 가장 어두운 리그 I~II에서 승률 약 80%라고 했어요. 개인 후기예요.</td><td>자료 없음</td></tr>
+    </tbody></table></div>
+    <p class="note-line">출처: <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2857507013" target="_blank" rel="noopener">Steam 종합 가이드 2022</a> (입문 3종·직접 피해), <a href="https://steamah.com/darkest-dungeon-butchers-circus-dlc-mark-party-composition-guide/" target="_blank" rel="noopener">SteamAH 2020</a> (표식 속공), <a href="https://steamcommunity.com/app/262060/discussions/0/3819655068774645929" target="_blank" rel="noopener">Steam 토론 2023</a> (2023년 예시·수비 파티 상대), <a href="https://en.namu.wiki/w/%EB%8B%A4%ED%82%A4%EC%8A%A4%ED%8A%B8%20%EB%8D%98%EC%A0%84/%EB%8F%84%EC%82%B4%EC%9E%90%EC%9D%98%20%EC%84%9C%EC%BB%A4%EC%8A%A4" target="_blank" rel="noopener">나무위키</a> (대처).</p>
+    <details class="primer">
+      <summary>초반 장신구 고르기 · Early trinkets</summary>
+      <ul>
+        <li><b>피해 담당</b>: 매의 눈 부적(6단계), 사냥꾼의 부적(15단계). 명중까지 올라가서 무난해요.</li>
+        <li><b>마무리 담당</b>: 종결자(18단계). 죽음의 일격 확률 +25%.</li>
+        <li><b>스트레스 담당</b>: 카니발 마스크(8단계), 투사의 투구(11단계). 투구는 방어 +20%까지 붙어요.</li>
+        <li><b>회피 직업</b>(도굴꾼·조련사·방패 파괴자·광대): 원숭이 손(23단계). 회피 +15.</li>
+        <li><b>힐러</b>: 은빛 주사기(10단계). 회복 +35%.</li>
+        <li><b>약하다는 평</b>: 체력이나 죽음의 일격 저항만 올리는 장신구, 고행자의 광인의 목줄.</li>
+      </ul>
+      <p class="note-line">출처: <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2857507013" target="_blank" rel="noopener">Steam 종합 가이드 2022</a>, <a href="https://steamah.com/darkest-dungeon-butchers-circus-dlc-mark-party-composition-guide/" target="_blank" rel="noopener">SteamAH 2020</a>. 단계는 wiki.gg 장신구 표.</p>
+    </details>
+
+    <h3 class="section-h">영웅별 기술 <small>Heroes and skills</small></h3>
+    <div class="controls"><div class="frow"><span class="flabel">직업<small>Class</small></span><div class="chips small rail" id="a-cls"></div></div></div>
+    <div id="a-hero"></div>
+    <p class="note-line">기술을 쓸 수 있는 열과 맞는 열은 위키에 그림으로만 있어 옮기지 않았어요. 게임 화면에서 확인하세요. 한국어 앞에 "본편:"이 붙은 기술은 서커스에서 이름이나 효과가 바뀐 것이고, 한국어는 본편 기술 이름이에요. 직업 한 줄 평은 위 출처들과 수치를 보고 정리한 거예요.</p>
+
+    <h3 class="section-h">업적 <small>Achievements</small></h3>
+    <p class="legend">대부분 봇과 하는 연습 전투로 얻을 수 있어요. 연습 봇은 항상 같은 영웅 네 명이에요. <small>(<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2316207834" target="_blank" rel="noopener">Steam 업적 가이드</a>)</small></p>
+    <div class="table-wrap"><table class="unlocks"><thead><tr><th>업적 Achievement</th><th>조건</th><th>방법</th></tr></thead><tbody>
+      <tr><td>Fresh Meat</td><td>첫 경기</td><td>아무 경기나 한 번.</td></tr>
+      <tr><td>Bright Lights</td><td>적 10명을 멍하게 하기</td><td>중보병 성채의 일격, 현상금 사냥꾼 어퍼컷, 성녀 철퇴 후려치기, 방패 파괴자 휘감기, 역병 의사 혼란 기체 폭발.</td></tr>
+      <tr><td>Scare Tactics</td><td>적에게 심장마비 일으키기</td><td>야만인 + 신비학자. 야만인에게 카니발 마스크와 부패한 전리품.</td></tr>
+      <tr><td>Shouting Match</td><td>스트레스 피해만으로 승리</td><td>성녀, 신비학자, 중보병, 야만인으로 함성과 포효 반복.</td></tr>
+      <tr><td>MVP</td><td>한 영웅이 한 경기에서 적 4명 처치</td><td>종결자 장착. 지속 피해로는 못 죽여요.</td></tr>
+      <tr><td>One and Done</td><td>1라운드에 적 처치</td><td>도굴꾼 + 현상금 사냥꾼 + 피해 담당 둘. 실패하면 항복하고 다시.</td></tr>
+      <tr><td>Devil's Luck</td><td>한 영웅이 죽음의 문턱을 5번 버티기</td><td>고행자의 고통 + 죽음의 일격 저항 장신구.</td></tr>
+      <tr><td>Pacemaker</td><td>한 영웅이 심장마비를 4번 버티기</td><td>성녀, 신비학자, 성전사, 고행자.</td></tr>
+      <tr><td>Naked and Unafraid</td><td>장신구 없이 승리</td><td>연습 전투나 튜토리얼에서 가능.</td></tr>
+      <tr><td>Flawless Execution</td><td>아군 사망 없이 10번 승리</td><td>꾸준히.</td></tr>
+      <tr><td>Mono et Mono</td><td>결투장에서 1승</td><td>Steam 친구 등 실제 상대가 필요해요.</td></tr>
+      <tr><td>Taking All Challengers</td><td>모든 직업을 한 번씩 처치</td><td>봇은 직업이 고정이라 연습으로는 안 돼요. 결투장 상대에게 부탁하세요.</td></tr>
+      <tr><td>Blood Soaks the Sand</td><td>100승</td><td>꾸준히.</td></tr>
+      <tr><td>Be Still My Heart!</td><td>심장마비 150회 일으키기</td><td>포효, 맹독 다트, 함성 위주 스트레스 파티.</td></tr>
+      <tr><td>Blood Flood</td><td>적 600명 처치</td><td>약 150승 분량. 상대가 항복해서 생긴 처치는 안 세요.</td></tr>
+      <tr><td>Crowd Pleaser</td><td>최대 위신(75단계)</td><td>연습 전투로는 안 올라요.</td></tr>
+    </tbody></table></div>
+
+    <h3 class="section-h">서커스 장신구 <small>Ringmaster trinkets</small></h3>
+    <p class="legend">위신 단계가 되면 열리고, 서커스에서만 써요. 1~25단계는 대부분 공용이고 전용 장신구는 69단계까지 있어요. 효과는 위키 표기 그대로(영문)예요.</p>
+    <div class="controls">
+      <input id="a-search" type="search" placeholder="검색: 장신구 이름·효과·직업 (예: 원숭이 손, Stress, 성전사)" autocomplete="off">
+      <div class="frow"><span class="flabel">대상<small>For</small></span><div class="chips small rail" id="a-who"></div></div>
+    </div>
+    <p class="count" id="a-count"></p>
+    <div id="a-list" class="grid"></div>
+
+    <p class="note-line">패치 기록상 큰 갱신은 2020년이고 가이드 대부분은 2020~2023년 글이에요. 위키의 "봇 없음" 설명은 2020년 8월 패치 이전 내용이라 공식 공지를 따랐어요. 전체 출처: <a href="https://darkestdungeon.wiki.gg/wiki/Butcher%27s_Circus" target="_blank" rel="noopener">wiki.gg</a>, <a href="https://darkestdungeon.wiki.gg/wiki/Trinkets_(Darkest_Dungeon)/Butcher%27s_Circus" target="_blank" rel="noopener">wiki.gg 서커스 장신구</a>, <a href="https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=262060&enddate=1598915110" target="_blank" rel="noopener">공식 패치 공지 2020</a>, <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2857507013" target="_blank" rel="noopener">Steam 종합 가이드 2022</a>, <a href="https://steamah.com/darkest-dungeon-butchers-circus-dlc-mark-party-composition-guide/" target="_blank" rel="noopener">SteamAH 2020</a>, <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2316207834" target="_blank" rel="noopener">Steam 업적 가이드</a>, <a href="https://en.namu.wiki/w/%EB%8B%A4%ED%82%A4%EC%8A%A4%ED%8A%B8%20%EB%8D%98%EC%A0%84/%EB%8F%84%EC%82%B4%EC%9E%90%EC%9D%98%20%EC%84%9C%EC%BB%A4%EC%8A%A4" target="_blank" rel="noopener">나무위키</a>, <a href="https://steamcommunity.com/app/262060/discussions/0/3111395113758975880/" target="_blank" rel="noopener">Steam 토론 2021</a>, <a href="https://steamcommunity.com/app/262060/discussions/0/3819655068774645929" target="_blank" rel="noopener">Steam 토론 2023</a>, <a href="https://steamcommunity.com/app/262060/discussions/0/604147225855048205/" target="_blank" rel="noopener">Steam 토론 2025</a>.</p>
+  </section>
   <section id="tab-quests" class="panel" hidden>
     <p class="legend">지역마다 고정으로 나오는 퀘스트(보스, 안뜰, 농장, 가장 어두운 던전, 이벤트 퀘스트)와 그 보상. 모든 내용은 darkestdungeon.wiki.gg 문서로 확인했고, 위키에 문장으로 없는 부분은 <b>(추론)</b>이라고 표시했어요. 한국어 이름은 비공식 번역. <small>Fixed / recurring DD1 quests and their rewards. Source: darkestdungeon.wiki.gg (Expeditions, Choosing a quest, Bosses, Trinkets, Courtyard, Farmstead, Darkest Dungeon, Wolves at the Door, The Shrieker, Blueprint, Game Modes), checked 2026-12-02.</small></p>
 

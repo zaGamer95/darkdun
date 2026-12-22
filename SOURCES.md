@@ -49,3 +49,11 @@ Fixed/recurring quests and rewards (`#tab=quests`): darkestdungeon.wiki.gg pages
 
 ## Official Korean names (2026-12-09)
 `data/official-names.json`: Korean ↔ English names paired from the game's own localization files (koreana/english .loc2 for the base game, Crimson Court, Color of Madness, Shieldbreaker, Butcher's Circus and rd), matched by string-ID hash. All `ko` names on the site follow this file. Includes The Fire's Edge (rd) and the Duelist/Runaway feature files.
+
+## Butcher's Circus tab (2026-12-22)
+`#tab=arena`, data in `tools/circus.py` (18 heroes, 126 skills, all Ringmaster trinkets), copied into `data.js` by `tools/build.py`.
+- Numbers: darkestdungeon.wiki.gg "Butcher's Circus", each "<Hero>/Butcher's Circus" page and "Trinkets (Darkest Dungeon)/Butcher's Circus" (CC BY-SA). Skill ranks are images there, so the page leaves them out.
+- Korean names and the in-game explanations of ranks, prestige and the timer: the game's own localization files.
+- Bots, practice, duels by lobby ID, seasons: official Steam posts of Jul-Aug 2020. They replace the wiki's older "no bots yet" text.
+- Teams, trinket picks, achievements: the Steam guides and discussions linked on the page (2020-2025), namu wiki for counters.
+- Not confirmed: whether seasons still run, how many people still play, the size of the town event's stress relief.

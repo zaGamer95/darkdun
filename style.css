@@ -480,3 +480,15 @@ details.pt-toc > summary small { color: var(--muted); font-weight: 400; }
 .mon-notes { margin: 8px 0 0; padding-left: 18px; font-size: .85rem; }
 .mon-notes li { margin: 3px 0; }
 .mon-adv th, .mon-adv td.qty { white-space: nowrap; }
+/* circus tab */
+#a-hero .a-name { margin: 12px 0 4px; font-size: 1.15rem; } #a-hero .a-name small { color: var(--muted); font-weight: 400; }
+#a-hero p { margin: 4px 0 8px; }
+table.a-skills td { vertical-align: top; } table.a-skills td.num { white-space: nowrap; }
+@media (max-width: 560px) {
+  table.a-skills { min-width: 0; } table.a-skills thead { display: none; }
+  table.a-skills tbody { display: block; }
+  table.a-skills tr { display: flex; flex-wrap: wrap; gap: 2px 14px; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  table.a-skills td { display: block; padding: 0; border: 0; } table.a-skills td:first-child, table.a-skills td:last-child { flex: 1 0 100%; }
+  table.a-skills td.num { font-size: .85rem; } table.a-skills td.num::before { content: attr(data-l) " "; color: var(--muted); }
+  table.a-skills tr.noatk td.num { display: none; }
+}
